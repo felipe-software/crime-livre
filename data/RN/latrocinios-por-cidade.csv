@@ -1,0 +1,153 @@
+ano,codigo,area,total
+2019,2400208,Assú,1
+2019,2401404,Baía Formosa,1
+2019,2402006,Caicó,1
+2019,2402600,Ceará-Mirim,1
+2019,2403608,Extremoz,1
+2019,2404309,Governador Dix-Sept Rosado,1
+2019,2405405,Japi,1
+2019,2405801,João Câmara,1
+2019,2407104,Macaíba,4
+2019,2407807,Monte Alegre,1
+2019,2408003,Mossoró,12
+2019,2408102,Natal,18
+2019,2403251,Parnamirim,6
+2019,2409100,Passa e Fica,1
+2019,2409803,Pedro Velho,1
+2019,2410603,Rafael Godeiro,1
+2019,2408953,Rio do Fogo,1
+2019,2411205,Santa Cruz,1
+2019,2413359,Serra do Mel,1
+2019,2411809,São Fernando,1
+2019,2412005,São Gonçalo do Amarante,3
+2019,2412906,São Tomé,1
+2019,2414407,Touros,1
+2019,2414605,Upanema,1
+2020,2401206,Arez,1
+2020,2400208,Assú,1
+2020,2401305,Campo Grande,1
+2020,2402204,Canguaretama,1
+2020,2402303,Caraúbas,1
+2020,2402600,Ceará-Mirim,1
+2020,2403608,Extremoz,3
+2020,2404200,Goianinha,1
+2020,2406601,Lagoa Salgada,1
+2020,2407104,Macaíba,7
+2020,2407302,Marcelino Vieira,1
+2020,2408003,Mossoró,9
+2020,2408102,Natal,15
+2020,2408805,Parazinho,2
+2020,2408706,Paraú,1
+2020,2403251,Parnamirim,2
+2020,2409506,Pedra Grande,1
+2020,2410256,Porto do Mangue,3
+2020,2410306,Serra Caiada,1
+2020,2413359,Serra do Mel,1
+2020,2412005,São Gonçalo do Amarante,2
+2020,2412203,São José de Mipibu,2
+2020,2412906,São Tomé,1
+2020,2413904,Taipu,1
+2020,2411056,Tibau,1
+2020,2414407,Touros,1
+2020,2414506,Umarizal,1
+2020,2414803,Vera Cruz,1
+2021,2400208,Assú,1
+2021,2401701,Bom Jesus,1
+2021,2402006,Caicó,1
+2021,2402204,Canguaretama,1
+2021,2402600,Ceará-Mirim,1
+2021,2404200,Goianinha,1
+2021,2404606,Ielmo Marinho,1
+2021,2405603,Jardim de Piranhas,1
+2021,2406908,Lucrécia,1
+2021,2407104,Macaíba,9
+2021,2407500,Maxaranguape,1
+2021,2407609,Messias Targino,1
+2021,2407708,Montanhas,1
+2021,2408003,Mossoró,4
+2021,2408102,Natal,11
+2021,2408300,Nova Cruz,1
+2021,2408201,Nísia Floresta,1
+2021,2403251,Parnamirim,2
+2021,2409506,Pedra Grande,1
+2021,2410405,Pureza,1
+2021,2411205,Santa Cruz,1
+2021,2411502,Santo Antônio,1
+2021,2413359,Serra do Mel,1
+2021,2411700,São Bento do Trairí,1
+2021,2412005,São Gonçalo do Amarante,2
+2021,2412203,São José de Mipibu,2
+2021,2412559,São Miguel do Gostoso,1
+2021,2413805,Taboleiro Grande,1
+2021,2414753,Venha-Ver,1
+2021,2414803,Vera Cruz,1
+2022,2401453,Baraúna,1
+2022,2402006,Caicó,1
+2022,2402204,Canguaretama,1
+2022,2402600,Ceará-Mirim,1
+2022,2404705,Ipanguaçu,1
+2022,2405801,João Câmara,1
+2022,2407104,Macaíba,4
+2022,2408003,Mossoró,5
+2022,2408102,Natal,10
+2022,2403251,Parnamirim,4
+2022,2408953,Rio do Fogo,1
+2022,2413508,Serrinha,1
+2022,2412005,São Gonçalo do Amarante,1
+2022,2412203,São José de Mipibu,1
+2023,2401107,Areia Branca,1
+2023,2400208,Assú,1
+2023,2401602,Bento Fernandes,1
+2023,2401701,Bom Jesus,2
+2023,2402006,Caicó,1
+2023,2402501,Carnaubais,1
+2023,2404408,Grossos,1
+2023,2407104,Macaíba,1
+2023,2407708,Montanhas,1
+2023,2408003,Mossoró,3
+2023,2408102,Natal,9
+2023,2408300,Nova Cruz,1
+2023,2408201,Nísia Floresta,1
+2023,2408409,Olho d'Água do Borges,1
+2023,2403251,Parnamirim,1
+2023,2409506,Pedra Grande,1
+2023,2409803,Pedro Velho,1
+2023,2410405,Pureza,1
+2023,2413359,Serra do Mel,1
+2023,2412559,São Miguel do Gostoso,1
+2023,2414407,Touros,1
+2024,2401206,Arez,1
+2024,2401800,Brejinho,2
+2024,2402204,Canguaretama,1
+2024,2403103,Currais Novos,1
+2024,2404507,Guamaré,1
+2024,2406601,Lagoa Salgada,1
+2024,2407104,Macaíba,1
+2024,2408003,Mossoró,3
+2024,2408102,Natal,3
+2024,2408300,Nova Cruz,1
+2024,2408201,Nísia Floresta,1
+2024,2408904,Parelhas,1
+2024,2403251,Parnamirim,1
+2024,2409506,Pedra Grande,1
+2024,2412203,São José de Mipibu,1
+2024,2414407,Touros,2
+2025,2400307,Afonso Bezerra,1
+2025,2402204,Canguaretama,3
+2025,2403905,Francisco Dantas,1
+2025,2404200,Goianinha,1
+2025,2407104,Macaíba,1
+2025,2408102,Natal,4
+2025,2408201,Nísia Floresta,1
+2025,2403251,Parnamirim,1
+2025,2410405,Pureza,1
+2026,2401701,Bom Jesus,1
+2026,2402600,Ceará-Mirim,1
+2026,2403103,Currais Novos,1
+2026,2403806,Florânia,1
+2026,2407104,Macaíba,1
+2026,2408003,Mossoró,1
+2026,2408102,Natal,1
+2026,2403251,Parnamirim,1
+2026,2412005,São Gonçalo do Amarante,1
+2026,2412203,São José de Mipibu,2

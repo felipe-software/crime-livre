@@ -1,0 +1,578 @@
+ano,codigo,area,total
+2019,3501608,Americana,1
+2019,3502101,Andradina,1
+2019,3503208,Araraquara,1
+2019,3503307,Araras,2
+2019,3502804,Araçatuba,1
+2019,3504107,Atibaia,2
+2019,3505203,Bariri,2
+2019,3505500,Barretos,1
+2019,3505807,Bastos,1
+2019,3506706,Boa Esperança do Sul,1
+2019,3504800,Bálsamo,1
+2019,3508405,Cabreúva,1
+2019,3509502,Campinas,4
+2019,3509601,Campo Limpo Paulista,1
+2019,3510500,Caraguatatuba,3
+2019,3510609,Carapicuíba,1
+2019,3511102,Catanduva,2
+2019,3511607,Cesário Lange,1
+2019,3513009,Cotia,3
+2019,3513405,Cruzeiro,1
+2019,3513603,Cunha,2
+2019,3513801,Diadema,9
+2019,3514924,Elisiário,1
+2019,3515707,Ferraz de Vasconcelos,3
+2019,3516309,Francisco Morato,1
+2019,3516408,Franco da Rocha,1
+2019,3516705,Garça,1
+2019,3518602,Guariba,1
+2019,3518800,Guarulhos,4
+2019,3519071,Hortolândia,3
+2019,3520426,Ilha Comprida,2
+2019,3520509,Indaiatuba,1
+2019,3521309,Ipuã,1
+2019,3522109,Itanhaém,2
+2019,3522307,Itapetininga,1
+2019,3522604,Itapira,1
+2019,3522901,Itapuí,1
+2019,3523107,Itaquaquecetuba,4
+2019,3524303,Jaboticabal,1
+2019,3524600,Jacupiranga,1
+2019,3525300,Jaú,1
+2019,3525904,Jundiaí,1
+2019,3526902,Limeira,1
+2019,3527108,Lins,1
+2019,3527603,Luís Antônio,1
+2019,3528007,Macatuba,1
+2019,3528403,Mairinque,1
+2019,3528502,Mairiporã,1
+2019,3529401,Mauá,1
+2019,3530607,Mogi das Cruzes,1
+2019,3531704,Monteiro Lobato,1
+2019,3532009,Morungaba,1
+2019,3534401,Osasco,2
+2019,3534609,Osvaldo Cruz,1
+2019,3535507,Paraguaçu Paulista,1
+2019,3536505,Paulínia,1
+2019,3537107,Pedreira,1
+2019,3537602,Peruíbe,1
+2019,3537800,Piedade,1
+2019,3538501,Piquete,2
+2019,3539202,Pirapozinho,1
+2019,3539509,Pitangueiras,1
+2019,3540606,Porto Feliz,1
+2019,3539806,Poá,2
+2019,3541406,Presidente Prudente,1
+2019,3543402,Ribeirão Preto,2
+2019,3543907,Rio Claro,2
+2019,3544707,Sagres,1
+2019,3545209,Salto,1
+2019,3545407,Salto Grande,1
+2019,3547809,Santo André,1
+2019,3548500,Santos,1
+2019,3552205,Sorocaba,2
+2019,3552502,Suzano,4
+2019,3548708,São Bernardo do Campo,5
+2019,3548807,São Caetano do Sul,1
+2019,3549805,São José do Rio Preto,2
+2019,3549904,São José dos Campos,2
+2019,3549102,São João da Boa Vista,1
+2019,3550209,São Miguel Arcanjo,1
+2019,3550308,São Paulo,66
+2019,3551009,São Vicente,1
+2019,3552809,Taboão da Serra,1
+2019,3554003,Tatuí,1
+2019,3554102,Taubaté,1
+2019,3554805,Tremembé,1
+2019,3555000,Tupã,1
+2020,3501608,Americana,1
+2020,3501707,Américo Brasiliense,1
+2020,3503208,Araraquara,1
+2020,3503307,Araras,1
+2020,3502804,Araçatuba,1
+2020,3503604,Areiópolis,2
+2020,3504107,Atibaia,2
+2020,3504503,Avaré,1
+2020,3505203,Bariri,1
+2020,3505708,Barueri,1
+2020,3505807,Bastos,1
+2020,3506003,Bauru,2
+2020,3506508,Birigui,1
+2020,3506805,Bocaina,1
+2020,3507803,Brodowski,1
+2020,3509205,Cajamar,1
+2020,3509254,Cajati,1
+2020,3509403,Cajuru,2
+2020,3509502,Campinas,10
+2020,3509601,Campo Limpo Paulista,2
+2020,3510500,Caraguatatuba,1
+2020,3511409,Cerqueira César,1
+2020,3511607,Cesário Lange,1
+2020,3557204,Chavantes,1
+2020,3513009,Cotia,2
+2020,3513108,Cravinhos,2
+2020,3513504,Cubatão,3
+2020,3513801,Diadema,3
+2020,3515004,Embu das Artes,1
+2020,3515400,Fartura,1
+2020,3515509,Fernandópolis,1
+2020,3516408,Franco da Rocha,1
+2020,3518404,Guaratinguetá,1
+2020,3518701,Guarujá,2
+2020,3518800,Guarulhos,4
+2020,3519709,Ibiúna,2
+2020,3520004,Igaraçu do Tietê,1
+2020,3520509,Indaiatuba,1
+2020,3521309,Ipuã,1
+2020,3522109,Itanhaém,2
+2020,3522208,Itapecerica da Serra,2
+2020,3522505,Itapevi,1
+2020,3522604,Itapira,2
+2020,3523107,Itaquaquecetuba,4
+2020,3524402,Jacareí,2
+2020,3525300,Jaú,2
+2020,3525904,Jundiaí,2
+2020,3526704,Leme,2
+2020,3529401,Mauá,3
+2020,3530706,Mogi Guaçu,1
+2020,3530805,Mogi Mirim,2
+2020,3530607,Mogi das Cruzes,1
+2020,3531100,Mongaguá,1
+2020,3532405,Nazaré Paulista,1
+2020,3533403,Nova Odessa,1
+2020,3534401,Osasco,1
+2020,3537107,Pedreira,1
+2020,3537305,Penápolis,1
+2020,3537602,Peruíbe,1
+2020,3538006,Pindamonhangaba,1
+2020,3539004,Pirangi,1
+2020,3539806,Poá,1
+2020,3542206,Rancharia,1
+2020,3543006,Ribeirão Branco,1
+2020,3543402,Ribeirão Preto,4
+2020,3543907,Rio Claro,1
+2020,3546603,Santa Fé do Sul,1
+2020,3547304,Santana de Parnaíba,2
+2020,3547809,Santo André,2
+2020,3548500,Santos,2
+2020,3551702,Sertãozinho,1
+2020,3552106,Socorro,1
+2020,3552205,Sorocaba,2
+2020,3552502,Suzano,2
+2020,3548708,São Bernardo do Campo,2
+2020,3549409,São Joaquim da Barra,1
+2020,3549805,São José do Rio Preto,1
+2020,3550308,São Paulo,46
+2020,3550605,São Roque,2
+2020,3550704,São Sebastião,1
+2020,3551009,São Vicente,4
+2020,3552809,Taboão da Serra,1
+2020,3554102,Taubaté,1
+2020,3555406,Ubatuba,1
+2020,3556701,Vinhedo,1
+2020,3557105,Votuporanga,2
+2021,3500303,Aguaí,1
+2021,3500758,Alambari,1
+2021,3502507,Aparecida,1
+2021,3502705,Apiaí,1
+2021,3503208,Araraquara,3
+2021,3502804,Araçatuba,5
+2021,3506003,Bauru,1
+2021,3507803,Brodowski,1
+2021,3508405,Cabreúva,1
+2021,3509205,Cajamar,3
+2021,3509502,Campinas,1
+2021,3509601,Campo Limpo Paulista,1
+2021,3510609,Carapicuíba,1
+2021,3513009,Cotia,1
+2021,3513207,Cristais Paulista,1
+2021,3513801,Diadema,3
+2021,3515004,Embu das Artes,2
+2021,3517604,Guapiara,1
+2021,3517505,Guapiaçu,1
+2021,3518404,Guaratinguetá,1
+2021,3518602,Guariba,1
+2021,3518701,Guarujá,4
+2021,3518800,Guarulhos,5
+2021,3517406,Guaíra,1
+2021,3519600,Ibitinga,4
+2021,3520004,Igaraçu do Tietê,1
+2021,3521507,Irapuã,1
+2021,3521705,Itaberá,1
+2021,3522000,Itaju,1
+2021,3522109,Itanhaém,4
+2021,3522406,Itapeva,1
+2021,3522604,Itapira,1
+2021,3522901,Itapuí,1
+2021,3523107,Itaquaquecetuba,5
+2021,3521804,Itaí,1
+2021,3523909,Itu,1
+2021,3524303,Jaboticabal,1
+2021,3524402,Jacareí,2
+2021,3524709,Jaguariúna,1
+2021,3525300,Jaú,2
+2021,3526704,Leme,1
+2021,3526902,Limeira,2
+2021,3528700,Marabá Paulista,1
+2021,3529401,Mauá,1
+2021,3530607,Mogi das Cruzes,4
+2021,3531902,Morro Agudo,1
+2021,3532157,Nantes,1
+2021,3534401,Osasco,3
+2021,3534609,Osvaldo Cruz,1
+2021,3538006,Pindamonhangaba,2
+2021,3538907,Pirajuí,1
+2021,3539608,Planalto,1
+2021,3540705,Porto Ferreira,1
+2021,3539806,Poá,1
+2021,3543402,Ribeirão Preto,2
+2021,3543907,Rio Claro,1
+2021,3546900,Santa Lúcia,1
+2021,3547809,Santo André,2
+2021,3552007,Silveiras,1
+2021,3552205,Sorocaba,3
+2021,3548708,São Bernardo do Campo,2
+2021,3548906,São Carlos,2
+2021,3549904,São José dos Campos,2
+2021,3549102,São João da Boa Vista,1
+2021,3550308,São Paulo,56
+2021,3551009,São Vicente,3
+2021,3552809,Taboão da Serra,2
+2021,3554102,Taubaté,2
+2021,3554805,Tremembé,1
+2021,3555406,Ubatuba,1
+2022,3501707,Américo Brasiliense,2
+2022,3502507,Aparecida,1
+2022,3503208,Araraquara,1
+2022,3502804,Araçatuba,1
+2022,3502903,Araçoiaba da Serra,1
+2022,3504107,Atibaia,1
+2022,3506003,Bauru,1
+2022,3506102,Bebedouro,1
+2022,3507100,Bom Jesus dos Perdões,1
+2022,3507506,Botucatu,1
+2022,3507605,Bragança Paulista,1
+2022,3508702,Caconde,1
+2022,3509502,Campinas,5
+2022,3509601,Campo Limpo Paulista,1
+2022,3510401,Capivari,1
+2022,3510203,Capão Bonito,1
+2022,3510500,Caraguatatuba,1
+2022,3510609,Carapicuíba,1
+2022,3511102,Catanduva,1
+2022,3508504,Caçapava,1
+2022,3513009,Cotia,1
+2022,3513801,Diadema,4
+2022,3514502,Duartina,1
+2022,3515004,Embu das Artes,2
+2022,3515509,Fernandópolis,1
+2022,3516309,Francisco Morato,2
+2022,3516408,Franco da Rocha,1
+2022,3518008,Guarani d'Oeste,1
+2022,3518305,Guararema,1
+2022,3518701,Guarujá,3
+2022,3518800,Guarulhos,5
+2022,3519071,Hortolândia,1
+2022,3520301,Iguape,1
+2022,3520905,Ipaussu,1
+2022,3521705,Itaberá,1
+2022,3522109,Itanhaém,1
+2022,3522307,Itapetininga,1
+2022,3523107,Itaquaquecetuba,2
+2022,3524303,Jaboticabal,1
+2022,3524402,Jacareí,1
+2022,3525201,Jarinu,1
+2022,3525300,Jaú,1
+2022,3525904,Jundiaí,1
+2022,3526407,Laranjal Paulista,2
+2022,3527207,Lorena,1
+2022,3527306,Louveira,1
+2022,3528007,Macatuba,1
+2022,3529302,Matão,1
+2022,3529401,Mauá,1
+2022,3531803,Monte Mor,2
+2022,3533601,Nuporanga,1
+2022,3533908,Olímpia,1
+2022,3534401,Osasco,6
+2022,3535804,Paranapanema,1
+2022,3536604,Paulo de Faria,6
+2022,3538204,Pinhalzinho,1
+2022,3538709,Piracicaba,1
+2022,3538907,Pirajuí,1
+2022,3539301,Pirassununga,1
+2022,3540705,Porto Ferreira,1
+2022,3540804,Potirendaba,1
+2022,3539806,Poá,1
+2022,3541000,Praia Grande,1
+2022,3542701,Restinga,1
+2022,3543402,Ribeirão Preto,2
+2022,3545407,Salto Grande,1
+2022,3547809,Santo André,1
+2022,3548500,Santos,1
+2022,3551801,Sete Barras,1
+2022,3552205,Sorocaba,1
+2022,3552502,Suzano,1
+2022,3548708,São Bernardo do Campo,3
+2022,3548807,São Caetano do Sul,1
+2022,3548906,São Carlos,3
+2022,3549805,São José do Rio Preto,2
+2022,3549904,São José dos Campos,3
+2022,3550308,São Paulo,56
+2022,3550902,São Simão,1
+2022,3551009,São Vicente,1
+2022,3552809,Taboão da Serra,2
+2022,3554102,Taubaté,1
+2022,3554805,Tremembé,1
+2022,3556404,Vargem Grande do Sul,1
+2022,3557105,Votuporanga,2
+2023,3500303,Aguaí,2
+2023,3500709,Agudos,1
+2023,3501004,Altinópolis,1
+2023,3502507,Aparecida,1
+2023,3503000,Aramina,1
+2023,3503208,Araraquara,1
+2023,3502804,Araçatuba,2
+2023,3504008,Assis,1
+2023,3504107,Atibaia,1
+2023,3504404,Avanhandava,1
+2023,3505500,Barretos,1
+2023,3505906,Batatais,1
+2023,3506102,Bebedouro,1
+2023,3506508,Birigui,1
+2023,3507308,Boracéia,1
+2023,3508603,Cachoeira Paulista,1
+2023,3509502,Campinas,8
+2023,3509601,Campo Limpo Paulista,2
+2023,3510500,Caraguatatuba,1
+2023,3508504,Caçapava,3
+2023,3513009,Cotia,3
+2023,3513405,Cruzeiro,1
+2023,3513603,Cunha,1
+2023,3513702,Descalvado,1
+2023,3513801,Diadema,2
+2023,3515186,Espírito Santo do Pinhal,1
+2023,3516200,Franca,1
+2023,3516309,Francisco Morato,1
+2023,3518800,Guarulhos,4
+2023,3519071,Hortolândia,3
+2023,3520426,Ilha Comprida,1
+2023,3522208,Itapecerica da Serra,1
+2023,3522505,Itapevi,1
+2023,3523107,Itaquaquecetuba,2
+2023,3525904,Jundiaí,3
+2023,3526704,Leme,1
+2023,3527108,Lins,2
+2023,3527306,Louveira,1
+2023,3528502,Mairiporã,1
+2023,3529005,Marília,3
+2023,3529401,Mauá,1
+2023,3530706,Mogi Guaçu,2
+2023,3530805,Mogi Mirim,1
+2023,3530607,Mogi das Cruzes,2
+2023,3534302,Orlândia,2
+2023,3534401,Osasco,1
+2023,3535606,Paraibuna,1
+2023,3537107,Pedreira,1
+2023,3538006,Pindamonhangaba,1
+2023,3539004,Pirangi,1
+2023,3540754,Potim,1
+2023,3539806,Poá,1
+2023,3541000,Praia Grande,3
+2023,3541059,Pratânia,1
+2023,3543006,Ribeirão Branco,1
+2023,3543402,Ribeirão Preto,3
+2023,3545308,Salto de Pirapora,1
+2023,3547809,Santo André,3
+2023,3548005,Santo Antônio de Posse,2
+2023,3548500,Santos,3
+2023,3552205,Sorocaba,1
+2023,3552403,Sumaré,1
+2023,3552502,Suzano,1
+2023,3548708,São Bernardo do Campo,4
+2023,3548906,São Carlos,1
+2023,3549805,São José do Rio Preto,3
+2023,3549904,São José dos Campos,2
+2023,3549102,São João da Boa Vista,1
+2023,3550308,São Paulo,43
+2023,3550407,São Pedro,1
+2023,3551009,São Vicente,4
+2023,3555406,Ubatuba,1
+2023,3555604,Uchoa,1
+2023,3556008,Urupês,1
+2023,3557006,Votorantim,1
+2023,3557105,Votuporanga,2
+2024,3500709,Agudos,3
+2024,3502101,Andradina,1
+2024,3502309,Anhembi,1
+2024,3502507,Aparecida,1
+2024,3503208,Araraquara,3
+2024,3506102,Bebedouro,1
+2024,3506359,Bertioga,1
+2024,3506607,Biritiba Mirim,1
+2024,3507605,Bragança Paulista,2
+2024,3507704,Braúna,1
+2024,3508405,Cabreúva,1
+2024,3509502,Campinas,4
+2024,3510500,Caraguatatuba,3
+2024,3510609,Carapicuíba,2
+2024,3511102,Catanduva,3
+2024,3512209,Conchal,1
+2024,3513009,Cotia,1
+2024,3513504,Cubatão,4
+2024,3513801,Diadema,1
+2024,3515004,Embu das Artes,1
+2024,3515707,Ferraz de Vasconcelos,1
+2024,3516002,Flórida Paulista,1
+2024,3516309,Francisco Morato,2
+2024,3518800,Guarulhos,4
+2024,3520202,Igaratá,1
+2024,3522109,Itanhaém,2
+2024,3522505,Itapevi,2
+2024,3523305,Itariri,1
+2024,3523909,Itu,1
+2024,3524402,Jacareí,3
+2024,3525904,Jundiaí,1
+2024,3527108,Lins,1
+2024,3529401,Mauá,1
+2024,3529708,Miguelópolis,1
+2024,3529906,Miracatu,2
+2024,3530805,Mogi Mirim,2
+2024,3530607,Mogi das Cruzes,2
+2024,3533403,Nova Odessa,1
+2024,3534401,Osasco,6
+2024,3535309,Palmital,1
+2024,3537008,Pedregulho,1
+2024,3537305,Penápolis,2
+2024,3537404,Pereira Barreto,1
+2024,3537602,Peruíbe,2
+2024,3538600,Piracaia,1
+2024,3538808,Piraju,1
+2024,3539301,Pirassununga,1
+2024,3539806,Poá,3
+2024,3541059,Pratânia,1
+2024,3541307,Presidente Epitácio,1
+2024,3543402,Ribeirão Preto,4
+2024,3543907,Rio Claro,1
+2024,3545605,Santa Adélia,1
+2024,3547809,Santo André,2
+2024,3552205,Sorocaba,3
+2024,3552403,Sumaré,2
+2024,3552502,Suzano,2
+2024,3548708,São Bernardo do Campo,1
+2024,3549805,São José do Rio Preto,2
+2024,3549904,São José dos Campos,2
+2024,3549102,São João da Boa Vista,1
+2024,3549953,São Lourenço da Serra,1
+2024,3550001,São Luiz do Paraitinga,1
+2024,3550308,São Paulo,53
+2024,3550605,São Roque,2
+2024,3551009,São Vicente,1
+2024,3552809,Taboão da Serra,1
+2024,3554102,Taubaté,2
+2024,3554805,Tremembé,2
+2025,3501152,Alumínio,1
+2025,3502804,Araçatuba,1
+2025,3503901,Arujá,1
+2025,3506359,Bertioga,1
+2025,3508603,Cachoeira Paulista,1
+2025,3509957,Canas,1
+2025,3510609,Carapicuíba,2
+2025,3511102,Catanduva,1
+2025,3508504,Caçapava,1
+2025,3511409,Cerqueira César,1
+2025,3513009,Cotia,1
+2025,3513504,Cubatão,1
+2025,3513801,Diadema,2
+2025,3516200,Franca,1
+2025,3516408,Franco da Rocha,1
+2025,3518800,Guarulhos,7
+2025,3519071,Hortolândia,2
+2025,3522307,Itapetininga,3
+2025,3522406,Itapeva,1
+2025,3522505,Itapevi,2
+2025,3523107,Itaquaquecetuba,3
+2025,3524204,Jaborandi,1
+2025,3524402,Jacareí,1
+2025,3525706,José Bonifácio,1
+2025,3526001,Junqueirópolis,1
+2025,3526902,Limeira,1
+2025,3527108,Lins,1
+2025,3527207,Lorena,1
+2025,3528403,Mairinque,1
+2025,3529401,Mauá,1
+2025,3529708,Miguelópolis,1
+2025,3534401,Osasco,5
+2025,3534708,Ourinhos,1
+2025,3536802,Pedra Bela,1
+2025,3537602,Peruíbe,1
+2025,3538006,Pindamonhangaba,1
+2025,3538709,Piracicaba,1
+2025,3540200,Pontal,2
+2025,3539806,Poá,1
+2025,3541000,Praia Grande,2
+2025,3541059,Pratânia,1
+2025,3541406,Presidente Prudente,1
+2025,3543303,Ribeirão Pires,1
+2025,3543402,Ribeirão Preto,1
+2025,3543907,Rio Claro,1
+2025,3547809,Santo André,1
+2025,3552205,Sorocaba,3
+2025,3552502,Suzano,1
+2025,3548708,São Bernardo do Campo,4
+2025,3548906,São Carlos,4
+2025,3549805,São José do Rio Preto,1
+2025,3549904,São José dos Campos,1
+2025,3549102,São João da Boa Vista,1
+2025,3550308,São Paulo,39
+2025,3550605,São Roque,1
+2025,3551009,São Vicente,2
+2025,3552809,Taboão da Serra,2
+2025,3553708,Taquaritinga,1
+2025,3554003,Tatuí,1
+2025,3555406,Ubatuba,1
+2025,3556701,Vinhedo,1
+2025,3557105,Votuporanga,2
+2026,3503406,Arealva,1
+2026,3505708,Barueri,1
+2026,3506805,Bocaina,1
+2026,3507100,Bom Jesus dos Perdões,1
+2026,3508702,Caconde,1
+2026,3509205,Cajamar,1
+2026,3509452,Campina do Monte Alegre,1
+2026,3509502,Campinas,1
+2026,3509601,Campo Limpo Paulista,1
+2026,3510153,Canitar,1
+2026,3508504,Caçapava,1
+2026,3513405,Cruzeiro,1
+2026,3513504,Cubatão,1
+2026,3513801,Diadema,1
+2026,3514809,Eldorado,1
+2026,3518800,Guarulhos,2
+2026,3517703,Guará,1
+2026,3520202,Igaratá,1
+2026,3522505,Itapevi,1
+2026,3523107,Itaquaquecetuba,1
+2026,3523305,Itariri,1
+2026,3523800,Itobi,1
+2026,3524402,Jacareí,1
+2026,3525904,Jundiaí,1
+2026,3530805,Mogi Mirim,3
+2026,3531506,Monte Azul Paulista,1
+2026,3531803,Monte Mor,1
+2026,3534401,Osasco,1
+2026,3534708,Ourinhos,1
+2026,3538709,Piracicaba,1
+2026,3539400,Piratininga,1
+2026,3543402,Ribeirão Preto,4
+2026,3546207,Santa Cruz da Conceição,1
+2026,3546801,Santa Isabel,1
+2026,3547007,Santa Maria da Serra,1
+2026,3548500,Santos,1
+2026,3552205,Sorocaba,1
+2026,3548906,São Carlos,2
+2026,3549805,São José do Rio Preto,2
+2026,3550308,São Paulo,28
+2026,3551009,São Vicente,3
+2026,3553906,Tarabai,1
+2026,3554102,Taubaté,1

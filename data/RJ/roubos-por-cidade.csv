@@ -1,0 +1,220 @@
+ano,codigo,area,total
+2024,3300100,Angra dos Reis,78
+2024,3300209,Araruama,218
+2024,3300233,Armação dos Búzios,63
+2024,3300258,Arraial do Cabo,6
+2024,3300407,Barra Mansa,81
+2024,3300308,Barra do Piraí,19
+2024,3300456,Belford Roxo,5060
+2024,3300506,Bom Jardim,4
+2024,3300605,Bom Jesus do Itabapoana,4
+2024,3300704,Cabo Frio,391
+2024,3300803,Cachoeiras de Macacu,34
+2024,3300902,Cambuci,1
+2024,3301009,Campos dos Goytacazes,537
+2024,3301108,Cantagalo,2
+2024,3301207,Carmo,4
+2024,3301306,Casimiro de Abreu,17
+2024,3301405,Conceição de Macabu,8
+2024,3301603,Duas Barras,2
+2024,3301702,Duque de Caxias,9742
+2024,3301801,Engenheiro Paulo de Frontin,2
+2024,3301850,Guapimirim,90
+2024,3301876,Iguaba Grande,26
+2024,3301900,Itaboraí,709
+2024,3302007,Itaguaí,309
+2024,3302106,Itaocara,3
+2024,3302254,Itatiaia,15
+2024,3302270,Japeri,226
+2024,3302304,Laje do Muriaé,0
+2024,3302403,Macaé,186
+2024,3302502,Magé,561
+2024,3302601,Mangaratiba,25
+2024,3302700,Maricá,354
+2024,3302809,Mendes,4
+2024,3302858,Mesquita,1599
+2024,3303005,Miracema,4
+2024,3303203,Nilópolis,1120
+2024,3303302,Niterói,1854
+2024,3303401,Nova Friburgo,15
+2024,3303500,Nova Iguaçu,7834
+2024,3303609,Paracambi,27
+2024,3303807,Paraty,29
+2024,3303708,Paraíba do Sul,9
+2024,3303906,Petrópolis,132
+2024,3303955,Pinheiral,12
+2024,3304003,Piraí,14
+2024,3304102,Porciúncula,3
+2024,3304144,Queimados,548
+2024,3304201,Resende,37
+2024,3304300,Rio Bonito,48
+2024,3304409,Rio Claro,7
+2024,3304508,Rio das Flores,0
+2024,3304524,Rio das Ostras,156
+2024,3304557,Rio de Janeiro,65501
+2024,3304607,Santa Maria Madalena,3
+2024,3305406,Sapucaia,2
+2024,3305505,Saquarema,121
+2024,3305554,Seropédica,202
+2024,3305604,Silva Jardim,19
+2024,3305703,Sumidouro,0
+2024,3304805,São Fidélis,1
+2024,3304755,São Francisco de Itabapoana,35
+2024,3304904,São Gonçalo,4229
+2024,3305158,São José do Vale do Rio Preto,8
+2024,3305000,São João da Barra,26
+2024,3305109,São João de Meriti,3957
+2024,3305208,São Pedro da Aldeia,140
+2024,3305307,São Sebastião do Alto,0
+2024,3305752,Tanguá,62
+2024,3305802,Teresópolis,50
+2024,3305901,Trajano de Moraes,1
+2024,3306107,Valença,8
+2024,3306206,Vassouras,6
+2024,3306305,Volta Redonda,194
+2025,3300100,Angra dos Reis,38
+2025,3300209,Araruama,217
+2025,3300233,Armação dos Búzios,61
+2025,3300258,Arraial do Cabo,18
+2025,3300407,Barra Mansa,57
+2025,3300308,Barra do Piraí,19
+2025,3300456,Belford Roxo,3085
+2025,3300506,Bom Jardim,4
+2025,3300605,Bom Jesus do Itabapoana,6
+2025,3300704,Cabo Frio,337
+2025,3300803,Cachoeiras de Macacu,30
+2025,3300902,Cambuci,1
+2025,3301009,Campos dos Goytacazes,660
+2025,3301108,Cantagalo,3
+2025,3301207,Carmo,2
+2025,3301306,Casimiro de Abreu,18
+2025,3301405,Conceição de Macabu,5
+2025,3301603,Duas Barras,1
+2025,3301702,Duque de Caxias,9194
+2025,3301801,Engenheiro Paulo de Frontin,1
+2025,3301850,Guapimirim,95
+2025,3301876,Iguaba Grande,29
+2025,3301900,Itaboraí,579
+2025,3302007,Itaguaí,259
+2025,3302106,Itaocara,3
+2025,3302254,Itatiaia,9
+2025,3302270,Japeri,184
+2025,3302304,Laje do Muriaé,0
+2025,3302403,Macaé,135
+2025,3302502,Magé,531
+2025,3302601,Mangaratiba,17
+2025,3302700,Maricá,339
+2025,3302809,Mendes,1
+2025,3302858,Mesquita,1284
+2025,3303005,Miracema,2
+2025,3303203,Nilópolis,1120
+2025,3303302,Niterói,1718
+2025,3303401,Nova Friburgo,18
+2025,3303500,Nova Iguaçu,6186
+2025,3303609,Paracambi,38
+2025,3303807,Paraty,10
+2025,3303708,Paraíba do Sul,10
+2025,3303906,Petrópolis,133
+2025,3303955,Pinheiral,5
+2025,3304003,Piraí,5
+2025,3304102,Porciúncula,2
+2025,3304144,Queimados,360
+2025,3304201,Resende,29
+2025,3304300,Rio Bonito,59
+2025,3304409,Rio Claro,2
+2025,3304508,Rio das Flores,2
+2025,3304524,Rio das Ostras,146
+2025,3304557,Rio de Janeiro,62132
+2025,3304607,Santa Maria Madalena,1
+2025,3305406,Sapucaia,4
+2025,3305505,Saquarema,121
+2025,3305554,Seropédica,134
+2025,3305604,Silva Jardim,11
+2025,3305703,Sumidouro,0
+2025,3304805,São Fidélis,13
+2025,3304755,São Francisco de Itabapoana,31
+2025,3304904,São Gonçalo,4312
+2025,3305158,São José do Vale do Rio Preto,4
+2025,3305000,São João da Barra,46
+2025,3305109,São João de Meriti,4098
+2025,3305208,São Pedro da Aldeia,125
+2025,3305307,São Sebastião do Alto,0
+2025,3305752,Tanguá,36
+2025,3305802,Teresópolis,44
+2025,3305901,Trajano de Moraes,2
+2025,3306107,Valença,9
+2025,3306206,Vassouras,5
+2025,3306305,Volta Redonda,118
+2026,3300100,Angra dos Reis,28
+2026,3300209,Araruama,128
+2026,3300233,Armação dos Búzios,52
+2026,3300258,Arraial do Cabo,12
+2026,3300407,Barra Mansa,88
+2026,3300308,Barra do Piraí,14
+2026,3300456,Belford Roxo,2407
+2026,3300506,Bom Jardim,5
+2026,3300605,Bom Jesus do Itabapoana,2
+2026,3300704,Cabo Frio,257
+2026,3300803,Cachoeiras de Macacu,19
+2026,3300902,Cambuci,3
+2026,3301009,Campos dos Goytacazes,680
+2026,3301108,Cantagalo,0
+2026,3301207,Carmo,1
+2026,3301306,Casimiro de Abreu,12
+2026,3301405,Conceição de Macabu,7
+2026,3301603,Duas Barras,1
+2026,3301702,Duque de Caxias,6201
+2026,3301801,Engenheiro Paulo de Frontin,2
+2026,3301850,Guapimirim,47
+2026,3301876,Iguaba Grande,11
+2026,3301900,Itaboraí,507
+2026,3302007,Itaguaí,173
+2026,3302106,Itaocara,5
+2026,3302254,Itatiaia,7
+2026,3302270,Japeri,106
+2026,3302304,Laje do Muriaé,1
+2026,3302403,Macaé,107
+2026,3302502,Magé,532
+2026,3302601,Mangaratiba,29
+2026,3302700,Maricá,238
+2026,3302809,Mendes,3
+2026,3302858,Mesquita,976
+2026,3303005,Miracema,4
+2026,3303203,Nilópolis,666
+2026,3303302,Niterói,1105
+2026,3303401,Nova Friburgo,29
+2026,3303500,Nova Iguaçu,4721
+2026,3303609,Paracambi,26
+2026,3303807,Paraty,16
+2026,3303708,Paraíba do Sul,13
+2026,3303906,Petrópolis,132
+2026,3303955,Pinheiral,10
+2026,3304003,Piraí,7
+2026,3304102,Porciúncula,0
+2026,3304144,Queimados,278
+2026,3304201,Resende,45
+2026,3304300,Rio Bonito,31
+2026,3304409,Rio Claro,4
+2026,3304508,Rio das Flores,1
+2026,3304524,Rio das Ostras,150
+2026,3304557,Rio de Janeiro,50613
+2026,3304607,Santa Maria Madalena,2
+2026,3305406,Sapucaia,5
+2026,3305505,Saquarema,101
+2026,3305554,Seropédica,121
+2026,3305604,Silva Jardim,3
+2026,3305703,Sumidouro,1
+2026,3304805,São Fidélis,12
+2026,3304755,São Francisco de Itabapoana,28
+2026,3304904,São Gonçalo,3794
+2026,3305158,São José do Vale do Rio Preto,2
+2026,3305000,São João da Barra,58
+2026,3305109,São João de Meriti,3642
+2026,3305208,São Pedro da Aldeia,80
+2026,3305307,São Sebastião do Alto,3
+2026,3305752,Tanguá,26
+2026,3305802,Teresópolis,25
+2026,3305901,Trajano de Moraes,2
+2026,3306107,Valença,5
+2026,3306206,Vassouras,9
+2026,3306305,Volta Redonda,73

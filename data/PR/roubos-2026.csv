@@ -1,0 +1,270 @@
+data,hora,cidade,bairro,rua,local,tipo,latitude,longitude,precisao
+2026-01-01,21:09,Curitiba,Hauer,Avenida Marechal Floriano Peixoto,,Roubo,-25.47741,-49.24910,rua
+2026-01-03,14:59,Curitiba,Cajuru,Rua Roraima,,Roubo,-25.45333,-49.21106,rua
+2026-01-05,16:35,Curitiba,Fanny,Linha Verde,,Tentativa de roubo,-25.48243,-49.27053,bairro
+2026-01-05,20:36,Curitiba,Boqueirão,,,Tentativa de roubo,-25.50417,-49.23996,bairro
+2026-01-05,23:34,Curitiba,Cristo Rei,Avenida Presidente Affonso Camargo,,Roubo,-25.43752,-49.23934,rua
+2026-01-06,18:07,Curitiba,Jardim Botânico,Avenida Presidente Affonso Camargo,,Roubo,-25.43741,-49.24315,rua
+2026-01-06,19:15,Curitiba,Centro,Rua André de Barros,,Roubo,-25.43462,-49.26810,rua
+2026-01-07,12:42,Curitiba,Cristo Rei,Avenida Senador Souza Naves,,Roubo,-25.43153,-49.24657,rua
+2026-01-07,20:58,Curitiba,Centro,Rua XV de Novembro,,Roubo,-25.42920,-49.26633,rua
+2026-01-08,20:25,Curitiba,Boqueirão,Avenida Marechal Floriano Peixoto,,Roubo,-25.50583,-49.23563,rua
+2026-01-09,12:55,Curitiba,Taboão,Rua Frei Bernardino Tomat,,Roubo,-25.38039,-49.28390,rua
+2026-01-12,12:32,Curitiba,Centro,Rua André de Barros,,Roubo,-25.43462,-49.26810,rua
+2026-01-14,17:48,Curitiba,Centro,Rua Cândido Lopes,,Roubo,-25.43100,-49.27380,rua
+2026-01-17,07:14,Curitiba,Fazendinha,Rua Pablo Picasso,,Roubo,-25.47903,-49.32800,rua
+2026-01-17,22:38,Curitiba,Pinheirinho,Rua Elói Orestes Zeglin,,Roubo,-25.50578,-49.28974,rua
+2026-01-18,20:30,Curitiba,Boqueirão,Avenida Marechal Floriano Peixoto,,Roubo,-25.50583,-49.23563,rua
+2026-01-19,04:36,Curitiba,Boqueirão,Rua O Brasil para Cristo,,Roubo,-25.50059,-49.22840,rua
+2026-01-19,09:42,Curitiba,Água Verde,Avenida República Argentina,,Roubo,-25.45607,-49.28835,rua
+2026-01-20,16:50,Curitiba,Água Verde,Rua Engenheiros Rebouças,,Roubo,-25.44302,-49.26278,rua
+2026-01-21,10:40,Curitiba,Centro,Rua Desembargador Westphalen,,Roubo,-25.43680,-49.27090,rua
+2026-01-21,14:57,Curitiba,Taboão,Rua Frei Bernardino Tomat,,Roubo,-25.38039,-49.28390,rua
+2026-01-22,20:13,Curitiba,Jardim Botânico,Linha Verde,,Roubo,-25.44061,-49.24739,bairro
+2026-01-22,22:45,Curitiba,Boqueirão,Avenida Marechal Floriano Peixoto,,Roubo,-25.50583,-49.23563,rua
+2026-01-23,17:15,Curitiba,Centro,Rua Luiz Leão,,Roubo,-25.42416,-49.26687,rua
+2026-01-25,18:04,Curitiba,Centro,Rua Luiz Leão,,Roubo,-25.42416,-49.26687,rua
+2026-01-27,05:25,Curitiba,Centro,Rua XV de Novembro,,Roubo,-25.42920,-49.26633,rua
+2026-01-28,20:00,Curitiba,Boqueirão,Avenida Marechal Floriano Peixoto,,Roubo,-25.50583,-49.23563,rua
+2026-01-30,20:02,Curitiba,Boqueirão,Avenida Marechal Floriano Peixoto,,Tentativa de roubo,-25.50583,-49.23563,rua
+2026-02-03,14:30,Curitiba,Taboão,Rua Frei Bernardino Tomat,,Roubo,-25.38039,-49.28390,rua
+2026-02-03,17:19,Curitiba,Batel,Avenida Sete de Setembro,,Roubo,-25.44527,-49.28658,rua
+2026-02-03,22:02,Curitiba,Capão da Imbuia,Avenida Presidente Affonso Camargo,,Roubo,-25.44220,-49.21626,rua
+2026-02-04,09:05,Curitiba,Tingui,Rua Doutor Marins Alves de Camargo,,Roubo,-25.38252,-49.22362,rua
+2026-02-05,10:17,Curitiba,Capão Raso,Rua José Pereira de Araújo,,Roubo,-25.51281,-49.30465,rua
+2026-02-05,11:01,Curitiba,Água Verde,Rua Engenheiros Rebouças,,Roubo,-25.44302,-49.26278,rua
+2026-02-06,21:30,Curitiba,Jardim das Américas,Linha Verde,,Roubo,-25.46160,-49.22783,bairro
+2026-02-07,08:20,Curitiba,Centro,Alameda Cabral,,Roubo,-25.43203,-49.27703,rua
+2026-02-07,15:20,Curitiba,Taboão,Rua Oswaldo Maciel,,Roubo,-25.37825,-49.28112,rua
+2026-02-10,00:00,Curitiba,Guaíra,Avenida Presidente Wenceslau Braz,,Roubo,-25.47574,-49.27864,rua
+2026-02-11,13:39,Curitiba,Taboão,Rua Frei Bernardino Tomat,,Roubo,-25.38039,-49.28390,rua
+2026-02-12,10:20,Curitiba,Mossunguê,Rua Francisco Juglair,,Roubo,-25.43789,-49.33279,rua
+2026-02-14,08:26,Curitiba,Centro,Rua Cândido Lopes,,Tentativa de roubo,-25.43100,-49.27380,rua
+2026-02-14,10:14,Curitiba,Prado Velho,Avenida Marechal Floriano Peixoto,,Roubo,-25.46095,-49.25718,rua
+2026-02-14,10:14,Curitiba,Prado Velho,Avenida Marechal Floriano Peixoto,,Roubo,-25.46095,-49.25718,rua
+2026-02-15,04:17,Curitiba,Centro,Rua Monsenhor Celso,,Roubo,-25.43161,-49.27055,rua
+2026-02-16,08:00,Curitiba,Centro,Rua Desembargador Ermelino de Leão,,Tentativa de roubo,-25.43101,-49.27524,rua
+2026-02-17,11:51,Curitiba,Centro,Rua Comendador Araújo,,Roubo,-25.43588,-49.27893,rua
+2026-02-17,20:55,Curitiba,Boqueirão,Avenida Marechal Floriano Peixoto,,Tentativa de roubo,-25.50583,-49.23563,rua
+2026-02-18,12:02,Curitiba,Guabirotuba,Rua Augusto Renoir,,Roubo,-25.46997,-49.24486,rua
+2026-02-19,01:23,Curitiba,Novo Mundo,Rua André João Gasparin,,Roubo,-25.49138,-49.29174,rua
+2026-02-19,17:41,Curitiba,Taboão,Rua Frei Bernardino Tomat,,Roubo,-25.38039,-49.28390,rua
+2026-02-20,06:45,Curitiba,Guaíra,Avenida Presidente Wenceslau Braz,,Roubo,-25.47574,-49.27864,rua
+2026-02-22,10:40,Curitiba,Centro,Avenida Luiz Xavier,,Roubo,-25.43297,-49.27538,rua
+2026-02-23,19:10,Curitiba,Boqueirão,Avenida Marechal Floriano Peixoto,,Tentativa de roubo,-25.50583,-49.23563,rua
+2026-02-24,21:40,Curitiba,Guaíra,Avenida Presidente Wenceslau Braz,,Roubo,-25.47574,-49.27864,rua
+2026-02-25,20:58,Curitiba,Guaíra,Avenida Presidente Wenceslau Braz,,Roubo,-25.47574,-49.27864,rua
+2026-02-27,18:09,Curitiba,Taboão,Rua Frei Bernardino Tomat,,Roubo,-25.38039,-49.28390,rua
+2026-02-27,19:00,Curitiba,Água Verde,Avenida Sete de Setembro,,Roubo,-25.44589,-49.28898,rua
+2026-02-28,19:14,Curitiba,Taboão,Rua Frei Bernardino Tomat,,Roubo,-25.38039,-49.28390,rua
+2026-03-01,20:57,Curitiba,Rebouças,Avenida Iguaçu,,Roubo,-25.44158,-49.26738,rua
+2026-03-04,09:19,Curitiba,Jardim Botânico,Avenida Prefeito Omar Sabbag,,Tentativa de roubo,-25.44068,-49.24854,rua
+2026-03-04,21:46,Curitiba,Cristo Rei,Avenida Presidente Affonso Camargo,,Roubo,-25.43752,-49.23934,rua
+2026-03-05,12:57,Curitiba,Barreirinha,Avenida Anita Garibaldi,,Roubo,-25.37442,-49.26291,rua
+2026-03-05,13:35,Curitiba,Centro,Rua Francisco Torres,,Roubo,-25.43077,-49.26136,rua
+2026-03-05,16:00,Curitiba,Rebouças,Rua Sergio Venci,,Roubo,-25.44107,-49.25610,rua
+2026-03-06,02:05,Curitiba,Boqueirão,Rua Pastor Carlos Frank,,Roubo,-25.51480,-49.22759,rua
+2026-03-06,12:35,Curitiba,Sítio Cercado,Rua dos Pioneiros,,Roubo,-25.53427,-49.26888,rua
+2026-03-06,13:50,Curitiba,Prado Velho,Avenida Marechal Floriano Peixoto,,Roubo,-25.46095,-49.25718,rua
+2026-03-08,20:28,Curitiba,Hauer,Rua Waldemar Kost,,Roubo,-25.48615,-49.25495,rua
+2026-03-09,18:58,Curitiba,Cajuru,Rua Engenheiro Costa Barros,,Roubo,-25.45562,-49.21357,rua
+2026-03-09,21:16,Curitiba,Alto Boqueirão,Rua João Miqueletto,,Roubo,-25.55629,-49.23097,rua
+2026-03-09,21:52,Curitiba,Tingui,Avenida Paraná,,Roubo,-25.38021,-49.22815,rua
+2026-03-11,17:20,Curitiba,Centro,Rua Presidente Faria,,Roubo,-25.42760,-49.26748,rua
+2026-03-13,13:40,Curitiba,Bairro Alto,Rua Heitor Baggio Vidal,,Roubo,-25.41614,-49.20598,rua
+2026-03-13,14:05,Curitiba,Taboão,Rua Oswaldo Maciel,,Roubo,-25.37825,-49.28112,rua
+2026-03-13,20:01,Curitiba,Boqueirão,Avenida Marechal Floriano Peixoto,,Roubo,-25.50583,-49.23563,rua
+2026-03-14,04:15,Curitiba,Rebouças,Avenida Presidente Getúlio Vargas,,Roubo,-25.44307,-49.26714,rua
+2026-03-15,22:35,Curitiba,Jardim Botânico,Avenida Comendador Franco,,"Roubo, furto, extravio, recuperação, apreensão de armas de fogo.",-25.44442,-49.24897,rua
+2026-03-15,22:50,Curitiba,Novo Mundo,Rua André João Gasparin,,Roubo,-25.49138,-49.29174,rua
+2026-03-15,23:28,Curitiba,Portão,Avenida República Argentina,,Roubo,-25.47060,-49.29445,rua
+2026-03-16,15:00,Curitiba,Sítio Cercado,Rua Presbítero Waldemiro Miguel Cidral,,Roubo,-25.55477,-49.25689,rua
+2026-03-17,08:24,Curitiba,Prado Velho,Rua Imaculada Conceição,,Roubo,-25.45133,-49.25292,rua
+2026-03-17,10:48,Curitiba,Sítio Cercado,Rua Guaçuí,,Roubo,-25.55165,-49.25347,rua
+2026-03-17,18:23,Curitiba,Cajuru,Rua Nagib da Silva,,Roubo,-25.46474,-49.20806,rua
+2026-03-19,22:40,Curitiba,Rebouças,Rua Doutor Reynaldo Machado,,Roubo,-25.44381,-49.25875,rua
+2026-03-20,14:30,Curitiba,Taboão,Rua Frei Bernardino Tomat,,Roubo,-25.38039,-49.28390,rua
+2026-03-20,18:10,Curitiba,Centro,Rua Senador Alencar Guimarães,,Roubo,-25.43415,-49.27463,rua
+2026-03-21,19:45,Curitiba,Sítio Cercado,Rua Marcolina Caetana Chaves,,Roubo,-25.54400,-49.26304,rua
+2026-03-22,22:05,Curitiba,Guaíra,Avenida Presidente Wenceslau Braz,,Roubo,-25.47574,-49.27864,rua
+2026-03-25,14:15,Curitiba,Mercês,Rua Padre Anchieta,,Roubo,-25.42831,-49.28728,rua
+2026-03-26,01:15,Curitiba,Boqueirão,Rua Professora Maria de Assumpção,,Roubo,-25.49484,-49.24495,rua
+2026-03-26,17:24,Curitiba,Centro,Rua Luiz Leão,,Tentativa de roubo,-25.42416,-49.26687,rua
+2026-03-29,06:49,Curitiba,Pinheirinho,Rua Izaac Ferreira da Cruz,,Roubo,-25.52897,-49.29071,rua
+2026-03-29,08:29,Curitiba,São Francisco,Largo Coronel Enéas,,Roubo,-25.42396,-49.27595,bairro
+2026-03-29,20:34,Curitiba,Uberaba,Rua Augusto Zibarth,,Roubo,-25.48999,-49.21455,rua
+2026-03-30,11:55,Curitiba,Portão,Rua Luiz Parigot de Souza,,Roubo,-25.47571,-49.30036,rua
+2026-03-31,13:03,Curitiba,Pilarzinho,Rua Margarida de Conto Gava,,Roubo,-25.39041,-49.28950,bairro
+2026-04-01,17:17,Curitiba,Atuba,Rua Alberico Flores Bueno,,Roubo,-25.39600,-49.20878,rua
+2026-04-02,16:10,Curitiba,Jardim Botânico,Avenida Prefeito Omar Sabbag,,Roubo,-25.44068,-49.24854,rua
+2026-04-04,10:11,Curitiba,Guaíra,Avenida Presidente Wenceslau Braz,,Roubo,-25.47574,-49.27864,rua
+2026-04-05,03:45,Curitiba,São Francisco,Rua Doutor Claudino dos Santos,,Roubo,-25.42772,-49.27237,rua
+2026-04-05,12:44,Curitiba,Hauer,Linha Verde,,Roubo,-25.48153,-49.25241,bairro
+2026-04-06,07:45,Curitiba,Jardim Botânico,Linha Verde,,Roubo,-25.44061,-49.24739,bairro
+2026-04-10,11:54,Curitiba,Vila Izabel,Avenida República Argentina,,Roubo,-25.45852,-49.28890,rua
+2026-04-10,20:55,Curitiba,Guaíra,Avenida Presidente Kennedy,,Roubo,-25.46772,-49.28056,rua
+2026-04-10,21:31,Curitiba,Centro,Rua Senador Alencar Guimarães,,Roubo,-25.43415,-49.27463,rua
+2026-04-10,22:14,Curitiba,Atuba,Rua República Guarani,,Roubo,-25.38288,-49.19806,rua
+2026-04-12,10:21,Curitiba,Alto da Rua XV,Avenida Senador Souza Naves,,Roubo,-25.43126,-49.24906,rua
+2026-04-13,17:47,Curitiba,Boqueirão,Rua Waldemar Loureiro Campos,,Roubo,-25.50370,-49.23850,rua
+2026-04-13,22:10,Curitiba,Centro,Rua Desembargador Westphalen,,Roubo,-25.43680,-49.27090,rua
+2026-04-15,13:17,Curitiba,Sítio Cercado,Rua Izaac Ferreira da Cruz,,Roubo,-25.53548,-49.27064,rua
+2026-04-16,15:56,Curitiba,Pinheirinho,Rua Carlos Gusso,,Roubo,-25.51906,-49.27886,rua
+2026-04-16,21:27,Curitiba,São Francisco,Avenida Manoel Ribas,,Roubo,-25.42291,-49.28164,rua
+2026-04-16,22:53,Curitiba,Guabirotuba,Rua Leonardo da Vinci,,Roubo,-25.46902,-49.24283,rua
+2026-04-17,21:17,Curitiba,Centro,Rua Francisco Torres,,Tentativa de roubo,-25.43077,-49.26136,rua
+2026-04-19,02:58,Curitiba,Jardim Botânico,Avenida Presidente Affonso Camargo,,Roubo,-25.43741,-49.24315,rua
+2026-04-19,23:56,Curitiba,Bom Retiro,Rua Ângelo Zeni,,Roubo,-25.41131,-49.28095,rua
+2026-04-21,08:30,Curitiba,Prado Velho,Linha Verde,,Roubo,-25.45039,-49.25296,bairro
+2026-04-24,08:06,Curitiba,Batel,Rua Bento Viana,,Roubo,-25.44348,-49.28487,rua
+2026-04-24,12:54,Curitiba,Capão Raso,Avenida República Argentina,,Roubo,-25.49462,-49.29395,rua
+2026-04-24,13:04,Curitiba,Capão Raso,Avenida Winston Churchill,,Roubo,-25.50656,-49.29606,rua
+2026-04-24,14:53,Curitiba,Prado Velho,Rua Aquelino Orestes Baglioli,,Roubo,-25.45006,-49.24590,rua
+2026-04-27,15:32,Curitiba,Cajuru,Rua Lourival Wendler,,Roubo,-25.46900,-49.20918,rua
+2026-04-27,15:37,Curitiba,Xaxim,Rua Desembargador Estanislau Cardoso,,Roubo,-25.50267,-49.27897,rua
+2026-04-28,17:15,Curitiba,Cabral,Avenida Paraná,,Roubo,-25.40541,-49.25167,rua
+2026-04-30,08:30,Curitiba,Sítio Cercado,Rua dos Pioneiros,,Roubo,-25.53427,-49.26888,rua
+2026-04-30,15:06,Curitiba,Bigorrilho,Rua Bruno Filgueira,,Roubo,-25.43309,-49.29586,rua
+2026-05-01,05:44,Curitiba,Bigorrilho,Alameda Augusto Stellfeld,,Roubo,-25.43513,-49.29242,rua
+2026-05-01,11:57,Curitiba,Água Verde,Avenida Presidente Kennedy,,Roubo,-25.46400,-49.27716,rua
+2026-05-04,19:41,Curitiba,Centro,Avenida Sete de Setembro,,Roubo,-25.43804,-49.26804,rua
+2026-05-05,14:19,Curitiba,Barreirinha,Rua Professor Guilherme Butler,,Roubo,-25.37503,-49.25786,rua
+2026-05-05,18:25,Curitiba,Guaíra,Rua Assis Figueiredo,,Roubo,-25.46703,-49.26946,rua
+2026-05-05,21:04,Curitiba,Parolin,Canaleta Exclusiva BRT,,Roubo,-25.46215,-49.26412,bairro
+2026-05-07,12:23,Curitiba,Alto da Glória,Travessa Luthero,,Roubo,-25.41988,-49.26366,rua
+2026-05-07,12:45,Curitiba,Pinheirinho,Rua Rubem Berta,,Roubo,-25.51785,-49.30023,rua
+2026-05-07,17:08,Curitiba,Portão,Avenida República Argentina,,Roubo,-25.47060,-49.29445,rua
+2026-05-07,18:13,Curitiba,Cidade Industrial,Rua João Chede,,Roubo,-25.43535,-49.37792,bairro
+2026-05-08,16:55,Curitiba,Centro,Travessa Nestor de Castro,,Roubo,-25.42831,-49.27286,rua
+2026-05-08,22:37,Curitiba,Hauer,Avenida Marechal Floriano Peixoto,,Tentativa de roubo,-25.47741,-49.24910,rua
+2026-05-11,12:44,Curitiba,Santa Cândida,Avenida Paraná,,Tentativa de roubo,-25.37896,-49.22746,rua
+2026-05-12,17:34,Curitiba,Taboão,Rua Frei Bernardino Tomat,,Roubo,-25.38039,-49.28390,rua
+2026-05-12,20:09,Curitiba,Hauer,Canaleta Exclusiva BRT,,Roubo,-25.48153,-49.25241,bairro
+2026-05-13,09:00,Curitiba,Cidade Industrial,Rua Desembargador Cid Campelo,,Roubo,-25.43535,-49.37792,bairro
+2026-05-14,14:09,Curitiba,Centro,Rua Desembargador Westphalen,,Roubo,-25.43680,-49.27090,rua
+2026-05-16,18:34,Curitiba,Boqueirão,Avenida Marechal Floriano Peixoto,,Roubo,-25.50583,-49.23563,rua
+2026-05-16,19:10,Curitiba,Guaíra,Avenida Presidente Wenceslau Braz,,Roubo,-25.47574,-49.27864,rua
+2026-05-18,16:20,Curitiba,Água Verde,Rua Engenheiros Rebouças,,Roubo,-25.44302,-49.26278,rua
+2026-05-18,21:45,Curitiba,Boa Vista,Avenida Paraná,,Tentativa de roubo,-25.39392,-49.24110,rua
+2026-05-18,22:42,Curitiba,Fanny,Rua Maestro Francisco Antonello,,Roubo,-25.48352,-49.27096,rua
+2026-05-19,13:39,Curitiba,Centro,Avenida Visconde de Guarapuava,,Roubo,-25.43558,-49.26563,rua
+2026-05-20,18:35,Curitiba,Guaíra,Rua Assis Figueiredo,,Roubo,-25.46703,-49.26946,rua
+2026-05-23,22:00,Curitiba,Rebouças,Avenida Silva Jardim,,Roubo,-25.44013,-49.26896,rua
+2026-05-24,17:27,Curitiba,Boqueirão,Rua Professora Joanita Bernett Passos,,Roubo,-25.50565,-49.22653,rua
+2026-05-24,22:14,Curitiba,Portão,Rua Morretes,,Roubo,-25.47101,-49.28840,rua
+2026-05-25,21:30,Curitiba,Lindóia,Avenida Presidente Wenceslau Braz,,Roubo,-25.47607,-49.27779,rua
+2026-05-26,21:24,Curitiba,Sítio Cercado,Rua Agenor Antônio Rodrigues,,Tentativa de roubo,-25.54393,-49.25529,rua
+2026-05-27,21:45,Curitiba,Bacacheri,Avenida Prefeito Erasto Gaertner,,Tentativa de roubo,-25.39708,-49.23322,rua
+2026-05-30,12:12,Curitiba,Centro,Rua Doutor Pedrosa,,Roubo,-25.43898,-49.27625,rua
+2026-06-03,16:37,Curitiba,Abranches,Rua René Descartes,,Roubo,-25.36706,-49.26929,rua
+2026-06-03,19:43,Curitiba,Cristo Rei,Avenida Presidente Affonso Camargo,,Roubo,-25.43752,-49.23934,rua
+2026-06-04,11:40,Curitiba,Guaíra,Rua São Paulo,,Roubo,-25.46852,-49.27696,rua
+2026-06-05,22:29,Curitiba,Batel,Avenida do Batel,,Roubo,-25.44197,-49.28787,rua
+2026-06-06,08:13,Curitiba,Centro,Rua XV de Novembro,,Roubo,-25.42920,-49.26633,rua
+2026-06-06,20:48,Curitiba,Lindóia,Avenida Presidente Wenceslau Braz,,Roubo,-25.47607,-49.27779,rua
+2026-06-08,00:50,Curitiba,Centro,Rua Presidente Faria,,Roubo,-25.42760,-49.26748,rua
+2026-06-09,18:05,Curitiba,Boqueirão,Avenida Marechal Floriano Peixoto,,Roubo,-25.50583,-49.23563,rua
+2026-06-11,08:53,Curitiba,Novo Mundo,Rua dos Bico-de-Lacres,,Roubo,-25.49385,-49.28585,rua
+2026-06-12,21:48,Curitiba,Cajuru,Rua João Tobias de Paiva Netto,,Roubo,-25.46784,-49.19487,rua
+2026-06-14,03:05,Curitiba,São Francisco,Praça Garibaldi,,Roubo,-25.42396,-49.27595,bairro
+2026-06-16,13:45,Curitiba,Cabral,Rua Alfredo Gulin,,Roubo,-25.40638,-49.25283,rua
+2026-06-16,15:10,Curitiba,Taboão,Rua Frei Bernardino Tomat,,Roubo,-25.38039,-49.28390,rua
+2026-06-19,21:02,Curitiba,Tatuquara,Rua Albor Pimpão de Almeida,,Roubo,-25.57455,-49.33355,rua
+2026-06-22,15:15,Curitiba,Batel,Rua Comendador Araújo,,Roubo,-25.43881,-49.28222,rua
+2026-06-23,23:50,Curitiba,Hauer,Linha Verde,,Roubo,-25.48153,-49.25241,bairro
+2026-06-24,13:26,Curitiba,Centro,Praça Carlos Gomes,,Roubo,-25.51100,-49.35155,rua
+2026-06-25,18:30,Curitiba,Bacacheri,Rua Rodrigo de Freitas,,Roubo,-25.39283,-49.22894,rua
+2026-06-26,17:49,Curitiba,Seminário,Avenida Presidente Arthur da Silva Bernardes,,Roubo,-25.45281,-49.30471,rua
+2026-06-29,09:15,Curitiba,Sítio Cercado,Rua Izaac Ferreira da Cruz,,Roubo,-25.53548,-49.27064,rua
+2026-06-29,18:00,Curitiba,Centro,Praça Tiradentes,,Roubo,-25.42978,-49.27072,rua
+2026-06-29,23:40,Curitiba,Centro,Avenida Luiz Xavier,,Roubo,-25.43297,-49.27538,rua
+2026-06-30,22:29,Curitiba,Boqueirão,Rua Josepha Deren Destefani,,Roubo,-25.50057,-49.23680,rua
+2026-07-01,14:16,Curitiba,Taboão,Rua Frei Bernardino Tomat,,Roubo,-25.38039,-49.28390,rua
+2026-07-01,15:04,Curitiba,Taboão,Rua Frei Bernardino Tomat,,Roubo,-25.38039,-49.28390,rua
+2026-07-01,16:19,Curitiba,Cidade Industrial,Rodovia do Xisto,,Roubo,-25.43535,-49.37792,bairro
+2026-07-01,16:52,Curitiba,Xaxim,Rua Coronel José Leal Fontoura,,Roubo,-25.50797,-49.26099,rua
+2026-07-05,08:27,Curitiba,Guaíra,Rua Assis Figueiredo,,Roubo,-25.46703,-49.26946,rua
+2026-07-05,16:01,Curitiba,Parolin,Avenida da República,,Roubo,-25.46840,-49.25867,rua
+2026-07-05,22:35,Curitiba,Alto da Glória,Rua da Glória,,Roubo,-25.42061,-49.26779,rua
+2026-07-08,13:10,Curitiba,Bacacheri,Rua Paulo Nadolny,,Tentativa de roubo,-25.39111,-49.23297,rua
+2026-07-08,15:15,Curitiba,Guaíra,Rua São Paulo,,Roubo,-25.46852,-49.27696,rua
+2026-07-08,15:30,Curitiba,Centro,Rua XV de Novembro,,Roubo,-25.42920,-49.26633,rua
+2026-07-10,15:07,Curitiba,Cidade Industrial,Estrada Velha do Barigui,,Roubo,-25.43535,-49.37792,bairro
+2026-07-15,09:34,Curitiba,Cabral,Rua Alfredo Gulin,,Roubo,-25.40638,-49.25283,rua
+2026-07-18,14:01,Curitiba,Centro,Rua João Negrão,,Tentativa de roubo,-25.43249,-49.26532,rua
+2026-07-23,23:20,Curitiba,Rebouças,Rua Chile,,Roubo,-25.44849,-49.25974,rua
+2026-07-24,07:26,Curitiba,Sítio Cercado,Rua Guaçuí,,Roubo,-25.55165,-49.25347,rua
+2026-07-25,21:20,Curitiba,Boqueirão,Rua Anne Frank,,Roubo,-25.50304,-49.23543,rua
+2026-07-25,21:40,Curitiba,São Francisco,Avenida Jaime Reis,,Roubo,-25.42586,-49.27583,rua
+2026-07-26,13:40,Curitiba,Sítio Cercado,Rua Izaac Ferreira da Cruz,,Roubo,-25.53548,-49.27064,rua
+2026-07-26,13:40,Curitiba,Sítio Cercado,Rua Izaac Ferreira da Cruz,,Roubo,-25.53548,-49.27064,rua
+2026-07-26,22:35,Curitiba,Boqueirão,Avenida Marechal Floriano Peixoto,,Tentativa de roubo,-25.50583,-49.23563,rua
+2026-07-28,13:38,Curitiba,Água Verde,Ciclovia do Água Verde,,Roubo,-25.45487,-49.28392,bairro
+2026-07-29,23:22,Curitiba,Centro Cívico,Avenida João Gualberto,,Roubo,-25.42302,-49.26765,rua
+2026-08-01,19:00,Curitiba,Boqueirão,Rua da Cidadania do Carmo,,Roubo,-25.50417,-49.23996,bairro
+2026-08-01,20:09,Curitiba,Cascatinha,Rua Bromélias,,Tentativa de roubo,-25.41228,-49.31255,bairro
+2026-08-02,00:02,Curitiba,São Francisco,Largo Coronel Enéas,,Roubo,-25.42396,-49.27595,bairro
+2026-08-02,15:51,Curitiba,Barreirinha,Rua Professor Guilherme Butler,,Tentativa de roubo,-25.37503,-49.25786,rua
+2026-08-03,14:17,Curitiba,Água Verde,Rua Castro,,Tentativa de roubo,-25.45857,-49.27899,rua
+2026-08-04,09:33,Curitiba,Guaíra,Rua Assis Figueiredo,,Roubo,-25.46703,-49.26946,rua
+2026-08-04,11:52,Curitiba,Uberaba,Avenida Comendador Franco,,Tentativa de roubo,-25.48392,-49.22115,rua
+2026-08-04,21:08,Curitiba,Boqueirão,Rua Pastor Carlos Frank,,Roubo,-25.51480,-49.22759,rua
+2026-08-05,07:33,Curitiba,Centro,Rua Barão do Serro Azul,,Roubo,-25.42841,-49.27084,rua
+2026-08-05,08:49,Curitiba,Atuba,Rua Cataratas do Iguaçu,,Roubo,-25.38468,-49.19778,rua
+2026-08-08,21:05,Curitiba,Centro,Avenida Visconde de Guarapuava,,Roubo,-25.43558,-49.26563,rua
+2026-08-09,05:50,Curitiba,São Francisco,Rua Trajano Reis,,Roubo,-25.42308,-49.27437,rua
+2026-08-11,12:42,Curitiba,Portão,Avenida República Argentina,,Roubo,-25.47060,-49.29445,rua
+2026-08-17,02:15,Curitiba,Boqueirão,Avenida Marechal Floriano Peixoto,,Roubo,-25.50583,-49.23563,rua
+2026-08-20,08:37,Curitiba,Sítio Cercado,Rua Tijucas do Sul,,Roubo,-25.54305,-49.26859,rua
+2026-08-25,19:52,Curitiba,São Francisco,Travessa Teixeira de Freitas,,Roubo,-25.42501,-49.28098,rua
+2026-08-30,04:30,Curitiba,Centro,Rua do Rosário,,Roubo,-25.42892,-49.27336,rua
+2026-09-02,09:15,Curitiba,Santa Cândida,Rua Antonino Teixeira,,Tentativa de roubo,-25.36627,-49.20782,rua
+2026-09-02,11:56,Curitiba,Capão Raso,Rua Leon Nícolas,,Roubo,-25.51519,-49.30136,rua
+2026-09-03,11:49,Curitiba,Rebouças,Rua Lamenha Lins,,Roubo,-25.44902,-49.27131,rua
+2026-09-03,11:55,Curitiba,Ahú,Avenida Anita Garibaldi,,Roubo,-25.39899,-49.25726,rua
+2026-09-03,11:55,Curitiba,Ahú,Avenida Anita Garibaldi,,Roubo,-25.39899,-49.25726,rua
+2026-09-03,15:00,Curitiba,Atuba,Rua Engenheiro Benedicto Saddock de Sá,,Tentativa de roubo,-25.37373,-49.21030,rua
+2026-09-07,11:43,Curitiba,Centro,Rua Desembargador Westphalen,,Roubo,-25.43680,-49.27090,rua
+2026-09-09,21:20,Curitiba,Tingui,,,Roubo,-25.38604,-49.22104,bairro
+2026-09-10,00:04,Curitiba,Boqueirão,Rua Professora Maria de Assumpção,,Roubo,-25.49484,-49.24495,rua
+2026-09-10,18:22,Curitiba,Cajuru,Avenida Prefeito Maurício Fruet,,Roubo,-25.44197,-49.21860,rua
+2026-09-11,13:35,Curitiba,Centro,Avenida Sete de Setembro,,Roubo,-25.43804,-49.26804,rua
+2026-09-13,23:42,Curitiba,Santa Cândida,Rua Engenheiro Luiz Augusto Leão Fonseca,,Roubo,-25.37634,-49.23877,rua
+2026-09-16,13:29,Curitiba,Sítio Cercado,Rua Ourizona,,Roubo,-25.54573,-49.26283,rua
+2026-09-16,16:32,Curitiba,Barreirinha,Rua Miguel Suchevicz,,Roubo,-25.36706,-49.25870,rua
+2026-09-17,13:49,Curitiba,Centro,Rua Presidente Faria,,"Roubo, furto, extravio, recuperação, apreensão de armas de fogo.",-25.42760,-49.26748,rua
+2026-09-20,00:42,Curitiba,Jardim das Américas,Avenida Coronel Francisco Heráclito dos Santos,,Roubo,-25.45491,-49.23107,rua
+2026-09-20,00:42,Curitiba,Jardim das Américas,Avenida Coronel Francisco Heráclito dos Santos,,Roubo,-25.45491,-49.23107,rua
+2026-09-20,05:40,Curitiba,São Francisco,Rua Kellers,,Roubo,-25.42669,-49.27674,rua
+2026-09-20,17:51,Curitiba,Uberaba,Avenida Comendador Franco,,Roubo,-25.48392,-49.22115,rua
+2026-09-30,17:25,Curitiba,Xaxim,Rua Francisco Derosso,,Roubo,-25.51044,-49.26144,rua
+2026-10-03,22:40,Curitiba,Tingui,Rua Brasílio Bacellar Filho,,Roubo,-25.38335,-49.22423,rua
+2026-10-10,15:22,Curitiba,Centro,Rua Cândido Lopes,,Roubo,-25.43100,-49.27380,rua
+2026-10-12,09:28,Curitiba,Sítio Cercado,Rua Izaac Ferreira da Cruz,,Roubo,-25.53548,-49.27064,rua
+2026-10-12,16:16,Curitiba,Hauer,Avenida Marechal Floriano Peixoto,,Roubo,-25.47741,-49.24910,rua
+2026-10-15,23:32,Curitiba,Centro,Rua Pedro Ivo,,Roubo,-25.43321,-49.26887,rua
+2026-10-17,06:45,Curitiba,Jardim Botânico,Avenida Presidente Affonso Camargo,,Roubo,-25.43741,-49.24315,rua
+2026-10-17,06:47,Curitiba,Centro,Praça Tiradentes,,Roubo,-25.42978,-49.27072,rua
+2026-10-24,09:42,Curitiba,Atuba,Avenida Marechal Mascarenhas de Moraes,,Roubo,-25.38478,-49.21477,rua
+2026-10-24,10:20,Curitiba,Cidade Industrial,Rua Raul Pompéia,,Roubo,-25.43535,-49.37792,bairro
+2026-10-25,14:40,Curitiba,Boqueirão,502 - Circular Sul (Horário) / 503 - Boqueirão,,Roubo,-25.50417,-49.23996,bairro
+2026-10-30,11:55,Curitiba,Água Verde,Rua Petit Carneiro,,Roubo,-25.45095,-49.28303,rua
+2026-10-30,13:12,Curitiba,Boqueirão,Rua Pastor Carlos Frank,,Roubo,-25.51480,-49.22759,rua
+2026-10-30,19:38,Curitiba,Bigorrilho,Rua Professor Fernando Moreira,,Roubo,-25.42898,-49.28763,rua
+2026-11-03,17:32,Curitiba,Pinheirinho,Rua Gertrudes Cruz de Andrade,,Tentativa de roubo,-25.52530,-49.29527,rua
+2026-11-05,17:32,Curitiba,Centro,Rua Alfredo Bufren,,Roubo,-25.42915,-49.26712,rua
+2026-11-06,11:55,Curitiba,São Lourenço,Rua Mateus Leme,,Tentativa de roubo,-25.39415,-49.27029,rua
+2026-11-15,03:26,Curitiba,Rebouças,Avenida Presidente Getúlio Vargas,,Roubo,-25.44307,-49.26714,rua
+2026-11-15,20:30,Curitiba,Bairro Alto,Canaleta Exclusiva BRT,,Roubo,-25.41035,-49.20560,bairro
+2026-11-16,21:03,Curitiba,Mercês,Rua Padre Anchieta,,Roubo,-25.42831,-49.28728,rua
+2026-11-18,19:13,Curitiba,Boqueirão,Avenida Marechal Floriano Peixoto,,Roubo,-25.50583,-49.23563,rua
+2026-11-19,06:05,Curitiba,Jardim das Américas,Rua Capitão Leônidas Marques,,Roubo,-25.46828,-49.22140,rua
+2026-11-19,10:25,Curitiba,Alto da Rua XV,Rua Reinaldino Schaffenberg de Quadros,,Tentativa de roubo,-25.43012,-49.24813,rua
+2026-11-22,10:30,Curitiba,Jardim Botânico,Rua Antônio Martins de Araújo,,Roubo,-25.43984,-49.25226,rua
+2026-11-23,07:10,Curitiba,Jardim Botânico,Linha Verde,,Roubo,-25.44061,-49.24739,bairro
+2026-11-25,11:50,Curitiba,Seminário,Avenida Sete de Setembro,,Tentativa de roubo,-25.45051,-49.29984,rua
+2026-11-26,23:30,Curitiba,Boqueirão,Rua Carlos Essenfelder,,Tentativa de roubo,-25.50098,-49.22963,rua
+2026-11-27,18:30,Curitiba,Juvevê,Rua Rocha Pombo,,Tentativa de roubo,-25.41393,-49.25910,rua
+2026-11-29,01:16,Curitiba,Centro,Rua Barão do Rio Branco,,Roubo,-25.43361,-49.26764,rua
+2026-11-29,13:06,Curitiba,Centro,Rua Desembargador Ermelino de Leão,,Roubo,-25.43101,-49.27524,rua
+2026-11-30,20:25,Curitiba,Boqueirão,Avenida Marechal Floriano Peixoto,,Roubo,-25.50583,-49.23563,rua

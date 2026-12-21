@@ -1,0 +1,7 @@
+data,hora,cidade,bairro,rua,local,tipo,latitude,longitude,precisao
+2024-01-27,21:55,Água Branca,Zona Rural,,,Roubo seguido de morte,,,cidade
+2024-06-21,22:58,Maceió,Ponta Grossa,,,Roubo seguido de morte,-9.66128,-35.75664,bairro
+2024-11-05,23:49,Maceió,Cidade Universitária,,,Roubo seguido de morte,-9.53969,-35.76844,bairro
+2024-11-24,18:50,Arapiraca,Primavera,,,Roubo seguido de morte,-9.76546,-36.66060,bairro
+2024-11-24,18:50,Arapiraca,Primavera,,,Roubo seguido de morte,-9.76546,-36.66060,bairro
+2024-12-08,22:59,Maceió,Benedito Bentes,,,Roubo seguido de morte,-9.55544,-35.72492,bairro

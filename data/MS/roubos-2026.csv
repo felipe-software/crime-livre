@@ -1,0 +1,176 @@
+data,hora,cidade,bairro,rua,local,tipo,latitude,longitude,precisao
+2026-01-03,22:01,Mundo Novo,CENTRO,,,Roubo de veículo,-23.93746,-54.28760,bairro
+2026-01-04,23:00,Paranaíba,ZONA RURAL,,,Roubo de veículo,,,cidade
+2026-01-05,21:30,Campo Grande,JARDIM MONTEVIDEU,,,Roubo de veículo,-20.41804,-54.55215,bairro
+2026-01-08,13:00,Corumbá,,,,Roubo de veículo,,,cidade
+2026-01-08,19:00,Ponta Porã,CENTRO,,,Roubo de veículo,-22.53582,-55.72484,bairro
+2026-01-11,03:00,Campo Grande,DOM ANTONIO,,,Roubo de veículo,,,cidade
+2026-01-11,23:39,Três Lagoas,,,,Roubo de veículo,,,cidade
+2026-01-15,17:44,Aparecida do Taboado,JARDIM REDENTORA,,,Roubo de veículo,-20.06560,-51.10054,bairro
+2026-01-16,22:15,Campo Grande,JARDIM NOROESTE,,,Roubo de veículo,-20.45874,-54.53265,bairro
+2026-01-19,04:30,Campo Grande,JARDIM TARUMA,,,Roubo de veículo,-20.54292,-54.67294,bairro
+2026-01-24,11:30,Corumbá,MARIA LEITE,,,Roubo de veículo,-19.00954,-57.62929,bairro
+2026-01-27,01:18,Campo Grande,VILA PLANALTO,,,Roubo de veículo,-20.45278,-54.62976,bairro
+2026-01-27,16:45,Tacuru,,,,Roubo de veículo,,,cidade
+2026-01-28,20:01,Campo Grande,COOPHARADIO,,,Roubo de veículo,-20.50560,-54.59420,bairro
+2026-01-28,20:47,Campo Grande,COOPHAVILA II,,,Roubo de veículo,-20.53524,-54.67031,bairro
+2026-01-29,15:20,Campo Grande,GUANANDI,,,Roubo de veículo,-20.50101,-54.64638,bairro
+2026-01-31,21:50,Campo Grande,UNIVERSITARIO,,,Roubo de veículo,-20.51900,-54.59522,bairro
+2026-02-01,05:30,Campo Grande,NUCLEO HABITACIONAL UNIVERSITARIAS,,,Roubo de veículo,-20.53558,-54.61957,bairro
+2026-02-04,16:15,Campo Grande,GUANANDI,,,Roubo de veículo,-20.50101,-54.64638,bairro
+2026-02-04,19:50,Campo Grande,VILA SANTA LUZIA,,,Roubo de veículo,,,cidade
+2026-02-05,02:50,Campo Grande,CARANDA BOSQUE,,,Roubo de veículo,-20.44984,-54.57162,bairro
+2026-02-05,10:30,Campo Grande,PORTAL CAIOBA,,,Roubo de veículo,-20.51454,-54.69171,bairro
+2026-02-05,11:30,Campo Grande,COOPHAVILA II,,,Roubo de veículo,-20.53524,-54.67031,bairro
+2026-02-06,22:55,Campo Grande,NUCLEO INDUSTRIAL,,,Roubo de veículo,-20.48221,-54.74302,bairro
+2026-02-07,19:38,Campo Grande,RESIDENCIAL BUZIOS,,,Roubo de veículo,,,cidade
+2026-02-09,06:30,Corumbá,,,,Roubo de veículo,,,cidade
+2026-02-12,20:30,Ponta Porã,,,,Roubo de veículo,,,cidade
+2026-02-14,04:19,Mundo Novo,ITAIPU,,,Roubo de veículo,-23.93145,-54.28126,bairro
+2026-02-14,20:30,Campo Grande,,,,Roubo de veículo,,,cidade
+2026-02-15,07:23,Campo Grande,JARDIM CANGURU,,,Roubo de veículo,-20.54260,-54.60884,bairro
+2026-02-16,04:30,Campo Grande,UNIVERSITARIO,,,Roubo de veículo,-20.51900,-54.59522,bairro
+2026-02-17,00:20,Ponta Porã,SAO DOMINGOS,,,Roubo de veículo,-22.56102,-55.69494,bairro
+2026-02-19,22:30,Ponta Porã,RESIDENCIAL JULIA O. CARDINAL,,,Roubo de veículo,,,cidade
+2026-02-20,13:00,Sidrolândia,,,,Roubo de veículo,,,cidade
+2026-02-22,20:00,Campo Grande,VILA SILVIA REGINA,,,Roubo de veículo,-20.44803,-54.66952,bairro
+2026-02-23,19:10,Ponta Porã,JARDIM PLANALTO,,,Roubo de veículo,-22.50015,-55.72902,bairro
+2026-02-25,23:00,Campo Grande,JARDIM SAO LOURENCO,,,Roubo de veículo,-20.47672,-54.58321,bairro
+2026-02-26,01:20,Campo Grande,JARDIM CAMPO ALTO,,,Roubo de veículo,-20.52006,-54.57622,bairro
+2026-02-26,20:00,Campo Grande,JARDIM ITALIA,,,Roubo de veículo,-20.44690,-54.69513,bairro
+2026-03-01,17:10,Ponta Porã,CENTRO,,,Roubo de veículo,-22.53582,-55.72484,bairro
+2026-03-03,22:30,Ponta Porã,,,,Roubo de veículo,,,cidade
+2026-03-04,20:50,Campo Grande,SAO FRANCISCO,,,Roubo de veículo,-20.43839,-54.61360,bairro
+2026-03-04,22:53,Campo Grande,JARDIM PAULISTA,,,Roubo de veículo,-20.48718,-54.60866,bairro
+2026-03-06,06:00,Terenos,CENTRO,,,Roubo de veículo,-20.44137,-54.86542,bairro
+2026-03-07,16:30,Campo Grande,RESIDENCIAL BETAVILLE,,,Roubo de veículo,-20.50925,-54.59760,bairro
+2026-03-08,02:00,Corumbá,UNIVERSITARIO,,,Roubo de veículo,-19.00333,-57.63380,bairro
+2026-03-08,21:00,Coronel Sapucaia,,,,Roubo de veículo,,,cidade
+2026-03-11,07:00,Campo Grande,UNIVERSITARIO,,,Roubo de veículo,-20.51900,-54.59522,bairro
+2026-03-11,13:20,Campo Grande,CENTRO,,,Roubo de veículo,-20.51448,-54.59806,bairro
+2026-03-11,18:02,Três Lagoas,ZONA RURAL,,,Roubo de veículo,,,cidade
+2026-03-13,18:40,Angélica,CENTRO,,,Roubo de veículo,,,cidade
+2026-03-15,16:19,Campo Grande,VILA NASSER,,,Roubo de veículo,-20.41113,-54.63305,bairro
+2026-03-16,19:30,Campo Grande,,,,Roubo de veículo,,,cidade
+2026-03-17,06:30,Campo Grande,COOPHAVILA II,,,Roubo de veículo,-20.53524,-54.67031,bairro
+2026-03-19,09:30,Dourados,JARDIM GUAICURUS,,,Roubo de veículo,-22.26211,-54.77401,bairro
+2026-03-19,23:00,Campo Grande,PANORAMA,,,Roubo de veículo,-20.46942,-54.54470,bairro
+2026-03-21,01:00,Dourados,,,,Roubo de veículo,,,cidade
+2026-03-22,02:30,Campo Grande,VILA SILVIA REGINA,,,Roubo de veículo,-20.44803,-54.66952,bairro
+2026-03-23,20:00,Campo Grande,JARDIM ITATIAIA,,,Roubo de veículo,-20.48054,-54.57878,bairro
+2026-03-24,02:06,Campo Grande,AMAMBAI,,,Roubo de veículo,-20.46548,-54.62975,bairro
+2026-03-27,09:30,Três Lagoas,,,,Roubo de veículo,,,cidade
+2026-03-28,19:30,Ponta Porã,CENTRO,,,Roubo de veículo,-22.53582,-55.72484,bairro
+2026-03-29,21:00,Campo Grande,VILA SAO JORGE DA LAGOA,,,Roubo de veículo,,,cidade
+2026-03-30,18:00,Campo Grande,VILA ALBA,,,Roubo de veículo,,,cidade
+2026-03-30,18:30,Campo Grande,CENTENARIO,,,Roubo de veículo,,,cidade
+2026-03-31,01:40,Campo Grande,PIONEIROS,,,Roubo de veículo,-20.51602,-54.61505,bairro
+2026-04-02,00:01,Aparecida do Taboado,VILA BARBOSA,,,Roubo de veículo,-20.07499,-51.10119,bairro
+2026-04-02,17:00,Corumbá,POPULAR NOVA,,,Roubo de veículo,-19.02740,-57.65838,bairro
+2026-04-02,23:50,Campo Grande,AMAMBAI,,,Roubo de veículo,-20.46548,-54.62975,bairro
+2026-04-05,13:15,Ponta Porã,CENTRO,,,Roubo de veículo,-22.53582,-55.72484,bairro
+2026-04-05,13:21,Chapadão do Sul,SIBIPIRUNA,,,Roubo de veículo,-18.78568,-52.62058,bairro
+2026-04-05,23:00,Campo Grande,CAICARA,,,Roubo de veículo,-20.48168,-54.65000,bairro
+2026-04-09,16:46,Campo Grande,MATA DO JACINTO,,,Roubo de veículo,-20.42392,-54.57496,bairro
+2026-04-10,16:00,Campo Grande,CENTRO,,,Roubo de veículo,-20.51448,-54.59806,bairro
+2026-04-12,06:20,Campo Grande,JOSE TERUEL FILHO,,,Roubo de veículo,,,cidade
+2026-04-13,19:15,Ponta Porã,CENTRO,,,Roubo de veículo,-22.53582,-55.72484,bairro
+2026-04-14,18:30,Ponta Porã,,,,Roubo de veículo,,,cidade
+2026-04-15,20:20,Três Lagoas,JARDIM PRIMAVERIL,,,Roubo de veículo,,,cidade
+2026-04-18,02:30,Dourados,ALDEIA JAGUAPIRU,,,Roubo de veículo,,,cidade
+2026-04-21,04:31,Paranaíba,SANTO ANTONIO,,,Roubo de veículo,-19.68761,-51.18615,bairro
+2026-04-22,19:30,Iguatemi,,,,Roubo de veículo,,,cidade
+2026-04-23,10:30,Campo Grande,CONJUNTO RESIDENCIAL MATA DO JACINTO,,,Roubo de veículo,,,cidade
+2026-04-28,16:00,Campo Grande,JARDIM JOQUEI CLUB,,,Roubo de veículo,,,cidade
+2026-04-29,23:09,Campo Grande,ZONA RURAL AREA 2 - RU DO SEGREDO,,,Roubo de veículo,,,cidade
+2026-04-30,21:24,Campo Grande,AMAMBAI,,,Roubo de veículo,-20.46548,-54.62975,bairro
+2026-05-01,03:30,Campo Grande,VILA SANTO AMARO,,,Roubo de veículo,,,cidade
+2026-05-01,05:27,Campo Grande,CENTRO,,,Roubo de veículo,-20.51448,-54.59806,bairro
+2026-05-01,11:30,Campo Grande,PARQUE DO LAGEADO,,,Roubo de veículo,,,cidade
+2026-05-03,20:00,Campo Grande,VILA PROGRESSO,,,Roubo de veículo,-20.49072,-54.61514,bairro
+2026-05-04,05:20,Campo Grande,NUCLEO HABITACIONAL BURITI,,,Roubo de veículo,-20.49361,-54.66847,bairro
+2026-05-05,00:50,Campo Grande,JARDIM JACY,,,Roubo de veículo,,,cidade
+2026-05-07,00:18,Corumbá,CENTRO,,,Roubo de veículo,-19.00680,-57.65552,bairro
+2026-05-13,23:30,Campo Grande,PIONEIROS,,,Roubo de veículo,-20.51602,-54.61505,bairro
+2026-05-16,01:00,Campo Grande,CENTRO,,,Roubo de veículo,-20.51448,-54.59806,bairro
+2026-05-16,06:36,Campo Grande,JARDIM NOROESTE,,,Roubo de veículo,-20.45874,-54.53265,bairro
+2026-05-16,13:10,Corumbá,CRISTO REDENTOR,,,Roubo de veículo,-19.02558,-57.64116,bairro
+2026-05-16,18:00,Campo Grande,JARDIM NOROESTE,,,Roubo de veículo,-20.45874,-54.53265,bairro
+2026-05-20,00:10,Três Lagoas,SAO JORGE,,,Roubo de veículo,-20.77587,-51.69350,bairro
+2026-05-22,19:40,Campo Grande,PARQUE DO LAGEADO,,,Roubo de veículo,,,cidade
+2026-05-25,18:40,Itaquiraí,CENTRO,,,Roubo de veículo,-23.47854,-54.18370,bairro
+2026-05-26,16:50,Campo Grande,VILA PROGRESSO,,,Roubo de veículo,-20.49072,-54.61514,bairro
+2026-05-27,20:00,Campo Grande,GUANANDI,,,Roubo de veículo,-20.50101,-54.64638,bairro
+2026-05-27,21:30,Campo Grande,CENTRO,,,Roubo de veículo,-20.51448,-54.59806,bairro
+2026-06-01,19:00,Ribas do Rio Pardo,ZONA URBANA,,,Roubo de veículo,,,cidade
+2026-06-02,00:40,Rio Brilhante,ZONA RURAL,,,Roubo de veículo,,,cidade
+2026-06-02,18:25,Três Lagoas,VILA SAO JOAO,,,Roubo de veículo,,,cidade
+2026-06-03,07:40,Miranda,CENTRO,,,Roubo de veículo,-20.24049,-56.38500,bairro
+2026-06-13,15:00,Corumbá,AEROPORTO,,,Roubo de veículo,-19.02717,-57.66962,bairro
+2026-06-17,19:30,Ponta Porã,JARDIM INDEPENDENCIA,,,Roubo de veículo,-22.49033,-55.74210,bairro
+2026-06-17,19:40,Campo Grande,VILA MARCOS ROBERTO,,,Roubo de veículo,-20.48697,-54.62865,bairro
+2026-06-20,22:40,Corumbá,CENTRO,,,Roubo de veículo,-19.00680,-57.65552,bairro
+2026-06-22,03:00,Campo Grande,CORONEL ANTONINO,,,Roubo de veículo,-20.42303,-54.59023,bairro
+2026-06-23,21:00,Campo Grande,SANTA FE,,,Roubo de veículo,-20.45343,-54.58732,bairro
+2026-06-30,09:30,Mundo Novo,ZONA RURAL,,,Roubo de veículo,,,cidade
+2026-07-03,22:00,Campo Grande,GUANANDI II,,,Roubo de veículo,-20.51052,-54.64087,bairro
+2026-07-05,04:41,Campo Grande,JARDIM AERO RANCHO,,,Roubo de veículo,-20.51895,-54.64185,bairro
+2026-07-06,16:35,Campo Grande,UNIVERSITARIO,,,Roubo de veículo,-20.51900,-54.59522,bairro
+2026-07-08,19:00,Campo Grande,BELA LAGUNA,,,Roubo de veículo,,,cidade
+2026-07-08,20:22,Campo Grande,JARDIM MONTEVIDEU,,,Roubo de veículo,-20.41804,-54.55215,bairro
+2026-07-09,21:30,Ponta Porã,JARDIM PRIMOR,,,Roubo de veículo,-22.51575,-55.73586,bairro
+2026-07-11,19:15,Corumbá,AEROPORTO,,,Roubo de veículo,-19.02717,-57.66962,bairro
+2026-07-12,18:30,Campo Grande,NOVA LIMA,,,Roubo de veículo,-20.39376,-54.56929,bairro
+2026-07-14,18:35,Campo Grande,VILA VILAS BOAS,,,Roubo de veículo,,,cidade
+2026-07-15,20:40,Ponta Porã,CENTRO,,,Roubo de veículo,-22.53582,-55.72484,bairro
+2026-07-21,16:10,Campo Grande,VILA RICA,,,Roubo de veículo,-20.44168,-54.59680,bairro
+2026-07-23,23:30,Ponta Porã,JARDIM PARQUE EUCALIPTOS,,,Roubo de veículo,,,cidade
+2026-07-24,21:30,Corumbá,,,,Roubo de veículo,,,cidade
+2026-07-26,07:20,Campo Grande,CONJUNTO AERO RANCHO,,,Roubo de veículo,-20.52097,-54.65235,bairro
+2026-07-27,18:00,Ponta Porã,ZONA RURAL,,,Roubo de veículo,,,cidade
+2026-07-28,00:51,Anastácio,CENTRO,,,Roubo de veículo,-20.48397,-55.80342,bairro
+2026-07-29,19:50,Campo Grande,VILA MORENINHA II,,,Roubo de veículo,-20.55379,-54.57826,bairro
+2026-07-30,22:00,Campo Grande,VILA IPIRANGA,,,Roubo de veículo,-20.49784,-54.62034,bairro
+2026-08-02,01:00,Campo Grande,JARDIM CANGURU,,,Roubo de veículo,-20.54260,-54.60884,bairro
+2026-08-03,19:45,Campo Grande,PARAISO DO LAGEADO,,,Roubo de veículo,-20.54252,-54.58092,bairro
+2026-08-04,21:00,Ladário,SANTO ANTONIO,,,Roubo de veículo,-19.01049,-57.60901,bairro
+2026-08-06,02:30,Campo Grande,VILA IPIRANGA,,,Roubo de veículo,-20.49784,-54.62034,bairro
+2026-08-07,23:00,Campo Grande,NASSER,,,Roubo de veículo,-20.41705,-54.63275,bairro
+2026-08-08,01:30,Campo Grande,CENTRO,,,Roubo de veículo,-20.51448,-54.59806,bairro
+2026-08-08,03:00,Campo Grande,VILA PROGRESSO,,,Roubo de veículo,-20.49072,-54.61514,bairro
+2026-08-09,05:31,Anastácio,AFONSO PAIM,,,Roubo de veículo,,,cidade
+2026-08-10,23:53,Guia Lopes da Laguna,CENTRO,,,Roubo de veículo,-21.46072,-56.11721,bairro
+2026-08-11,11:07,Campo Grande,PARQUE RESIDENCIAL RITA VIEIRA,,,Roubo de veículo,-20.49750,-54.57341,bairro
+2026-08-12,20:00,Campo Grande,JARDIM AUXILIADORA,,,Roubo de veículo,-20.49312,-54.58589,bairro
+2026-08-15,00:00,Campo Grande,VILA BELO HORIZONTE,,,Roubo de veículo,-20.47742,-54.64757,bairro
+2026-08-15,04:00,Campo Grande,JARDIM CENTRO OESTE,,,Roubo de veículo,-20.55323,-54.61302,bairro
+2026-08-15,15:00,Campo Grande,PARQUE DOS PODERES,,,Roubo de veículo,-20.44882,-54.56033,bairro
+2026-08-16,01:03,Rio Brilhante,,,,Roubo de veículo,,,cidade
+2026-08-16,02:09,Naviraí,COJUNTO HABITACIONAL HARRY AMORIM COSTA,,,Roubo de veículo,,,cidade
+2026-08-16,08:00,Ponta Porã,ZONA RURAL,,,Roubo de veículo,,,cidade
+2026-08-17,19:00,Campo Grande,PARQUE DOS PODERES,,,Roubo de veículo,-20.44882,-54.56033,bairro
+2026-08-18,18:40,Ponta Porã,CENTRO,,,Roubo de veículo,-22.53582,-55.72484,bairro
+2026-08-18,22:00,Ivinhema,,,,Roubo de veículo,,,cidade
+2026-08-21,20:00,Campo Grande,VILA IPIRANGA,,,Roubo de veículo,-20.49784,-54.62034,bairro
+2026-08-22,19:20,Campo Grande,JARDIM MONTEVIDEU,,,Roubo de veículo,-20.41804,-54.55215,bairro
+2026-08-23,21:40,Campo Grande,VILA PROGRESSO,,,Roubo de veículo,-20.49072,-54.61514,bairro
+2026-08-23,22:35,Campo Grande,LOTEAMENTO VESPASIANO MARTINS,,,Roubo de veículo,-20.55452,-54.63614,bairro
+2026-08-24,06:00,Campo Grande,VILA IPIRANGA,,,Roubo de veículo,-20.49784,-54.62034,bairro
+2026-08-27,20:30,Ponta Porã,,,,Roubo de veículo,,,cidade
+2026-08-27,21:00,Campo Grande,MONTE CASTELO,,,Roubo de veículo,-20.43519,-54.61686,bairro
+2026-08-27,22:00,Campo Grande,MONTE REI,,,Roubo de veículo,,,cidade
+2026-08-28,02:00,Aral Moreira,,,,Roubo de veículo,,,cidade
+2026-09-02,11:00,Coronel Sapucaia,,,,Roubo de veículo,,,cidade
+2026-09-04,10:00,Coronel Sapucaia,,,,Roubo de veículo,,,cidade
+2026-09-06,18:30,Campo Grande,SANTO ANTONIO,,,Roubo de veículo,-20.45499,-54.65235,bairro
+2026-09-07,16:00,Campo Grande,PARQUE DOS PODERES,,,Roubo de veículo,-20.44882,-54.56033,bairro
+2026-09-09,05:00,Campo Grande,,,,Roubo de veículo,,,cidade
+2026-09-09,20:58,Campo Grande,MORENINHA,,,Roubo de veículo,,,cidade
+2026-09-10,15:40,Campo Grande,JARDIM CAMPO ALTO,,,Roubo de veículo,-20.52006,-54.57622,bairro
+2026-09-11,03:00,Campo Grande,CENTRO,,,Roubo de veículo,-20.51448,-54.59806,bairro
+2026-09-14,20:25,Campo Grande,MONTE CASTELO,,,Roubo de veículo,-20.43519,-54.61686,bairro
+2026-09-15,15:37,Rio Brilhante,BENEDITO RONDON,,,Roubo de veículo,,,cidade
+2026-09-15,19:30,Campo Grande,JARDIM COLORADO,,,Roubo de veículo,-20.55230,-54.65702,bairro
+2026-09-15,20:55,Bela Vista,AGUA DOCE,,,Roubo de veículo,-22.08298,-56.51552,bairro
+2026-09-19,08:00,Corumbá,,,,Roubo de veículo,,,cidade
+2026-09-20,01:20,Campo Grande,PARQUE DOS NOVOS ESTADOS,,,Roubo de veículo,,,cidade

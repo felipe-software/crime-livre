@@ -1,0 +1,282 @@
+ano,codigo,area,total
+2019,2100055,Açailândia,4
+2019,2101608,Barra do Corda,1
+2019,2101707,Barreirinhas,2
+2019,2101905,Bequimão,1
+2019,2102002,Bom Jardim,1
+2019,2102036,Bom Jesus das Selvas,1
+2019,2102309,Buriti Bravo,1
+2019,2103307,Codó,3
+2019,2103604,Coroatá,1
+2019,2105302,Imperatriz,7
+2019,2105948,Lago dos Rodrigues,1
+2019,2106607,Matões,1
+2019,2106755,Miranda do Norte,2
+2019,2106805,Mirinzal,1
+2019,2106904,Monção,1
+2019,2108603,Pinheiro,3
+2019,2108801,Pirapemas,1
+2019,2109007,Porto Franco,2
+2019,2109452,Raposa,1
+2019,2109908,Santa Inês,2
+2019,2110005,Santa Luzia,2
+2019,2110609,São Bernardo,1
+2019,2111201,São José de Ribamar,4
+2019,2111300,São Luís,24
+2019,2111532,São Pedro da Água Branca,2
+2019,2112100,Timbiras,1
+2019,2112209,Timon,4
+2019,2112407,Turiaçu,1
+2020,2100436,Alto Alegre do Maranhão,1
+2020,2100709,Anajatuba,1
+2020,2100907,Araioses,1
+2020,2100055,Açailândia,1
+2020,2101251,Bacabeira,2
+2020,2101400,Balsas,1
+2020,2101707,Barreirinhas,2
+2020,2103000,Caxias,4
+2020,2103208,Chapadinha,2
+2020,2103307,Codó,3
+2020,2103554,Conceição do Lago-Açu,2
+2020,2103604,Coroatá,1
+2020,2103703,Cururupu,1
+2020,2103752,Davinópolis,1
+2020,2103802,Dom Pedro,2
+2020,2104107,Fortaleza dos Nogueiras,1
+2020,2104800,Grajaú,3
+2020,2105005,Humberto de Campos,1
+2020,2105302,Imperatriz,2
+2020,2105427,Itinga do Maranhão,1
+2020,2108009,Pastos Bons,1
+2020,2108058,Paulino Neves,1
+2020,2107506,Paço do Lumiar,3
+2020,2108603,Pinheiro,1
+2020,2109601,Rosário,1
+2020,2109908,Santa Inês,3
+2020,2111763,Senador La Rocque,1
+2020,2110609,São Bernardo,1
+2020,2111300,São Luís,16
+2020,2111508,São Mateus do Maranhão,2
+2020,2112209,Timon,4
+2020,2112407,Turiaçu,3
+2020,2112456,Turilândia,2
+2020,2112704,Vargem Grande,1
+2020,2112803,Viana,1
+2020,2114007,Zé Doca,1
+2021,2100303,Aldeias Altas,3
+2021,2100550,Amapá do Maranhão,1
+2021,2100709,Anajatuba,1
+2021,2100808,Anapurus,1
+2021,2100907,Araioses,1
+2021,2100055,Açailândia,1
+2021,2101301,Bacuri,1
+2021,2101400,Balsas,3
+2021,2101608,Barra do Corda,1
+2021,2102002,Bom Jardim,1
+2021,2102036,Bom Jesus das Selvas,1
+2021,2102325,Buriticupu,1
+2021,2102754,Capinzal do Norte,1
+2021,2103000,Caxias,4
+2021,2103208,Chapadinha,2
+2021,2103307,Codó,1
+2021,2103406,Coelho Neto,1
+2021,2104008,Esperantinópolis,2
+2021,2105104,Icatu,3
+2021,2105302,Imperatriz,1
+2021,2105401,Itapecuru Mirim,2
+2021,2106375,Maranhãozinho,1
+2021,2106755,Miranda do Norte,1
+2021,2108009,Pastos Bons,1
+2021,2107506,Paço do Lumiar,1
+2021,2108207,Pedreiras,1
+2021,2109403,Primeira Cruz,2
+2021,2109908,Santa Inês,3
+2021,2110104,Santa Quitéria do Maranhão,1
+2021,2111748,Senador Alexandre Costa,1
+2021,2111789,Serrano do Maranhão,1
+2021,2110609,São Bernardo,2
+2021,2111201,São José de Ribamar,4
+2021,2111003,São João Batista,1
+2021,2111029,São João do Carú,1
+2021,2111300,São Luís,24
+2021,2111409,São Luís Gonzaga do Maranhão,1
+2021,2111607,São Raimundo das Mangabeiras,1
+2021,2112100,Timbiras,3
+2021,2112209,Timon,4
+2021,2112233,Trizidela do Vale,1
+2021,2112456,Turilândia,1
+2021,2112506,Tutóia,2
+2021,2112605,Urbano Santos,2
+2021,2112902,Vitória do Mearim,1
+2021,2114007,Zé Doca,1
+2022,2100600,Amarante do Maranhão,1
+2022,2100907,Araioses,1
+2022,2100055,Açailândia,3
+2022,2101251,Bacabeira,2
+2022,2101301,Bacuri,1
+2022,2101707,Barreirinhas,1
+2022,2102358,Buritirana,1
+2022,2103000,Caxias,4
+2022,2103174,Centro Novo do Maranhão,1
+2022,2103208,Chapadinha,1
+2022,2103257,Cidelândia,1
+2022,2103406,Coelho Neto,2
+2022,2103752,Davinópolis,1
+2022,2104057,Estreito,2
+2022,2104800,Grajaú,1
+2022,2104701,Graça Aranha,1
+2022,2105104,Icatu,1
+2022,2105153,Igarapé do Meio,1
+2022,2105302,Imperatriz,6
+2022,2105427,Itinga do Maranhão,1
+2022,2106607,Matões,1
+2022,2106755,Miranda do Norte,1
+2022,2107704,Paraibano,1
+2022,2108108,Paulo Ramos,1
+2022,2107506,Paço do Lumiar,2
+2022,2108207,Pedreiras,1
+2022,2108306,Penalva,1
+2022,2108454,Peritoró,1
+2022,2108603,Pinheiro,2
+2022,2109007,Porto Franco,1
+2022,2109205,Presidente Juscelino,1
+2022,2109452,Raposa,1
+2022,2109601,Rosário,2
+2022,2109809,Santa Helena,2
+2022,2109908,Santa Inês,2
+2022,2110005,Santa Luzia,1
+2022,2110708,São Domingos do Maranhão,4
+2022,2111201,São José de Ribamar,2
+2022,2111250,São José dos Basílios,1
+2022,2111003,São João Batista,1
+2022,2111052,São João do Paraíso,1
+2022,2111300,São Luís,23
+2022,2111508,São Mateus do Maranhão,1
+2022,2111706,São Vicente Ferrer,1
+2022,2112209,Timon,5
+2022,2112506,Tutóia,1
+2023,2100600,Amarante do Maranhão,1
+2023,2100055,Açailândia,2
+2023,2101202,Bacabal,1
+2023,2101301,Bacuri,1
+2023,2101608,Barra do Corda,1
+2023,2101905,Bequimão,1
+2023,2102002,Bom Jardim,1
+2023,2102200,Buriti,2
+2023,2103000,Caxias,5
+2023,2103125,Central do Maranhão,1
+2023,2103307,Codó,3
+2023,2104909,Guimarães,1
+2023,2105302,Imperatriz,5
+2023,2105948,Lago dos Rodrigues,1
+2023,2106805,Mirinzal,1
+2023,2107506,Paço do Lumiar,3
+2023,2108306,Penalva,1
+2023,2108454,Peritoró,1
+2023,2108603,Pinheiro,1
+2023,2110039,Santa Luzia do Paruá,1
+2023,2110104,Santa Quitéria do Maranhão,1
+2023,2110609,São Bernardo,1
+2023,2111300,São Luís,7
+2023,2111508,São Mateus do Maranhão,2
+2023,2112209,Timon,6
+2023,2112407,Turiaçu,1
+2023,2112506,Tutóia,1
+2023,2112704,Vargem Grande,2
+2023,2112803,Viana,1
+2023,2113009,Vitorino Freire,1
+2024,2100436,Alto Alegre do Maranhão,1
+2024,2100055,Açailândia,3
+2024,2101202,Bacabal,1
+2024,2101400,Balsas,1
+2024,2102002,Bom Jardim,1
+2024,2102101,Brejo,1
+2024,2102200,Buriti,1
+2024,2102804,Carolina,2
+2024,2103000,Caxias,3
+2024,2103174,Centro Novo do Maranhão,1
+2024,2103307,Codó,2
+2024,2104602,Governador Eugênio Barros,1
+2024,2105153,Igarapé do Meio,1
+2024,2105302,Imperatriz,2
+2024,2105427,Itinga do Maranhão,1
+2024,2105500,João Lisboa,5
+2024,2106631,Matões do Norte,1
+2024,2106672,Milagres do Maranhão,1
+2024,2107209,Nina Rodrigues,1
+2024,2107456,Olinda Nova do Maranhão,2
+2024,2108454,Peritoró,2
+2024,2108603,Pinheiro,1
+2024,2108801,Pirapemas,2
+2024,2109106,Presidente Dutra,1
+2024,2109239,Presidente Médici,1
+2024,2109601,Rosário,1
+2024,2109809,Santa Helena,1
+2024,2110708,São Domingos do Maranhão,1
+2024,2110856,São Francisco do Brejão,1
+2024,2111201,São José de Ribamar,1
+2024,2111102,São João dos Patos,1
+2024,2111300,São Luís,12
+2024,2111607,São Raimundo das Mangabeiras,2
+2024,2112209,Timon,2
+2024,2112506,Tutóia,1
+2025,2101251,Bacabeira,1
+2025,2101400,Balsas,2
+2025,2101608,Barra do Corda,1
+2025,2101707,Barreirinhas,1
+2025,2102200,Buriti,1
+2025,2102374,Cachoeira Grande,1
+2025,2102507,Cajari,1
+2025,2103000,Caxias,1
+2025,2103125,Central do Maranhão,1
+2025,2103406,Coelho Neto,1
+2025,2104800,Grajaú,1
+2025,2105302,Imperatriz,1
+2025,2105401,Itapecuru Mirim,3
+2025,2106409,Mata Roma,1
+2025,2107357,Nova Olinda do Maranhão,1
+2025,2107506,Paço do Lumiar,2
+2025,2108207,Pedreiras,1
+2025,2108603,Pinheiro,1
+2025,2108702,Pio XII,1
+2025,2108900,Poção de Pedras,1
+2025,2109502,Riachão,1
+2025,2109551,Ribamar Fiquene,1
+2025,2109809,Santa Helena,1
+2025,2109908,Santa Inês,1
+2025,2110203,Santa Rita,1
+2025,2111748,Senador Alexandre Costa,1
+2025,2111201,São José de Ribamar,2
+2025,2111003,São João Batista,1
+2025,2111300,São Luís,18
+2025,2111706,São Vicente Ferrer,2
+2025,2112209,Timon,3
+2025,2112605,Urbano Santos,1
+2025,2112704,Vargem Grande,1
+2025,2112803,Viana,1
+2026,2100303,Aldeias Altas,1
+2026,2100907,Araioses,1
+2026,2101202,Bacabal,1
+2026,2101251,Bacabeira,2
+2026,2101400,Balsas,2
+2026,2102325,Buriticupu,1
+2026,2102374,Cachoeira Grande,1
+2026,2103208,Chapadinha,1
+2026,2103703,Cururupu,1
+2026,2104909,Guimarães,2
+2026,2105005,Humberto de Campos,1
+2026,2105302,Imperatriz,1
+2026,2105401,Itapecuru Mirim,1
+2026,2105906,Lago Verde,1
+2026,2106201,Luís Domingues,1
+2026,2106409,Mata Roma,1
+2026,2107605,Palmeirândia,1
+2026,2108256,Pedro do Rosário,1
+2026,2108454,Peritoró,1
+2026,2108603,Pinheiro,1
+2026,2109551,Ribamar Fiquene,1
+2026,2109601,Rosário,1
+2026,2111201,São José de Ribamar,1
+2026,2111003,São João Batista,1
+2026,2111300,São Luís,6
+2026,2112209,Timon,1

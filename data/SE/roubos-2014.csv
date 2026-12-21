@@ -1,0 +1,2174 @@
+data,hora,cidade,bairro,rua,local,tipo,latitude,longitude,precisao
+2014-01-01,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89006,-37.09586,ponto
+2014-01-01,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89006,-37.09586,ponto
+2014-01-01,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89110,-37.07605,ponto
+2014-01-01,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89111,-37.07605,ponto
+2014-01-01,,Laranjeiras,CENTRO,QUADRA DE ESPORTE DE PEDRA BRACA,,Roubo de veículo,-10.80206,-37.16194,ponto
+2014-01-02,,Aracaju,ATALAIA,GERVASIO DE ARAUJO SOUZA,,Roubo de veículo,-10.97541,-37.04587,ponto
+2014-01-02,,Aracaju,GETÚLIO VARGAS,ENG. GENTIL TAVARES,,Roubo de veículo,-10.91100,-37.06409,ponto
+2014-01-02,,Aracaju,GETÚLIO VARGAS,GENTIL TAVARES,,Roubo de veículo,-10.91078,-37.06739,ponto
+2014-01-02,,Aracaju,GRAGERU,AV ADELIA FRANCO,,Roubo (mancha 3ªcia 1ºbpm),-10.94589,-37.07107,ponto
+2014-01-02,,Aracaju,GRAGERU,FRANCISCO PORTO,,Roubo a ônibus,-10.93607,-37.05765,ponto
+2014-01-02,,Aracaju,INACIO BARBOSA,AV PREF HERACLITO ROLLEMBERG,,Roubo (mancha 3ªcia 1ºbpm),-10.95518,-37.07658,ponto
+2014-01-02,,Aracaju,LUZIA,RUA H1 CJ MEDICE II,,Roubo (mancha 3ªcia 1ºbpm),-10.94215,-37.07490,ponto
+2014-01-02,,Aracaju,LUZIA,RUA PADRE NESTOR SAMPAIO,,Roubo (mancha 3ªcia 1ºbpm),-10.93755,-37.06638,ponto
+2014-01-02,,Aracaju,PONTO NOVO,,,Roubo a ônibus,-10.93424,-37.07367,ponto
+2014-01-02,,Aracaju,PONTO NOVO,AV SAO JOAO BATISTA,,Roubo (mancha 3ªcia 1ºbpm),-10.93168,-37.07850,ponto
+2014-01-02,,Barra dos Coqueiros,POVOADO JATOBÁ,POVOADO JATOBÁ,,Roubo de veículo,-10.91190,-37.02969,ponto
+2014-01-02,,Barra dos Coqueiros,POVOADO JATOBÁ,POVOADO JATOBÁ,,Roubo de veículo,-10.91190,-37.02969,ponto
+2014-01-02,,Barra dos Coqueiros,POVOADO JATOBÁ,POVOADO JATOBÁ,,Roubo de veículo,-10.91190,-37.02970,ponto
+2014-01-02,,Barra dos Coqueiros,POVOADO JATOBÁ,POVOADO JATOBÁ,,Roubo de veículo,-10.91190,-37.02970,ponto
+2014-01-02,,Laranjeiras,,WALTER FRANCO,,Roubo de veículo,-10.80206,-37.16194,ponto
+2014-01-02,,Nossa Senhora do Socorro,JOÃO ALVES FILHO,PRINCIPAL,,Roubo de veículo,-10.85927,-37.08266,ponto
+2014-01-02,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,,,Roubo a ônibus,-10.91183,-37.13691,ponto
+2014-01-02,,Nossa Senhora do Socorro,TAIÇOCA DE DENTRO,PERIMETRAL,,Roubo a ônibus,-10.83170,-37.07376,ponto
+2014-01-02,,Nossa Senhora do Socorro,TAIÇOCA DE DENTRO,PERIMETRAL,,Roubo a ônibus,-10.83170,-37.07376,ponto
+2014-01-03,,Aracaju,CENTRO,IVO DO PRADO,,Roubo a ônibus,-10.91328,-37.04824,ponto
+2014-01-03,,Aracaju,GRAGERU,AV ADELIA FRANCO,,Roubo (mancha 3ªcia 1ºbpm),-10.94188,-37.06640,ponto
+2014-01-03,,Aracaju,JARDINS,AV DEP SILVIO TEIXEIRA,,Roubo (mancha 3ªcia 1ºbpm),-10.94280,-37.05584,ponto
+2014-01-03,,Aracaju,JARDINS,RUA GODOFREDO PINTO,,Roubo (mancha 3ªcia 1ºbpm),-10.93903,-37.05172,ponto
+2014-01-03,,Aracaju,LUZIA,AV HERMES FONTES,,Roubo (mancha 3ªcia 1ºbpm),-10.93726,-37.06334,ponto
+2014-01-03,,Aracaju,LUZIA,RUA PADRE NESTOR SAMPAIO,,Roubo (mancha 3ªcia 1ºbpm),-10.93725,-37.06385,ponto
+2014-01-03,,Aracaju,PONTO NOVO,AV AUGUSTO FRANCO,,Roubo (mancha 3ªcia 1ºbpm),-10.92751,-37.07251,ponto
+2014-01-03,,Aracaju,PORTO DANTAS,JOAO B CABRAL - ALTO DA JAQUEIRA,,Roubo de veículo,-10.88482,-37.06496,ponto
+2014-01-03,,Aracaju,PORTO DANTAS,"PROXIMIDADES DA PONTE, EM DIREÇÃO AO BAIRRO JOÃO ALVES",,Roubo de veículo,-11.01061,-37.07732,ponto
+2014-01-03,,Aracaju,PORTO DANTAS,"PROXIMIDADES DA PONTE, EM DIREÇÃO AO BAIRRO JOÃO ALVES",,Roubo de veículo,-11.01061,-37.07733,ponto
+2014-01-03,,Aracaju,Porto Dantas,BETA,,Roubo de veículo,-10.87341,-37.05440,ponto
+2014-01-03,,Aracaju,SIQUEIRA CAMPOS,QUINTINO MARQUES,,Roubo de veículo,-10.91428,-37.07108,ponto
+2014-01-03,,Estância,ALAGOAS,,,Roubo de veículo,-11.26881,-37.44269,ponto
+2014-01-03,,Estância,ALAGOAS,,,Roubo de veículo,-11.26881,-37.44269,ponto
+2014-01-03,,Estância,BR-101,BR 101,,Roubo de veículo,-11.26881,-37.44269,ponto
+2014-01-03,,Itabaiana,LOTEAMENTO SÃO JOÃO,LOTEAMENTO SÃO JOÃO,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-01-03,,Itabaiana,LOTEAMENTO SÃO JOÃO,LOTEAMENTO SÃO JOÃO,,Roubo de veículo,-10.68595,-37.42503,ponto
+2014-01-03,,Nossa Senhora do Socorro,BR-101,,,Roubo a ônibus,-10.90312,-37.14614,ponto
+2014-01-03,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM II,,,Roubo a ônibus,-10.89212,-37.14402,ponto
+2014-01-03,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM II,,,Roubo a ônibus,-10.89213,-37.14402,ponto
+2014-01-03,,Riachão do Dantas,,PRAÇA NOSSA SENHORA DO AMPARO,,Roubo de veículo,-11.06853,-37.72631,ponto
+2014-01-03,,Riachão do Dantas,,PRAÇA NOSSA SENHORA DO AMPARO,,Roubo de veículo,-11.06853,-37.72632,ponto
+2014-01-03,,Riachão do Dantas,CENTRO,NOSSA SENHORA DO AMPARO,,Roubo de veículo,-11.06853,-37.72631,ponto
+2014-01-03,,Riachão do Dantas,CENTRO,NOSSA SENHORA DO AMPARO,,Roubo de veículo,-11.06853,-37.72632,ponto
+2014-01-04,,Aracaju,AMERICA,AV PRES TANCREDO NEVES,,Roubo (mancha 3ªcia 1ºbpm),-10.92191,-37.08224,ponto
+2014-01-04,,Aracaju,GRAGERU,AV MIN GERALDO BARRETO SOBRAL,,Roubo (mancha 3ªcia 1ºbpm),-10.94060,-37.05908,ponto
+2014-01-04,,Aracaju,INDUSTRIAL,,,Roubo a ônibus,-10.89349,-37.05201,ponto
+2014-01-04,,Aracaju,JABUTIANA,RUA JOAO OURO,,Roubo (mancha 3ªcia 1ºbpm),-10.93965,-37.08272,ponto
+2014-01-04,,Aracaju,JOSÉ CONRADO DE ARAÚJO,ALCIDES FONTES,,Roubo de veículo,-10.90748,-37.09150,ponto
+2014-01-04,,Aracaju,JOSÉ CONRADO DE ARAÚJO,ALCIDES FONTES,,Roubo de veículo,-10.90748,-37.09150,ponto
+2014-01-04,,Aracaju,LUZIA,AV DR FRANCISCO MOREIRA,,Roubo (mancha 3ªcia 1ºbpm),-10.93362,-37.07008,ponto
+2014-01-04,,Aracaju,LUZIA,RUA DEP MATOS TELES,,Roubo (mancha 3ªcia 1ºbpm),-10.94283,-37.07407,ponto
+2014-01-04,,Aracaju,PONTO NOVO,RUA ABGAIL FERREIRA A RAMOS,,Roubo (mancha 3ªcia 1ºbpm),-10.93225,-37.07105,ponto
+2014-01-04,,Aracaju,PONTO NOVO,RUA ACRE,,Roubo (mancha 3ªcia 1ºbpm),-10.93041,-37.07906,ponto
+2014-01-04,,Aracaju,PONTO NOVO,RUA DOM PEDRO I,,Roubo (mancha 3ªcia 1ºbpm),-10.92954,-37.07953,ponto
+2014-01-04,,Aracaju,PONTO NOVO,RUA RODRIGUES DOREA,,Roubo (mancha 3ªcia 1ºbpm),-10.93822,-37.07053,ponto
+2014-01-04,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-01-04,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-01-04,,Itabaiana,BR-235,,,Roubo a ônibus,-10.68594,-37.42503,ponto
+2014-01-04,,Itabaiana,BR-235,,,Roubo a ônibus,-10.68595,-37.42503,ponto
+2014-01-04,,Itabaiana,CENTRO,RUA DA MATERNIDADE ESQUINA DA DESO,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-01-04,,Itabaiana,CENTRO,RUA DA MATERNIDADE ESQUINA DA DESO,,Roubo de veículo,-10.68595,-37.42503,ponto
+2014-01-04,,Muribeca,,,,Roubo de veículo,-10.42769,-36.95964,ponto
+2014-01-04,,Riachuelo,POVOADO BELA VISTA,,,Roubo a ônibus,-10.73237,-37.18617,ponto
+2014-01-04,,Siriri,,NA ENTRADA DA CIDADE,,Roubo de veículo,-10.61467,-37.11938,ponto
+2014-01-04,,Siriri,,NA ENTRADA DA CIDADE,,Roubo de veículo,-10.61468,-37.11938,ponto
+2014-01-04,,Siriri,CENTRO,CONJ. PRINCIPAL DA CIDADE,,Roubo de veículo,-10.61467,-37.11938,ponto
+2014-01-04,,Siriri,CENTRO,CONJ. PRINCIPAL DA CIDADE,,Roubo de veículo,-10.61468,-37.11938,ponto
+2014-01-05,,Aracaju,ATALAIA,SUNTOS DUMONT,,Roubo de veículo,-10.97749,-37.04392,ponto
+2014-01-05,,Aracaju,GRAGERU,AV FRANKLIN DE CAMPOS SOBRAL,,Roubo (mancha 3ªcia 1ºbpm),-10.93994,-37.06273,ponto
+2014-01-05,,Aracaju,INÁCIO BARBOSA,,,Roubo a ônibus,-10.95082,-37.07346,ponto
+2014-01-05,,Aracaju,JARDINS,AV FRANCISCO PORTO,,Roubo (mancha 3ªcia 1ºbpm),-10.93438,-37.05319,ponto
+2014-01-05,,Ribeirópolis,POVOADO SERRA DO MACHADO,SE-240 - POVOADO SERRA DO MACHADO,,Roubo de veículo,-10.53817,-37.43760,ponto
+2014-01-05,,Ribeirópolis,POVOADO SERRA DO MACHADO,SE-240 - POVOADO SERRA DO MACHADO,,Roubo de veículo,-10.53817,-37.43760,ponto
+2014-01-05,,São Cristóvão,ROSA ELZE,JOAÕ ALVES FILHO,,Roubo a ônibus,-10.93637,-37.12298,ponto
+2014-01-05,,Tobias Barreto,POVOADO RIACHO FUNDO,SE-290 - POV. RIACHO FUNDO,,Roubo de veículo,-11.18279,-38.00083,ponto
+2014-01-06,,Aracaju,INDUSTRIAL,EM FRENTE AO PARQUE DA CIDADE,,Roubo de veículo,-10.89137,-37.05333,ponto
+2014-01-06,,Aracaju,LUZIA,RUA EST DA LUZIA,,Roubo (mancha 3ªcia 1ºbpm),-10.94076,-37.06718,ponto
+2014-01-06,,Aracaju,LUZIA,RUA F CJ MEDICE UM,,Roubo (mancha 3ªcia 1ºbpm),-10.94189,-37.07609,ponto
+2014-01-06,,Aracaju,NOVO PARAÍSO,BRASIL,,Roubo de veículo,-10.91359,-37.07867,ponto
+2014-01-06,,Aracaju,PONTO NOVO,,,Roubo a ônibus,-10.93536,-37.07402,ponto
+2014-01-06,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-01-06,,Capela,CAMPO DA AVIAÇÃO,PRÓX. A ADULTURA DO SAAE,,Roubo de veículo,-10.51207,-37.05246,ponto
+2014-01-06,,Nossa Senhora do Socorro,JOÃO ALVES FILHO,PRINCIPAL,,Roubo de veículo,-10.85927,-37.08266,ponto
+2014-01-06,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,,,Roubo a ônibus,-10.91183,-37.13691,ponto
+2014-01-06,,Nossa Senhora do Socorro,MARCOS FREIRE II,53/57,,Roubo de veículo,-10.85404,-37.05872,ponto
+2014-01-06,,Nossa Senhora do Socorro,MARCOS FREIRE II,53/57,,Roubo de veículo,-10.85405,-37.05872,ponto
+2014-01-06,,Rosário do Catete,CENTRO,JACKSON FIGUEIREDO,,Roubo de veículo,-10.69758,-37.03213,ponto
+2014-01-06,,Simão Dias,PIRAJA DE BAIXO,POVOADO PIRAJÁ DE BAIXO,,Roubo de veículo,-10.72967,-37.17552,ponto
+2014-01-06,,Umbaúba,CENTRO,DOMINGOS VENANCIO,,Roubo de veículo,-11.38222,-37.66101,ponto
+2014-01-07,,Aracaju,DEZOITO DO FORTE,MARACAJU,,Roubo de veículo,-10.89910,-37.06737,ponto
+2014-01-07,,Aracaju,DEZOITO DO FORTE,MARACAJU,,Roubo de veículo,-10.89910,-37.06738,ponto
+2014-01-07,,Aracaju,GRAGERU,AV ADELIA FRANCO,,Roubo (mancha 3ªcia 1ºbpm),-10.94513,-37.07041,ponto
+2014-01-07,,Aracaju,JABUTIANA,EST JABOTIANA,,Roubo (mancha 3ªcia 1ºbpm),-10.94091,-37.08930,ponto
+2014-01-07,,Aracaju,JABUTIANA,RUA UM CJ SOL NASCENTE,,Roubo (mancha 3ªcia 1ºbpm),-10.94081,-37.08379,ponto
+2014-01-07,,Aracaju,LUZIA,AV DR FRANCISCO MOREIRA,,Roubo (mancha 3ªcia 1ºbpm),-10.93309,-37.07009,ponto
+2014-01-07,,Aracaju,LUZIA,AV HERMES FONTES,,Roubo (mancha 3ªcia 1ºbpm),-10.93726,-37.06334,ponto
+2014-01-07,,Aracaju,PONTO NOVO,AV AUGUSTO FRANCO,,Roubo (mancha 3ªcia 1ºbpm),-10.92802,-37.07266,ponto
+2014-01-07,,Itabaiana,CENTRO,JOSÉ MESQUITA DA SILVEIRA,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-01-07,,Itabaiana,CENTRO,JOSÉ MESQUITA DA SILVEIRA,,Roubo de veículo,-10.68595,-37.42503,ponto
+2014-01-07,,Lagarto,POVOADO AÇUZINHO,SENTIDO POVOADO BRASÍLIA,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-01-07,,Nossa Senhora do Socorro,BR-101,,,Roubo a ônibus,-10.90174,-37.14263,ponto
+2014-01-07,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM,,,Roubo a ônibus,-10.89212,-37.14402,ponto
+2014-01-07,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM,,,Roubo a ônibus,-10.89213,-37.14402,ponto
+2014-01-07,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,,,Roubo a ônibus,-10.91183,-37.13691,ponto
+2014-01-08,,Aracaju,GRAGERU,AV FRANKLIN DE CAMPOS SOBRAL,,Roubo (mancha 3ªcia 1ºbpm),-10.94154,-37.06388,ponto
+2014-01-08,,Aracaju,GRAGERU,AV HERMES FONTES,,Roubo (mancha 3ªcia 1ºbpm),-10.93312,-37.06176,ponto
+2014-01-08,,Aracaju,GRAGERU,AV HERMES FONTES,,Roubo (mancha 3ªcia 1ºbpm),-10.93518,-37.06276,ponto
+2014-01-08,,Aracaju,INDUSTRIAL,EUCLIDES FIGUEIREDO,,Roubo de veículo,-10.89074,-37.05228,ponto
+2014-01-08,,Aracaju,JABUTIANA,AV PRES TANCREDO NEVES,,Roubo (mancha 3ªcia 1ºbpm),-10.93110,-37.08208,ponto
+2014-01-08,,Aracaju,JABUTIANA,RUA CENTO QUARENTA DOIS CJ RES STA LUC,,Roubo (mancha 3ªcia 1ºbpm),-10.94426,-37.08927,ponto
+2014-01-08,,Aracaju,PONTO NOVO,AV DR FRANCISCO MOREIRA,,Roubo (mancha 3ªcia 1ºbpm),-10.92822,-37.06953,ponto
+2014-01-08,,Aracaju,PONTO NOVO,AV SAO JOAO BATISTA,,Roubo (mancha 3ªcia 1ºbpm),-10.93079,-37.07759,ponto
+2014-01-08,,Aracaju,PONTO NOVO,RUA BOM JESUS DOS NAVEGANTES,,Roubo (mancha 3ªcia 1ºbpm),-10.93336,-37.07230,ponto
+2014-01-08,,Aracaju,SANTA MARIA,PRINCIPAL,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-01-08,,Lagarto,CENTRO,GUSTAVO HORA,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-01-08,,Umbaúba,CENTRO,GERONIMO FERREIRA,,Roubo de veículo,-11.38222,-37.66101,ponto
+2014-01-09,,Aracaju,BUGIO,,,Roubo de veículo,-10.89008,-37.09611,ponto
+2014-01-09,,Aracaju,INACIO BARBOSA,AV PREF HERACLITO ROLLEMBERG,,Roubo (mancha 3ªcia 1ºbpm),-10.95873,-37.07699,ponto
+2014-01-09,,Aracaju,JABUTIANA,RUA FRANCISCO DE PAULA SILVA,,Roubo (mancha 3ªcia 1ºbpm),-10.94420,-37.08174,ponto
+2014-01-09,,Aracaju,JABUTIANA,RUA ONZE CJ RES JK,,Roubo (mancha 3ªcia 1ºbpm),-10.94199,-37.07864,ponto
+2014-01-09,,Aracaju,SANTA MARIA,PRINCIPAL,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-01-09,,Aracaju,SÃO CONRADO,HERÁCLITO ROLLEMBERG,,Roubo a ônibus,-10.96742,-37.08258,ponto
+2014-01-09,,Aracaju,SÃO CONRADO,HERÁCLITO ROLLEMBERG,,Roubo a ônibus,-10.96743,-37.08258,ponto
+2014-01-09,,Nossa Senhora do Socorro,ALBANO FRANCO,DE BARRO,,Roubo de veículo,-10.86734,-37.09511,ponto
+2014-01-10,,Aracaju,ATALAIA,,,Roubo de veículo,-10.97415,-37.04479,ponto
+2014-01-10,,Aracaju,COROA DO MEIO,POETA MARIO JORGE,,Roubo de veículo,-10.96357,-37.04078,ponto
+2014-01-10,,Aracaju,JARDINS,AV JORGE AMADO,,Roubo (mancha 3ªcia 1ºbpm),-10.94151,-37.05312,ponto
+2014-01-10,,Aracaju,JOSÉ CONRADO DE ARAÚJO,ALCIDES FONTES,,Roubo de veículo,-10.90714,-37.09058,ponto
+2014-01-10,,Aracaju,JOSÉ CONRADO DE ARAÚJO,ALCIDES FONTES,,Roubo de veículo,-10.90714,-37.09058,ponto
+2014-01-10,,Aracaju,PONTO NOVO,AV SAO JOAO BATISTA,,Roubo (mancha 3ªcia 1ºbpm),-10.93139,-37.07811,ponto
+2014-01-10,,Aracaju,PONTO NOVO,RUA MIGUEL PEREIRA,,Roubo (mancha 3ªcia 1ºbpm),-10.93255,-37.07802,ponto
+2014-01-10,,Aracaju,SANTOS DUMONT,MARANHAO,,Roubo de veículo,-10.90179,-37.08402,ponto
+2014-01-10,,Aracaju,SANTOS DUMONT,MARANHAO,,Roubo de veículo,-10.90179,-37.08403,ponto
+2014-01-10,,Aracaju,SIQUEIRA CAMPOS,NEOPOLIS,,Roubo de veículo,-10.90507,-37.07186,ponto
+2014-01-10,,Aracaju,SIQUEIRA CAMPOS,NEOPOLIS,,Roubo de veículo,-10.90507,-37.07186,ponto
+2014-01-10,,Carmópolis,CENTRO,OTÁVIO ACVIOLE SOBRAL,,Roubo de veículo,-10.65059,-36.99046,ponto
+2014-01-10,,Carmópolis,CENTRO,OTÁVIO ACVIOLE SOBRAL,,Roubo de veículo,-10.65059,-36.99047,ponto
+2014-01-10,,Cristinápolis,CENTRO,GOVERNADOR JOÃO ALVES FILHO,,Roubo de veículo,-11.47715,-37.75415,ponto
+2014-01-10,,Cristinápolis,CENTRO,GOVERNADOR JOÃO ALVES FILHO,,Roubo de veículo,-11.47716,-37.75415,ponto
+2014-01-10,,Muribeca,CENTRO,"101, KM. 30",,Roubo de veículo,-10.42769,-36.95964,ponto
+2014-01-10,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM II,,,Roubo de veículo,-10.89212,-37.14402,ponto
+2014-01-10,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM II,,,Roubo de veículo,-10.89213,-37.14402,ponto
+2014-01-10,,Umbaúba,CENTRO,VILA MACEDO,,Roubo de veículo,-11.38222,-37.66101,ponto
+2014-01-11,,Aracaju,AMERICA,AV PRES TANCREDO NEVES,,Roubo (mancha 3ªcia 1ºbpm),-10.92379,-37.08104,ponto
+2014-01-11,,Aracaju,GRAGERU,AV MIN GERALDO BARRETO SOBRAL,,Roubo (mancha 3ªcia 1ºbpm),-10.94442,-37.06216,ponto
+2014-01-11,,Aracaju,JABUTIANA,RUA MARTINS BARROS,,Roubo (mancha 3ªcia 1ºbpm),-10.94409,-37.07899,ponto
+2014-01-11,,Aracaju,JOSÉ CONRADO DE ARAÚJO,,,Roubo a ônibus,-10.90776,-37.08420,ponto
+2014-01-11,,Aracaju,JOSÉ CONRADO DE ARAÚJO,,,Roubo a ônibus,-10.90776,-37.08421,ponto
+2014-01-11,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo de veículo,-10.89424,-37.08351,ponto
+2014-01-11,,Canindé de São Francisco,POVOADO NOVA VIDA,POVOADO NOVA VIDA,,Roubo de veículo,-9.65939,-37.78873,ponto
+2014-01-11,,Canindé de São Francisco,POVOADO NOVA VIDA,POVOADO NOVA VIDA,,Roubo de veículo,-9.65940,-37.78874,ponto
+2014-01-11,,Carmópolis,INVASÃO,CP 75 PROXIMO A ESTAÇÃO DE JER,,Roubo de veículo,-10.65059,-36.99046,ponto
+2014-01-11,,Carmópolis,INVASÃO,CP 75 PROXIMO A ESTAÇÃO DE JER,,Roubo de veículo,-10.65059,-36.99047,ponto
+2014-01-11,,Itabaianinha,,,,Roubo de veículo,-11.27719,-37.78740,ponto
+2014-01-11,,Lagarto,CENTRO,NAS IMEDIAÇÕES DA EXPOSIÇÃO,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-01-11,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM PIABETA,PRINCIPAL,,Roubo a ônibus,-10.83434,-37.05269,ponto
+2014-01-11,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM PIABETA,PRINCIPAL,,Roubo a ônibus,-10.83434,-37.05270,ponto
+2014-01-11,,Salgado,,ABÓBORAS,,Roubo de veículo,-11.02616,-37.47766,ponto
+2014-01-11,,Umbaúba,CENTRO,DO SÍTIO,,Roubo de veículo,-11.38222,-37.66101,ponto
+2014-01-12,,Aracaju,AMÉRICA,OSWALDO ARANHA,,Roubo de veículo,-10.91340,-37.07834,ponto
+2014-01-12,,Aracaju,CIDADE NOVA,JOAO BATISTA CABRAL,,Roubo de veículo,-10.88500,-37.06499,ponto
+2014-01-12,,Aracaju,SUÍSSA,ENIO SADOC DE SÁ,,Roubo de veículo,-10.92498,-37.06353,ponto
+2014-01-12,,Aracaju,SUÍSSA,ENIO SADOC DE SÁ,,Roubo de veículo,-10.92498,-37.06354,ponto
+2014-01-12,,Laranjeiras,CENTRO,,,Roubo de veículo,-10.80206,-37.16194,ponto
+2014-01-12,,Muribeca,,PIRUNGA,,Roubo de veículo,-10.42769,-36.95964,ponto
+2014-01-12,,Nossa Senhora do Socorro,LOTEAMENTO BOA VIAGEM,,,Roubo a ônibus,-10.89609,-37.13247,ponto
+2014-01-12,,Nossa Senhora do Socorro,LOTEAMENTO BOA VIAGEM,,,Roubo a ônibus,-10.89610,-37.13247,ponto
+2014-01-12,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,24,,Roubo a ônibus,-10.91183,-37.13691,ponto
+2014-01-12,,Salgado,,LAGOAO,,Roubo de veículo,-11.02616,-37.47766,ponto
+2014-01-13,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89191,-37.09649,ponto
+2014-01-13,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89192,-37.09649,ponto
+2014-01-13,,Aracaju,FAROLÂNDIA,,,Roubo de veículo,-10.97141,-37.06690,ponto
+2014-01-13,,Aracaju,FAROLÂNDIA,"I-4, CONJ. AUGUSTO FRANCO",,Roubo de veículo,-10.97141,-37.06690,ponto
+2014-01-13,,Aracaju,FAROLÂNDIA,TENENTE VALDIR DOS SANTOS,,Roubo de veículo,-10.97252,-37.07321,ponto
+2014-01-13,,Aracaju,FAROLÂNDIA,TENENTE VALDIR DOS SANTOS,,Roubo de veículo,-10.97253,-37.07321,ponto
+2014-01-13,,Aracaju,GRAGERU,HERMES FONTES - DE 138,,Roubo de veículo,-10.94002,-37.06444,ponto
+2014-01-13,,Aracaju,GRAGERU,HERMES FONTES - DE 138,,Roubo de veículo,-10.94002,-37.06444,ponto
+2014-01-13,,Aracaju,INACIO BARBOSA,RUA JORN FERNANDO SAVIO,,Roubo (mancha 3ªcia 1ºbpm),-10.95245,-37.06118,ponto
+2014-01-13,,Aracaju,JABUTIANA,TV QUATRO CJ RES SANTA LUCIA,,Roubo (mancha 3ªcia 1ºbpm),-10.94824,-37.08701,ponto
+2014-01-13,,Aracaju,JARDIM CENTENÁRIO,SANTA GLEIDE,,Roubo de veículo,-10.89904,-37.09605,ponto
+2014-01-13,,Aracaju,JARDINS,AV DEP SILVIO TEIXEIRA,,Roubo (mancha 3ªcia 1ºbpm),-10.94280,-37.05584,ponto
+2014-01-13,,Aracaju,LUZIA,AV HERMES FONTES,,Roubo (mancha 3ªcia 1ºbpm),-10.93406,-37.06220,ponto
+2014-01-13,,Aracaju,PONTO NOVO,AV AUGUSTO FRANCO,,Roubo (mancha 3ªcia 1ºbpm),-10.94108,-37.07758,ponto
+2014-01-13,,Aracaju,PONTO NOVO,RUA STA TEREZINHA,,Roubo (mancha 3ªcia 1ºbpm),-10.93809,-37.07225,ponto
+2014-01-13,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO - COQUEIRAL,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-01-13,,Aracaju,SIQUEIRA CAMPOS,ACRE,,Roubo de veículo,-10.91011,-37.07304,ponto
+2014-01-13,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,,,Roubo a ônibus,-10.91183,-37.13691,ponto
+2014-01-13,,Poço Verde,Xique-xique,"ESTRADA DE CHÃO, PRÓXIMO A FAZ",,Roubo de veículo,-10.71184,-38.18412,ponto
+2014-01-14,,Aracaju,ATALAIA,ALOÍSIO CAMPOS,,Roubo a ônibus,-10.97552,-37.04684,ponto
+2014-01-14,,Aracaju,CAPUCHO,OSVALDO ARANHA,,Roubo a ônibus,-10.90766,-37.09573,ponto
+2014-01-14,,Aracaju,JABUTIANA,EST CABRITA,,Roubo (mancha 3ªcia 1ºbpm),-10.93980,-37.08882,ponto
+2014-01-14,,Aracaju,JABUTIANA,RUA JOAO OURO,,Roubo (mancha 3ªcia 1ºbpm),-10.93959,-37.08267,ponto
+2014-01-14,,Aracaju,JARDINS,RUA PRF PASSOS CABRAL,,Roubo (mancha 3ªcia 1ºbpm),-10.93478,-37.05370,ponto
+2014-01-14,,Aracaju,SANTA MARIA,ALEXANDRE ALCINO,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-01-14,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo de veículo,-10.89443,-37.08486,ponto
+2014-01-14,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo de veículo,-10.89443,-37.08487,ponto
+2014-01-14,,Aracaju,ZONA DE EXPANSÃO,PERIMETRAL - ARUANA,,Roubo de veículo,-11.01061,-37.07732,ponto
+2014-01-14,,Aracaju,ZONA DE EXPANSÃO,PERIMETRAL - ARUANA,,Roubo de veículo,-11.01061,-37.07733,ponto
+2014-01-14,,Nossa Senhora do Socorro,JOÃO ALVES FILHO,,,Roubo de veículo,-10.85927,-37.08266,ponto
+2014-01-14,,Ribeirópolis,BAIXA FRIA,DOMINGOS PEREIRA DE OLIVEIRA,,Roubo de veículo,-10.53817,-37.43760,ponto
+2014-01-14,,Ribeirópolis,BAIXA FRIA,DOMINGOS PEREIRA DE OLIVEIRA,,Roubo de veículo,-10.53817,-37.43760,ponto
+2014-01-15,,Aracaju,DEZOITO DO FORTE,JUSCELINO KUBITSCHEK,,Roubo a ônibus,-10.89768,-37.06906,ponto
+2014-01-15,,Aracaju,DEZOITO DO FORTE,JUSCELINO KUBITSCHEK,,Roubo a ônibus,-10.89768,-37.06906,ponto
+2014-01-15,,Aracaju,JABUTIANA,AV PRES TANCREDO NEVES,,Roubo (mancha 3ªcia 1ºbpm),-10.93173,-37.08256,ponto
+2014-01-15,,Aracaju,JOSÉ CONRADO DE ARAÚJO,OSWALDO ARANHA,,Roubo de veículo,-10.90765,-37.08411,ponto
+2014-01-15,,Aracaju,JOSÉ CONRADO DE ARAÚJO,OSWALDO ARANHA,,Roubo de veículo,-10.90766,-37.08410,ponto
+2014-01-15,,Aracaju,OLARIA,4 - CONJUNTO MARIA DO CARMO II,,Roubo de veículo,-10.90393,-37.09788,ponto
+2014-01-15,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-01-15,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-01-15,,Cedro de São João,CENTRO,COMERCIO DA CIDADE,,Roubo de veículo,-10.25165,-36.88214,ponto
+2014-01-15,,Estância,Alagoas,Rua próximo ao Hospital Regional de Estância,,Roubo de veículo,-11.26881,-37.44269,ponto
+2014-01-15,,Itabaianinha,,MUNQUÉM,,Roubo de veículo,-11.27719,-37.78740,ponto
+2014-01-15,,Nossa Senhora da Glória,,NA RODOVIA,,Roubo de veículo,-10.21720,-37.42390,ponto
+2014-01-16,,Aracaju,CIRURGIA,RIACHUELO,,Roubo de veículo,-10.92106,-37.05379,ponto
+2014-01-16,,Aracaju,GRAGERU,AV MIN GERALDO BARRETO SOBRAL,,Roubo (mancha 3ªcia 1ºbpm),-10.94252,-37.06170,ponto
+2014-01-16,,Aracaju,GRAGERU,MANOEL ESPÍRITO SANTO,,Roubo de veículo,-10.93595,-37.05832,ponto
+2014-01-16,,Aracaju,GRAGERU,RUA MANOEL ESPIRITO SANTO,,Roubo (mancha 3ªcia 1ºbpm),-10.93596,-37.05756,ponto
+2014-01-16,,Aracaju,INACIO BARBOSA,RUA ARY BARROSO,,Roubo (mancha 3ªcia 1ºbpm),-10.95564,-37.06435,ponto
+2014-01-16,,Aracaju,JABUTIANA,RUA LUIZ CARLOS AGUIAR MACHADO,,Roubo (mancha 3ªcia 1ºbpm),-10.94473,-37.08960,ponto
+2014-01-16,,Aracaju,JARDINS,AV DEP SILVIO TEIXEIRA,,Roubo (mancha 3ªcia 1ºbpm),-10.94307,-37.05533,ponto
+2014-01-16,,Aracaju,JARDINS,FLAKLIN DE CAMPOS COLÉ,,Roubo de veículo,-10.94140,-37.05934,ponto
+2014-01-16,,Aracaju,Jabotiana,LUIZ CARLOS DE AGUIAR MACHADO,,Roubo de veículo,-10.94822,-37.08912,ponto
+2014-01-16,,Aracaju,LUZIA,AV DR FRANCISCO MOREIRA,,Roubo (mancha 3ªcia 1ºbpm),-10.93451,-37.07011,ponto
+2014-01-16,,Aracaju,LUZIA,AV HERMES FONTES,,Roubo (mancha 3ªcia 1ºbpm),-10.93283,-37.06188,ponto
+2014-01-16,,Aracaju,SANTA MARIA,PRINCIPAL,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-01-16,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89110,-37.07605,ponto
+2014-01-16,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89111,-37.07605,ponto
+2014-01-16,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89444,-37.08516,ponto
+2014-01-16,,Aracaju,SIQUEIRA CAMPOS,ACRE,,Roubo a ônibus,-10.90528,-37.07284,ponto
+2014-01-16,,Simão Dias,GOVERNADOR VALADARES,POVOADO COLÔNIA GOVERNADOR VALADARES,,Roubo de veículo,-10.72967,-37.17552,ponto
+2014-01-16,,São Cristóvão,ROSA DO OESTE,,,Roubo a ônibus,-10.93752,-37.11944,ponto
+2014-01-16,,São Cristóvão,ROSA DO OESTE,,,Roubo a ônibus,-10.93753,-37.11944,ponto
+2014-01-17,,Aracaju,AMERICA,AV PRES TANCREDO NEVES,,Roubo (mancha 3ªcia 1ºbpm),-10.92191,-37.08224,ponto
+2014-01-17,,Aracaju,CENTRO,BARAO DE MARUIM,,Roubo de veículo,-10.91884,-37.04994,ponto
+2014-01-17,,Aracaju,GRAGERU,RUA MTO DOMICIO FRAGA,,Roubo (mancha 3ªcia 1ºbpm),-10.93796,-37.05922,ponto
+2014-01-17,,Aracaju,GRAGERU,RUA PEDRO PAES AZEVEDO,,Roubo (mancha 3ªcia 1ºbpm),-10.93237,-37.05851,ponto
+2014-01-17,,Aracaju,INACIO BARBOSA,AV PREF HERACLITO ROLLEMBERG,,Roubo (mancha 3ªcia 1ºbpm),-10.94944,-37.07462,ponto
+2014-01-17,,Aracaju,INACIO BARBOSA,RUA JOSE GONCALVES VALENCA,,Roubo (mancha 3ªcia 1ºbpm),-10.95346,-37.06356,ponto
+2014-01-17,,Aracaju,INDUSTRIAL,JOSE CONRADO ARAUJO,,Roubo de veículo,-10.89672,-37.05302,ponto
+2014-01-17,,Aracaju,INDUSTRIAL,JOSE CONRADO ARAUJO,,Roubo de veículo,-10.89672,-37.05303,ponto
+2014-01-17,,Aracaju,JABUTIANA,RUA ANTONIO DORIA DA SILVA,,Roubo (mancha 3ªcia 1ºbpm),-10.94500,-37.08581,ponto
+2014-01-17,,Aracaju,PONTO NOVO,AV PRES TANCREDO NEVES,,Roubo (mancha 3ªcia 1ºbpm),-10.93762,-37.08219,ponto
+2014-01-17,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-01-17,,Aracaju,SANTOS DUMONT,MAJOR AURELIANO,,Roubo de veículo,-10.89549,-37.08065,ponto
+2014-01-17,,Aracaju,SANTOS DUMONT,MAJOR AURELIANO,,Roubo de veículo,-10.89550,-37.08065,ponto
+2014-01-17,,Aracaju,SANTOS DUMONT,MARANHÃO. CONJ ALMIRANTE TAMANDARÉ,,Roubo a ônibus,-10.90364,-37.08417,ponto
+2014-01-17,,Aracaju,SIQUEIRA CAMPOS,EM FRENTE AO COLEGIO DOM FERNANDO GOMES,,Roubo de veículo,-10.91348,-37.07112,ponto
+2014-01-17,,Aracaju,SIQUEIRA CAMPOS,EM FRENTE AO COLEGIO DOM FERNANDO GOMES,,Roubo de veículo,-10.91348,-37.07112,ponto
+2014-01-17,,Aracaju,SIQUEIRA CAMPOS,RIO GRANDE DO SUL/SERGIPE,,Roubo de veículo,-10.91608,-37.07234,ponto
+2014-01-17,,Lagarto,CENTRO,DA IGREJA,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-01-17,,Ribeirópolis,,NA RODOVIA - POVOADO SERRA DO MACHADO,,Roubo de veículo,-10.53817,-37.43760,ponto
+2014-01-17,,Ribeirópolis,,NA RODOVIA - POVOADO SERRA DO MACHADO,,Roubo de veículo,-10.53817,-37.43760,ponto
+2014-01-18,,Aracaju,AMERICA,AV PRES TANCREDO NEVES,,Roubo (mancha 3ªcia 1ºbpm),-10.92726,-37.08057,ponto
+2014-01-18,,Aracaju,JABUTIANA,EST CABRITA,,Roubo (mancha 3ªcia 1ºbpm),-10.93941,-37.08909,ponto
+2014-01-18,,Aracaju,JARDINS,AV DEP SILVIO TEIXEIRA,,Roubo (mancha 3ªcia 1ºbpm),-10.94280,-37.05584,ponto
+2014-01-18,,Aracaju,LUZIA,RUA ERUNDINA NOBRE SANTOS,,Roubo (mancha 3ªcia 1ºbpm),-10.93390,-37.06924,ponto
+2014-01-18,,Aracaju,LUZIA,RUA OLIVEIRA BARROS,,Roubo (mancha 3ªcia 1ºbpm),-10.93784,-37.06800,ponto
+2014-01-18,,Aracaju,PORTO DANTAS,,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-01-18,,Aracaju,PORTO DANTAS,PRÓXIMO AO ANTIGO MERCAIDNHO - COQUEIRAL,,Roubo de veículo,-10.87341,-37.05440,ponto
+2014-01-18,,Itabaiana,CENTRO,NA AV ONDE FICA A JUSTIÇA FEDERAL,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-01-18,,Itabaiana,CENTRO,NA AV ONDE FICA A JUSTIÇA FEDERAL,,Roubo de veículo,-10.68595,-37.42503,ponto
+2014-01-18,,Itabaianinha,CENTRO,POVOADO PATIOBA,,Roubo de veículo,-11.27719,-37.78740,ponto
+2014-01-18,,Nossa Senhora da Glória,,Em frete a secretaria de destribuição de leite,,Roubo de veículo,-10.21720,-37.42390,ponto
+2014-01-18,,Nossa Senhora da Glória,CENTRO,POVOADO LAGOA BONITA,,Roubo de veículo,-10.21720,-37.42390,ponto
+2014-01-18,,Nossa Senhora da Glória,POVOADO MELÂNCIA,POVOADO MELANCIA,,Roubo de veículo,-10.21720,-37.42390,ponto
+2014-01-18,,Nossa Senhora do Socorro,ALBANO FRANCO,,,Roubo a ônibus,-10.86734,-37.09511,ponto
+2014-01-18,,Santa Luzia do Itanhy,,,,Roubo de veículo,-11.35343,-37.44728,ponto
+2014-01-18,,Santo Amaro das Brotas,,TREVO DE ENTRADA DA CIDADE,,Roubo de veículo,-10.78618,-37.05214,ponto
+2014-01-19,,Aracaju,ATALAIA,PROXIMO AO ARCO DA ORLA,,Roubo de veículo,-10.98684,-37.04969,ponto
+2014-01-19,,Aracaju,CIRURGIA,MARUIM,,Roubo de veículo,-10.91511,-37.05823,ponto
+2014-01-19,,Aracaju,CIRURGIA,MARUIM,,Roubo de veículo,-10.91512,-37.05823,ponto
+2014-01-19,,Aracaju,GRAGERU,AV DEP SILVIO TEIXEIRA,,Roubo (mancha 3ªcia 1ºbpm),-10.93860,-37.06126,ponto
+2014-01-19,,Aracaju,INACIO BARBOSA,AV PRES TANCREDO NEVES,,Roubo (mancha 3ªcia 1ºbpm),-10.94166,-37.07866,ponto
+2014-01-19,,Aracaju,JOSÉ CONRADO DE ARAÚJO,,,Roubo a ônibus,-10.90903,-37.08675,ponto
+2014-01-19,,Aracaju,JOSÉ CONRADO DE ARAÚJO,CHANCELER OSVALDO ARANHA,,Roubo de veículo,-10.90790,-37.08213,ponto
+2014-01-19,,Aracaju,LAMARÃO,EUCLIDES,,Roubo a ônibus,-10.87690,-37.07825,ponto
+2014-01-19,,Itaporanga d'Ajuda,,SALVADOR,,Roubo de veículo,-11.01354,-37.30910,ponto
+2014-01-19,,Nossa Senhora do Socorro,JOÃO ALVES FILHO,J - Conjunto João Alves,,Roubo de veículo,-10.85927,-37.08266,ponto
+2014-01-19,,Riachuelo,POVOADO ROQUE MENDES,POVOADO ROQUE MENDES,,Roubo de veículo,-10.73237,-37.18617,ponto
+2014-01-20,,Aracaju,BUGIO,,,Roubo de veículo,-10.89028,-37.09600,ponto
+2014-01-20,,Aracaju,BUGIO,,,Roubo de veículo,-10.89028,-37.09600,ponto
+2014-01-20,,Aracaju,CAPUCHO,GAL. OSORIO,,Roubo de veículo,-10.91100,-37.08659,ponto
+2014-01-20,,Aracaju,JABUTIANA,RUA E JABOTIANA,,Roubo (mancha 3ªcia 1ºbpm),-10.93579,-37.08432,ponto
+2014-01-20,,Aracaju,JABUTIANA,RUA JOAO OURO,,Roubo (mancha 3ªcia 1ºbpm),-10.93979,-37.08290,ponto
+2014-01-20,,Aracaju,LUZIA,RUA DEP MATOS TELES,,Roubo (mancha 3ªcia 1ºbpm),-10.94283,-37.07407,ponto
+2014-01-20,,Aracaju,PONTO NOVO,B,,Roubo de veículo,-10.93384,-37.07429,ponto
+2014-01-20,,Aracaju,PONTO NOVO,B - PROX. AO FUTEBOL E CIA,,Roubo de veículo,-10.93409,-37.07478,ponto
+2014-01-20,,Aracaju,PONTO NOVO,PCA SEN THEOTONIO VILELA,,Roubo (mancha 3ªcia 1ºbpm),-10.93432,-37.07259,ponto
+2014-01-20,,Aracaju,SANTO ANTÔNIO,COELHO CAMPOS,,Roubo a ônibus,-10.90658,-37.05388,ponto
+2014-01-20,,Aracaju,ZONA DE EXPANSÃO,QUIOSQUE DA ARUANA,,Roubo de veículo,-11.01061,-37.07732,ponto
+2014-01-20,,Aracaju,ZONA DE EXPANSÃO,QUIOSQUE DA ARUANA,,Roubo de veículo,-11.01061,-37.07733,ponto
+2014-01-20,,Lagarto,POVOADO BOA VISTA,ESTADUAL 270,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-01-20,,Nossa Senhora do Socorro,LOTEAMENTO GUAJARÁ,,,Roubo a ônibus,-10.90140,-37.16004,ponto
+2014-01-20,,Nossa Senhora do Socorro,LOTEAMENTO GUAJARÁ,,,Roubo a ônibus,-10.90141,-37.16004,ponto
+2014-01-20,,Nossa Senhora do Socorro,LOTEAMENTO PALESTINA DE FORA,,,Roubo a ônibus,-10.90388,-37.15199,ponto
+2014-01-20,,Nossa Senhora do Socorro,LOTEAMENTO PALESTINA DE FORA,,,Roubo a ônibus,-10.90388,-37.15199,ponto
+2014-01-20,,Nossa Senhora do Socorro,LOTEAMENTO PALESTINA DE FORA,,,Roubo a ônibus,-10.90388,-37.15199,ponto
+2014-01-20,,Nossa Senhora do Socorro,LOTEAMENTO PALESTINA DE FORA,,,Roubo a ônibus,-10.90388,-37.15199,ponto
+2014-01-21,,Aracaju,ATALAIA,ORLA DE ATALAIA,,Roubo de veículo,-10.97190,-37.04386,ponto
+2014-01-21,,Aracaju,BUGIO,,,Roubo de veículo,-10.89131,-37.09542,ponto
+2014-01-21,,Aracaju,CAPUCHO,OSVALDO ARANHA,,Roubo a ônibus,-10.90884,-37.08659,ponto
+2014-01-21,,Aracaju,CAPUCHO,OSVALDO ARANHA,,Roubo a ônibus,-10.90885,-37.08658,ponto
+2014-01-21,,Aracaju,Coroa do Meio,MARIO JORGE,,Roubo de veículo,-10.95892,-37.04368,ponto
+2014-01-21,,Aracaju,GRAGERU,AV ADELIA FRANCO,,Roubo (mancha 3ªcia 1ºbpm),-10.94346,-37.06800,ponto
+2014-01-21,,Aracaju,GRAGERU,RUA PEDRO PAES AZEVEDO,,Roubo (mancha 3ªcia 1ºbpm),-10.93232,-37.05848,ponto
+2014-01-21,,Aracaju,JABUTIANA,RUA A JABOTIANA,,Roubo (mancha 3ªcia 1ºbpm),-10.94921,-37.08612,ponto
+2014-01-21,,Aracaju,JOSÉ CONRADO DE ARAÚJO,OSVALDO ARANHA,,Roubo a ônibus,-10.90884,-37.08659,ponto
+2014-01-21,,Aracaju,JOSÉ CONRADO DE ARAÚJO,OSVALDO ARANHA,,Roubo a ônibus,-10.90885,-37.08658,ponto
+2014-01-21,,Aracaju,LUZIA,AV DULCE DINIZ,,Roubo (mancha 3ªcia 1ºbpm),-10.94429,-37.07243,ponto
+2014-01-21,,Aracaju,LUZIA,RUA PADRE NESTOR SAMPAIO,,Roubo (mancha 3ªcia 1ºbpm),-10.93718,-37.06806,ponto
+2014-01-21,,Aracaju,PONTO NOVO,,,Roubo a ônibus,-10.93591,-37.07274,ponto
+2014-01-21,,Aracaju,PONTO NOVO,AV PRES TANCREDO NEVES,,Roubo (mancha 3ªcia 1ºbpm),-10.94014,-37.07990,ponto
+2014-01-21,,Aracaju,SANTA MARIA,PRINCIPAL,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-01-21,,Aracaju,Santa Maria,8 CONJ PADRE PEDRO,,Roubo de veículo,-10.99150,-37.10134,ponto
+2014-01-21,,Aracaju,SÃO JOSÉ,AUGUSTO MAYNARD,,Roubo a ônibus,-10.92466,-37.04984,ponto
+2014-01-21,,Aracaju,SÃO JOSÉ,AUGUSTO MAYNARD,,Roubo a ônibus,-10.92466,-37.04985,ponto
+2014-01-21,,Aracaju,ZONA DE EXPANSÃO,ARUANDA,,Roubo de veículo,-11.01061,-37.07732,ponto
+2014-01-21,,Aracaju,ZONA DE EXPANSÃO,ARUANDA,,Roubo de veículo,-11.01061,-37.07733,ponto
+2014-01-21,,Itaporanga d'Ajuda,POVOADO NOVA DESCOBERTA,POVOADO NOVA DESCOBERTA,,Roubo de veículo,-11.01354,-37.30910,ponto
+2014-01-21,,Nossa Senhora das Dores,,POVOADO SAPÉ,,Roubo de veículo,-10.49284,-37.19751,ponto
+2014-01-21,,Nossa Senhora do Socorro,BR-101,,,Roubo a ônibus,-10.90174,-37.14263,ponto
+2014-01-22,,Aracaju,CAPUCHO,TANCREDO NEVES,,Roubo a ônibus,-10.90906,-37.09101,ponto
+2014-01-22,,Aracaju,CAPUCHO,TANCREDO NEVES,,Roubo a ônibus,-10.90906,-37.09101,ponto
+2014-01-22,,Aracaju,GRAGERU,RUA LOURIVAL CHAGAS,,Roubo (mancha 3ªcia 1ºbpm),-10.93443,-37.05794,ponto
+2014-01-22,,Aracaju,INACIO BARBOSA,AV CECILIA MEIRELLES,,Roubo (mancha 3ªcia 1ºbpm),-10.95287,-37.06042,ponto
+2014-01-22,,Aracaju,INACIO BARBOSA,AV QUIRINO,,Roubo (mancha 3ªcia 1ºbpm),-10.95798,-37.07851,ponto
+2014-01-22,,Aracaju,JABUTIANA,RUA B LG NOSSA SRA APARECIDA,,Roubo (mancha 3ªcia 1ºbpm),-10.93464,-37.08520,ponto
+2014-01-22,,Aracaju,JARDINS,AL VER LUCILO DA COSTA PINTO,,Roubo (mancha 3ªcia 1ºbpm),-10.94344,-37.05765,ponto
+2014-01-22,,Aracaju,JARDINS,RUA PRF ROBERTO QUEIROZ,,Roubo (mancha 3ªcia 1ºbpm),-10.93659,-37.05403,ponto
+2014-01-22,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87690,-37.07825,ponto
+2014-01-22,,Aracaju,LUZIA,RUA DURVAL MADUREIRA FREIRE CJ MEDICE,,Roubo (mancha 3ªcia 1ºbpm),-10.94004,-37.07360,ponto
+2014-01-22,,Aracaju,Luzia,DURVAL MADUREIRA,,Roubo de veículo,-10.93955,-37.07475,ponto
+2014-01-22,,Aracaju,Luzia,DURVAL MADUREIRA,,Roubo de veículo,-10.93955,-37.07476,ponto
+2014-01-22,,Aracaju,PORTO DANTAS,PRINCIPAL - COQUEIRAL,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-01-22,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-01-22,,Lagarto,,PRÓXIMO AO BAR DO JACARÉ,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-01-22,,Lagarto,CENTRO,,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-01-22,,Lagarto,CENTRO,PRESIDENTE KENNEDY,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-01-22,,Lagarto,Povoado Colônia Treze,PISTA DA GRANJA,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-01-22,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,,,Roubo a ônibus,-10.91183,-37.13691,ponto
+2014-01-22,,Siriri,POVOADO SIRIRIZINHO,,,Roubo a ônibus,-10.61467,-37.11938,ponto
+2014-01-22,,Siriri,POVOADO SIRIRIZINHO,,,Roubo a ônibus,-10.61468,-37.11938,ponto
+2014-01-23,,Aracaju,INACIO BARBOSA,AV PREF HERACLITO ROLLEMBERG,,Roubo (mancha 3ªcia 1ºbpm),-10.95457,-37.07650,ponto
+2014-01-23,,Aracaju,JABUTIANA,EST JABOTIANA,,Roubo (mancha 3ªcia 1ºbpm),-10.94091,-37.08930,ponto
+2014-01-23,,Aracaju,JARDINS,AV DEP SILVIO TEIXEIRA,,Roubo (mancha 3ªcia 1ºbpm),-10.94195,-37.05678,ponto
+2014-01-23,,Aracaju,JARDINS,RUA POE JOAO FREIRE RIBEIRO,,Roubo (mancha 3ªcia 1ºbpm),-10.93612,-37.05099,ponto
+2014-01-23,,Aracaju,LUZIA,RUA ARMANDO BARROS,,Roubo (mancha 3ªcia 1ºbpm),-10.93468,-37.06307,ponto
+2014-01-23,,Aracaju,LUZIA,RUA CESARIO DE GOIS PESSOA,,Roubo (mancha 3ªcia 1ºbpm),-10.93956,-37.07356,ponto
+2014-01-23,,Aracaju,LUZIA,RUA EST DA LUZIA,,Roubo (mancha 3ªcia 1ºbpm),-10.94141,-37.06824,ponto
+2014-01-23,,Aracaju,LUZIA,RUA PADRE NESTOR SAMPAIO,,Roubo (mancha 3ªcia 1ºbpm),-10.93725,-37.06385,ponto
+2014-01-23,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-01-23,,Aracaju,SANTOS DUMONT,JONALDO BOMFIM,,Roubo a ônibus,-10.89289,-37.08733,ponto
+2014-01-23,,Aracaju,SANTOS DUMONT,JONALDO BOMFIM,,Roubo a ônibus,-10.89289,-37.08734,ponto
+2014-01-23,,Aracaju,SANTOS DUMONT,SERAFIM BOMFIM,,Roubo a ônibus,-10.89342,-37.08579,ponto
+2014-01-23,,Aracaju,ZONA DE EXPANSÃO,JOSE SARNEY - ARUANA,,Roubo de veículo,-11.01061,-37.07732,ponto
+2014-01-23,,Aracaju,ZONA DE EXPANSÃO,JOSE SARNEY - ARUANA,,Roubo de veículo,-11.01061,-37.07733,ponto
+2014-01-23,,Lagarto,Ademar de Carvalho/Campo Vila,LAN HOUSE MOURA,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-01-23,,Nossa Senhora das Dores,CENTRO,,,Roubo de veículo,-10.49284,-37.19751,ponto
+2014-01-23,,Simão Dias,ALECRIM,,,Roubo de veículo,-10.72967,-37.17552,ponto
+2014-01-24,,Aracaju,AEROPORTO,CONJUNTO SANTA TEREZA,,Roubo de veículo,-10.99229,-37.07585,ponto
+2014-01-24,,Aracaju,INACIO BARBOSA,AV PRES TANCREDO NEVES,,Roubo (mancha 3ªcia 1ºbpm),-10.94845,-37.07198,ponto
+2014-01-24,,Aracaju,INDUSTRIAL,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.88971,-37.05201,ponto
+2014-01-24,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-01-24,,Aracaju,Porto Dantas,EUCLIDES DE FIGUEIREDO,,Roubo de veículo,-10.87341,-37.05440,ponto
+2014-01-24,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo de veículo,-10.89431,-37.08359,ponto
+2014-01-24,,Aracaju,SANTOS DUMONT,JUSCELINO KUBITSCHEK,,Roubo a ônibus,-10.89006,-37.07778,ponto
+2014-01-24,,Aracaju,SANTOS DUMONT,JUSCELINO KUBITSCHEK,,Roubo a ônibus,-10.89006,-37.07778,ponto
+2014-01-24,,Arauá,LAGOA DE DENTRO,QUE LIGA ESTE MUNICIPIO AO MUNICIPIO DE ITABAIANINHA,,Roubo de veículo,-11.26400,-37.61935,ponto
+2014-01-24,,Arauá,LAGOA DE DENTRO,QUE LIGA ESTE MUNICIPIO AO MUNICIPIO DE ITABAIANINHA,,Roubo de veículo,-11.26401,-37.61936,ponto
+2014-01-24,,Itaporanga d'Ajuda,BR-101,101,,Roubo de veículo,-11.01354,-37.30910,ponto
+2014-01-24,,Lagarto,Jardim Campo Novo,POVOADO SÍTIO DO CABOCLO,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-01-24,,Laranjeiras,CENTRO,,,Roubo de veículo,-10.80206,-37.16194,ponto
+2014-01-24,,Nossa Senhora do Socorro,SÃO BRAZ,EM FRENTE AO CONDOMINIO ART NOVA,,Roubo de veículo,-10.85258,-37.05397,ponto
+2014-01-24,,Riachuelo,CENTRO,JULIO VIEIRA DE ANDRADE,,Roubo a ônibus,-10.73237,-37.18617,ponto
+2014-01-25,,Aracaju,CIDADE NOVA,VISCONDE DE MARACAJU,,Roubo a ônibus,-10.89619,-37.06276,ponto
+2014-01-25,,Aracaju,CIDADE NOVA,VISCONDE DE MARACAJU,,Roubo a ônibus,-10.89620,-37.06277,ponto
+2014-01-25,,Aracaju,GRAGERU,AV FRANKLIN DE CAMPOS SOBRAL,,Roubo (mancha 3ªcia 1ºbpm),-10.94322,-37.06318,ponto
+2014-01-25,,Aracaju,GRAGERU,FRANQLIN DE CAMPOS SOBRAL,,Roubo de veículo,-10.93860,-37.06115,ponto
+2014-01-25,,Aracaju,GRAGERU,FRANQLIN DE CAMPOS SOBRAL,,Roubo de veículo,-10.93860,-37.06115,ponto
+2014-01-25,,Aracaju,JARDINS,AV DEP SILVIO TEIXEIRA,,Roubo (mancha 3ªcia 1ºbpm),-10.94316,-37.05504,ponto
+2014-01-25,,Aracaju,LUZIA,AV DR FRANCISCO MOREIRA,,Roubo (mancha 3ªcia 1ºbpm),-10.93323,-37.07008,ponto
+2014-01-25,,Aracaju,LUZIA,DOUTOR MÁRCIO ROLLEMBERG LEITE,,Roubo de veículo,-10.93852,-37.06590,ponto
+2014-01-25,,Aracaju,LUZIA,RUA EST DA LUZIA,,Roubo (mancha 3ªcia 1ºbpm),-10.94076,-37.06718,ponto
+2014-01-25,,Aracaju,LUZIA,RUA FRANCISCO FERREIRA DE OLIVEIRA,,Roubo (mancha 3ªcia 1ºbpm),-10.93592,-37.06874,ponto
+2014-01-25,,Aracaju,SANTOS DUMONT,VISCONDE DE MARACAJU,,Roubo a ônibus,-10.89152,-37.07526,ponto
+2014-01-25,,Aracaju,ZONA DE EXPANSÃO,AIRTON SENA - MOSQUEIRO,,Roubo de veículo,-11.08940,-37.14947,ponto
+2014-01-25,,Estância,ALBANO FRANCO,ESTRADA DE ACESSO A INDIAROBA,,Roubo de veículo,-11.26881,-37.44269,ponto
+2014-01-25,,Laranjeiras,POVOADO MUSSUCA,,,Roubo a ônibus,-10.80206,-37.16194,ponto
+2014-01-25,,Nossa Senhora do Socorro,BR-101,BR-101,,Roubo a ônibus,-10.85469,-37.12796,ponto
+2014-01-25,,Nossa Senhora do Socorro,BR-101,BR-101,,Roubo a ônibus,-10.85470,-37.12796,ponto
+2014-01-25,,São Cristóvão,ROSA ELZE,JOÃO BEBE ÁGUA,,Roubo a ônibus,-10.92801,-37.11113,ponto
+2014-01-25,,São Cristóvão,ROSA ELZE,NA PRAÇA DA IGREJA CATÓLICO,,Roubo de veículo,-10.93637,-37.12300,ponto
+2014-01-25,,São Cristóvão,ROSA ELZE,NA PRAÇA DA IGREJA CATÓLICO,,Roubo de veículo,-10.93637,-37.12301,ponto
+2014-01-26,,Aracaju,CENTRO,BARÃO DE MARUIM,,Roubo de veículo,-10.91885,-37.05110,ponto
+2014-01-26,,Aracaju,CENTRO,BARÃO DE MARUIM,,Roubo de veículo,-10.91885,-37.05111,ponto
+2014-01-26,,Aracaju,FAROLÂNDIA,PREFEITO HERÁCLITO ROLLEMBERG,,Roubo de veículo,-10.97666,-37.07027,ponto
+2014-01-26,,Aracaju,FAROLÂNDIA,PREFEITO HERÁCLITO ROLLEMBERG,,Roubo de veículo,-10.97667,-37.07026,ponto
+2014-01-26,,Aracaju,GRAGERU,AV FRANCISCO PORTO,,Roubo (mancha 3ªcia 1ºbpm),-10.93215,-37.05814,ponto
+2014-01-26,,Aracaju,INDUSTRIAL,ALTAMIRA,,Roubo de veículo,-10.89307,-37.05198,ponto
+2014-01-26,,Aracaju,INDUSTRIAL,ALTAMIRA,,Roubo de veículo,-10.89307,-37.05199,ponto
+2014-01-26,,Aracaju,INÁCIO BARBOSA,TANCREDO NEVES,,Roubo de veículo,-10.95384,-37.06857,ponto
+2014-01-26,,Aracaju,INÁCIO BARBOSA,TANCREDO NEVES,,Roubo de veículo,-10.95385,-37.06857,ponto
+2014-01-26,,Aracaju,JOSÉ CONRADO DE ARAÚJO,OSVALDO ARANHA,,Roubo a ônibus,-10.90851,-37.08640,ponto
+2014-01-26,,Aracaju,JOSÉ CONRADO DE ARAÚJO,OSVALDO ARANHA,,Roubo a ônibus,-10.90851,-37.08641,ponto
+2014-01-26,,Aracaju,LUZIA,AV GONCALO ROLLEMBERG LEITE,,Roubo (mancha 3ªcia 1ºbpm),-10.92846,-37.06760,ponto
+2014-01-26,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-01-26,,Maruim,BOA HORA,NA GATA,,Roubo de veículo,-10.73748,-37.08303,ponto
+2014-01-26,,Maruim,BOA HORA,NA GATA,,Roubo de veículo,-10.73748,-37.08303,ponto
+2014-01-26,,Nossa Senhora das Dores,POVOADO GENTIL,POVOADO GENTIL,,Roubo de veículo,-10.49284,-37.19751,ponto
+2014-01-26,,Salgado,POVOADO ABÓBORAS DE BAIXO,POVOADO ABÓBORAS DE BAIXO,,Roubo de veículo,-11.02616,-37.47766,ponto
+2014-01-27,,Aracaju,Capucho,,,Roubo de veículo,-10.91493,-37.08871,ponto
+2014-01-27,,Aracaju,Capucho,,,Roubo de veículo,-10.91493,-37.08872,ponto
+2014-01-27,,Aracaju,GRAGERU,RUA URQUIZA LEAL,,Roubo (mancha 3ªcia 1ºbpm),-10.93138,-37.05950,ponto
+2014-01-27,,Aracaju,GRAGERU,RUA URQUIZA LEAL,,Roubo (mancha 3ªcia 1ºbpm),-10.93331,-37.06082,ponto
+2014-01-27,,Aracaju,INACIO BARBOSA,AV QUIRINO,,Roubo (mancha 3ªcia 1ºbpm),-10.95798,-37.07851,ponto
+2014-01-27,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-01-27,,Aracaju,ZONA DE EXPANSÃO,ARUANA,,Roubo de veículo,-11.01061,-37.07732,ponto
+2014-01-27,,Aracaju,ZONA DE EXPANSÃO,ARUANA,,Roubo de veículo,-11.01061,-37.07733,ponto
+2014-01-27,,Lagarto,CENTRO,CONTORNO,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-01-27,,Umbaúba,BR-101,"101 - EM FRENTE A ULTRAGÁS,",,Roubo de veículo,-11.38222,-37.66101,ponto
+2014-01-28,,Aracaju,CAPUCHO,TANCREDO ALMEIDA NEVES,,Roubo a ônibus,-10.91018,-37.09102,ponto
+2014-01-28,,Aracaju,GRAGERU,AV HERMES FONTES,,Roubo (mancha 3ªcia 1ºbpm),-10.93332,-37.06179,ponto
+2014-01-28,,Aracaju,GRAGERU,FRANCISCO GUMERCINDO BESSA,,Roubo de veículo,-10.93802,-37.06032,ponto
+2014-01-28,,Aracaju,GRAGERU,RUA MANOEL ESPIRITO SANTO,,Roubo (mancha 3ªcia 1ºbpm),-10.93590,-37.05761,ponto
+2014-01-28,,Aracaju,GRAGERU,RUA PEDRO PAES AZEVEDO,,Roubo (mancha 3ªcia 1ºbpm),-10.93248,-37.05860,ponto
+2014-01-28,,Aracaju,INACIO BARBOSA,RUA UNIVERSO,,Roubo (mancha 3ªcia 1ºbpm),-10.95469,-37.06589,ponto
+2014-01-28,,Aracaju,LUZIA,AV LUCIANO MONTEIRO SOBRAL,,Roubo (mancha 3ªcia 1ºbpm),-10.94045,-37.07575,ponto
+2014-01-28,,Aracaju,LUZIA,RUA MANOEL DONIZETTI VIEIRA,,Roubo (mancha 3ªcia 1ºbpm),-10.93328,-37.06859,ponto
+2014-01-28,,Aracaju,PONTO NOVO,RUA JOSINO MENEZES,,Roubo (mancha 3ªcia 1ºbpm),-10.93765,-37.07065,ponto
+2014-01-28,,Aracaju,ZONA DE EXPANSÃO,ACESSO 07,,Roubo de veículo,-11.01061,-37.07732,ponto
+2014-01-28,,Aracaju,ZONA DE EXPANSÃO,ACESSO 07,,Roubo de veículo,-11.01061,-37.07733,ponto
+2014-01-28,,Estância,ABAÍS,ORLA DA PRAIA DO ABAÍS,,Roubo de veículo,-11.26881,-37.44269,ponto
+2014-01-28,,Riachão do Dantas,,ESTRADA QUE LIGA OS POVOADOS,,Roubo de veículo,-11.06853,-37.72631,ponto
+2014-01-28,,Riachão do Dantas,,ESTRADA QUE LIGA OS POVOADOS,,Roubo de veículo,-11.06853,-37.72632,ponto
+2014-01-28,,Simão Dias,POVOADO PARACATU DE CIMA,POVOADO PARACATU DE CIMA,,Roubo de veículo,-10.72967,-37.17552,ponto
+2014-01-28,,Tomar do Geru,CENTRO,EM FRENTE A SUBESTAÇÃO DE ENERGISA,,Roubo de veículo,-11.37242,-37.83943,ponto
+2014-01-28,,Tomar do Geru,CENTRO,EM FRENTE A SUBESTAÇÃO DE ENERGISA,,Roubo de veículo,-11.37243,-37.83943,ponto
+2014-01-29,,Aracaju,GRAGERU,AV HERMES FONTES,,Roubo (mancha 3ªcia 1ºbpm),-10.93551,-37.06274,ponto
+2014-01-29,,Aracaju,INACIO BARBOSA,RUA DOS FLAMBOYANTS,,Roubo (mancha 3ªcia 1ºbpm),-10.95144,-37.06545,ponto
+2014-01-29,,Aracaju,LUZIA,PCA CENTO OITENTA CJ MEDICI I,,Roubo (mancha 3ªcia 1ºbpm),-10.94006,-37.07438,ponto
+2014-01-29,,Aracaju,LUZIA,RUA C JD ALVORADA,,Roubo (mancha 3ªcia 1ºbpm),-10.93516,-37.06449,ponto
+2014-01-29,,Aracaju,LUZIA,RUA MATILDE SILVA LIMA,,Roubo (mancha 3ªcia 1ºbpm),-10.93336,-37.06602,ponto
+2014-01-29,,Aracaju,PONTO NOVO,AV DR FRANCISCO MOREIRA,,Roubo (mancha 3ªcia 1ºbpm),-10.93281,-37.07015,ponto
+2014-01-29,,Aracaju,PORTO DANTAS,,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-01-29,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-01-29,,Aracaju,SIQUEIRA CAMPOS,MARIANO SALMERON,,Roubo de veículo,-10.91108,-37.07162,ponto
+2014-01-29,,Aracaju,SIQUEIRA CAMPOS,MARIANO SALMERON,,Roubo de veículo,-10.91108,-37.07163,ponto
+2014-01-29,,Aracaju,SIQUEIRA CAMPOS,SERGIPE,,Roubo de veículo,-10.91333,-37.07138,ponto
+2014-01-29,,Cristinápolis,,JOSE DA COSTA DOREA,,Roubo de veículo,-11.47715,-37.75415,ponto
+2014-01-29,,Cristinápolis,,JOSE DA COSTA DOREA,,Roubo de veículo,-11.47716,-37.75415,ponto
+2014-01-29,,Itabaianinha,CENTRO,JOSE MARIA COSTA,,Roubo de veículo,-11.27719,-37.78740,ponto
+2014-01-29,,Nossa Senhora do Socorro,MARCOS FREIRE II,A,,Roubo de veículo,-10.85404,-37.05872,ponto
+2014-01-29,,Nossa Senhora do Socorro,MARCOS FREIRE II,A,,Roubo de veículo,-10.85405,-37.05872,ponto
+2014-01-30,,Aracaju,GRAGERU,AV FRANCISCO PORTO,,Roubo (mancha 3ªcia 1ºbpm),-10.93264,-37.05694,ponto
+2014-01-30,,Aracaju,GRAGERU,AV FRANKLIN DE CAMPOS SOBRAL,,Roubo (mancha 3ªcia 1ºbpm),-10.94248,-37.06308,ponto
+2014-01-30,,Aracaju,INACIO BARBOSA,AV PRES TANCREDO NEVES,,Roubo (mancha 3ªcia 1ºbpm),-10.95528,-37.05345,ponto
+2014-01-30,,Aracaju,OLARIA,OSVALDO ARANHA,,Roubo de veículo,-10.90551,-37.09546,ponto
+2014-01-30,,Aracaju,PONTO NOVO,RUA BOM JESUS DOS NAVEGANTES,,Roubo (mancha 3ªcia 1ºbpm),-10.93324,-37.07279,ponto
+2014-01-30,,Aracaju,PORTO DANTAS,EULIDES FIGUEIREDO - COQUEIRAL,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-01-30,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-01-30,,Aracaju,SANTA MARIA,PRINCIPAL,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-01-30,,Aracaju,SANTOS DUMONT,PRES. JUSCELINO KUBITSCHEK,,Roubo de veículo,-10.89125,-37.07534,ponto
+2014-01-30,,Aracaju,SANTOS DUMONT,PRES. JUSCELINO KUBITSCHEK,,Roubo de veículo,-10.89126,-37.07534,ponto
+2014-01-30,,Aracaju,SIQUEIRA CAMPOS,SANTAN CATARINA COM PERNAMBUCO,,Roubo de veículo,-10.91024,-37.06920,ponto
+2014-01-30,,Capela,CENTRO,DE SÃO PEDRO,,Roubo de veículo,-10.51207,-37.05246,ponto
+2014-01-30,,Nossa Senhora do Socorro,BR-101,101,,Roubo a ônibus,-10.89609,-37.13247,ponto
+2014-01-30,,Nossa Senhora do Socorro,BR-101,101,,Roubo a ônibus,-10.89610,-37.13247,ponto
+2014-01-30,,Nossa Senhora do Socorro,TAIÇOCA DE FORA,RENATO ROCHA,,Roubo de veículo,-10.84407,-37.10644,ponto
+2014-01-30,,Nossa Senhora do Socorro,TAIÇOCA DE FORA,RENATO ROCHA,,Roubo de veículo,-10.84408,-37.10644,ponto
+2014-01-31,,Aracaju,GRAGERU,AV ADELIA FRANCO,,Roubo (mancha 3ªcia 1ºbpm),-10.94308,-37.06764,ponto
+2014-01-31,,Aracaju,GRAGERU,AV HERMES FONTES,,Roubo (mancha 3ªcia 1ºbpm),-10.93245,-37.06150,ponto
+2014-01-31,,Aracaju,INACIO BARBOSA,RUA RUI BARBOSA,,Roubo (mancha 3ªcia 1ºbpm),-10.95634,-37.06288,ponto
+2014-01-31,,Aracaju,JOSÉ CONRADO DE ARAÚJO,,,Roubo a ônibus,-10.90655,-37.08575,ponto
+2014-01-31,,Aracaju,LUZIA,RUA F1 CJ MEDICE II,,Roubo (mancha 3ªcia 1ºbpm),-10.94185,-37.07589,ponto
+2014-01-31,,Aracaju,NOVO PARAÍSO,PRÓXIMO A PADARIA PAU FERRO,,Roubo de veículo,-10.91017,-37.08394,ponto
+2014-01-31,,Aracaju,NOVO PARAÍSO,PRÓXIMO A PADARIA PAU FERRO,,Roubo de veículo,-10.91017,-37.08395,ponto
+2014-01-31,,Aracaju,PORTO DANTAS,VISCONDE DE MARACAJU,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-01-31,,Capela,CENTRO,,,Roubo de veículo,-10.51207,-37.05246,ponto
+2014-01-31,,Capela,CENTRO,GETÚLIO VARGAS,,Roubo de veículo,-10.51207,-37.05246,ponto
+2014-01-31,,Itabaianinha,CENTRO,FRANCISCO D`AVILA MELO,,Roubo de veículo,-11.27719,-37.78740,ponto
+2014-01-31,,Maruim,ACOITA/CRUZEIROS DA S MOÇAS,CRUZEIROS DAS MOÇAS,,Roubo de veículo,-10.73748,-37.08303,ponto
+2014-01-31,,Maruim,ACOITA/CRUZEIROS DA S MOÇAS,CRUZEIROS DAS MOÇAS,,Roubo de veículo,-10.73748,-37.08303,ponto
+2014-01-31,,Nossa Senhora das Dores,,CRUZEIRO DAS MOÇAS,,Roubo de veículo,-10.49284,-37.19751,ponto
+2014-02-01,,Aracaju,CAPUCHO,235,,Roubo a ônibus,-10.90591,-37.09487,ponto
+2014-02-01,,Aracaju,DEZOITO DO FORTE,,,Roubo de veículo,-10.90405,-37.06517,ponto
+2014-02-01,,Aracaju,DEZOITO DO FORTE,,,Roubo de veículo,-10.90406,-37.06517,ponto
+2014-02-01,,Aracaju,JOSÉ CONRADO DE ARAÚJO,CHANCELER OSVALDO ARANHA,,Roubo a ônibus,-10.90783,-37.09488,ponto
+2014-02-01,,Aracaju,NOVO PARAÍSO,CHANCELER OSVALDO ARANHA,,Roubo a ônibus,-10.90890,-37.08637,ponto
+2014-02-01,,Capela,CENTRO,AUGUSTO RIBEIRO,,Roubo de veículo,-10.51207,-37.05246,ponto
+2014-02-01,,Carmópolis,CENTRO,RUA DO HOSPITAL,,Roubo de veículo,-10.65059,-36.99046,ponto
+2014-02-01,,Carmópolis,CENTRO,RUA DO HOSPITAL,,Roubo de veículo,-10.65059,-36.99047,ponto
+2014-02-01,,Lagarto,CENTRO,FRANCISCO LIBORIO,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-02-01,,Nossa Senhora Aparecida,,ESTRADA VICINAL CRUZ DAS GRAÇA,,Roubo de veículo,-10.45679,-37.46763,ponto
+2014-02-01,,Nossa Senhora Aparecida,,POVOADO LAGES,,Roubo de veículo,-10.45679,-37.46763,ponto
+2014-02-01,,Nossa Senhora do Socorro,ALBANO FRANCO,PRINCIPAL,,Roubo a ônibus,-10.86734,-37.09511,ponto
+2014-02-01,,Rosário do Catete,CENTRO,,,Roubo de veículo,-10.69758,-37.03213,ponto
+2014-02-02,,Aracaju,CAPUCHO,OSVALDO ARANHA,,Roubo a ônibus,-10.90890,-37.08637,ponto
+2014-02-02,,Aracaju,GETÚLIO VARGAS,GENTIL TAVARES,,Roubo a ônibus,-10.91094,-37.06414,ponto
+2014-02-02,,Aracaju,GETÚLIO VARGAS,GENTIL TAVARES,,Roubo a ônibus,-10.91095,-37.06414,ponto
+2014-02-02,,Aracaju,PORTO DANTAS,COQUEIRAL,,Roubo de veículo,-10.87341,-37.05440,ponto
+2014-02-02,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-02-02,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-02-02,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-02-02,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-02-02,,Aracaju,SANTO ANTÔNIO,JOÃO RIBEIRO,,Roubo de veículo,-10.90170,-37.05620,ponto
+2014-02-02,,Aracaju,SANTO ANTÔNIO,JOÃO RIBEIRO,,Roubo de veículo,-10.90171,-37.05621,ponto
+2014-02-02,,Aracaju,SANTOS DUMONT,,,Roubo de veículo,-10.89408,-37.08367,ponto
+2014-02-02,,Aracaju,SANTOS DUMONT,,,Roubo de veículo,-10.89409,-37.08367,ponto
+2014-02-02,,Aracaju,SIQUEIRA CAMPOS,SERGIPE,,Roubo de veículo,-10.91600,-37.07217,ponto
+2014-02-02,,Aracaju,SIQUEIRA CAMPOS,SÃO CRISTOVÃO,,Roubo a ônibus,-10.91084,-37.06655,ponto
+2014-02-02,,Aracaju,SIQUEIRA CAMPOS,SÃO CRISTOVÃO,,Roubo a ônibus,-10.91085,-37.06656,ponto
+2014-02-02,,Aracaju,ZONA DE EXPANSÃO,DOS NÁUFRAGOS - ROBALO,,Roubo de veículo,-11.03085,-37.09217,ponto
+2014-02-02,,Itabaiana,CENTRO,MARABA,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-02-02,,Itabaiana,CENTRO,MARABA,,Roubo de veículo,-10.68595,-37.42503,ponto
+2014-02-02,,Itaporanga d'Ajuda,POVOADO MIRANTE,101,,Roubo de veículo,-11.01354,-37.30910,ponto
+2014-02-02,,Laranjeiras,CENTRO,PEDRO DINIZ G. FILHO,,Roubo de veículo,-10.80206,-37.16194,ponto
+2014-02-02,,Pedrinhas,CENTRO,LADEIRA DO CABOJE,,Roubo de veículo,-11.19355,-37.67100,ponto
+2014-02-02,,Pedrinhas,CENTRO,LADEIRA DO CABOJE,,Roubo de veículo,-11.19355,-37.67101,ponto
+2014-02-02,,São Cristóvão,ROSA ELZE,,,Roubo a ônibus,-10.92801,-37.11113,ponto
+2014-02-03,,Aracaju,CENTRO,IVO DO PRADO,,Roubo a ônibus,-10.90995,-37.04824,ponto
+2014-02-03,,Aracaju,CENTRO,IVO DO PRADO,,Roubo a ônibus,-10.90996,-37.04824,ponto
+2014-02-03,,Aracaju,JABOTIANA,TANCREDO NEVES,,Roubo a ônibus,-10.91138,-37.09073,ponto
+2014-02-03,,Aracaju,JOSÉ CONRADO DE ARAÚJO,EGLATINA MENEZES PORTUGAL,,Roubo de veículo,-10.90662,-37.08215,ponto
+2014-02-03,,Aracaju,JOSÉ CONRADO DE ARAÚJO,EGLATINA MENEZES PORTUGAL,,Roubo de veículo,-10.90662,-37.08216,ponto
+2014-02-03,,Aracaju,JOSÉ CONRADO DE ARAÚJO,OSVALDO ARANHA,,Roubo a ônibus,-10.90890,-37.08637,ponto
+2014-02-03,,Aracaju,OLARIA,,,Roubo a ônibus,-10.90461,-37.09720,ponto
+2014-02-03,,Aracaju,OLARIA,,,Roubo a ônibus,-10.90461,-37.09720,ponto
+2014-02-03,,Aracaju,OLARIA,,,Roubo a ônibus,-10.90461,-37.09721,ponto
+2014-02-03,,Aracaju,OLARIA,,,Roubo a ônibus,-10.90461,-37.09721,ponto
+2014-02-03,,Aracaju,OLARIA,SANTA GLEIDE,,Roubo a ônibus,-10.90368,-37.09785,ponto
+2014-02-03,,Aracaju,SOLEDADE,,,Roubo de veículo,-10.87942,-37.09027,ponto
+2014-02-03,,Aracaju,SÃO JOSÉ,RIACHUELO,,Roubo de veículo,-10.92112,-37.05657,ponto
+2014-02-03,,Aracaju,SÃO JOSÉ,RIACHUELO,,Roubo de veículo,-10.92112,-37.05658,ponto
+2014-02-03,,Canindé de São Francisco,PORTELINHA,PRÓXIMO A CASA DO VEREADOR VALDIR,,Roubo de veículo,-9.65939,-37.78873,ponto
+2014-02-03,,Canindé de São Francisco,PORTELINHA,PRÓXIMO A CASA DO VEREADOR VALDIR,,Roubo de veículo,-9.65940,-37.78874,ponto
+2014-02-04,,Aracaju,COROA DO MEIO,ALOISIO CAMPOS,,Roubo a ônibus,-10.97549,-37.04675,ponto
+2014-02-04,,Aracaju,COROA DO MEIO,ALOISIO CAMPOS,,Roubo a ônibus,-10.97550,-37.04675,ponto
+2014-02-04,,Aracaju,COROA DO MEIO,em frente a NOSSA ACADEMIA,,Roubo de veículo,-10.96832,-37.04239,ponto
+2014-02-04,,Aracaju,JOSÉ CONRADO DE ARAÚJO,SANTA GLEIDE - DOM PEDRO,,Roubo a ônibus,-10.90432,-37.08912,ponto
+2014-02-04,,Aracaju,JOSÉ CONRADO DE ARAÚJO,SANTA GLEIDE - DOM PEDRO,,Roubo a ônibus,-10.90433,-37.08912,ponto
+2014-02-04,,Aracaju,José Conrado de Araújo,SÃO PAULO,,Roubo a ônibus,-10.90562,-37.08090,ponto
+2014-02-04,,Aracaju,OLARIA,EDUARDO ONÓRIO DE SOUZA,,Roubo de veículo,-10.90373,-37.09816,ponto
+2014-02-04,,Aracaju,SANTOS DUMONT,JONALDO BOMFIM,,Roubo a ônibus,-10.89415,-37.08360,ponto
+2014-02-04,,Aracaju,SANTOS DUMONT,JONALDO BOMFIM,,Roubo a ônibus,-10.89415,-37.08361,ponto
+2014-02-04,,Canindé de São Francisco,PROJETO CALIFORNIA,,,Roubo de veículo,-9.65939,-37.78873,ponto
+2014-02-04,,Canindé de São Francisco,PROJETO CALIFORNIA,,,Roubo de veículo,-9.65940,-37.78874,ponto
+2014-02-04,,Frei Paulo,POVOADO ALAGADIÇO,ESTRADA DA FAZENDA ONÇA,,Roubo de veículo,-10.54978,-37.53389,ponto
+2014-02-04,,Nossa Senhora do Socorro,ALBANO FRANCO,RUA 5,,Roubo de veículo,-10.86734,-37.09511,ponto
+2014-02-05,,Aracaju,CAPUCHO,TANCREDO NEVES,,Roubo a ônibus,-10.91049,-37.09091,ponto
+2014-02-05,,Aracaju,DEZOITO DO FORTE,MARANHÃO,,Roubo a ônibus,-10.90330,-37.06951,ponto
+2014-02-05,,Aracaju,DEZOITO DO FORTE,MARANHÃO,,Roubo a ônibus,-10.90331,-37.06951,ponto
+2014-02-05,,Aracaju,OLARIA,VENEZA I,,Roubo a ônibus,-10.90591,-37.09487,ponto
+2014-02-05,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-02-05,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-02-06,,Aracaju,JARDIM CENTENÁRIO,,,Roubo a ônibus,-10.89661,-37.09522,ponto
+2014-02-06,,Aracaju,JOSÉ CONRADO DE ARAÚJO,DOM PEDRO,,Roubo a ônibus,-10.90432,-37.08912,ponto
+2014-02-06,,Aracaju,JOSÉ CONRADO DE ARAÚJO,DOM PEDRO,,Roubo a ônibus,-10.90433,-37.08912,ponto
+2014-02-06,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87690,-37.07825,ponto
+2014-02-06,,Lagarto,CENTRO,CONTORO II,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-02-06,,Umbaúba,centro,,,Roubo de veículo,-11.38222,-37.66101,ponto
+2014-02-07,,Aracaju,DEZOITO DO FORTE,,,Roubo a ônibus,-10.88744,-37.08174,ponto
+2014-02-07,,Aracaju,DEZOITO DO FORTE,,,Roubo a ônibus,-10.88745,-37.08175,ponto
+2014-02-07,,Aracaju,FAROLÂNDIA,BEIRA MAR,,Roubo de veículo,-10.97131,-37.05575,ponto
+2014-02-07,,Aracaju,FAROLÂNDIA,BEIRA MAR,,Roubo de veículo,-10.97132,-37.05575,ponto
+2014-02-07,,Aracaju,INDUSTRIAL,,,Roubo de veículo,-10.89464,-37.04939,ponto
+2014-02-07,,Aracaju,INDUSTRIAL,,,Roubo de veículo,-10.89464,-37.04939,ponto
+2014-02-07,,Aracaju,INDUSTRIAL,,,Roubo de veículo,-10.89688,-37.04928,ponto
+2014-02-07,,Aracaju,INDUSTRIAL,,,Roubo de veículo,-10.89689,-37.04928,ponto
+2014-02-07,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-02-07,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-02-07,,Aracaju,ZONA DE EXPANSÃO,"01, LOT. HORTO DO CARVALHO - ARUANDA",,Roubo de veículo,-11.01061,-37.07732,ponto
+2014-02-07,,Aracaju,ZONA DE EXPANSÃO,"01, LOT. HORTO DO CARVALHO - ARUANDA",,Roubo de veículo,-11.01061,-37.07733,ponto
+2014-02-07,,Canindé de São Francisco,,ROD. QUE LIGA CANINDE DE SÃO FRANCISCO,,Roubo de veículo,-9.65939,-37.78873,ponto
+2014-02-07,,Canindé de São Francisco,,ROD. QUE LIGA CANINDE DE SÃO FRANCISCO,,Roubo de veículo,-9.65940,-37.78874,ponto
+2014-02-07,,Capela,POVOADO MIRANDA,,,Roubo de veículo,-10.51207,-37.05246,ponto
+2014-02-07,,Itabaianinha,CONVENIÊNCIA,PRÓXIMO A GRIPON,,Roubo de veículo,-11.27719,-37.78740,ponto
+2014-02-07,,Itabaianinha,COVENIÊNCIA,,,Roubo de veículo,-11.27719,-37.78740,ponto
+2014-02-07,,Lagarto,CENTRO,NAS PROXIMIDADES DO MOTEL,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-02-07,,Nossa Senhora das Dores,SACO JATOBÁ,SACO DE CAÇULA- NA PRAÇA,,Roubo de veículo,-10.49284,-37.19751,ponto
+2014-02-07,,Porto da Folha,LAGOA DO RANCHO,CRAIBEIRO,,Roubo de veículo,-9.91066,-37.27951,ponto
+2014-02-07,,Porto da Folha,LAGOA DO RANCHO,CRAIBEIRO,,Roubo de veículo,-9.91067,-37.27951,ponto
+2014-02-08,,Aracaju,CAPUCHO,TANCREDO NEVES,,Roubo a ônibus,-10.91049,-37.09091,ponto
+2014-02-08,,Aracaju,CENTRO,ITABAIANINHA,,Roubo de veículo,-10.91189,-37.05067,ponto
+2014-02-08,,Aracaju,CENTRO,ITABAIANINHA,,Roubo de veículo,-10.91190,-37.05066,ponto
+2014-02-08,,Aracaju,JABOTIANA,ESTRADA DA CABRITA,,Roubo de veículo,-10.94555,-37.08992,ponto
+2014-02-08,,Aracaju,JABOTIANA,ESTRADA DA CABRITA,,Roubo de veículo,-10.94556,-37.08992,ponto
+2014-02-08,,Aracaju,JOSÉ CONRADO DE ARAÚJO,SÃO PAULO,,Roubo a ônibus,-10.90562,-37.08090,ponto
+2014-02-08,,Aracaju,OLARIA,ALCIDES FONTES - VENEZA I,,Roubo a ônibus,-10.90591,-37.09487,ponto
+2014-02-08,,Aracaju,PORTO DANTAS,COQUEIRAL,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-02-08,,Aracaju,SIQUEIRA CAMPOS,,,Roubo de veículo,-10.90966,-37.06917,ponto
+2014-02-08,,Aracaju,SIQUEIRA CAMPOS,,,Roubo de veículo,-10.90967,-37.06916,ponto
+2014-02-08,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM I,101,,Roubo a ônibus,-10.89212,-37.14402,ponto
+2014-02-08,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM I,101,,Roubo a ônibus,-10.89213,-37.14402,ponto
+2014-02-08,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE SÃO JOSÉ,,,Roubo a ônibus,-10.89712,-37.10677,ponto
+2014-02-08,,Nossa Senhora do Socorro,LOTEAMENTO SANTA CECÍLIA,,,Roubo de veículo,-10.88927,-37.12795,ponto
+2014-02-08,,Ribeirópolis,,PROX A CLINICA DE DR. ROBERTO,,Roubo de veículo,-10.53817,-37.43760,ponto
+2014-02-08,,Ribeirópolis,,PROX A CLINICA DE DR. ROBERTO,,Roubo de veículo,-10.53817,-37.43760,ponto
+2014-02-09,,Aracaju,AEROPORTO,,,Roubo de veículo,-10.98999,-37.07147,ponto
+2014-02-09,,Aracaju,AEROPORTO,,,Roubo de veículo,-10.99000,-37.07147,ponto
+2014-02-09,,Aracaju,CAPUCHO,ACRE,,Roubo a ônibus,-10.91049,-37.09091,ponto
+2014-02-09,,Aracaju,COROA DO MEIO,NA RUA LATERAL DA IGREJA NOSSA SENHORA DE GUADALUPE,,Roubo de veículo,-10.97168,-37.04254,ponto
+2014-02-09,,Aracaju,COROA DO MEIO,NA RUA LATERAL DA IGREJA NOSSA SENHORA DE GUADALUPE,,Roubo de veículo,-10.97168,-37.04254,ponto
+2014-02-09,,Aracaju,OLARIA,MATADOURO,,Roubo a ônibus,-10.90368,-37.09785,ponto
+2014-02-09,,Aracaju,PONTO NOVO,SÃO JOÃO BATISTA - CASTELO BRANCO,,Roubo a ônibus,-10.92949,-37.07723,ponto
+2014-02-09,,Aracaju,PONTO NOVO,SÃO JOÃO BATISTA - CASTELO BRANCO,,Roubo a ônibus,-10.92950,-37.07722,ponto
+2014-02-09,,Aracaju,SANTA MARIA,,,Roubo de veículo,-10.99150,-37.10134,ponto
+2014-02-09,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89415,-37.08360,ponto
+2014-02-09,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89415,-37.08361,ponto
+2014-02-09,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89392,-37.08625,ponto
+2014-02-09,,Aracaju,SIQUEIRA CAMPOS,MARIANO SALMERON,,Roubo a ônibus,-10.91110,-37.07165,ponto
+2014-02-09,,Aracaju,SIQUEIRA CAMPOS,MARIANO SALMERON,,Roubo a ônibus,-10.91110,-37.07166,ponto
+2014-02-09,,Nossa Senhora das Dores,,D. CONJUNTO JAUME FIGUEIREDO,,Roubo de veículo,-10.49284,-37.19751,ponto
+2014-02-09,,São Cristóvão,ROSA ELZE,JOÃO BEBE ÁGUA,,Roubo a ônibus,-10.92801,-37.11113,ponto
+2014-02-10,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87690,-37.07825,ponto
+2014-02-10,,Aracaju,OLARIA,,,Roubo de veículo,-10.90433,-37.09774,ponto
+2014-02-10,,Aracaju,OLARIA,,,Roubo de veículo,-10.90434,-37.09774,ponto
+2014-02-10,,Aracaju,SALGADO FILHO,FRANCISCO PORTO,,Roubo a ônibus,-10.93111,-37.05887,ponto
+2014-02-10,,Aracaju,SANTO ANTÔNIO,,,Roubo a ônibus,-10.90279,-37.05828,ponto
+2014-02-10,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89415,-37.08360,ponto
+2014-02-10,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89415,-37.08361,ponto
+2014-02-10,,Aracaju,SANTOS DUMONT,C,,Roubo de veículo,-10.89419,-37.08396,ponto
+2014-02-10,,Aracaju,SANTOS DUMONT,C,,Roubo de veículo,-10.89420,-37.08395,ponto
+2014-02-10,,Estância,CENTRO,SOL NASCETE,,Roubo de veículo,-11.26881,-37.44269,ponto
+2014-02-10,,Maruim,CENTRO,,,Roubo a ônibus,-10.73748,-37.08303,ponto
+2014-02-10,,Maruim,CENTRO,,,Roubo a ônibus,-10.73748,-37.08303,ponto
+2014-02-11,,Aracaju,CAPUCHO,,,Roubo a ônibus,-10.91006,-37.08938,ponto
+2014-02-11,,Aracaju,CAPUCHO,,,Roubo a ônibus,-10.91007,-37.08938,ponto
+2014-02-11,,Aracaju,CIRURGIA,MAYNARD,,Roubo de veículo,-10.91744,-37.06117,ponto
+2014-02-11,,Aracaju,CIRURGIA,MAYNARD,,Roubo de veículo,-10.91744,-37.06117,ponto
+2014-02-11,,Aracaju,JOSÉ CONRADO DE ARAÚJO,,,Roubo a ônibus,-10.90586,-37.09492,ponto
+2014-02-11,,Aracaju,JOSÉ CONRADO DE ARAÚJO,,,Roubo a ônibus,-10.90586,-37.09492,ponto
+2014-02-11,,Aracaju,JOSÉ CONRADO DE ARAÚJO,DOM PEDRO,,Roubo a ônibus,-10.90432,-37.08912,ponto
+2014-02-11,,Aracaju,JOSÉ CONRADO DE ARAÚJO,DOM PEDRO,,Roubo a ônibus,-10.90433,-37.08912,ponto
+2014-02-11,,Aracaju,SANTA MARIA,PRINCIPAL,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-02-11,,Aracaju,SIQUEIRA CAMPOS,ACRE,,Roubo de veículo,-10.91431,-37.07279,ponto
+2014-02-11,,Aracaju,SIQUEIRA CAMPOS,ACRE,,Roubo de veículo,-10.91431,-37.07280,ponto
+2014-02-11,,Aracaju,SIQUEIRA CAMPOS,BAHIA,,Roubo de veículo,-10.91428,-37.07091,ponto
+2014-02-11,,Carira,CAMPOS NOVOS,POVOADO CAMPOS NOVO,,Roubo de veículo,-10.35418,-37.69300,ponto
+2014-02-11,,Estância,POVOADO DIZILENA,,,Roubo de veículo,-11.26881,-37.44269,ponto
+2014-02-11,,Nossa Senhora do Socorro,BR-101,,,Roubo a ônibus,-10.90174,-37.14263,ponto
+2014-02-11,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM PIABETA,,,Roubo a ônibus,-10.83434,-37.05269,ponto
+2014-02-11,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM PIABETA,,,Roubo a ônibus,-10.83434,-37.05270,ponto
+2014-02-11,,Rosário do Catete,,,,Roubo de veículo,-10.69758,-37.03213,ponto
+2014-02-12,,Aracaju,CAPUCHO,,,Roubo a ônibus,-10.91049,-37.09091,ponto
+2014-02-12,,Aracaju,JOSÉ CONRADO DE ARAÚJO,,,Roubo a ônibus,-10.90562,-37.08090,ponto
+2014-02-12,,Aracaju,SIQUEIRA CAMPOS,GUANABARA,,Roubo de veículo,-10.91848,-37.07345,ponto
+2014-02-12,,Capela,CENTRO,NAS PROXIMIDADES DA PREFEITURA,,Roubo de veículo,-10.51207,-37.05246,ponto
+2014-02-12,,Lagarto,,Pov. Mariquita,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-02-12,,Nossa Senhora do Socorro,ALBANO FRANCO,PRINCIPAL,,Roubo a ônibus,-10.86734,-37.09511,ponto
+2014-02-12,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM I,LOTEAMENTO JARDIM I,,Roubo de veículo,-10.89212,-37.14402,ponto
+2014-02-12,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM I,LOTEAMENTO JARDIM I,,Roubo de veículo,-10.89213,-37.14402,ponto
+2014-02-12,,Nossa Senhora do Socorro,MARCOS FREIRE II,,,Roubo a ônibus,-10.85404,-37.05872,ponto
+2014-02-12,,Nossa Senhora do Socorro,MARCOS FREIRE II,,,Roubo a ônibus,-10.85405,-37.05872,ponto
+2014-02-13,,Aracaju,GETÚLIO VARGAS,ENGENHEIRO GENTIL TAVARES,,Roubo a ônibus,-10.90849,-37.06269,ponto
+2014-02-13,,Aracaju,JOSÉ CONRADO DE ARAÚJO,ALCIDES FONTES,,Roubo a ônibus,-10.90562,-37.08090,ponto
+2014-02-13,,Aracaju,SANTOS DUMONT,MARANHÃO,,Roubo a ônibus,-10.90217,-37.07968,ponto
+2014-02-13,,Aracaju,ZONA DE EXPANSÃO,ARUANA,,Roubo a ônibus,-11.01061,-37.07732,ponto
+2014-02-13,,Aracaju,ZONA DE EXPANSÃO,ARUANA,,Roubo a ônibus,-11.01061,-37.07733,ponto
+2014-02-13,,Lagarto,,NO TREVO QUE DA ACESSO A RIACHÃO DO DANTAS,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-02-13,,Lagarto,CENTRO,,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-02-14,,Aracaju,JOSÉ CONRADO DE ARAÚJO,,,Roubo a ônibus,-10.90562,-37.08090,ponto
+2014-02-14,,Siriri,,,,Roubo de veículo,-10.61467,-37.11938,ponto
+2014-02-14,,Siriri,,,,Roubo de veículo,-10.61468,-37.11938,ponto
+2014-02-14,,Siriri,POVOADO PIRANHAS,POÇO SZ 563,,Roubo de veículo,-10.61467,-37.11938,ponto
+2014-02-14,,Siriri,POVOADO PIRANHAS,POÇO SZ 563,,Roubo de veículo,-10.61468,-37.11938,ponto
+2014-02-15,,Aracaju,BUGIO,SANTA GLEIDE,,Roubo a ônibus,-10.89425,-37.09842,ponto
+2014-02-15,,Aracaju,BUGIO,SANTA GLEIDE,,Roubo a ônibus,-10.89426,-37.09842,ponto
+2014-02-15,,Aracaju,Bugio,,,Roubo de veículo,-10.89116,-37.09575,ponto
+2014-02-15,,Aracaju,JOSÉ CONRADO DE ARAÚJO,MARANHÃO - DOM PEDRO,,Roubo a ônibus,-10.90432,-37.08912,ponto
+2014-02-15,,Aracaju,JOSÉ CONRADO DE ARAÚJO,MARANHÃO - DOM PEDRO,,Roubo a ônibus,-10.90433,-37.08912,ponto
+2014-02-15,,Aracaju,JOSÉ CONRADO DE ARAÚJO,OSVALDO ARANHA,,Roubo a ônibus,-10.90562,-37.08090,ponto
+2014-02-15,,Aracaju,LUZIA,,,Roubo de veículo,-10.93748,-37.06669,ponto
+2014-02-15,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89415,-37.08360,ponto
+2014-02-15,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89415,-37.08361,ponto
+2014-02-15,,Campo do Brito,,GARANGAU,,Roubo de veículo,-10.72999,-37.49563,ponto
+2014-02-15,,Campo do Brito,,GARANGAU,,Roubo de veículo,-10.73000,-37.49563,ponto
+2014-02-15,,Capela,,PIRUNGA,,Roubo de veículo,-10.51207,-37.05246,ponto
+2014-02-15,,Capela,,PIRUNGA,,Roubo de veículo,-10.51207,-37.05246,ponto
+2014-02-15,,Carmópolis,,AGUADA,,Roubo de veículo,-10.65059,-36.99046,ponto
+2014-02-15,,Carmópolis,,AGUADA,,Roubo de veículo,-10.65059,-36.99047,ponto
+2014-02-15,,Lagarto,Cidade Nova,SÃO JOSÉ,,Roubo de veículo,-10.88590,-37.07223,ponto
+2014-02-15,,Lagarto,Cidade Nova,SÃO JOSÉ,,Roubo de veículo,-10.88590,-37.07224,ponto
+2014-02-15,,Nossa Senhora do Socorro,CENTRO,,,Roubo a ônibus,-10.85469,-37.12796,ponto
+2014-02-15,,Nossa Senhora do Socorro,CENTRO,,,Roubo a ônibus,-10.85470,-37.12796,ponto
+2014-02-15,,Nossa Senhora do Socorro,MARCOS FREIRE I,,,Roubo a ônibus,-10.85149,-37.07251,ponto
+2014-02-15,,Nossa Senhora do Socorro,TAIÇOCA DE DENTRO,,,Roubo de veículo,-10.83170,-37.07376,ponto
+2014-02-15,,Nossa Senhora do Socorro,TAIÇOCA DE DENTRO,,,Roubo de veículo,-10.83170,-37.07376,ponto
+2014-02-16,,Aracaju,Coroa do Meio,VALDEMAR SILVA CARVALHO,,Roubo de veículo,-10.96652,-37.04277,ponto
+2014-02-16,,Aracaju,Porto Dantas,PRINCIPAL,,Roubo de veículo,-10.87341,-37.05440,ponto
+2014-02-16,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-02-16,,Aracaju,SANTOS DUMONT,SÃO FRANCISCO DE ASSIS,,Roubo a ônibus,-10.90528,-37.07284,ponto
+2014-02-16,,Areia Branca,POVOADO CAFUZ,BR-235,,Roubo de veículo,-10.76599,-37.30147,ponto
+2014-02-16,,Capela,CENTRO,DO BREJO,,Roubo de veículo,-10.51207,-37.05246,ponto
+2014-02-16,,Lagarto,Povoado Gameleiro,"ZONA RURAL, ESTRADA DA IGREJA",,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-02-17,,Aracaju,CAPUCHO,TANCREDO NEVES,,Roubo a ônibus,-10.91049,-37.09091,ponto
+2014-02-17,,Aracaju,GETÚLIO VARGAS,PORTO DA FOLHA,,Roubo de veículo,-10.91346,-37.06345,ponto
+2014-02-17,,Aracaju,GETÚLIO VARGAS,PORTO DA FOLHA,,Roubo de veículo,-10.91346,-37.06346,ponto
+2014-02-17,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89415,-37.08360,ponto
+2014-02-17,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89415,-37.08361,ponto
+2014-02-17,,Aracaju,SÃO JOSÉ,DOM JOSÉ TOMAS,,Roubo de veículo,-10.92191,-37.04943,ponto
+2014-02-17,,Itabaianinha,,DISPENSA,,Roubo de veículo,-11.27719,-37.78740,ponto
+2014-02-17,,Lagarto,POVOADO Fazenda Grande,Pov. Fazenda Grande,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-02-17,,São Cristóvão,ROSA ELZE,C - EDUARDO GOMES,,Roubo a ônibus,-10.93637,-37.12298,ponto
+2014-02-17,,Umbaúba,CENTRO,MANOEL DIONISIO FONTES,,Roubo de veículo,-11.38222,-37.66101,ponto
+2014-02-18,,Aracaju,CAPUCHO,,,Roubo a ônibus,-10.91049,-37.09091,ponto
+2014-02-18,,Aracaju,CAPUCHO,TANCREDO NEVES,,Roubo a ônibus,-10.91049,-37.09091,ponto
+2014-02-18,,Aracaju,Santa Maria,17 DE MARÇO,,Roubo de veículo,-10.99150,-37.10134,ponto
+2014-02-18,,Itabaianinha,POVOADO TABOCA,PRÓXIMO AO MOTEL CONHECIDO POR AZULÃO,,Roubo de veículo,-11.27719,-37.78740,ponto
+2014-02-18,,Lagarto,Povoado Quilombo,,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-02-18,,Nossa Senhora do Socorro,NOVO HORIZONTE,,,Roubo a ônibus,-10.83980,-37.07612,ponto
+2014-02-18,,Nossa Senhora do Socorro,NOVO HORIZONTE,,,Roubo a ônibus,-10.83980,-37.07612,ponto
+2014-02-18,,Riachão do Dantas,CENTRO,JOEL FONTES COSTA,,Roubo de veículo,-11.06853,-37.72631,ponto
+2014-02-18,,Riachão do Dantas,CENTRO,JOEL FONTES COSTA,,Roubo de veículo,-11.06853,-37.72632,ponto
+2014-02-18,,São Cristóvão,ROSA ELZE,C,,Roubo a ônibus,-10.92801,-37.11113,ponto
+2014-02-18,,São Cristóvão,ROSA MARIA,,,Roubo a ônibus,-10.92982,-37.11405,ponto
+2014-02-19,,Aracaju,BUGIO,B1,,Roubo de veículo,-10.89077,-37.09437,ponto
+2014-02-19,,Aracaju,BUGIO,B1,,Roubo de veículo,-10.89077,-37.09437,ponto
+2014-02-19,,Aracaju,CIRURGIA,DOM BOSCO,,Roubo de veículo,-10.91625,-37.06068,ponto
+2014-02-19,,Aracaju,COROA DO MEIO,,,Roubo a ônibus,-10.97150,-37.04331,ponto
+2014-02-19,,Aracaju,COROA DO MEIO,,,Roubo a ônibus,-10.97150,-37.04332,ponto
+2014-02-19,,Aracaju,JOSÉ CONRADO DE ARAÚJO,AO LADO DA EXPOSIÇÃO AGROPECUÁ,,Roubo de veículo,-10.90562,-37.08090,ponto
+2014-02-19,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO. CONJ ALMIRANTE TAMANDARÉ,,Roubo a ônibus,-10.88970,-37.08234,ponto
+2014-02-19,,Itabaiana,CENTRO,CONJ. DA CAIXA D`AGUA,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-02-19,,Itabaiana,CENTRO,CONJ. DA CAIXA D`AGUA,,Roubo de veículo,-10.68595,-37.42503,ponto
+2014-02-19,,Itabaiana,POVOADO BARRO PRETO,Pov. Barro Preto,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-02-19,,Itabaiana,POVOADO BARRO PRETO,Pov. Barro Preto,,Roubo de veículo,-10.68595,-37.42503,ponto
+2014-02-19,,Laranjeiras,CENTRO,ENGENHEIRO XAVANTE,,Roubo de veículo,-10.80206,-37.16194,ponto
+2014-02-19,,Nossa Senhora do Socorro,LOTEAMENTO GUAJARÁ,101,,Roubo a ônibus,-10.90023,-37.15790,ponto
+2014-02-19,,Nossa Senhora do Socorro,LOTEAMENTO GUAJARÁ,101,,Roubo a ônibus,-10.90023,-37.15791,ponto
+2014-02-19,,São Cristóvão,ROSA ELZE,,,Roubo a ônibus,-10.92801,-37.11113,ponto
+2014-02-19,,São Cristóvão,ROSA ELZE,,,Roubo a ônibus,-10.93637,-37.12298,ponto
+2014-02-20,,Aracaju,AEROPORTO,A,,Roubo a ônibus,-10.99036,-37.07191,ponto
+2014-02-20,,Aracaju,DEZOITO DO FORTE,,,Roubo de veículo,-10.89975,-37.06752,ponto
+2014-02-20,,Aracaju,Dezoito do Forte,,,Roubo de veículo,-10.90062,-37.06841,ponto
+2014-02-20,,Aracaju,JOSÉ CONRADO DE ARAÚJO,MARANHÃO,,Roubo a ônibus,-10.90562,-37.08090,ponto
+2014-02-20,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89415,-37.08360,ponto
+2014-02-20,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89415,-37.08361,ponto
+2014-02-20,,Aracaju,SIQUEIRA CAMPOS,RIO GRANDE DO SUL,,Roubo de veículo,-10.91268,-37.06934,ponto
+2014-02-20,,Aracaju,SIQUEIRA CAMPOS,SEMAFORO DA AV. DESMB. MAYNARD,,Roubo de veículo,-10.91890,-37.07180,ponto
+2014-02-20,,Lagarto,CENTRO,CONTORNO,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-02-20,,Nossa Senhora do Socorro,ALBANO FRANCO,,,Roubo a ônibus,-10.86734,-37.09511,ponto
+2014-02-20,,São Cristóvão,ROSA ELZE,,,Roubo a ônibus,-10.92801,-37.11113,ponto
+2014-02-21,,Aracaju,AMÉRICA,CUBA,,Roubo de veículo,-10.91357,-37.08223,ponto
+2014-02-21,,Aracaju,JOSÉ CONRADO DE ARAÚJO,DOM PEDRO,,Roubo a ônibus,-10.90432,-37.08912,ponto
+2014-02-21,,Aracaju,JOSÉ CONRADO DE ARAÚJO,DOM PEDRO,,Roubo a ônibus,-10.90433,-37.08912,ponto
+2014-02-21,,Aracaju,LUZIA,PASTOR JASON DE OLIVEIRA DOS ANJOS,,Roubo de veículo,-10.93792,-37.06605,ponto
+2014-02-21,,Aracaju,LUZIA,PASTOR JASON DE OLIVEIRA DOS ANJOS,,Roubo de veículo,-10.93792,-37.06606,ponto
+2014-02-21,,Divina Pastora,POVOADO BONFIM,PRAÇA ANTÔNIO CARLOS,,Roubo de veículo,-10.67592,-37.15378,ponto
+2014-02-21,,Divina Pastora,POVOADO BONFIM,PRAÇA ANTÔNIO CARLOS,,Roubo de veículo,-10.67593,-37.15378,ponto
+2014-02-21,,Lagarto,CENTRO,DO RIACHÃO,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-02-21,,Nossa Senhora do Socorro,ESTIVA,,,Roubo de veículo,-10.85831,-37.14341,ponto
+2014-02-21,,Nossa Senhora do Socorro,MARCOS FREIRE I,PERIMETRAL A,,Roubo de veículo,-10.85149,-37.07251,ponto
+2014-02-21,,São Cristóvão,LUIZ ALVES I,JOÃO BEBE AGUA,,Roubo a ônibus,-10.94138,-37.12670,ponto
+2014-02-21,,Tobias Barreto,CENTRO,A,,Roubo de veículo,-11.18279,-38.00083,ponto
+2014-02-22,,Aracaju,ATALAIA,ROTARY,,Roubo de veículo,-10.98714,-37.05220,ponto
+2014-02-22,,Aracaju,ATALAIA,ROTARY,,Roubo de veículo,-10.98714,-37.05221,ponto
+2014-02-22,,Aracaju,JOSÉ CONRADO DE ARAÚJO,OSVALDO ARANHA,,Roubo a ônibus,-10.90562,-37.08090,ponto
+2014-02-22,,Aracaju,PONTO NOVO,ANTÔNIO ALEXANDRE MENEZES,,Roubo de veículo,-10.93486,-37.07443,ponto
+2014-02-22,,Aracaju,PONTO NOVO,ANTÔNIO ALEXANDRE MENEZES,,Roubo de veículo,-10.93486,-37.07444,ponto
+2014-02-22,,Aracaju,SANTOS DUMONT,EVERTON COELHO,,Roubo de veículo,-10.90040,-37.07734,ponto
+2014-02-22,,Aracaju,SANTOS DUMONT,EVERTON COELHO,,Roubo de veículo,-10.90040,-37.07735,ponto
+2014-02-22,,Aracaju,SÃO JOSÉ,HERMES FONTES,,Roubo de veículo,-10.92203,-37.05770,ponto
+2014-02-22,,Monte Alegre de Sergipe,CENTRO,PRÓXIMO A DELEGACIA,,Roubo de veículo,-10.02681,-37.55886,ponto
+2014-02-22,,Monte Alegre de Sergipe,CENTRO,PRÓXIMO A DELEGACIA,,Roubo de veículo,-10.02681,-37.55887,ponto
+2014-02-22,,Nossa Senhora do Socorro,JOÃO ALVES FILHO,,,Roubo a ônibus,-10.85927,-37.08266,ponto
+2014-02-22,,Salgado,POVOADO RIACHÃO DO TETÉ,,,Roubo de veículo,-11.02616,-37.47766,ponto
+2014-02-23,,Aquidabã,CENTRO,LEONOR FRANCO,,Roubo de veículo,-10.28555,-37.01983,ponto
+2014-02-23,,Aracaju,CAPUCHO,TANCREDO NEVES,,Roubo a ônibus,-10.91049,-37.09091,ponto
+2014-02-23,,Aracaju,JOSÉ CONRADO DE ARAÚJO,MARANHÃO,,Roubo de veículo,-10.90562,-37.08090,ponto
+2014-02-23,,Aracaju,JOSÉ CONRADO DE ARAÚJO,OSVALDO ARANHA,,Roubo a ônibus,-10.90562,-37.08090,ponto
+2014-02-23,,Aracaju,JOSÉ CONRADO DE ARAÚJO,OSVALDO ARANHA,,Roubo a ônibus,-10.90562,-37.08090,ponto
+2014-02-23,,Aracaju,SANTOS DUMONT,MARANHÃO,,Roubo a ônibus,-10.90344,-37.07559,ponto
+2014-02-23,,Aracaju,SANTOS DUMONT,MARANHÃO,,Roubo a ônibus,-10.90344,-37.07559,ponto
+2014-02-23,,Aracaju,SIQUEIRA CAMPOS,ACRE,,Roubo a ônibus,-10.90498,-37.07300,ponto
+2014-02-23,,Arauá,,COLÔNIA SUCUPIRA,,Roubo de veículo,-11.26400,-37.61935,ponto
+2014-02-23,,Arauá,,COLÔNIA SUCUPIRA,,Roubo de veículo,-11.26401,-37.61936,ponto
+2014-02-23,,Arauá,POVOADO COLÔNIA SUCUPIRA,POVOADO COLÔNIA SUCUPIRA,,Roubo de veículo,-11.26400,-37.61935,ponto
+2014-02-23,,Arauá,POVOADO COLÔNIA SUCUPIRA,POVOADO COLÔNIA SUCUPIRA,,Roubo de veículo,-11.26401,-37.61936,ponto
+2014-02-23,,Rosário do Catete,,DA PALHA- POV TAMANDARÉ,,Roubo de veículo,-10.69758,-37.03213,ponto
+2014-02-23,,São Cristóvão,ROSA ELZE,EDUARDO GOMES,,Roubo a ônibus,-10.93637,-37.12298,ponto
+2014-02-24,,Aracaju,SANTO ANTÔNIO,AIRTON TELES,,Roubo a ônibus,-10.90543,-37.05679,ponto
+2014-02-24,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89415,-37.08360,ponto
+2014-02-24,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89415,-37.08361,ponto
+2014-02-24,,Aracaju,SIQUEIRA CAMPOS,MARIANO SALMERON,,Roubo a ônibus,-10.91116,-37.07155,ponto
+2014-02-24,,Aracaju,SIQUEIRA CAMPOS,MARIANO SALMERON,,Roubo a ônibus,-10.91116,-37.07155,ponto
+2014-02-24,,Lagarto,POVOADO Cidade Nova,Pov. Cidade Nova,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-02-24,,Laranjeiras,POVOADO PEDRA BRANCA,101,,Roubo de veículo,-10.80206,-37.16194,ponto
+2014-02-24,,Nossa Senhora do Socorro,MARCOS FREIRE II,PERIMETRAL C CJ MFREIRE II,,Roubo de veículo,-10.85404,-37.05872,ponto
+2014-02-24,,Nossa Senhora do Socorro,MARCOS FREIRE II,PERIMETRAL C CJ MFREIRE II,,Roubo de veículo,-10.85405,-37.05872,ponto
+2014-02-25,,Aracaju,SANTOS DUMONT,.EUCLIDES FIGUEIREDO,,Roubo de veículo,-10.89415,-37.08360,ponto
+2014-02-25,,Aracaju,SANTOS DUMONT,.EUCLIDES FIGUEIREDO,,Roubo de veículo,-10.89415,-37.08361,ponto
+2014-02-25,,Aracaju,SÃO CONRADO,GASODUTO,,Roubo de veículo,-10.96742,-37.08258,ponto
+2014-02-25,,Aracaju,SÃO CONRADO,GASODUTO,,Roubo de veículo,-10.96743,-37.08258,ponto
+2014-02-25,,Cristinápolis,CENTRO,AUGUSTO ALVES DO NASCIMENTO,,Roubo de veículo,-11.47715,-37.75415,ponto
+2014-02-25,,Cristinápolis,CENTRO,AUGUSTO ALVES DO NASCIMENTO,,Roubo de veículo,-11.47716,-37.75415,ponto
+2014-02-25,,Salgado,,DEPOIS DO POVOADO SAPE,,Roubo de veículo,-11.02616,-37.47766,ponto
+2014-02-25,,São Cristóvão,ROSA ELZE,JOÃO BEBE ÁGUA - EDUARDO GOMES,,Roubo a ônibus,-10.93637,-37.12298,ponto
+2014-02-26,,Aracaju,Dezoito do Forte,PROXIMO AO 28º BATALHÃO DE CAÇADORES,,Roubo de veículo,-10.90184,-37.06856,ponto
+2014-02-26,,Aracaju,OLARIA,IRMÃ DULCE - VENEZA,,Roubo de veículo,-10.90468,-37.09630,ponto
+2014-02-26,,Aracaju,OLARIA,IRMÃ DULCE - VENEZA,,Roubo de veículo,-10.90469,-37.09630,ponto
+2014-02-26,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89415,-37.08360,ponto
+2014-02-26,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89415,-37.08361,ponto
+2014-02-26,,Aracaju,SIQUEIRA CAMPOS,MARANHÃO,,Roubo a ônibus,-10.90908,-37.07108,ponto
+2014-02-26,,Aracaju,SIQUEIRA CAMPOS,MARIANO SALMERON,,Roubo a ônibus,-10.91121,-37.07149,ponto
+2014-02-26,,Aracaju,SIQUEIRA CAMPOS,PERNAMBUCO,,Roubo de veículo,-10.91257,-37.06940,ponto
+2014-02-26,,Lagarto,CENTRO,DA CARIDADE,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-02-26,,Nossa Senhora do Socorro,ALBANO FRANCO,,,Roubo a ônibus,-10.86734,-37.09511,ponto
+2014-02-26,,Poço Redondo,CENTRO,,,Roubo de veículo,-9.80581,-37.68490,ponto
+2014-02-26,,Siriri,,SIRIRIZINHO,,Roubo de veículo,-10.61467,-37.11938,ponto
+2014-02-26,,Siriri,,SIRIRIZINHO,,Roubo de veículo,-10.61468,-37.11938,ponto
+2014-02-27,,Aracaju,CENTRO,PRAÇA DO CEMITÉRIO SANTA ISABEL,,Roubo de veículo,-10.90478,-37.05457,ponto
+2014-02-27,,Aracaju,DEZOITO DO FORTE,MARANHÃO,,Roubo a ônibus,-10.90305,-37.06991,ponto
+2014-02-27,,Aracaju,JOSÉ CONRADO DE ARAÚJO,ALAGOAS,,Roubo de veículo,-10.90562,-37.08090,ponto
+2014-02-27,,Aracaju,JOSÉ CONRADO DE ARAÚJO,MARANHÃO,,Roubo a ônibus,-10.90562,-37.08090,ponto
+2014-02-27,,Aracaju,SÃO CONRADO,CONJ. ORLANDO DANTAS,,Roubo de veículo,-10.96742,-37.08258,ponto
+2014-02-27,,Aracaju,SÃO CONRADO,CONJ. ORLANDO DANTAS,,Roubo de veículo,-10.96743,-37.08258,ponto
+2014-02-27,,Aracaju,ZONA DE EXPANSÃO,SANTA TEREZINHA - ROBALO,,Roubo de veículo,-11.03085,-37.09217,ponto
+2014-02-27,,Areia Branca,,PEDRINHAS,,Roubo de veículo,-10.76599,-37.30147,ponto
+2014-02-27,,Itabaianinha,CENTRO,,,Roubo de veículo,-11.27719,-37.78740,ponto
+2014-02-27,,Nossa Senhora do Socorro,FERNANDO COLLOR DE MELO,. PERIMETRAL,,Roubo a ônibus,-10.86734,-37.09511,ponto
+2014-02-28,,Aracaju,AMÉRICA,TANCREDO NEVES,,Roubo a ônibus,-10.91764,-37.08318,ponto
+2014-02-28,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89123,-37.09600,ponto
+2014-02-28,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89124,-37.09600,ponto
+2014-02-28,,Aracaju,NOVO PARAÍSO,DEPUTADO EVALDO DINIZ,,Roubo de veículo,-10.91143,-37.08296,ponto
+2014-02-28,,Aracaju,NOVO PARAÍSO,DEPUTADO EVALDO DINIZ,,Roubo de veículo,-10.91143,-37.08297,ponto
+2014-02-28,,Aracaju,NOVO PARAÍSO,RIO GRANDE DO SUL,,Roubo de veículo,-10.91219,-37.08407,ponto
+2014-02-28,,Aracaju,NOVO PARAÍSO,RIO GRANDE DO SUL,,Roubo de veículo,-10.91220,-37.08406,ponto
+2014-02-28,,Aracaju,SANTA MARIA,ALEXANDRE ALCINO,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-02-28,,Carira,CENTRO,,,Roubo de veículo,-10.35418,-37.69300,ponto
+2014-02-28,,Nossa Senhora das Dores,,,,Roubo de veículo,-10.49314,-37.19627,ponto
+2014-02-28,,Nossa Senhora das Dores,CENTRO,,,Roubo de veículo,-10.49284,-37.19751,ponto
+2014-02-28,,Umbaúba,BR-101,101,,Roubo de veículo,-11.38222,-37.66101,ponto
+2014-03-01,,Aracaju,JOSÉ CONRADO DE ARAÚJO,OSVALDO ARANHA,,Roubo a ônibus,-10.90562,-37.08090,ponto
+2014-03-01,,Aracaju,LUZIA,ISAIAS AMANCIO JESUS,,Roubo de veículo,-10.93618,-37.06879,ponto
+2014-03-01,,Aracaju,SANTOS DUMONT,: VISCONDE MARACAJU,,Roubo a ônibus,-10.89363,-37.07446,ponto
+2014-03-01,,Itabaiana,CENTRO,PRESCILIO ANDRADE,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-03-01,,Itabaiana,CENTRO,PRESCILIO ANDRADE,,Roubo de veículo,-10.68595,-37.42503,ponto
+2014-03-01,,Itabaianinha,CENTRO,,,Roubo de veículo,-11.27719,-37.78740,ponto
+2014-03-01,,Lagarto,,ESTANCINHA,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-03-01,,Laranjeiras,,FAZENDA MADRE DEUS,,Roubo de veículo,-10.80206,-37.16194,ponto
+2014-03-01,,Laranjeiras,POVOADO PEDRA BRANCA,PEDRA BRANCA,,Roubo de veículo,-10.80206,-37.16194,ponto
+2014-03-01,,Riachuelo,,BR ESTADUAL,,Roubo de veículo,-10.73237,-37.18617,ponto
+2014-03-01,,Tobias Barreto,POVOADO CANDEIAS,,,Roubo de veículo,-11.18279,-38.00083,ponto
+2014-03-02,,Aracaju,Aeroporto,,,Roubo a ônibus,-10.98894,-37.07121,ponto
+2014-03-02,,Aracaju,Aeroporto,,,Roubo a ônibus,-10.98895,-37.07120,ponto
+2014-03-02,,Aracaju,JOSÉ CONRADO DE ARAÚJO,ALCIDES FONTES - DOM PEDRO,,Roubo a ônibus,-10.90432,-37.08912,ponto
+2014-03-02,,Aracaju,JOSÉ CONRADO DE ARAÚJO,ALCIDES FONTES - DOM PEDRO,,Roubo a ônibus,-10.90433,-37.08912,ponto
+2014-03-02,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89431,-37.08359,ponto
+2014-03-02,,Aracaju,SANTOS DUMONT,MARANHAO,,Roubo a ônibus,-10.90241,-37.07946,ponto
+2014-03-02,,Nossa Senhora do Socorro,MARCOS FREIRE II,COLETORA,,Roubo de veículo,-10.85404,-37.05872,ponto
+2014-03-02,,Nossa Senhora do Socorro,MARCOS FREIRE II,COLETORA,,Roubo de veículo,-10.85405,-37.05872,ponto
+2014-03-02,,Poço Verde,,TERRA VERMELHA,,Roubo de veículo,-10.71184,-38.18412,ponto
+2014-03-02,,Ribeirópolis,,PINHÃO,,Roubo de veículo,-10.53817,-37.43760,ponto
+2014-03-02,,Ribeirópolis,,PINHÃO,,Roubo de veículo,-10.53817,-37.43760,ponto
+2014-03-02,,São Cristóvão,POVOADO QUISSAMÃ,101,,Roubo a ônibus,-11.01353,-37.20536,ponto
+2014-03-02,,São Cristóvão,POVOADO QUISSAMÃ,101,,Roubo a ônibus,-11.01354,-37.20536,ponto
+2014-03-02,,São Cristóvão,ROSA ELZE,EDUARDO GOMES,,Roubo a ônibus,-10.93637,-37.12298,ponto
+2014-03-02,,Tobias Barreto,CENTRO,EUGENIO SANTOS,,Roubo de veículo,-11.18279,-38.00083,ponto
+2014-03-03,,Aracaju,BUGIO,A-4,,Roubo a ônibus,-10.89012,-37.09604,ponto
+2014-03-03,,Aracaju,BUGIO,A-4,,Roubo a ônibus,-10.89012,-37.09605,ponto
+2014-03-03,,Aracaju,OLARIA,MATODOURO,,Roubo a ônibus,-10.90368,-37.09785,ponto
+2014-03-03,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-03-03,,Aracaju,SANTO ANTÔNIO,,,Roubo de veículo,-10.90163,-37.05836,ponto
+2014-03-03,,Lagarto,CENTRO,,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-03-03,,Laranjeiras,,MUSSUCA,,Roubo de veículo,-10.80206,-37.16194,ponto
+2014-03-03,,Nossa Senhora do Socorro,MARCOS FREIRE III,,,Roubo a ônibus,-10.83437,-37.08002,ponto
+2014-03-03,,Nossa Senhora do Socorro,POVOADO SOBRADO,"BR 235, Km 04",,Roubo de veículo,-10.90110,-37.10983,ponto
+2014-03-03,,Riachuelo,,CENTRAL,,Roubo de veículo,-10.73237,-37.18617,ponto
+2014-03-04,,Aracaju,AMÉRICA,DESEMBARGADOR MAYNARD,,Roubo a ônibus,-10.91766,-37.07896,ponto
+2014-03-04,,Aracaju,DEZOITO DO FORTE,MARANHÃO,,Roubo a ônibus,-10.90426,-37.06971,ponto
+2014-03-04,,Aracaju,INDUSTRIAL,,,Roubo de veículo,-10.89757,-37.05151,ponto
+2014-03-04,,Aracaju,SANTA MARIA,ALEXANDRE ALCINO,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-03-04,,Aracaju,SANTA MARIA,PRINCIPAL,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-03-04,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89415,-37.08360,ponto
+2014-03-04,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89415,-37.08361,ponto
+2014-03-04,,Aracaju,SIQUEIRA CAMPOS,MARANHÃO,,Roubo a ônibus,-10.90782,-37.06916,ponto
+2014-03-04,,Aracaju,SIQUEIRA CAMPOS,MARANHÃO,,Roubo a ônibus,-10.90980,-37.07034,ponto
+2014-03-04,,Aracaju,SIQUEIRA CAMPOS,MARANHÃO,,Roubo a ônibus,-10.90980,-37.07034,ponto
+2014-03-04,,Aracaju,ZONA DE EXPANSÃO,MELICIO MACHADO - ARUANA,,Roubo a ônibus,-11.01061,-37.07732,ponto
+2014-03-04,,Aracaju,ZONA DE EXPANSÃO,MELICIO MACHADO - ARUANA,,Roubo a ônibus,-11.01061,-37.07733,ponto
+2014-03-04,,Aracaju,ZONA DE EXPANSÃO,MELÍCIO MACHADO - ARUANA,,Roubo a ônibus,-11.01061,-37.07732,ponto
+2014-03-04,,Aracaju,ZONA DE EXPANSÃO,MELÍCIO MACHADO - ARUANA,,Roubo a ônibus,-11.01061,-37.07733,ponto
+2014-03-04,,Capela,,SAMBAÍBA,,Roubo de veículo,-10.51207,-37.05246,ponto
+2014-03-04,,Nossa Senhora do Socorro,ALBANO FRANCO,COLETORA A,,Roubo a ônibus,-10.86734,-37.09511,ponto
+2014-03-04,,Nossa Senhora do Socorro,LOTEAMENTO PAI ANDRÉ,BR 101,,Roubo de veículo,-10.92177,-37.15574,ponto
+2014-03-04,,Nossa Senhora do Socorro,LOTEAMENTO PAI ANDRÉ,BR 101,,Roubo de veículo,-10.92178,-37.15575,ponto
+2014-03-04,,Pirambu,CENTRO,,,Roubo de veículo,-10.67844,-36.87382,ponto
+2014-03-04,,Pirambu,CENTRO,,,Roubo de veículo,-10.67844,-36.87382,ponto
+2014-03-05,,Aracaju,INDUSTRIAL,,,Roubo de veículo,-10.89757,-37.05151,ponto
+2014-03-05,,Aracaju,JOSÉ CONRADO DE ARAÚJO,MARANHÃO,,Roubo de veículo,-10.90562,-37.08090,ponto
+2014-03-05,,Aracaju,JOSÉ CONRADO DE ARAÚJO,OSVALDO ARANHA,,Roubo a ônibus,-10.90562,-37.08090,ponto
+2014-03-05,,Laranjeiras,CENTRO,,,Roubo a ônibus,-10.80206,-37.16194,ponto
+2014-03-05,,Maruim,,PAU FERRO,,Roubo de veículo,-10.73748,-37.08303,ponto
+2014-03-05,,Maruim,,PAU FERRO,,Roubo de veículo,-10.73748,-37.08303,ponto
+2014-03-05,,Nossa Senhora do Socorro,ALBANO FRANCO,,,Roubo a ônibus,-10.86734,-37.09511,ponto
+2014-03-06,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89012,-37.09604,ponto
+2014-03-06,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89012,-37.09605,ponto
+2014-03-06,,Aracaju,BUGIO,A,,Roubo a ônibus,-10.89156,-37.09677,ponto
+2014-03-06,,Aracaju,SANTA MARIA,,,Roubo de veículo,-10.99150,-37.10134,ponto
+2014-03-06,,Estância,,OURICURI,,Roubo de veículo,-11.26881,-37.44269,ponto
+2014-03-06,,Lagarto,,PRESIDENTE VARGAS,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-03-06,,Nossa Senhora da Glória,CENTRO,PEBAS,,Roubo de veículo,-10.21720,-37.42390,ponto
+2014-03-07,,Aracaju,AMÉRICA,,,Roubo de veículo,-10.91728,-37.08045,ponto
+2014-03-07,,Aracaju,AMÉRICA,OLIMPIO SOARES,,Roubo de veículo,-10.91728,-37.08045,ponto
+2014-03-07,,Aracaju,CAPUCHO,TANCREDO NEVES,,Roubo a ônibus,-10.91049,-37.09091,ponto
+2014-03-07,,Aracaju,INDUSTRIAL,,,Roubo de veículo,-10.89596,-37.05109,ponto
+2014-03-07,,Aracaju,INDUSTRIAL,,,Roubo de veículo,-10.89596,-37.05110,ponto
+2014-03-07,,Aracaju,PONTO NOVO,,,Roubo de veículo,-10.93676,-37.07324,ponto
+2014-03-07,,Aracaju,PONTO NOVO,,,Roubo de veículo,-10.93676,-37.07325,ponto
+2014-03-07,,Aracaju,PORTO DANTAS,,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-03-07,,Aracaju,SANTOS DUMONT,SAO FRANCISCO DE ASSIS,,Roubo de veículo,-10.89337,-37.08223,ponto
+2014-03-07,,Aracaju,ZONA DE EXPANSÃO,01 LTM HORTO DO CARVALHO -ARUANA,,Roubo de veículo,-11.01061,-37.07732,ponto
+2014-03-07,,Aracaju,ZONA DE EXPANSÃO,01 LTM HORTO DO CARVALHO -ARUANA,,Roubo de veículo,-11.01061,-37.07733,ponto
+2014-03-07,,Cristinápolis,CENTRO,,,Roubo de veículo,-11.47715,-37.75415,ponto
+2014-03-07,,Cristinápolis,CENTRO,,,Roubo de veículo,-11.47715,-37.75415,ponto
+2014-03-07,,Cristinápolis,CENTRO,,,Roubo de veículo,-11.47716,-37.75415,ponto
+2014-03-07,,Cristinápolis,CENTRO,,,Roubo de veículo,-11.47716,-37.75415,ponto
+2014-03-07,,Itaporanga d'Ajuda,,CHAN,,Roubo de veículo,-11.01354,-37.30910,ponto
+2014-03-07,,Itaporanga d'Ajuda,,SAPÉ,,Roubo de veículo,-11.01354,-37.30910,ponto
+2014-03-07,,Lagarto,CENTRO,,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-03-07,,Lagarto,CENTRO,CANDEAL DA TAPERA,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-03-07,,Lagarto,CENTRO,JOSIAS MACHADO,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-03-07,,Lagarto,POVOADO COLÔNIA TREZE,COLONIA 13,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-03-07,,Moita Bonita,,SERRA DO MACHADO,,Roubo de veículo,-10.57854,-37.34342,ponto
+2014-03-07,,Riachão do Dantas,CENTRO,FEIRA LIVRE,,Roubo de veículo,-11.06853,-37.72631,ponto
+2014-03-07,,Riachão do Dantas,CENTRO,FEIRA LIVRE,,Roubo de veículo,-11.06853,-37.72632,ponto
+2014-03-07,,Siriri,,,,Roubo de veículo,-10.61467,-37.11938,ponto
+2014-03-07,,Siriri,,,,Roubo de veículo,-10.61468,-37.11938,ponto
+2014-03-07,,São Cristóvão,CENTRO,ESTADUAL SE-464,,Roubo a ônibus,-11.01353,-37.20536,ponto
+2014-03-07,,São Cristóvão,CENTRO,ESTADUAL SE-464,,Roubo a ônibus,-11.01354,-37.20536,ponto
+2014-03-07,,São Cristóvão,ROSA ELZE,,,Roubo a ônibus,-10.92801,-37.11113,ponto
+2014-03-07,,São Cristóvão,ROSA ELZE,,,Roubo de veículo,-10.92801,-37.11113,ponto
+2014-03-07,,Umbaúba,,MATINHA,,Roubo de veículo,-11.38222,-37.66101,ponto
+2014-03-07,,Umbaúba,CENTRO,BELA VISTA,,Roubo de veículo,-11.38222,-37.66101,ponto
+2014-03-08,,Aracaju,ATALAIA,SANTOS DUMONT,,Roubo de veículo,-10.97713,-37.04342,ponto
+2014-03-08,,Aracaju,INDUSTRIAL,GENERAL CALAZANS,,Roubo de veículo,-10.90236,-37.04921,ponto
+2014-03-08,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-03-08,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE SÃO JOSÉ,,,Roubo de veículo,-10.89712,-37.10677,ponto
+2014-03-08,,Nossa Senhora do Socorro,TAIÇOCA DE DENTRO,PERIMETRAL,,Roubo a ônibus,-10.83170,-37.07376,ponto
+2014-03-08,,Nossa Senhora do Socorro,TAIÇOCA DE DENTRO,PERIMETRAL,,Roubo a ônibus,-10.83170,-37.07376,ponto
+2014-03-09,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-03-09,,Aracaju,SIQUEIRA CAMPOS,MARIANO SALMERON,,Roubo a ônibus,-10.91388,-37.07140,ponto
+2014-03-09,,Aracaju,SIQUEIRA CAMPOS,MARIANO SALMERON,,Roubo a ônibus,-10.91388,-37.07140,ponto
+2014-03-09,,Aracaju,SIQUEIRA CAMPOS,MARIANO SALMERON,,Roubo a ônibus,-10.91389,-37.07140,ponto
+2014-03-10,,Aracaju,NOVO PARAÍSO,MEXICO,,Roubo de veículo,-10.91251,-37.08266,ponto
+2014-03-10,,Aracaju,NOVO PARAÍSO,MEXICO,,Roubo de veículo,-10.91251,-37.08266,ponto
+2014-03-10,,Aracaju,SÃO CONRADO,F-10,,Roubo de veículo,-10.96742,-37.08258,ponto
+2014-03-10,,Aracaju,SÃO CONRADO,F-10,,Roubo de veículo,-10.96743,-37.08258,ponto
+2014-03-10,,Arauá,CENTRO,,,Roubo de veículo,-11.26400,-37.61935,ponto
+2014-03-10,,Arauá,CENTRO,,,Roubo de veículo,-11.26401,-37.61936,ponto
+2014-03-10,,Capela,,ARIOSVALDO,,Roubo de veículo,-10.51207,-37.05246,ponto
+2014-03-10,,São Cristóvão,CENTRO,,,Roubo de veículo,-11.01353,-37.20536,ponto
+2014-03-10,,São Cristóvão,CENTRO,,,Roubo de veículo,-11.01354,-37.20536,ponto
+2014-03-10,,Umbaúba,CENTRO,BELA VISTA,,Roubo de veículo,-11.38222,-37.66101,ponto
+2014-03-10,,Umbaúba,CENTRO,ESTANCIA,,Roubo de veículo,-11.38222,-37.66101,ponto
+2014-03-11,,Aracaju,OLARIA,SANTA GLEIDE,,Roubo a ônibus,-10.90368,-37.09785,ponto
+2014-03-11,,Aracaju,SANTA MARIA,,,Roubo de veículo,-10.99150,-37.10134,ponto
+2014-03-11,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM III,BR 235,,Roubo de veículo,-10.89212,-37.14402,ponto
+2014-03-11,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM III,BR 235,,Roubo de veículo,-10.89213,-37.14402,ponto
+2014-03-11,,Nossa Senhora do Socorro,POVOADO TABOCA,,,Roubo de veículo,-10.87442,-37.14234,ponto
+2014-03-11,,Nossa Senhora do Socorro,POVOADO TABOCA,,,Roubo de veículo,-10.87442,-37.14235,ponto
+2014-03-11,,Salgado,,MECEDINA,,Roubo de veículo,-11.02616,-37.47766,ponto
+2014-03-12,,Aracaju,INDUSTRIAL,,,Roubo de veículo,-10.89613,-37.05047,ponto
+2014-03-12,,Aracaju,INDUSTRIAL,,,Roubo de veículo,-10.89614,-37.05047,ponto
+2014-03-12,,Aracaju,PONTO NOVO,FRANCISCO MOREIRA,,Roubo de veículo,-10.93533,-37.07068,ponto
+2014-03-12,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo de veículo,-10.87341,-37.05440,ponto
+2014-03-12,,Aracaju,SANTOS DUMONT,JANE BOMFIM,,Roubo de veículo,-10.89431,-37.08361,ponto
+2014-03-12,,Aracaju,SIQUEIRA CAMPOS,SERGIPE,,Roubo de veículo,-10.91578,-37.07238,ponto
+2014-03-12,,Aracaju,SÃO CONRADO,D3,,Roubo de veículo,-10.96742,-37.08258,ponto
+2014-03-12,,Aracaju,SÃO CONRADO,D3,,Roubo de veículo,-10.96743,-37.08258,ponto
+2014-03-12,,Estância,,RETIRO,,Roubo de veículo,-11.26881,-37.44269,ponto
+2014-03-12,,Laranjeiras,,,,Roubo de veículo,-10.80206,-37.16194,ponto
+2014-03-12,,Maruim,CENTRO,BARÃO DO RIO BRANCO,,Roubo de veículo,-10.73748,-37.08303,ponto
+2014-03-12,,Maruim,CENTRO,BARÃO DO RIO BRANCO,,Roubo de veículo,-10.73748,-37.08303,ponto
+2014-03-12,,Nossa Senhora da Glória,CENTRO,BAIXA LIMPA,,Roubo de veículo,-10.21720,-37.42390,ponto
+2014-03-13,,Aracaju,BUGIO,A-1,,Roubo de veículo,-10.89091,-37.09563,ponto
+2014-03-13,,Aracaju,BUGIO,A-1,,Roubo de veículo,-10.89091,-37.09564,ponto
+2014-03-13,,Aracaju,FAROLÂNDIA,TARCISIO DANIEL,,Roubo de veículo,-10.97144,-37.06377,ponto
+2014-03-13,,Aracaju,FAROLÂNDIA,TARCISIO DANIEL,,Roubo de veículo,-10.97145,-37.06377,ponto
+2014-03-13,,Aracaju,SIQUEIRA CAMPOS,,,Roubo a ônibus,-10.91190,-37.07141,ponto
+2014-03-13,,Aracaju,SIQUEIRA CAMPOS,,,Roubo a ônibus,-10.91190,-37.07141,ponto
+2014-03-13,,Aracaju,SIQUEIRA CAMPOS,AUGUSTO FRANCO,,Roubo a ônibus,-10.91916,-37.06976,ponto
+2014-03-13,,Capela,,MIRANDA,,Roubo de veículo,-10.51207,-37.05246,ponto
+2014-03-13,,Poço Verde,,MIMOSO,,Roubo de veículo,-10.71184,-38.18412,ponto
+2014-03-13,,Propriá,BR-101,"BR 101, KM 06",,Roubo de veículo,-10.21260,-36.83720,ponto
+2014-03-13,,Propriá,BR-101,"BR 101, KM 06",,Roubo de veículo,-10.21260,-36.83721,ponto
+2014-03-13,,Simão Dias,,MATA VERDE,,Roubo de veículo,-10.72967,-37.17552,ponto
+2014-03-13,,Umbaúba,,ARAUÁ,,Roubo de veículo,-11.38222,-37.66101,ponto
+2014-03-13,,Umbaúba,,Pedra do Rumo,,Roubo de veículo,-11.38222,-37.66101,ponto
+2014-03-14,,Aracaju,CENTRO,IVO DO PRADO,,Roubo a ônibus,-10.91476,-37.04816,ponto
+2014-03-14,,Aracaju,GETÚLIO VARGAS,LARANJEIRAS,,Roubo a ônibus,-10.91182,-37.05895,ponto
+2014-03-14,,Aracaju,GETÚLIO VARGAS,LARANJEIRAS,,Roubo a ônibus,-10.91183,-37.05895,ponto
+2014-03-14,,Aracaju,PONTO NOVO,AUGUSTO FRANCO,,Roubo a ônibus,-10.93488,-37.07560,ponto
+2014-03-14,,Aracaju,SIQUEIRA CAMPOS,ESPIRITO SANTO,,Roubo de veículo,-10.91242,-37.07211,ponto
+2014-03-14,,Capela,CENTRO,"E, CONJ. ASA BRANCA",,Roubo de veículo,-10.51207,-37.05246,ponto
+2014-03-14,,Malhador,CENTRO,SACO TORTO,,Roubo de veículo,-10.65793,-37.30406,ponto
+2014-03-14,,Nossa Senhora do Socorro,TAIÇOCA DE FORA,,,Roubo de veículo,-10.84407,-37.10644,ponto
+2014-03-14,,Nossa Senhora do Socorro,TAIÇOCA DE FORA,,,Roubo de veículo,-10.84408,-37.10644,ponto
+2014-03-15,,Aracaju,DEZOITO DO FORTE,1º DE MAIO,,Roubo de veículo,-10.89938,-37.06824,ponto
+2014-03-15,,Aracaju,DEZOITO DO FORTE,1º DE MAIO,,Roubo de veículo,-10.89939,-37.06824,ponto
+2014-03-15,,Aracaju,SANTOS DUMONT,,,Roubo de veículo,-10.89431,-37.08361,ponto
+2014-03-15,,Aracaju,SANTOS DUMONT,SAO FRANCISCO DE ASSIS,,Roubo de veículo,-10.89431,-37.08361,ponto
+2014-03-15,,Aracaju,SANTOS DUMONT,SÃO FRANCISCO DE ASSISS,,Roubo a ônibus,-10.89350,-37.08334,ponto
+2014-03-15,,Maruim,CENTRO,JOSE QUINTILIANO DA FONSECA,,Roubo de veículo,-10.91528,-37.05189,ponto
+2014-03-15,,Maruim,CENTRO,JOSE QUINTILIANO DA FONSECA,,Roubo de veículo,-10.91528,-37.05190,ponto
+2014-03-15,,Nossa Senhora do Socorro,LOTEAMENTO BOA VIAGEM,,,Roubo a ônibus,-10.89609,-37.13247,ponto
+2014-03-15,,Nossa Senhora do Socorro,LOTEAMENTO BOA VIAGEM,,,Roubo a ônibus,-10.89610,-37.13247,ponto
+2014-03-15,,Simão Dias,,SALOBRA I,,Roubo de veículo,-10.72967,-37.17552,ponto
+2014-03-15,,Tobias Barreto,CENTRO,ANTONIO BARRETO,,Roubo de veículo,-11.18279,-38.00083,ponto
+2014-03-16,,Aracaju,COROA DO MEIO,CONSTRUTOR GENICAL MACIEL,,Roubo de veículo,-10.96778,-37.04258,ponto
+2014-03-16,,Aracaju,COROA DO MEIO,CONSTRUTOR GENICAL MACIEL,,Roubo de veículo,-10.96779,-37.04258,ponto
+2014-03-16,,Aracaju,Industrial,NOVO PARAÍSO,,Roubo de veículo,-10.89419,-37.05816,ponto
+2014-03-16,,Aracaju,Industrial,NOVO PARAÍSO,,Roubo de veículo,-10.89420,-37.05815,ponto
+2014-03-16,,Aracaju,LAMARÃO,VITÓRIA,,Roubo de veículo,-10.87740,-37.16055,ponto
+2014-03-16,,Aracaju,LAMARÃO,VITÓRIA,,Roubo de veículo,-10.87741,-37.16055,ponto
+2014-03-16,,Laranjeiras,POVOADO MUSSUCA,,,Roubo a ônibus,-10.80206,-37.16194,ponto
+2014-03-16,,Moita Bonita,CENTRO,,,Roubo de veículo,-10.57854,-37.34342,ponto
+2014-03-17,,Aracaju,JARDIM CENTENÁRIO,MATADOURO,,Roubo a ônibus,-10.89661,-37.09522,ponto
+2014-03-17,,Aracaju,SANTOS DUMONT,JAIME PAULO,,Roubo de veículo,-10.89778,-37.08413,ponto
+2014-03-17,,Estância,,DIZILENA,,Roubo de veículo,-11.26881,-37.44269,ponto
+2014-03-17,,Itabaiana,AÇUDE VELHO,,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-03-17,,Itabaiana,AÇUDE VELHO,,,Roubo de veículo,-10.68595,-37.42503,ponto
+2014-03-17,,Japaratuba,,ESTRADA DE ACESSO AO RIO DO PRATA,,Roubo de veículo,-10.59196,-36.94344,ponto
+2014-03-17,,Nossa Senhora do Socorro,ALBANO FRANCO,151 CJ ALBANO FRANCO,,Roubo de veículo,-10.83788,-37.06498,ponto
+2014-03-17,,Nossa Senhora do Socorro,JOÃO ALVES FILHO,PERIMETRAL,,Roubo de veículo,-10.85927,-37.08266,ponto
+2014-03-17,,Nossa Senhora do Socorro,MARCOS FREIRE II,PRINCIPAL,,Roubo a ônibus,-10.85404,-37.05872,ponto
+2014-03-17,,Nossa Senhora do Socorro,MARCOS FREIRE II,PRINCIPAL,,Roubo a ônibus,-10.85405,-37.05872,ponto
+2014-03-18,,Aracaju,BUGIO,FAUSTINO DE ARAUJO LIMA,,Roubo de veículo,-10.89097,-37.09571,ponto
+2014-03-18,,Aracaju,CAPUCHO,OSVALDO ARANHA,,Roubo a ônibus,-10.91049,-37.09091,ponto
+2014-03-18,,Aracaju,INDUSTRIAL,RENATO FERREIRA,,Roubo de veículo,-10.89484,-37.04994,ponto
+2014-03-18,,Aracaju,JARDINS,LEOPOLDO MESQUITA,,Roubo de veículo,-10.94400,-37.05942,ponto
+2014-03-18,,Aracaju,JOSÉ CONRADO DE ARAÚJO,,,Roubo de veículo,-10.90562,-37.08090,ponto
+2014-03-18,,Areia Branca,,CAFUZ,,Roubo de veículo,-10.76599,-37.30147,ponto
+2014-03-18,,Japaratuba,,FORGES,,Roubo de veículo,-10.59196,-36.94344,ponto
+2014-03-18,,Nossa Senhora do Socorro,POVOADO CALUMBY,235,,Roubo a ônibus,-10.87927,-37.12121,ponto
+2014-03-18,,Nossa Senhora do Socorro,TAIÇOCA DE FORA,,,Roubo a ônibus,-10.84407,-37.10644,ponto
+2014-03-18,,Nossa Senhora do Socorro,TAIÇOCA DE FORA,,,Roubo a ônibus,-10.84408,-37.10644,ponto
+2014-03-19,,Aracaju,SIQUEIRA CAMPOS,MARANHÃO,,Roubo a ônibus,-10.91010,-37.07020,ponto
+2014-03-19,,Aracaju,SÃO JOSÉ,ARAUA,,Roubo de veículo,-10.92188,-37.05322,ponto
+2014-03-19,,Aracaju,SÃO JOSÉ,ARAUA,,Roubo de veículo,-10.92188,-37.05323,ponto
+2014-03-19,,Capela,,PIRUNGA,,Roubo de veículo,-10.51207,-37.05246,ponto
+2014-03-19,,Carmópolis,,,,Roubo de veículo,-10.65059,-36.99046,ponto
+2014-03-19,,Carmópolis,,,,Roubo de veículo,-10.65059,-36.99047,ponto
+2014-03-20,,Aracaju,SANTO ANTÔNIO,,,Roubo de veículo,-10.90163,-37.05836,ponto
+2014-03-20,,Aracaju,SIQUEIRA CAMPOS,MARANHÃO,,Roubo a ônibus,-10.90941,-37.07022,ponto
+2014-03-20,,Aracaju,SÃO CONRADO,,,Roubo de veículo,-10.96742,-37.08258,ponto
+2014-03-20,,Aracaju,SÃO CONRADO,,,Roubo de veículo,-10.96743,-37.08258,ponto
+2014-03-20,,Laranjeiras,,PEDRA BRANCA,,Roubo de veículo,-10.80206,-37.16194,ponto
+2014-03-20,,Laranjeiras,CENTRO,,,Roubo a ônibus,-10.80206,-37.16194,ponto
+2014-03-21,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89012,-37.09639,ponto
+2014-03-21,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89012,-37.09639,ponto
+2014-03-21,,Aracaju,CAPUCHO,,,Roubo de veículo,-10.91611,-37.08799,ponto
+2014-03-21,,Aracaju,INÁCIO BARBOSA,DAS MANGUEIRAS,,Roubo de veículo,-10.95360,-37.06684,ponto
+2014-03-21,,Aracaju,INÁCIO BARBOSA,DAS MANGUEIRAS,,Roubo de veículo,-10.95361,-37.06684,ponto
+2014-03-21,,Aracaju,JABOTIANA,CONJ. SOL NASCENTE,,Roubo de veículo,-10.94489,-37.08494,ponto
+2014-03-21,,Aracaju,JABOTIANA,CONJ. SOL NASCENTE,,Roubo de veículo,-10.94489,-37.08494,ponto
+2014-03-21,,Nossa Senhora das Dores,,,,Roubo de veículo,-10.49284,-37.19751,ponto
+2014-03-21,,Tobias Barreto,CENTRO,,,Roubo de veículo,-11.18279,-38.00083,ponto
+2014-03-22,,Aracaju,CENTRO,FAUSTO CARDOSO,,Roubo de veículo,-10.91378,-37.04889,ponto
+2014-03-22,,Aracaju,CENTRO,FAUSTO CARDOSO,,Roubo de veículo,-10.91379,-37.04890,ponto
+2014-03-22,,Aracaju,OLARIA,235 - SÃO CARLOS,,Roubo a ônibus,-10.90450,-37.12760,ponto
+2014-03-22,,Aracaju,SANTOS DUMONT,JUSCELINO KUBICHECK,,Roubo de veículo,-10.89127,-37.07571,ponto
+2014-03-22,,Aracaju,SANTOS DUMONT,JUSCELINO KUBICHECK,,Roubo de veículo,-10.89127,-37.07572,ponto
+2014-03-22,,Aracaju,ZONA DE EXPANSÃO,JOSÉ SARNEY,,Roubo de veículo,-11.02413,-37.08741,ponto
+2014-03-22,,Aracaju,ZONA DE EXPANSÃO,JOSÉ SARNEY,,Roubo de veículo,-11.02413,-37.08742,ponto
+2014-03-22,,Nossa Senhora do Socorro,TAIÇOCA DE DENTRO,,,Roubo a ônibus,-10.83170,-37.07376,ponto
+2014-03-22,,Nossa Senhora do Socorro,TAIÇOCA DE DENTRO,,,Roubo a ônibus,-10.83170,-37.07376,ponto
+2014-03-22,,Propriá,,,,Roubo de veículo,-10.21260,-36.83720,ponto
+2014-03-22,,Propriá,,,,Roubo de veículo,-10.21260,-36.83721,ponto
+2014-03-23,,Aracaju,CENTRO,COELHO E CAMPOS,,Roubo de veículo,-10.90647,-37.05286,ponto
+2014-03-23,,Aracaju,INÁCIO BARBOSA,TANCREDO ALMEIDA NEVES,,Roubo de veículo,-10.95031,-37.07064,ponto
+2014-03-23,,Aracaju,JARDINS,BEIRA MAR,,Roubo a ônibus,-10.94600,-37.05498,ponto
+2014-03-23,,Aracaju,JARDINS,BEIRA MAR,,Roubo a ônibus,-10.94600,-37.05498,ponto
+2014-03-23,,Aracaju,OLARIA,235 - VENEZA I,,Roubo a ônibus,-10.90610,-37.09497,ponto
+2014-03-23,,Itaporanga d'Ajuda,,,,Roubo de veículo,-11.01354,-37.30910,ponto
+2014-03-23,,Itaporanga d'Ajuda,CENTRO,,,Roubo de veículo,-11.01354,-37.30910,ponto
+2014-03-23,,Lagarto,,Jibóia,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-03-23,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,101,,Roubo a ônibus,-10.91183,-37.13691,ponto
+2014-03-23,,Nossa Senhora do Socorro,MARCOS FREIRE I,,,Roubo de veículo,-10.85149,-37.07251,ponto
+2014-03-23,,Nossa Senhora do Socorro,MARCOS FREIRE III,PRINCIPAL,,Roubo a ônibus,-10.83437,-37.08002,ponto
+2014-03-23,,Salgado,,QUEBRADAS,,Roubo de veículo,-11.02616,-37.47766,ponto
+2014-03-23,,São Cristóvão,CENTRO,,,Roubo de veículo,-11.01353,-37.20536,ponto
+2014-03-23,,São Cristóvão,CENTRO,,,Roubo de veículo,-11.01354,-37.20536,ponto
+2014-03-24,,Aracaju,GETÚLIO VARGAS,,,Roubo a ônibus,-10.91023,-37.06290,ponto
+2014-03-24,,Aracaju,GETÚLIO VARGAS,,,Roubo a ônibus,-10.91024,-37.06290,ponto
+2014-03-24,,Aracaju,INDUSTRIAL,GENERAL CALAZANS,,Roubo de veículo,-10.89544,-37.04950,ponto
+2014-03-24,,Aracaju,INDUSTRIAL,ORLA DO BAIRRO INDUSTRIAL,,Roubo de veículo,-10.89602,-37.04941,ponto
+2014-03-24,,Aracaju,JOSÉ CONRADO DE ARAÚJO,,,Roubo de veículo,-10.90562,-37.08090,ponto
+2014-03-24,,Aracaju,NOVO PARAÍSO,RIO GRANDE DO SUL,,Roubo de veículo,-10.91236,-37.08336,ponto
+2014-03-24,,Aracaju,SALGADO FILHO,FRANCISCO PORTO,,Roubo a ônibus,-10.93304,-37.05728,ponto
+2014-03-24,,Aracaju,SALGADO FILHO,FRANCISCO PORTO,,Roubo a ônibus,-10.93304,-37.05729,ponto
+2014-03-24,,Lagarto,,ESTANCINHA,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-03-24,,Macambira,,BARRO PRETO,,Roubo de veículo,-10.66705,-37.54202,ponto
+2014-03-24,,Macambira,,BARRO PRETO,,Roubo de veículo,-10.66706,-37.54202,ponto
+2014-03-24,,Ribeirópolis,DIVINÉIA,ANTONIO MENDONÇA,,Roubo de veículo,-10.53817,-37.43760,ponto
+2014-03-24,,Ribeirópolis,DIVINÉIA,ANTONIO MENDONÇA,,Roubo de veículo,-10.53817,-37.43760,ponto
+2014-03-25,,Aracaju,AEROPORTO,GARCEZ VIEIRA,,Roubo de veículo,-10.99196,-37.07226,ponto
+2014-03-25,,Aracaju,AEROPORTO,GARCEZ VIEIRA,,Roubo de veículo,-10.99196,-37.07226,ponto
+2014-03-25,,Aracaju,GETÚLIO VARGAS,GENTIL TAVARES,,Roubo a ônibus,-10.91096,-37.06381,ponto
+2014-03-25,,Aracaju,JOSÉ CONRADO DE ARAÚJO,J- CONJ. DOM PEDRO,,Roubo de veículo,-10.90562,-37.08090,ponto
+2014-03-25,,Aracaju,SIQUEIRA CAMPOS,ACRE,,Roubo a ônibus,-10.91388,-37.07140,ponto
+2014-03-25,,Aracaju,SIQUEIRA CAMPOS,ACRE,,Roubo a ônibus,-10.91389,-37.07140,ponto
+2014-03-25,,Capela,,ARIOVALDO BARRETO,,Roubo de veículo,-10.51207,-37.05246,ponto
+2014-03-25,,Itabaiana,CENTRO,MORUMBI,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-03-25,,Itabaiana,CENTRO,MORUMBI,,Roubo de veículo,-10.68595,-37.42503,ponto
+2014-03-25,,Nossa Senhora do Socorro,BR-101,101,,Roubo a ônibus,-10.85469,-37.12796,ponto
+2014-03-25,,Nossa Senhora do Socorro,BR-101,101,,Roubo a ônibus,-10.85470,-37.12796,ponto
+2014-03-25,,Nossa Senhora do Socorro,MARCOS FREIRE I,COLETORA B,,Roubo de veículo,-10.85149,-37.07251,ponto
+2014-03-25,,São Cristóvão,ROSA ELZE,JOÃO BEBE ÁGUA,,Roubo a ônibus,-10.92801,-37.11113,ponto
+2014-03-26,,Aracaju,CAPUCHO,MARECHAL RONDON,,Roubo a ônibus,-10.92006,-37.08691,ponto
+2014-03-26,,Aracaju,CAPUCHO,MARECHAL RONDON,,Roubo a ônibus,-10.92006,-37.08691,ponto
+2014-03-26,,Aracaju,José Conrado de Araújo,CHANCELER OSVALDO ARANHA,,Roubo a ônibus,-10.90562,-37.08090,ponto
+2014-03-26,,Aracaju,SALGADO FILHO,,,Roubo de veículo,-10.93184,-37.05733,ponto
+2014-03-26,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-03-26,,Aracaju,SÃO CONRADO,HERÁCLITO ROLEMBERG,,Roubo a ônibus,-10.96742,-37.08258,ponto
+2014-03-26,,Aracaju,SÃO CONRADO,HERÁCLITO ROLEMBERG,,Roubo a ônibus,-10.96743,-37.08258,ponto
+2014-03-26,,Laranjeiras,POVOADO BOM JESUS,,,Roubo a ônibus,-10.80206,-37.16194,ponto
+2014-03-26,,Simão Dias,,MUNIZ,,Roubo de veículo,-10.72967,-37.17552,ponto
+2014-03-26,,São Cristóvão,ROSA ELZE,JOÃO BEBE ÁGUA,,Roubo a ônibus,-10.92801,-37.11113,ponto
+2014-03-27,,Aracaju,AMÉRICA,TANCREDO NEVES,,Roubo a ônibus,-11.00802,-37.07880,ponto
+2014-03-27,,Aracaju,AMÉRICA,TANCREDO NEVES,,Roubo a ônibus,-11.00803,-37.07880,ponto
+2014-03-27,,Aracaju,COROA DO MEIO,ALOISIO CAMPOS,,Roubo a ônibus,-10.97535,-37.04661,ponto
+2014-03-27,,Aracaju,COROA DO MEIO,ALOISIO CAMPOS,,Roubo a ônibus,-10.97536,-37.04661,ponto
+2014-03-27,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo de veículo,-10.87690,-37.07825,ponto
+2014-03-27,,Aracaju,PORTO DANTAS,ALTO DA JAQUEIRA,,Roubo a ônibus,-10.89170,-37.06803,ponto
+2014-03-27,,Aracaju,PORTO DANTAS,ALTO DA JAQUEIRA,,Roubo a ônibus,-10.89171,-37.06803,ponto
+2014-03-27,,Capela,CENTRO,DO AMPARO,,Roubo de veículo,-10.51207,-37.05246,ponto
+2014-03-27,,Propriá,CENTRO,DE TAXISTA BEIRA RIO,,Roubo de veículo,-10.21260,-36.83720,ponto
+2014-03-27,,Propriá,CENTRO,DE TAXISTA BEIRA RIO,,Roubo de veículo,-10.21260,-36.83721,ponto
+2014-03-27,,Propriá,CENTRO,SÃO VICENTE /LOTE 14,,Roubo de veículo,-10.21260,-36.83720,ponto
+2014-03-27,,Propriá,CENTRO,SÃO VICENTE /LOTE 14,,Roubo de veículo,-10.21260,-36.83721,ponto
+2014-03-28,,Aracaju,OLARIA,,,Roubo de veículo,-10.90368,-37.09785,ponto
+2014-03-28,,Aracaju,SIQUEIRA CAMPOS,VEREADOR JOÃO CLARO,,Roubo de veículo,-10.90788,-37.07119,ponto
+2014-03-28,,Laranjeiras,CENTRO,,,Roubo a ônibus,-10.80206,-37.16194,ponto
+2014-03-28,,Propriá,,BEIRA DO RIO,,Roubo de veículo,-10.21260,-36.83720,ponto
+2014-03-28,,Propriá,,BEIRA DO RIO,,Roubo de veículo,-10.21260,-36.83721,ponto
+2014-03-29,,Aracaju,SANTOS DUMONT,MARANHÃO. CONJ ALMIRANTE TAMANDARÉ,,Roubo a ônibus,-10.90322,-37.08708,ponto
+2014-03-29,,Aracaju,SANTOS DUMONT,MARANHÃO. CONJ ALMIRANTE TAMANDARÉ,,Roubo a ônibus,-10.90323,-37.08708,ponto
+2014-03-29,,Lagarto,,Carcará,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-03-29,,Lagarto,,PAU DE COLHER,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-03-29,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,,,Roubo a ônibus,-10.91183,-37.13691,ponto
+2014-03-29,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,"BR 101, POSTO LANÇADOR",,Roubo de veículo,-10.91183,-37.13691,ponto
+2014-03-30,,Aracaju,SANTO ANTÔNIO,SIMEÃO SOBRAL,,Roubo de veículo,-10.90327,-37.05720,ponto
+2014-03-30,,Aracaju,SANTO ANTÔNIO,SIMEÃO SOBRAL,,Roubo de veículo,-10.90328,-37.05719,ponto
+2014-03-30,,Itaporanga d'Ajuda,POVOADO CAMPOS,,,Roubo a ônibus,-11.01354,-37.30910,ponto
+2014-03-30,,Nossa Senhora do Socorro,LOTEAMENTO BOA VIAGEM,,,Roubo de veículo,-10.89609,-37.13247,ponto
+2014-03-30,,Nossa Senhora do Socorro,LOTEAMENTO BOA VIAGEM,,,Roubo de veículo,-10.89610,-37.13247,ponto
+2014-03-30,,Santo Amaro das Brotas,POVOADO SAPÉ,ASSENTAMENTO OLGA BENÁRIO,,Roubo de veículo,-10.78651,-37.05078,ponto
+2014-03-31,,Aracaju,CENTRO,ITABAIANINHA,,Roubo de veículo,-10.91270,-37.05068,ponto
+2014-03-31,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87367,-37.07713,ponto
+2014-03-31,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-03-31,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87690,-37.07825,ponto
+2014-03-31,,Aracaju,SUÍSSA,,,Roubo de veículo,-10.92464,-37.05848,ponto
+2014-03-31,,Itaporanga d'Ajuda,,NÓ CEGO,,Roubo de veículo,-11.01354,-37.30910,ponto
+2014-03-31,,Itaporanga d'Ajuda,,SACO,,Roubo de veículo,-11.01354,-37.30910,ponto
+2014-03-31,,Japaratuba,CENTRO,,,Roubo de veículo,-10.59196,-36.94344,ponto
+2014-03-31,,Japaratuba,CENTRO,,,Roubo de veículo,-10.59196,-36.94344,ponto
+2014-03-31,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM PIABETA,,,Roubo de veículo,-10.83404,-37.05296,ponto
+2014-04-01,,Aracaju,AMÉRICA,MAYNARD,,Roubo a ônibus,-10.91783,-37.07985,ponto
+2014-04-01,,Aracaju,CAPUCHO,TANCREDO NEVES,,Roubo a ônibus,-10.91229,-37.09045,ponto
+2014-04-01,,Aracaju,CAPUCHO,TANCREDO NEVES,,Roubo a ônibus,-10.91230,-37.09045,ponto
+2014-04-01,,Aracaju,FAROLÂNDIA,MURILO DANTAS,,Roubo de veículo,-10.97061,-37.06158,ponto
+2014-04-01,,Aracaju,FAROLÂNDIA,X-2,,Roubo de veículo,-10.96961,-37.06842,ponto
+2014-04-01,,Aracaju,SANTA MARIA,PRINCIPAL,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-04-01,,Aracaju,SÃO CONRADO,HERACLITON ROLLEMBERG,,Roubo a ônibus,-10.96742,-37.08258,ponto
+2014-04-01,,Aracaju,SÃO CONRADO,HERACLITON ROLLEMBERG,,Roubo a ônibus,-10.96743,-37.08258,ponto
+2014-04-02,,Aracaju,CAPUCHO,,,Roubo a ônibus,-10.91229,-37.09045,ponto
+2014-04-02,,Aracaju,CAPUCHO,,,Roubo a ônibus,-10.91230,-37.09045,ponto
+2014-04-02,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87367,-37.07713,ponto
+2014-04-02,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-04-02,,Aracaju,PONTO NOVO,AUGUSTO FRANCO,,Roubo de veículo,-10.93498,-37.07541,ponto
+2014-04-02,,Nossa Senhora do Socorro,MARCOS FREIRE I,"RUA, A04, Nº 27 - MARCOS FREIRE I",,Roubo de veículo,-10.99150,-37.10134,ponto
+2014-04-03,,Aracaju,JARDINS,ADELIA FRANCO,,Roubo de veículo,-10.94347,-37.05970,ponto
+2014-04-03,,Aracaju,ZONA DE EXPANSÃO,,,Roubo de veículo,-11.03854,-37.10144,ponto
+2014-04-03,,Itaporanga d'Ajuda,,MIRANTE,,Roubo de veículo,-11.01354,-37.30910,ponto
+2014-04-03,,Lagarto,,RIO FUNDO,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-04-03,,Laranjeiras,MUÇUCA,101,,Roubo a ônibus,-10.80206,-37.16194,ponto
+2014-04-03,,Nossa Senhora das Dores,CENTRO,MARIA JOSÉ GONZAGA,,Roubo de veículo,-10.49314,-37.19627,ponto
+2014-04-03,,Umbaúba,CENTRO,GUARAREMA,,Roubo de veículo,-11.38222,-37.66101,ponto
+2014-04-04,,Aracaju,BUGIO,LOTEAMENTO ESTRELA DO ORIENTE,,Roubo de veículo,-10.89210,-37.09937,ponto
+2014-04-04,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-04-04,,Boquim,,PIMENTEIRA,,Roubo de veículo,-11.14679,-37.62169,ponto
+2014-04-04,,Laranjeiras,POVOADO BOM JESUS,ENGENHEIRO SERGIO MELO,,Roubo de veículo,-10.80206,-37.16194,ponto
+2014-04-04,,São Cristóvão,POVOADO ANINGAS,,,Roubo a ônibus,-11.01353,-37.20536,ponto
+2014-04-04,,São Cristóvão,POVOADO ANINGAS,,,Roubo a ônibus,-11.01354,-37.20536,ponto
+2014-04-04,,São Cristóvão,ROSA ELZE,,,Roubo de veículo,-10.92801,-37.11113,ponto
+2014-04-04,,São Cristóvão,ROSA ELZE,JOÃO BEBE ÁGUA,,Roubo a ônibus,-10.92801,-37.11113,ponto
+2014-04-05,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-04-05,,Aracaju,SIQUEIRA CAMPOS,RIO GRANDE DO SUL,,Roubo a ônibus,-10.91630,-37.07022,ponto
+2014-04-05,,Aracaju,ZONA DE EXPANSÃO,JOSE SARNEY,,Roubo de veículo,-11.03854,-37.10144,ponto
+2014-04-05,,Itabaiana,,PE DO VIADO,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-04-05,,Itabaiana,MARIANGA,,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-04-05,,Itabaiana,PORTO,,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-04-05,,Itabaianinha,CENTRO,,,Roubo de veículo,-11.27719,-37.78740,ponto
+2014-04-05,,Tobias Barreto,,CURTUME,,Roubo de veículo,-11.18279,-38.00083,ponto
+2014-04-05,,Umbaúba,BR-101,BR-101,,Roubo de veículo,-11.38222,-37.66101,ponto
+2014-04-06,,Aracaju,NOVO PARAÍSO,TIRADENTES,,Roubo de veículo,-10.91216,-37.08373,ponto
+2014-04-06,,Aracaju,SIQUEIRA CAMPOS,,,Roubo a ônibus,-10.91630,-37.07022,ponto
+2014-04-06,,Capela,,ASSENTAMENTO SANTA CLARA,,Roubo de veículo,-10.51207,-37.05246,ponto
+2014-04-06,,Nossa Senhora do Socorro,ESTIVA,,,Roubo de veículo,-10.85831,-37.14341,ponto
+2014-04-06,,Siriri,,LAGOA GRANDE,,Roubo de veículo,-10.61467,-37.11938,ponto
+2014-04-07,,Aracaju,BUGIO,JOSE DA SILVA LIMA,,Roubo de veículo,-10.89087,-37.09634,ponto
+2014-04-07,,Aracaju,PEREIRA LOBO,ALAN KARDEC,,Roubo de veículo,-10.92301,-37.06861,ponto
+2014-04-07,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89393,-37.08622,ponto
+2014-04-07,,Aracaju,SANTOS DUMONT,SÃO FRANCISCO DE ASSIS,,Roubo a ônibus,-10.89405,-37.08302,ponto
+2014-04-07,,Nossa Senhora do Socorro,MARCOS FREIRE II,,,Roubo de veículo,-10.85405,-37.05872,ponto
+2014-04-07,,Propriá,,,,Roubo de veículo,-10.21260,-36.83720,ponto
+2014-04-07,,São Cristóvão,PARQUE SANTA RITA,,,Roubo a ônibus,-11.01353,-37.20536,ponto
+2014-04-07,,São Cristóvão,PARQUE SANTA RITA,,,Roubo a ônibus,-11.01354,-37.20536,ponto
+2014-04-07,,Tobias Barreto,PADRE PEDRO,,,Roubo de veículo,-11.18279,-38.00083,ponto
+2014-04-08,,Aquidabã,,MOITA REDONDA,,Roubo de veículo,-10.28555,-37.01983,ponto
+2014-04-08,,Aquidabã,CENTRO,MOITA REDONDA,,Roubo de veículo,-10.28555,-37.01983,ponto
+2014-04-08,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-04-08,,Aracaju,SIQUEIRA CAMPOS,PERNAMBUCO,,Roubo a ônibus,-10.91257,-37.06940,ponto
+2014-04-08,,Japaratuba,,ESTADUAL,,Roubo de veículo,-10.59196,-36.94344,ponto
+2014-04-09,,Aracaju,SANTA MARIA,ALEXANDRE ALCINO,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-04-09,,Frei Paulo,CENTRO,,,Roubo de veículo,-10.54978,-37.53389,ponto
+2014-04-09,,Itaporanga d'Ajuda,,NOVA DESCOBERTA,,Roubo de veículo,-11.01354,-37.30910,ponto
+2014-04-09,,Simão Dias,,TRIUNFO,,Roubo de veículo,-10.73774,-37.81085,ponto
+2014-04-09,,São Cristóvão,CENTRO,JOÃO BEBE ÁGUA,,Roubo a ônibus,-10.96892,-37.16722,ponto
+2014-04-09,,São Cristóvão,ROSA ELZE,JOAO BEBE AGUA,,Roubo a ônibus,-10.92801,-37.11113,ponto
+2014-04-10,,Aracaju,ZONA DE EXPANSÃO,3 POVOADO SUISSA,,Roubo de veículo,-11.03854,-37.10144,ponto
+2014-04-10,,Divina Pastora,,,,Roubo de veículo,-10.70396,-37.16066,ponto
+2014-04-10,,Itabaiana,,CAJAIBA,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-04-10,,Laranjeiras,POVOADO MUSSUCA,,,Roubo a ônibus,-10.80206,-37.16194,ponto
+2014-04-10,,Riachuelo,BR-101,BR 101,,Roubo de veículo,-10.73237,-37.18617,ponto
+2014-04-10,,São Cristóvão,LOTEAMENTO LAURO ROCHA,,,Roubo de veículo,-11.01353,-37.20536,ponto
+2014-04-10,,São Cristóvão,PARQUE SANTA RITA,,,Roubo a ônibus,-11.01353,-37.20536,ponto
+2014-04-10,,São Cristóvão,PARQUE SANTA RITA,,,Roubo a ônibus,-11.01354,-37.20536,ponto
+2014-04-11,,Aracaju,SANTOS DUMONT,MARIA MARQUES,,Roubo de veículo,-10.89535,-37.08338,ponto
+2014-04-11,,Aracaju,SIQUEIRA CAMPOS,ACRE,,Roubo a ônibus,-10.91449,-37.07434,ponto
+2014-04-11,,Aracaju,SIQUEIRA CAMPOS,ACRE,,Roubo a ônibus,-10.91449,-37.07435,ponto
+2014-04-11,,Aracaju,ZONA DE EXPANSÃO,,,Roubo de veículo,-11.03854,-37.10144,ponto
+2014-04-12,,Aracaju,JABOTIANA,,,Roubo de veículo,-10.94875,-37.08926,ponto
+2014-04-12,,Aracaju,JOSÉ CONRADO DE ARAÚJO,C,,Roubo de veículo,-10.90561,-37.08185,ponto
+2014-04-12,,Nossa Senhora do Socorro,ALBANO FRANCO,,,Roubo de veículo,-10.83788,-37.06498,ponto
+2014-04-12,,Simão Dias,,TRIUNFO,,Roubo de veículo,-10.73774,-37.81085,ponto
+2014-04-12,,Siriri,CENTRO,SE230,,Roubo de veículo,-10.61467,-37.11938,ponto
+2014-04-13,,Aracaju,INÁCIO BARBOSA,UNIVERSO,,Roubo de veículo,-10.95378,-37.06702,ponto
+2014-04-13,,Aracaju,PONTO NOVO,NESTOR SAMPAIO,,Roubo de veículo,-10.93644,-37.07105,ponto
+2014-04-13,,Itabaiana,,FLECHA,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-04-13,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM I,PRINCIPAL,,Roubo a ônibus,-10.89212,-37.14402,ponto
+2014-04-13,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM I,PRINCIPAL,,Roubo a ônibus,-10.89213,-37.14402,ponto
+2014-04-13,,São Cristóvão,PARQUE SANTA RITA,BR 101,,Roubo a ônibus,-11.01353,-37.20536,ponto
+2014-04-13,,São Cristóvão,PARQUE SANTA RITA,BR 101,,Roubo a ônibus,-11.01354,-37.20536,ponto
+2014-04-14,,Aracaju,CAPUCHO,TANCREDO NEVES,,Roubo a ônibus,-10.91229,-37.09045,ponto
+2014-04-14,,Aracaju,CAPUCHO,TANCREDO NEVES,,Roubo a ônibus,-10.91230,-37.09045,ponto
+2014-04-14,,Aracaju,COROA DO MEIO,SANTOS DUMONT,,Roubo de veículo,-10.96909,-37.03784,ponto
+2014-04-14,,Aracaju,JARDINS,,,Roubo de veículo,-10.94312,-37.05988,ponto
+2014-04-14,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,,,Roubo a ônibus,-10.91183,-37.13691,ponto
+2014-04-14,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,21,,Roubo de veículo,-10.91183,-37.13691,ponto
+2014-04-14,,Nossa Senhora do Socorro,POVOADO TABOCA,BR 101,,Roubo a ônibus,-10.87442,-37.14234,ponto
+2014-04-14,,Nossa Senhora do Socorro,POVOADO TABOCA,BR 101,,Roubo a ônibus,-10.87442,-37.14235,ponto
+2014-04-14,,Riachão do Dantas,,COLONIA,,Roubo de veículo,-11.06853,-37.72632,ponto
+2014-04-15,,Aracaju,AEROPORTO,,,Roubo de veículo,-10.99163,-37.07104,ponto
+2014-04-15,,Aracaju,JABOTIANA,CÂNDIDO MARIA,,Roubo a ônibus,-10.93495,-37.08370,ponto
+2014-04-15,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87367,-37.07713,ponto
+2014-04-15,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-04-15,,Aracaju,LAMARÃO,"M, COND. POUSADA VERDE",,Roubo de veículo,-10.87367,-37.07713,ponto
+2014-04-15,,Aracaju,SANTA MARIA,PRINCIPAL,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-04-15,,Aracaju,SANTO ANTÔNIO,SÃO JOÃO,,Roubo de veículo,-10.90067,-37.05695,ponto
+2014-04-15,,Aracaju,SIQUEIRA CAMPOS,BARRA DOS COQUEIROS,,Roubo de veículo,-10.91340,-37.07114,ponto
+2014-04-15,,Aracaju,SIQUEIRA CAMPOS,GUAPORE,,Roubo de veículo,-10.91713,-37.07150,ponto
+2014-04-15,,Aracaju,SIQUEIRA CAMPOS,SAO PAULO,,Roubo de veículo,-10.91066,-37.06963,ponto
+2014-04-15,,Cristinápolis,SÃO FRANCISCO,,,Roubo de veículo,-11.47716,-37.75415,ponto
+2014-04-15,,São Cristóvão,PARQUE SANTA RITA,,,Roubo a ônibus,-11.01353,-37.20536,ponto
+2014-04-15,,São Cristóvão,PARQUE SANTA RITA,,,Roubo a ônibus,-11.01354,-37.20536,ponto
+2014-04-16,,Aracaju,COROA DO MEIO,,,Roubo de veículo,-10.96410,-37.04195,ponto
+2014-04-16,,Aracaju,ZONA DE EXPANSÃO,JOSE SARNEY,,Roubo de veículo,-11.03854,-37.10144,ponto
+2014-04-16,,Aracaju,ZONA DE EXPANSÃO,JOSÉ SARNEY,,Roubo de veículo,-11.03854,-37.10144,ponto
+2014-04-16,,Laranjeiras,CENTRO,,,Roubo a ônibus,-10.80206,-37.16194,ponto
+2014-04-16,,Nossa Senhora do Socorro,LOTEAMENTO SANTA CECÍLIA,,,Roubo a ônibus,-10.89609,-37.13247,ponto
+2014-04-16,,Nossa Senhora do Socorro,LOTEAMENTO SANTA CECÍLIA,,,Roubo a ônibus,-10.89610,-37.13247,ponto
+2014-04-16,,Santo Amaro das Brotas,,ATOLEIRO,,Roubo de veículo,-10.78651,-37.05078,ponto
+2014-04-17,,Aracaju,CIDADE NOVA,B,,Roubo de veículo,-10.88496,-37.07252,ponto
+2014-04-17,,Aracaju,José Conrado de Araújo,OSVALDO ARANHA,,Roubo a ônibus,-10.90710,-37.08215,ponto
+2014-04-17,,Aracaju,ZONA DE EXPANSÃO,PRAIA JOSE SARNEY,,Roubo de veículo,-11.03854,-37.10144,ponto
+2014-04-17,,Estância,ALECRIM,,,Roubo de veículo,-11.26881,-37.44269,ponto
+2014-04-17,,Frei Paulo,,,,Roubo de veículo,-10.54978,-37.53389,ponto
+2014-04-18,,Aracaju,CIRURGIA,PERMINIO DE SOUZA,,Roubo de veículo,-10.91662,-37.06018,ponto
+2014-04-18,,Aracaju,JOSÉ CONRADO DE ARAÚJO,,,Roubo de veículo,-10.90562,-37.08090,ponto
+2014-04-18,,Aracaju,SIQUEIRA CAMPOS,ACRE - COSTA E SILVA,,Roubo a ônibus,-10.91425,-37.07317,ponto
+2014-04-18,,Aracaju,SUÍSSA,,,Roubo de veículo,-10.92452,-37.06571,ponto
+2014-04-19,,Aracaju,CAPUCHO,MAYNARD,,Roubo a ônibus,-10.91619,-37.08108,ponto
+2014-04-19,,Aracaju,SIQUEIRA CAMPOS,AMAZONAS,,Roubo de veículo,-10.91470,-37.07159,ponto
+2014-04-19,,Aracaju,SÃO CONRADO,CONJUNTO JORNALISTA ORLANDO,,Roubo de veículo,-10.96742,-37.08258,ponto
+2014-04-19,,Frei Paulo,,SERRA REDONDA,,Roubo de veículo,-10.54978,-37.53389,ponto
+2014-04-19,,Gararu,,OITEIRO,,Roubo de veículo,-9.96754,-37.08438,ponto
+2014-04-19,,Itaporanga d'Ajuda,,TABOCA,,Roubo de veículo,-11.01354,-37.30910,ponto
+2014-04-19,,Nossa Senhora Aparecida,CENTRO,CANINDÉ,,Roubo de veículo,-10.45679,-37.46763,ponto
+2014-04-19,,Rosário do Catete,,SIRIRIZINHO,,Roubo de veículo,-10.69758,-37.03213,ponto
+2014-04-19,,Simão Dias,,TRIUNFO,,Roubo de veículo,-10.73774,-37.81085,ponto
+2014-04-19,,Umbaúba,,PALMEIRINHA,,Roubo de veículo,-11.38222,-37.66101,ponto
+2014-04-20,,Aracaju,AMÉRICA,TANCREDO NEVES,,Roubo a ônibus,-10.91849,-37.08402,ponto
+2014-04-20,,Cristinápolis,CENTRO,,,Roubo de veículo,-11.47716,-37.75415,ponto
+2014-04-20,,Nossa Senhora do Socorro,MARCOS FREIRE II,,,Roubo de veículo,-10.85405,-37.05872,ponto
+2014-04-20,,Riachão do Dantas,,,,Roubo de veículo,-11.06853,-37.72632,ponto
+2014-04-20,,São Cristóvão,SANTA RITA,,,Roubo a ônibus,-11.01353,-37.20536,ponto
+2014-04-20,,São Cristóvão,SANTA RITA,,,Roubo a ônibus,-11.01354,-37.20536,ponto
+2014-04-21,,Aracaju,AMÉRICA,TANCREDO NEVES,,Roubo a ônibus,-10.91833,-37.08372,ponto
+2014-04-21,,Aracaju,AMÉRICA,TANCREDO NEVES,,Roubo a ônibus,-10.91833,-37.08372,ponto
+2014-04-21,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-04-21,,Aracaju,SANTO ANTÔNIO,AYRTON TELES,,Roubo a ônibus,-10.90126,-37.05841,ponto
+2014-04-21,,Aracaju,ZONA DE EXPANSÃO,NÁUFRAGOS,,Roubo a ônibus,-11.03853,-37.10144,ponto
+2014-04-21,,Aracaju,ZONA DE EXPANSÃO,NÁUFRAGOS,,Roubo a ônibus,-11.03854,-37.10144,ponto
+2014-04-21,,Aracaju,ZONA DE EXPANSÃO,RODOVIA NÁUFRAGOS,,Roubo a ônibus,-11.03853,-37.10144,ponto
+2014-04-21,,Aracaju,ZONA DE EXPANSÃO,RODOVIA NÁUFRAGOS,,Roubo a ônibus,-11.03854,-37.10144,ponto
+2014-04-21,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM III,,,Roubo a ônibus,-10.89212,-37.14402,ponto
+2014-04-21,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM III,,,Roubo a ônibus,-10.89213,-37.14402,ponto
+2014-04-21,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE SÃO JOSÉ,,,Roubo a ônibus,-10.89712,-37.10677,ponto
+2014-04-22,,Aracaju,ATALAIA,,,Roubo de veículo,-10.99186,-37.06208,ponto
+2014-04-22,,Aracaju,ATALAIA,,,Roubo de veículo,-10.99255,-37.05612,ponto
+2014-04-22,,Aracaju,FAROLÂNDIA,CANAL 3,,Roubo de veículo,-10.96976,-37.06916,ponto
+2014-04-22,,Aracaju,JOSÉ CONRADO DE ARAÚJO,MARANHAO,,Roubo de veículo,-10.90562,-37.08090,ponto
+2014-04-22,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87367,-37.07713,ponto
+2014-04-22,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-04-22,,Carmópolis,CENTRO,,,Roubo de veículo,-10.65059,-36.99046,ponto
+2014-04-22,,Itaporanga d'Ajuda,,MIRANTE,,Roubo de veículo,-11.01354,-37.30910,ponto
+2014-04-22,,Nossa Senhora do Socorro,ALBANO FRANCO,PERIMETRAL,,Roubo de veículo,-10.83788,-37.06498,ponto
+2014-04-22,,Nossa Senhora do Socorro,ALBANO FRANCO,PERIMETRAL F,,Roubo de veículo,-10.83788,-37.06498,ponto
+2014-04-23,,Aracaju,PONTO NOVO,AUGUSTO FRANCO,,Roubo a ônibus,-10.91891,-37.06962,ponto
+2014-04-23,,Aracaju,SANTOS DUMONT,,,Roubo de veículo,-10.89442,-37.08249,ponto
+2014-04-23,,Laranjeiras,,,,Roubo a ônibus,-10.80206,-37.16194,ponto
+2014-04-23,,Maruim,,OITEIROS,,Roubo de veículo,-10.73748,-37.08303,ponto
+2014-04-23,,Maruim,BR-101,BR 101,,Roubo de veículo,-10.73748,-37.08303,ponto
+2014-04-24,,Aracaju,PONTO NOVO,FRANCISCO DE ARAÚJO MACEDO,,Roubo de veículo,-10.93297,-37.08123,ponto
+2014-04-25,,Aracaju,ATALAIA,DURVAL ANDRADE,,Roubo de veículo,-10.97710,-37.04500,ponto
+2014-04-25,,Aracaju,ATALAIA,MOACIR SOBRAL,,Roubo a ônibus,-10.97503,-37.04694,ponto
+2014-04-25,,Aracaju,ATALAIA,MOACIR SOBRAL,,Roubo a ônibus,-10.97504,-37.04694,ponto
+2014-04-25,,Aracaju,GRAGERU,,,Roubo de veículo,-10.93818,-37.06018,ponto
+2014-04-25,,Aracaju,SANTA MARIA,PRINCIPAL,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-04-25,,Estância,,PASTINHO,,Roubo de veículo,-11.26881,-37.44269,ponto
+2014-04-25,,Itabaiana,,MULTIRÃO,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-04-26,,Aracaju,INDUSTRIAL,FORTALEZA,,Roubo de veículo,-10.89499,-37.05201,ponto
+2014-04-26,,Aracaju,SANTO ANTÔNIO,SIMEÃO SOBRAL,,Roubo de veículo,-10.90318,-37.05594,ponto
+2014-04-26,,Laranjeiras,,PEDRA BRANCA,,Roubo de veículo,-10.80206,-37.16194,ponto
+2014-04-26,,Nossa Senhora do Socorro,MARCOS FREIRE II,,,Roubo de veículo,-10.85405,-37.05872,ponto
+2014-04-26,,São Cristóvão,PINTOS,,,Roubo a ônibus,-11.01353,-37.20536,ponto
+2014-04-26,,São Cristóvão,PINTOS,,,Roubo a ônibus,-11.01354,-37.20536,ponto
+2014-04-27,,Amparo do São Francisco,,FAZENDA JAGUARIBE,,Roubo de veículo,-10.16551,-36.93390,ponto
+2014-04-27,,Aracaju,José Conrado de Araújo,OSVALDO ARANHA,,Roubo a ônibus,-10.90562,-37.08090,ponto
+2014-04-27,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87367,-37.07713,ponto
+2014-04-27,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-04-27,,Aracaju,OLARIA,OSVALDO ARANHA PASSARE - Veneza I,,Roubo a ônibus,-10.90503,-37.10187,ponto
+2014-04-27,,Aracaju,OLARIA,OSVALDO ARANHA PASSARE - Veneza I,,Roubo a ônibus,-10.90504,-37.10186,ponto
+2014-04-27,,Barra dos Coqueiros,ATALAIA NOVA,,,Roubo a ônibus,-10.91190,-37.02969,ponto
+2014-04-27,,Barra dos Coqueiros,ATALAIA NOVA,,,Roubo a ônibus,-10.91190,-37.02970,ponto
+2014-04-27,,Capela,ASSENTAMENTO SANTA CLARA,ARIOVALDO BARRETO,,Roubo de veículo,-10.51207,-37.05246,ponto
+2014-04-27,,Carmópolis,CENTRO,31 DE MARÇO,,Roubo de veículo,-10.65059,-36.99046,ponto
+2014-04-27,,Malhador,,SACO TORTO,,Roubo de veículo,-10.65793,-37.30406,ponto
+2014-04-27,,Ribeirópolis,CENTRO,ROBUSTIANO MENEZES,,Roubo de veículo,-10.53817,-37.43760,ponto
+2014-04-28,,Aracaju,SANTO ANTÔNIO,JOÃO RIBEIRO,,Roubo a ônibus,-10.90191,-37.05602,ponto
+2014-04-28,,Areia Branca,,ESTADUAL,,Roubo de veículo,-10.76599,-37.30147,ponto
+2014-04-28,,Itabaiana,CENTRO,AYRTON TELES,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-04-28,,Nossa Senhora do Socorro,ESTIVA,ESTIVA,,Roubo de veículo,-10.85726,-37.15335,ponto
+2014-04-28,,Nossa Senhora do Socorro,JOÃO ALVES FILHO,,,Roubo de veículo,-10.85927,-37.08266,ponto
+2014-04-29,,Aracaju,JOSÉ CONRADO DE ARAÚJO,OSVALDO ARANHA,,Roubo de veículo,-10.90562,-37.08090,ponto
+2014-04-29,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87367,-37.07713,ponto
+2014-04-29,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-04-29,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-04-29,,Aracaju,SANTA MARIA,ALEXANDRE ALCINO,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-04-29,,Barra dos Coqueiros,CENTRO,OCEANICA,,Roubo a ônibus,-10.91190,-37.02969,ponto
+2014-04-29,,Barra dos Coqueiros,CENTRO,OCEANICA,,Roubo a ônibus,-10.91190,-37.02970,ponto
+2014-04-29,,Boquim,CENTRO,LEOPINO FRAGA PIMENTEL,,Roubo de veículo,-11.14679,-37.62169,ponto
+2014-04-29,,Campo do Brito,BOM JARDIM,,,Roubo de veículo,-10.73000,-37.49563,ponto
+2014-04-29,,Maruim,BOA HORA,,,Roubo a ônibus,-10.73748,-37.08303,ponto
+2014-04-29,,Maruim,BOA HORA,,,Roubo a ônibus,-10.73748,-37.08303,ponto
+2014-04-29,,Nossa Senhora do Socorro,POVOADO SOBRADO,,,Roubo a ônibus,-10.90110,-37.10983,ponto
+2014-04-29,,Simão Dias,,JACARÉ,,Roubo de veículo,-10.73774,-37.81085,ponto
+2014-04-30,,Aracaju,AMÉRICA,,,Roubo a ônibus,-10.91887,-37.07809,ponto
+2014-04-30,,Aracaju,GRAGERU,FRANKLIN DE CAMPOS SOBRAL,,Roubo de veículo,-10.93724,-37.06189,ponto
+2014-04-30,,Aracaju,SIQUEIRA CAMPOS,,,Roubo de veículo,-10.91467,-37.07082,ponto
+2014-04-30,,Nossa Senhora do Socorro,BR-235,BR - 235,,Roubo a ônibus,-10.85558,-37.12821,ponto
+2014-04-30,,Nossa Senhora do Socorro,BR-235,BR - 235,,Roubo a ônibus,-10.85558,-37.12821,ponto
+2014-05-01,,Aracaju,José Conrado de Araújo,OSVALDO ARANHA,,Roubo a ônibus,-10.90562,-37.08090,ponto
+2014-05-01,,Aracaju,OLARIA,OSVALDO ARANHA,,Roubo a ônibus,-10.90937,-37.08262,ponto
+2014-05-01,,Aracaju,OLARIA,OSVALDO ARANHA,,Roubo a ônibus,-10.90937,-37.08263,ponto
+2014-05-01,,Aracaju,PORTO DANTAS,,,Roubo de veículo,-10.87341,-37.05440,ponto
+2014-05-01,,Aracaju,lamarão,,,Roubo a ônibus,-10.87367,-37.07713,ponto
+2014-05-01,,Aracaju,lamarão,,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-05-01,,Barra dos Coqueiros,CENTRO,,,Roubo a ônibus,-10.91190,-37.02969,ponto
+2014-05-01,,Barra dos Coqueiros,CENTRO,,,Roubo a ônibus,-10.91190,-37.02970,ponto
+2014-05-01,,Moita Bonita,CENTRO,ERNESTO GEISEL,,Roubo de veículo,-10.57854,-37.34342,ponto
+2014-05-02,,Aracaju,BUGIO,CABO NIVALDO,,Roubo de veículo,-10.89133,-37.09354,ponto
+2014-05-02,,Aracaju,GETÚLIO VARGAS,COELHO CAMPOS,,Roubo a ônibus,-10.90738,-37.05979,ponto
+2014-05-02,,Aracaju,GETÚLIO VARGAS,COELHO CAMPOS,,Roubo a ônibus,-10.90739,-37.05979,ponto
+2014-05-02,,Aracaju,OLARIA,VENEZA I,,Roubo a ônibus,-10.90570,-37.09527,ponto
+2014-05-02,,Aracaju,OLARIA,VENEZA I,,Roubo a ônibus,-10.90570,-37.09528,ponto
+2014-05-02,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-05-02,,Japaratuba,,CAIRO,,Roubo de veículo,-10.59196,-36.94344,ponto
+2014-05-03,,Aracaju,DEZOITO DO FORTE,JOAQUIM INACIO,,Roubo de veículo,-10.90032,-37.06385,ponto
+2014-05-03,,Aracaju,SIQUEIRA CAMPOS,,,Roubo de veículo,-10.91110,-37.07036,ponto
+2014-05-03,,Aracaju,SIQUEIRA CAMPOS,MARNHÃO,,Roubo a ônibus,-10.90782,-37.06916,ponto
+2014-05-03,,Ribeirópolis,,SERRA DO MACHADO,,Roubo de veículo,-10.53817,-37.43760,ponto
+2014-05-04,,Aracaju,FAROLÂNDIA,HERACLITO ROLLEMBERGUE,,Roubo a ônibus,-10.97614,-37.07197,ponto
+2014-05-04,,Aracaju,FAROLÂNDIA,HERÁCLITO ROLLEMBERG,,Roubo a ônibus,-10.97606,-37.07189,ponto
+2014-05-04,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87367,-37.07713,ponto
+2014-05-04,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-05-04,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo de veículo,-10.87367,-37.07713,ponto
+2014-05-04,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89431,-37.08394,ponto
+2014-05-04,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89432,-37.08395,ponto
+2014-05-04,,Aracaju,SIQUEIRA CAMPOS,BAHIA,,Roubo de veículo,-10.91110,-37.07036,ponto
+2014-05-04,,Aracaju,SIQUEIRA CAMPOS,MARIANO SALMERON,,Roubo a ônibus,-10.91450,-37.07071,ponto
+2014-05-04,,Aracaju,SIQUEIRA CAMPOS,MARIANO SALMERON,,Roubo a ônibus,-10.91450,-37.07072,ponto
+2014-05-04,,Boquim,,VARJÃO,,Roubo de veículo,-11.14679,-37.62169,ponto
+2014-05-04,,Lagarto,CENTRO,,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-05-04,,Lagarto,POVOADO OLHOS D'AGUA,OLHOS D`AGUA,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-05-04,,Nossa Senhora do Socorro,MARCOS FREIRE III,PERIMETRAL K,,Roubo a ônibus,-10.83437,-37.08002,ponto
+2014-05-05,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89065,-37.09496,ponto
+2014-05-05,,Aracaju,CIDADE NOVA,SANTA TEREZINHA,,Roubo de veículo,-10.88874,-37.06946,ponto
+2014-05-05,,Aracaju,INDUSTRIAL,,,Roubo de veículo,-10.89366,-37.05138,ponto
+2014-05-05,,Aracaju,SANTOS DUMONT,SERAFIM BONFIM,,Roubo a ônibus,-10.89452,-37.08462,ponto
+2014-05-05,,Aracaju,SUÍSSA,HERMES FONTES,,Roubo de veículo,-10.92468,-37.05821,ponto
+2014-05-05,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM PIABETA,K-1,,Roubo de veículo,-10.83434,-37.05270,ponto
+2014-05-06,,Aracaju,SANTO ANTÔNIO,SIMEAO SOBRAL,,Roubo de veículo,-10.90227,-37.05692,ponto
+2014-05-06,,Aracaju,SIQUEIRA CAMPOS,PARAÍBA,,Roubo a ônibus,-10.91235,-37.07627,ponto
+2014-05-06,,Barra dos Coqueiros,CENTRO,,,Roubo a ônibus,-10.91190,-37.02969,ponto
+2014-05-06,,Barra dos Coqueiros,CENTRO,,,Roubo a ônibus,-10.91190,-37.02970,ponto
+2014-05-06,,Lagarto,POVOADO COLÔNIA TREZE,COLONIA 13,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-05-06,,Nossa Senhora do Socorro,POVOADO QUISSAMÃ,"QUISSAMÃ , BR 101, KM 90",,Roubo de veículo,-10.89179,-37.16855,ponto
+2014-05-07,,Aracaju,BUGIO,CENTENARIO,,Roubo a ônibus,-10.89082,-37.09380,ponto
+2014-05-07,,Aracaju,CENTRO,,,Roubo de veículo,-10.90552,-37.04858,ponto
+2014-05-07,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89431,-37.08394,ponto
+2014-05-07,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89432,-37.08395,ponto
+2014-05-07,,Aracaju,SÃO CONRADO,GASODUTO CJ.ORLANDO DANTAS,,Roubo de veículo,-10.96742,-37.08258,ponto
+2014-05-07,,Moita Bonita,,FIGUEIRAS,,Roubo de veículo,-10.57854,-37.34342,ponto
+2014-05-07,,Nossa Senhora do Socorro,MARCOS FREIRE III,,,Roubo a ônibus,-10.83437,-37.08002,ponto
+2014-05-08,,Aracaju,GETÚLIO VARGAS,COELHO CAMPOS,,Roubo de veículo,-10.90600,-37.06155,ponto
+2014-05-08,,Aracaju,SÃO CONRADO,,,Roubo de veículo,-10.96742,-37.08258,ponto
+2014-05-08,,General Maynard,,,,Roubo de veículo,-10.68729,-36.98506,ponto
+2014-05-08,,Nossa Senhora do Socorro,JOÃO ALVES FILHO,19,,Roubo de veículo,-10.85927,-37.08266,ponto
+2014-05-08,,Pinhão,CENTRO,JOSÉ DE MELO RESENDE,,Roubo de veículo,-10.56869,-37.72314,ponto
+2014-05-08,,Riachão do Dantas,,ALTOS DA COLÔNIA BOQUE,,Roubo de veículo,-11.06853,-37.72632,ponto
+2014-05-09,,Aquidabã,,ARRANHENTO,,Roubo de veículo,-10.28555,-37.01983,ponto
+2014-05-09,,Aracaju,SANTO ANTÔNIO,CARLOS FIRPO,,Roubo de veículo,-10.90227,-37.05692,ponto
+2014-05-09,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89005,-37.08073,ponto
+2014-05-09,,Divina Pastora,CENTRO,,,Roubo de veículo,-10.70396,-37.16066,ponto
+2014-05-09,,Lagarto,,,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-05-09,,Laranjeiras,,,,Roubo a ônibus,-10.80206,-37.16194,ponto
+2014-05-09,,Nossa Senhora do Socorro,FERNANDO COLLOR DE MELO,,,Roubo a ônibus,-10.86734,-37.09511,ponto
+2014-05-10,,Aracaju,CIDADE NOVA,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.88458,-37.07207,ponto
+2014-05-10,,Aracaju,CIDADE NOVA,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.88458,-37.07207,ponto
+2014-05-10,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89840,-37.08842,ponto
+2014-05-10,,Itabaiana,CENTRO,,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-05-10,,Itabaiana,CENTRO,,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-05-10,,Maruim,CENTRO,,,Roubo de veículo,-10.73748,-37.08303,ponto
+2014-05-11,,Aracaju,JOSÉ CONRADO DE ARAÚJO,OSVALDO ARANHA,,Roubo a ônibus,-10.90562,-37.08090,ponto
+2014-05-11,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-05-11,,Aracaju,SANTA MARIA,PRINCIPAL,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-05-11,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89393,-37.08622,ponto
+2014-05-11,,Barra dos Coqueiros,CENTRO,OCEÂNICA,,Roubo a ônibus,-10.91190,-37.02969,ponto
+2014-05-11,,Barra dos Coqueiros,CENTRO,OCEÂNICA,,Roubo a ônibus,-10.91190,-37.02970,ponto
+2014-05-11,,Nossa Senhora do Socorro,TAIÇOCA,,,Roubo a ônibus,-10.84407,-37.10644,ponto
+2014-05-11,,Nossa Senhora do Socorro,TAIÇOCA,,,Roubo a ônibus,-10.84408,-37.10644,ponto
+2014-05-12,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-05-12,,Nossa Senhora do Socorro,JOÃO ALVES FILHO,7-B,,Roubo de veículo,-10.85927,-37.08266,ponto
+2014-05-12,,Nossa Senhora do Socorro,LOTEAMENTO SANTA CECÍLIA,,,Roubo a ônibus,-10.88927,-37.12795,ponto
+2014-05-13,,Aracaju,CENTRO,MANOEL TELES DE MENDONÇA,,Roubo de veículo,-10.91399,-37.05030,ponto
+2014-05-13,,Aracaju,SUÍSSA,JOSE VIEIRA DE ANDRADE,,Roubo de veículo,-10.92478,-37.06050,ponto
+2014-05-13,,Aracaju,SÃO JOSÉ,HERMES FONTES,,Roubo de veículo,-10.92419,-37.05583,ponto
+2014-05-13,,Nossa Senhora das Dores,CENTRO,MUNDO NOVO,,Roubo de veículo,-10.49314,-37.19627,ponto
+2014-05-13,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM I,,,Roubo a ônibus,-10.89212,-37.14402,ponto
+2014-05-13,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM I,,,Roubo a ônibus,-10.89213,-37.14402,ponto
+2014-05-13,,Nossa Senhora do Socorro,TAIÇOCA DE DENTRO,,,Roubo a ônibus,-10.84407,-37.10644,ponto
+2014-05-13,,Nossa Senhora do Socorro,TAIÇOCA DE DENTRO,,,Roubo a ônibus,-10.84408,-37.10644,ponto
+2014-05-13,,Riachão do Dantas,,AGUA BOA,,Roubo de veículo,-11.06853,-37.72632,ponto
+2014-05-14,,Aracaju,GRAGERU,HERMES FONTES,,Roubo de veículo,-10.93795,-37.06348,ponto
+2014-05-14,,Aracaju,GRAGERU,HERMES FONTES,,Roubo de veículo,-10.94645,-37.07178,ponto
+2014-05-14,,Aracaju,LUZIA,LOURIVAL DO PRADO BARRETO,,Roubo de veículo,-10.93780,-37.06591,ponto
+2014-05-14,,Lagarto,AÇUZINHO,AÇU VELHO,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-05-14,,Lagarto,CENTRO,PRESIDENTE VARGAS,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-05-14,,Nossa Senhora do Socorro,LOTEAMENTO SANTA CECÍLIA,,,Roubo a ônibus,-10.88927,-37.12795,ponto
+2014-05-15,,Aracaju,JOSÉ CONRADO DE ARAÚJO,OSVALDO ARANHA,,Roubo de veículo,-10.90562,-37.08090,ponto
+2014-05-15,,Aracaju,SIQUEIRA CAMPOS,ACRE,,Roubo a ônibus,-10.91463,-37.07429,ponto
+2014-05-15,,Neópolis,CENTRO,,,Roubo de veículo,-10.32133,-36.59294,ponto
+2014-05-15,,Nossa Senhora das Dores,,Gado Bravo,,Roubo de veículo,-10.49314,-37.19627,ponto
+2014-05-15,,Riachão do Dantas,CENTRO,,,Roubo de veículo,-11.06853,-37.72632,ponto
+2014-05-15,,Ribeirópolis,CENTRO,SEBASTIÃO DE MENEZES,,Roubo de veículo,-10.53817,-37.43760,ponto
+2014-05-15,,São Cristóvão,TIJUQUINHA,,,Roubo de veículo,-10.93637,-37.12298,ponto
+2014-05-15,,Tobias Barreto,,SOTERO,,Roubo de veículo,-11.18279,-38.00083,ponto
+2014-05-16,,Itabaiana,,JOSE FERREIRA DE ARAUJO,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-05-16,,Nossa Senhora das Dores,CENTRO,MANOEL LEONIDAS BOMFIM,,Roubo de veículo,-10.49314,-37.19627,ponto
+2014-05-16,,Nossa Senhora do Socorro,LOTEAMENTO PALESTINA,BR 101 KM 92,,Roubo a ônibus,-10.90388,-37.15199,ponto
+2014-05-16,,Nossa Senhora do Socorro,LOTEAMENTO PALESTINA,BR 101 KM 92,,Roubo a ônibus,-10.90388,-37.15199,ponto
+2014-05-17,,Nossa Senhora do Socorro,FERNANDO COLLOR DE MELO,COLETORA C,,Roubo a ônibus,-10.86734,-37.09511,ponto
+2014-05-18,,Aracaju,JARDIM CENTENÁRIO,SILVA LIMA.,,Roubo a ônibus,-10.89661,-37.09522,ponto
+2014-05-18,,Aracaju,JARDINS,BEIRA MAR,,Roubo de veículo,-10.94410,-37.05355,ponto
+2014-05-18,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87367,-37.07713,ponto
+2014-05-18,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-05-18,,Aracaju,OLARIA,BR - 235 - VENEZA I,,Roubo a ônibus,-10.90368,-37.09785,ponto
+2014-05-18,,Barra dos Coqueiros,ATALAIA NOVA,,,Roubo a ônibus,-10.91190,-37.02969,ponto
+2014-05-18,,Barra dos Coqueiros,ATALAIA NOVA,,,Roubo a ônibus,-10.91190,-37.02970,ponto
+2014-05-18,,Itabaiana,CENTRO,,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-05-18,,Lagarto,,BRASILIA,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-05-18,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM PIABETA,G,,Roubo de veículo,-10.83434,-37.05270,ponto
+2014-05-18,,São Cristóvão,RECREIO DOS PASSARINHOS,,,Roubo a ônibus,-11.01353,-37.20536,ponto
+2014-05-18,,São Cristóvão,RECREIO DOS PASSARINHOS,,,Roubo a ônibus,-11.01354,-37.20536,ponto
+2014-05-18,,São Miguel do Aleixo,,,,Roubo de veículo,-10.38946,-37.38301,ponto
+2014-05-18,,Tobias Barreto,IRMÃ DULCE,SE-222,,Roubo de veículo,-11.18279,-38.00083,ponto
+2014-05-19,,Aracaju,SANTOS DUMONT,MARANHÃO,,Roubo a ônibus,-10.90166,-37.08237,ponto
+2014-05-19,,Aracaju,SIQUEIRA CAMPOS,MATO GROSSO,,Roubo de veículo,-10.90793,-37.07113,ponto
+2014-05-19,,Aracaju,TREZE DE JULHO,BEIRA MAR,,Roubo a ônibus,-10.93410,-37.05062,ponto
+2014-05-19,,Aracaju,TREZE DE JULHO,BEIRA MAR,,Roubo a ônibus,-10.93588,-37.05104,ponto
+2014-05-19,,Aracaju,TREZE DE JULHO,BEIRA MAR,,Roubo a ônibus,-10.93589,-37.05104,ponto
+2014-05-19,,Carmópolis,FEIJÃO ANDÚ,,,Roubo de veículo,-10.65059,-36.99046,ponto
+2014-05-19,,Umbaúba,,MACAQUINHO,,Roubo de veículo,-11.38222,-37.66101,ponto
+2014-05-20,,Aracaju,SIQUEIRA CAMPOS,MARANHÃO,,Roubo a ônibus,-10.90464,-37.06954,ponto
+2014-05-20,,Aracaju,SÃO CONRADO,,,Roubo de veículo,-10.96742,-37.08258,ponto
+2014-05-20,,Aracaju,SÃO CONRADO,RENATO BARRETO,,Roubo de veículo,-10.96742,-37.08258,ponto
+2014-05-20,,Feira Nova,,JOSÉ LINO DE SOUZA,,Roubo de veículo,-10.26485,-37.31028,ponto
+2014-05-20,,Nossa Senhora da Glória,CENTRO,,,Roubo de veículo,-10.21720,-37.42390,ponto
+2014-05-20,,Nossa Senhora das Dores,CENTRO,G-LOTE 24,,Roubo de veículo,-10.49314,-37.19627,ponto
+2014-05-21,,Aracaju,AMÉRICA,MAYNARD,,Roubo a ônibus,-10.91900,-37.07971,ponto
+2014-05-21,,Aracaju,CENTRO,RIO BRANCO,,Roubo de veículo,-10.91516,-37.04807,ponto
+2014-05-21,,Estância,CENTRO,,,Roubo de veículo,-11.26881,-37.44269,ponto
+2014-05-21,,Japaratuba,,VICINAL,,Roubo de veículo,-10.59196,-36.94344,ponto
+2014-05-21,,São Cristóvão,CANDEAL,,,Roubo de veículo,-11.01353,-37.20536,ponto
+2014-05-21,,São Cristóvão,CENTRO,,,Roubo de veículo,-11.01353,-37.20536,ponto
+2014-05-21,,São Cristóvão,CENTRO,,,Roubo de veículo,-11.01353,-37.20536,ponto
+2014-05-21,,Umbaúba,CENTRO,EUGENIO SANTOS,,Roubo de veículo,-11.38222,-37.66101,ponto
+2014-05-22,,Aracaju,JOSÉ CONRADO DE ARAÚJO,SANTA GLEIDE,,Roubo de veículo,-10.90562,-37.08090,ponto
+2014-05-22,,Aracaju,OLARIA,OSVALDO ARANHA - SAO CARLOS,,Roubo a ônibus,-10.90956,-37.08208,ponto
+2014-05-22,,Aracaju,PONTO NOVO,ABIGAIL FERREIRA ARAUJO,,Roubo de veículo,-10.93391,-37.07471,ponto
+2014-05-22,,Aracaju,SANTA MARIA,FREI DAMIÃO,,Roubo de veículo,-10.99150,-37.10134,ponto
+2014-05-22,,Aracaju,SÃO JOSÉ,HERMES FONTES,,Roubo de veículo,-10.92345,-37.05770,ponto
+2014-05-22,,Aracaju,ZONA DE EXPANSÃO,,,Roubo de veículo,-11.03854,-37.10144,ponto
+2014-05-22,,Moita Bonita,,CAMPO GRANDE,,Roubo de veículo,-10.57854,-37.34342,ponto
+2014-05-22,,Siriri,,SIRIRIZINHO,,Roubo de veículo,-10.61467,-37.11938,ponto
+2014-05-23,,Aracaju,ATALAIA,MELICIO MACHADO,,Roubo de veículo,-10.99612,-37.06540,ponto
+2014-05-23,,Aracaju,JOSÉ CONRADO DE ARAÚJO,OSVALDO ARANHA,,Roubo de veículo,-10.90562,-37.08090,ponto
+2014-05-23,,Aracaju,SANTO ANTÔNIO,MARANHÃO,,Roubo de veículo,-10.90558,-37.06205,ponto
+2014-05-23,,Aracaju,SUÍSSA,RIACHÃO,,Roubo de veículo,-10.92232,-37.06114,ponto
+2014-05-23,,Aracaju,TREZE DE JULHO,BEIRA MAR,,Roubo de veículo,-10.93440,-37.05004,ponto
+2014-05-23,,Aracaju,ZONA DE EXPANSÃO,MELICIO MACHADO,,Roubo de veículo,-11.03854,-37.10144,ponto
+2014-05-23,,Lagarto,POVOADO COLÔNIA TREZE,COLONIA 13,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-05-23,,Lagarto,POVOADO COLÔNIA TREZE,COLÔNIA 13,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-05-23,,Maruim,BOA HORA,PAULO BARRETO,,Roubo de veículo,-10.73748,-37.08303,ponto
+2014-05-23,,Nossa Senhora do Socorro,LOTEAMENTO PAI ANDRÉ,,,Roubo a ônibus,-10.92177,-37.15574,ponto
+2014-05-23,,Nossa Senhora do Socorro,LOTEAMENTO PAI ANDRÉ,,,Roubo a ônibus,-10.92178,-37.15575,ponto
+2014-05-24,,Aracaju,CENTRO,CARLOS BURLAMARQUI,,Roubo de veículo,-10.90770,-37.05432,ponto
+2014-05-24,,Aracaju,SANTO ANTÔNIO,JAPARATUBA,,Roubo de veículo,-10.90126,-37.05927,ponto
+2014-05-24,,Itabaiana,,MANOEL FRANCISCO TELES,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-05-24,,Itabaiana,,VERMELHO,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-05-24,,Itabaiana,CENTRO,MARIA ANGÉLICA DA CONCEIÇÃO,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-05-25,,Aracaju,GRAGERU,RAFAEL RODRIGUES,,Roubo de veículo,-10.93774,-37.06116,ponto
+2014-05-25,,Aracaju,INÁCIO BARBOSA,BOSCO SCAFFS,,Roubo de veículo,-10.95339,-37.07085,ponto
+2014-05-25,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-05-25,,Aracaju,ZONA DE EXPANSÃO,PRESIDENTE JOSÉ SARNEY,,Roubo de veículo,-11.00533,-37.06571,ponto
+2014-05-25,,Itabaiana,POVOADO TERRA DURA,,,Roubo a ônibus,-10.68594,-37.42503,ponto
+2014-05-25,,Itabaiana,POVOADO TERRA DURA,,,Roubo a ônibus,-10.68595,-37.42503,ponto
+2014-05-26,,Aracaju,PONTO NOVO,,,Roubo de veículo,-10.93384,-37.07496,ponto
+2014-05-26,,Aracaju,SANTA MARIA,ALEXANDRE ALCINO,,Roubo de veículo,-10.99150,-37.10134,ponto
+2014-05-26,,Aracaju,SANTA MARIA,ALEXANDRE ALCINO,,Roubo de veículo,-10.99150,-37.10134,ponto
+2014-05-26,,Aracaju,SANTO ANTÔNIO,MARANHÃO,,Roubo a ônibus,-10.90420,-37.05993,ponto
+2014-05-26,,Aracaju,SIQUEIRA CAMPOS,PARAÍBA,,Roubo de veículo,-10.91543,-37.07175,ponto
+2014-05-26,,Capela,CENTRO,SETE DE SETEMBRO,,Roubo de veículo,-10.51207,-37.05246,ponto
+2014-05-26,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE SÃO JOSÉ,,,Roubo a ônibus,-10.89712,-37.10677,ponto
+2014-05-26,,São Cristóvão,CENTRO,,,Roubo a ônibus,-11.01353,-37.20536,ponto
+2014-05-26,,São Cristóvão,CENTRO,,,Roubo a ônibus,-11.01353,-37.20536,ponto
+2014-05-26,,São Cristóvão,CENTRO,,,Roubo a ônibus,-11.01354,-37.20536,ponto
+2014-05-26,,São Cristóvão,CENTRO,,,Roubo a ônibus,-11.01354,-37.20536,ponto
+2014-05-26,,São Cristóvão,CENTRO,MATRIZ,,Roubo de veículo,-11.01353,-37.20536,ponto
+2014-05-27,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87367,-37.07713,ponto
+2014-05-27,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-05-27,,Aracaju,SIQUEIRA CAMPOS,SANTA CATARINA,,Roubo de veículo,-10.91450,-37.07072,ponto
+2014-05-28,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87367,-37.07713,ponto
+2014-05-28,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87367,-37.07713,ponto
+2014-05-28,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87367,-37.07713,ponto
+2014-05-28,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-05-28,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-05-28,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-05-28,,Aracaju,NOVO PARAÍSO,OSVALDO ARANHA,,Roubo a ônibus,-10.91285,-37.08414,ponto
+2014-05-28,,Aracaju,NOVO PARAÍSO,OSVALDO ARANHA,,Roubo a ônibus,-10.91286,-37.08414,ponto
+2014-05-28,,Aracaju,SANTA MARIA,,,Roubo de veículo,-10.99150,-37.10134,ponto
+2014-05-28,,Aracaju,SANTA MARIA,NO FINAL DE LINHA,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-05-28,,Aracaju,SANTA MARIA,PRINCIPAL,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-05-28,,Aracaju,SIQUEIRA CAMPOS,ACRE,,Roubo a ônibus,-10.91463,-37.07429,ponto
+2014-05-28,,Aracaju,SIQUEIRA CAMPOS,ACRE,,Roubo a ônibus,-10.91463,-37.07429,ponto
+2014-05-28,,Aracaju,SUÍSSA,AUGUSTO LUIZ,,Roubo de veículo,-10.91772,-37.05284,ponto
+2014-05-28,,Aracaju,ZONA DE EXPANSÃO,ROBALO,,Roubo de veículo,-11.03085,-37.09217,ponto
+2014-05-28,,Estância,CENTRO,BECO DO HIPER FRANGO,,Roubo de veículo,-11.26881,-37.44269,ponto
+2014-05-28,,Lagarto,,RIO FUNDO,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-05-28,,Lagarto,,RIO FUNDO,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-05-28,,Lagarto,POVOADO COLÔNIA TREZE,COLÔNIA 13,,Roubo de veículo,-10.91529,-37.66382,ponto
+2014-05-28,,Salgado,,SÃO BENTO DE BAIXO,,Roubo de veículo,-11.02616,-37.47766,ponto
+2014-05-29,,Aracaju,JOSÉ CONRADO DE ARAÚJO,OSVALDO ARANHA,,Roubo a ônibus,-10.90562,-37.08090,ponto
+2014-05-29,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-05-29,,Estância,SANTA CRUZ,BR - 101,,Roubo a ônibus,-11.26881,-37.44269,ponto
+2014-05-29,,Estância,SANTA CRUZ,BR 101,,Roubo a ônibus,-11.26881,-37.44269,ponto
+2014-05-29,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,,,Roubo a ônibus,-10.91183,-37.13691,ponto
+2014-05-29,,Nossa Senhora do Socorro,LOTEAMENTO SANTA CECÍLIA,"RUA DO SANGRAMENTO, LOT. STA C",,Roubo a ônibus,-10.88927,-37.12795,ponto
+2014-05-29,,São Cristóvão,CENTRO,PAULO BARRETO DE MENEZES,,Roubo de veículo,-11.01353,-37.20536,ponto
+2014-05-29,,São Cristóvão,CENTRO,PAULO BARRETO DE MENEZES,,Roubo de veículo,-11.01353,-37.20536,ponto
+2014-05-29,,São Cristóvão,COLÔNIA MIRANDA,COLÔNIA MIRANDA,,Roubo de veículo,-11.01353,-37.20536,ponto
+2014-05-29,,Tobias Barreto,,,,Roubo de veículo,-11.18279,-38.00083,ponto
+2014-05-30,,Aracaju,ATALAIA,,,Roubo de veículo,-10.99071,-37.05322,ponto
+2014-05-30,,Aracaju,CENTRO,,,Roubo de veículo,-10.91409,-37.05010,ponto
+2014-05-30,,Itabaiana,,LAGOA DO FORNO,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-05-30,,Itabaiana,,RIO DAS PEDRAS,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-05-30,,Itabaiana,CENTRO,,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-05-30,,Rosário do Catete,CENTRO,HUMBERTO GOMES,,Roubo de veículo,-10.69758,-37.03213,ponto
+2014-05-31,,Aracaju,ATALAIA,HERACLITO ROLLEMBERG,,Roubo de veículo,-10.98551,-37.05588,ponto
+2014-05-31,,Aracaju,COROA DO MEIO,,,Roubo de veículo,-10.96556,-37.04204,ponto
+2014-05-31,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-05-31,,Aracaju,SIQUEIRA CAMPOS,,,Roubo a ônibus,-10.91881,-37.06967,ponto
+2014-05-31,,Aracaju,SIQUEIRA CAMPOS,,,Roubo a ônibus,-10.91881,-37.06967,ponto
+2014-05-31,,Itabaiana,,,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-05-31,,Itabaiana,,Várzea da Gama,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-05-31,,Itabaiana,CENTRO,,,Roubo de veículo,-10.68594,-37.42503,ponto
+2014-05-31,,Lagarto,POVOADO COLÔNIA TREZE,,,Roubo a ônibus,-10.91529,-37.66382,ponto
+2014-05-31,,Nossa Senhora do Socorro,JOÃO ALVES FILHO,POTO GRANDE,,Roubo a ônibus,-10.85927,-37.08266,ponto
+2014-05-31,,Nossa Senhora do Socorro,TAIÇOCA DE FORA,,,Roubo de veículo,-10.84408,-37.10644,ponto
+2014-05-31,,Rosário do Catete,,,,Roubo de veículo,-10.69758,-37.03213,ponto
+2014-06-01,,Aracaju,OLARIA,,,Roubo a ônibus,-10.90368,-37.09785,ponto
+2014-06-01,,Nossa Senhora do Socorro,FERNANDO COLLOR DE MELO,COLETORA A,,Roubo a ônibus,-10.86734,-37.09511,ponto
+2014-06-02,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89082,-37.09380,ponto
+2014-06-02,,Aracaju,SANTA MARIA,DOIS - DEZESSETE DE MARÇO,,Roubo a ônibus,-11.00231,-37.07960,ponto
+2014-06-03,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-06-03,,Itaporanga d'Ajuda,CENTRO,,,Roubo a ônibus,-11.01354,-37.30910,ponto
+2014-06-05,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-06-05,,Boquim,CENTRO,,,Roubo de veículo,-11.14679,-37.62169,ponto
+2014-06-05,,Santa Luzia do Itanhy,POVOADO CAMPO DE NOSSA SENHORA,,,Roubo a ônibus,-11.34946,-37.44664,ponto
+2014-06-06,,Aracaju,AMÉRICA,,,Roubo a ônibus,-10.91842,-37.07887,ponto
+2014-06-06,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-06-06,,Laranjeiras,POVOADO PEDRA BRANCA,PEDRA BRANCA,,Roubo a ônibus,-10.80206,-37.16194,ponto
+2014-06-07,,Aracaju,BUGIO,POCO DO MERO,,Roubo a ônibus,-10.89082,-37.09380,ponto
+2014-06-07,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-06-07,,Nossa Senhora do Socorro,DISTRITO INDUSTRIAL DE SOCORRO,DISTRITO INDUSTRIAL DE SOCORRO,,Roubo a ônibus,-10.85446,-37.12825,ponto
+2014-06-07,,Nossa Senhora do Socorro,LOTEAMENTO PAI ANDRÉ,,,Roubo a ônibus,-10.92177,-37.15574,ponto
+2014-06-07,,Nossa Senhora do Socorro,LOTEAMENTO PAI ANDRÉ,,,Roubo a ônibus,-10.92178,-37.15575,ponto
+2014-06-07,,São Cristóvão,ALTO DA DIVINÉIA,,,Roubo a ônibus,-11.01353,-37.20536,ponto
+2014-06-07,,São Cristóvão,ALTO DA DIVINÉIA,,,Roubo a ônibus,-11.01354,-37.20536,ponto
+2014-06-08,,Aracaju,AMÉRICA,DESEMBARGADOR MAYNARD,,Roubo a ônibus,-10.91842,-37.07887,ponto
+2014-06-08,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-06-08,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-06-08,,Aracaju,SANTA MARIA,17 DE MARÇO,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-06-09,,Aracaju,AMÉRICA,DESEMBARGADOR MAYNARD,,Roubo a ônibus,-10.91842,-37.07887,ponto
+2014-06-09,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89082,-37.09380,ponto
+2014-06-09,,Aracaju,NOVO PARAÍSO,OSVALDO ARANHA,,Roubo a ônibus,-10.91285,-37.08414,ponto
+2014-06-09,,Aracaju,NOVO PARAÍSO,OSVALDO ARANHA,,Roubo a ônibus,-10.91286,-37.08414,ponto
+2014-06-09,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-06-09,,Maruim,CENTRO,,,Roubo a ônibus,-10.73748,-37.08303,ponto
+2014-06-09,,Maruim,CENTRO,,,Roubo a ônibus,-10.73748,-37.08303,ponto
+2014-06-10,,Nossa Senhora do Socorro,BR-101,,,Roubo a ônibus,-10.85446,-37.12825,ponto
+2014-06-10,,Nossa Senhora do Socorro,MARCOS FREIRE III,,,Roubo a ônibus,-10.83437,-37.08002,ponto
+2014-06-10,,Nossa Senhora do Socorro,POVOADO TABOCA,,,Roubo a ônibus,-10.87442,-37.14234,ponto
+2014-06-10,,Nossa Senhora do Socorro,POVOADO TABOCA,,,Roubo a ônibus,-10.87442,-37.14235,ponto
+2014-06-12,,Aracaju,OLARIA,VENEZA I,,Roubo a ônibus,-10.90368,-37.09785,ponto
+2014-06-13,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89055,-37.09406,ponto
+2014-06-13,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89071,-37.09471,ponto
+2014-06-13,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89071,-37.09472,ponto
+2014-06-13,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87367,-37.07713,ponto
+2014-06-13,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-06-13,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-06-14,,Aracaju,FAROLÂNDIA,ROTARY,,Roubo a ônibus,-10.98798,-37.05165,ponto
+2014-06-14,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-06-15,,Aracaju,CENTRO,,,Roubo a ônibus,-10.90891,-37.05216,ponto
+2014-06-15,,Aracaju,CENTRO,,,Roubo a ônibus,-10.90892,-37.05216,ponto
+2014-06-15,,Barra dos Coqueiros,OLIMAR,,,Roubo a ônibus,-10.91190,-37.02969,ponto
+2014-06-15,,Barra dos Coqueiros,OLIMAR,,,Roubo a ônibus,-10.91190,-37.02970,ponto
+2014-06-16,,Estância,CIDADE NOVA,,,Roubo a ônibus,-11.26881,-37.44269,ponto
+2014-06-17,,Aracaju,AMÉRICA,DESEMBARGADOR MAYNARD,,Roubo a ônibus,-10.91894,-37.07984,ponto
+2014-06-17,,Aracaju,AMÉRICA,DESEMBARGADOR MAYNARD,,Roubo a ônibus,-10.91894,-37.07984,ponto
+2014-06-17,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87367,-37.07713,ponto
+2014-06-17,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-06-17,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO - COQUEIRAL,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-06-17,,Aracaju,SANTA MARIA,"""A""",,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-06-18,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-06-18,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM,,,Roubo a ônibus,-10.89212,-37.14402,ponto
+2014-06-18,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM,,,Roubo a ônibus,-10.89213,-37.14402,ponto
+2014-06-19,,Aracaju,CAPUCHO,,,Roubo a ônibus,-10.91049,-37.09091,ponto
+2014-06-19,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-06-19,,Aracaju,SANTO ANTÔNIO,SIMEÃO SOBRAL,,Roubo a ônibus,-10.90361,-37.05509,ponto
+2014-06-19,,Nossa Senhora do Socorro,FERNANDO COLLOR DE MELO,COLETORA A,,Roubo a ônibus,-10.86734,-37.09511,ponto
+2014-06-21,,Aracaju,AMÉRICA,,,Roubo a ônibus,-10.91761,-37.07936,ponto
+2014-06-21,,Aracaju,INDUSTRIAL,TANCREDO CAMPOS,,Roubo a ônibus,-10.89645,-37.05012,ponto
+2014-06-21,,Aracaju,INDUSTRIAL,TANCREDO CAMPOS,,Roubo a ônibus,-10.89645,-37.05013,ponto
+2014-06-21,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87367,-37.07713,ponto
+2014-06-21,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-06-21,,Aracaju,OLARIA,,,Roubo a ônibus,-10.90368,-37.09785,ponto
+2014-06-21,,Aracaju,PORTO DANTAS,,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-06-21,,Aracaju,PORTO DANTAS,,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-06-21,,Aracaju,SIQUEIRA CAMPOS,ACRE,,Roubo a ônibus,-10.91482,-37.07445,ponto
+2014-06-21,,Aracaju,SIQUEIRA CAMPOS,ACRE,,Roubo a ônibus,-10.91483,-37.07446,ponto
+2014-06-22,,Aracaju,COROA DO MEIO,JOSÉ ALOÍZIO,,Roubo a ônibus,-10.96609,-37.04167,ponto
+2014-06-22,,Aracaju,COROA DO MEIO,JOSÉ ALOÍZIO,,Roubo a ônibus,-10.96610,-37.04167,ponto
+2014-06-22,,Barra dos Coqueiros,CENTRO,SABINO RIBEIRO,,Roubo a ônibus,-10.91190,-37.02969,ponto
+2014-06-22,,Barra dos Coqueiros,CENTRO,SABINO RIBEIRO,,Roubo a ônibus,-10.91190,-37.02970,ponto
+2014-06-22,,Barra dos Coqueiros,OLIMAR,SABINO RIBEIRO,,Roubo a ônibus,-10.91190,-37.02969,ponto
+2014-06-22,,Barra dos Coqueiros,OLIMAR,SABINO RIBEIRO,,Roubo a ônibus,-10.91190,-37.02970,ponto
+2014-06-23,,Aracaju,JABOTIANA,,,Roubo a ônibus,-10.94347,-37.08235,ponto
+2014-06-23,,Aracaju,JABOTIANA,,,Roubo a ônibus,-10.94348,-37.08235,ponto
+2014-06-23,,Barra dos Coqueiros,CENTRO,JOSÉ DE CAMPOS,,Roubo a ônibus,-10.91190,-37.02969,ponto
+2014-06-23,,Barra dos Coqueiros,CENTRO,JOSÉ DE CAMPOS,,Roubo a ônibus,-10.91190,-37.02970,ponto
+2014-06-23,,Nossa Senhora do Socorro,MARCOS FREIRE II,COLETORA C,,Roubo a ônibus,-10.85404,-37.05872,ponto
+2014-06-23,,Nossa Senhora do Socorro,MARCOS FREIRE II,COLETORA C,,Roubo a ônibus,-10.85405,-37.05872,ponto
+2014-06-24,,Aracaju,CENTRO,CAPELA,,Roubo a ônibus,-10.91234,-37.05309,ponto
+2014-06-24,,Nossa Senhora do Socorro,JOÃO ALVES FILHO,,,Roubo a ônibus,-10.85927,-37.08266,ponto
+2014-06-25,,Aracaju,JABOTIANA,TANCREDO NEVES,,Roubo a ônibus,-10.94142,-37.07949,ponto
+2014-06-25,,Aracaju,PORTO DANTAS,EUCLIDES FIGEUIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-06-25,,Aracaju,PORTO DANTAS,PRINCIPAL,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-06-27,,Aracaju,BUGIO,CENY DA SILVA DIAS,,Roubo a ônibus,-10.89075,-37.09482,ponto
+2014-06-27,,Aracaju,BUGIO,CENY DA SILVA DIAS,,Roubo a ônibus,-10.89076,-37.09481,ponto
+2014-06-27,,Aracaju,JABOTIANA,TANCREDO NEVES,,Roubo a ônibus,-10.93551,-37.08317,ponto
+2014-06-27,,Aracaju,JABOTIANA,TANCREDO NEVES,,Roubo a ônibus,-10.93551,-37.08318,ponto
+2014-06-27,,Aracaju,JOSÉ CONRADO DE ARAÚJO,ALCIDES FONTES,,Roubo a ônibus,-10.90562,-37.08090,ponto
+2014-06-27,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-06-27,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO - COQUEIRAL,,Roubo a ônibus,-10.87490,-37.05378,ponto
+2014-06-27,,São Cristóvão,ROSA ELZE,JOÃO BEBE ÁGUA,,Roubo a ônibus,-10.92801,-37.11113,ponto
+2014-06-28,,Aracaju,CAPUCHO,DES. MAYNARD,,Roubo a ônibus,-10.91049,-37.09091,ponto
+2014-06-28,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-06-28,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-06-28,,Aracaju,SANTOS DUMONT,MANOEL GOMES,,Roubo a ônibus,-10.89543,-37.08268,ponto
+2014-06-28,,Aracaju,SANTOS DUMONT,MANOEL GOMES,,Roubo a ônibus,-10.89544,-37.08268,ponto
+2014-06-28,,Aracaju,SANTOS DUMONT,ROBERTO MORAIS,,Roubo a ônibus,-10.89348,-37.08302,ponto
+2014-06-28,,Aracaju,SANTOS DUMONT,ROBERTO MORAIS,,Roubo a ônibus,-10.89349,-37.08302,ponto
+2014-06-28,,Aracaju,SANTOS DUMONT,ROBERTO MORAIS,,Roubo a ônibus,-10.89358,-37.08293,ponto
+2014-06-28,,Nossa Senhora da Glória,CENTRO,,,Roubo a ônibus,-10.21720,-37.42390,ponto
+2014-06-29,,Aracaju,JARDINS,,,Roubo a ônibus,-10.94263,-37.05917,ponto
+2014-06-30,,Aracaju,SANTO ANTÔNIO,JOAO RIBEIRO,,Roubo a ônibus,-10.90190,-37.05628,ponto
+2014-06-30,,Aracaju,SANTO ANTÔNIO,JOAO RIBEIRO,,Roubo a ônibus,-10.90190,-37.05629,ponto
+2014-06-30,,Aracaju,SANTOS DUMONT,VISCONDE MARACAJU,,Roubo a ônibus,-10.89027,-37.07863,ponto
+2014-06-30,,Aracaju,SANTOS DUMONT,VISCONDE MARACAJU,,Roubo a ônibus,-10.89028,-37.07863,ponto
+2014-06-30,,Aracaju,SÃO CONRADO,HERACLITO ROLEMBERG,,Roubo a ônibus,-10.96742,-37.08258,ponto
+2014-06-30,,Aracaju,SÃO CONRADO,HERACLITO ROLEMBERG,,Roubo a ônibus,-10.96743,-37.08258,ponto
+2014-07-01,,Aracaju,LUZIA,MEDICI II,,Roubo a ônibus,-10.94217,-37.07256,ponto
+2014-07-01,,Aracaju,LUZIA,MEDICI II,,Roubo a ônibus,-10.94217,-37.07257,ponto
+2014-07-01,,Aracaju,PORTO DANTAS,PRINCIPAL - COQUEIRAL,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-07-01,,Aracaju,SANTA MARIA,Dezessete de Março,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-07-02,,Aracaju,BUGIO,POÇO DO MERO,,Roubo a ônibus,-10.89227,-37.09550,ponto
+2014-07-02,,Aracaju,CIDADE NOVA,,,Roubo a ônibus,-10.89033,-37.06968,ponto
+2014-07-02,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87367,-37.07713,ponto
+2014-07-02,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-07-02,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-07-02,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89446,-37.08674,ponto
+2014-07-02,,Nossa Senhora do Socorro,TAIÇOCA DE DENTRO,PRINCIPAL.,,Roubo a ônibus,-10.83170,-37.07376,ponto
+2014-07-02,,Nossa Senhora do Socorro,TAIÇOCA DE DENTRO,PRINCIPAL.,,Roubo a ônibus,-10.83170,-37.07376,ponto
+2014-07-03,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO - COQUEIRAL,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-07-03,,Aracaju,SANTA MARIA,PRINCIPAL,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-07-03,,Aracaju,SÃO CONRADO,SÃO CRISTOVÃO,,Roubo a ônibus,-10.96742,-37.08258,ponto
+2014-07-03,,Aracaju,SÃO CONRADO,SÃO CRISTOVÃO,,Roubo a ônibus,-10.96743,-37.08258,ponto
+2014-07-03,,São Cristóvão,ALTO DA DIVINÉIA,PRINCIPAL,,Roubo a ônibus,-11.01353,-37.20536,ponto
+2014-07-03,,São Cristóvão,ALTO DA DIVINÉIA,PRINCIPAL,,Roubo a ônibus,-11.01354,-37.20536,ponto
+2014-07-04,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87367,-37.07713,ponto
+2014-07-04,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-07-04,,Laranjeiras,CENTRO,,,Roubo a ônibus,-10.80206,-37.16194,ponto
+2014-07-05,,Aracaju,DEZOITO DO FORTE,MARANHÃO,,Roubo a ônibus,-10.90278,-37.07079,ponto
+2014-07-05,,Aracaju,PORTO DANTAS,,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-07-07,,Aracaju,CAPUCHO,,,Roubo a ônibus,-10.91049,-37.09091,ponto
+2014-07-07,,Nossa Senhora do Socorro,JOÃO ALVES FILHO,PRINCIPAL,,Roubo a ônibus,-10.85927,-37.08266,ponto
+2014-07-08,,Aracaju,AMÉRICA,TANCREDO NEVES,,Roubo a ônibus,-10.92794,-37.08095,ponto
+2014-07-08,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-07-08,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-07-08,,Aracaju,SANTOS DUMONT,JONALDO BONFIM,,Roubo a ônibus,-10.89468,-37.08241,ponto
+2014-07-08,,Aracaju,SANTOS DUMONT,JONALDO BONFIM,,Roubo a ônibus,-10.89469,-37.08241,ponto
+2014-07-09,,São Cristóvão,ROSA ELZE,JOÃO BEBE ÁGUA,,Roubo a ônibus,-10.92801,-37.11113,ponto
+2014-07-10,,Aracaju,AMÉRICA,MAYNARD,,Roubo a ônibus,-10.91728,-37.07983,ponto
+2014-07-10,,Aracaju,AMÉRICA,MAYNARD,,Roubo a ônibus,-10.91728,-37.07984,ponto
+2014-07-10,,Aracaju,CAPUCHO,OSVALDO ARANHA,,Roubo a ônibus,-10.90868,-37.08859,ponto
+2014-07-10,,Aracaju,CAPUCHO,OSVALDO ARANHA,,Roubo a ônibus,-10.90869,-37.08859,ponto
+2014-07-10,,Aracaju,CAPUCHO,TANCREDO NE,,Roubo a ônibus,-10.91049,-37.09091,ponto
+2014-07-10,,Aracaju,SANTA MARIA,ALEXANDRE ALCINO,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-07-10,,Aracaju,SANTA MARIA,HERACLITO ROLEMBERGUE,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-07-10,,Aracaju,SANTO ANTÔNIO,GENTIL TAVARES,,Roubo a ônibus,-10.90261,-37.05777,ponto
+2014-07-11,,Aracaju,Centro,,,Roubo a ônibus,-10.90895,-37.05225,ponto
+2014-07-11,,Aracaju,SÃO JOSÉ,BARÃO DE MARUIM,,Roubo a ônibus,-10.91892,-37.05629,ponto
+2014-07-12,,Aracaju,PALESTINA,JUSCELINO K,,Roubo a ônibus,-10.89766,-37.06640,ponto
+2014-07-12,,Aracaju,PALESTINA,JUSCELINO K,,Roubo a ônibus,-10.89767,-37.06640,ponto
+2014-07-12,,Nossa Senhora do Socorro,MARCOS FREIRE III,,,Roubo a ônibus,-10.83437,-37.08002,ponto
+2014-07-13,,Aracaju,CAPUCHO,RONDON,,Roubo a ônibus,-10.92028,-37.08748,ponto
+2014-07-13,,Aracaju,CAPUCHO,RONDON,,Roubo a ônibus,-10.92029,-37.08747,ponto
+2014-07-13,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-07-14,,Aracaju,AMÉRICA,,,Roubo a ônibus,-10.91807,-37.08622,ponto
+2014-07-14,,Aracaju,AMÉRICA,DOUTOR JOSÉ DA SILVA R,,Roubo a ônibus,-10.91737,-37.07948,ponto
+2014-07-14,,Aracaju,SIQUEIRA CAMPOS,OSVALDO ARANHA,,Roubo a ônibus,-10.91171,-37.07598,ponto
+2014-07-14,,Nossa Senhora do Socorro,MARCOS FREIRE I,,,Roubo a ônibus,-10.85149,-37.07251,ponto
+2014-07-15,,Aracaju,SIQUEIRA CAMPOS,PARAÍBA,,Roubo a ônibus,-10.91356,-37.07102,ponto
+2014-07-15,,Aracaju,SIQUEIRA CAMPOS,PARAÍBA,,Roubo a ônibus,-10.91357,-37.07102,ponto
+2014-07-16,,Aracaju,AMÉRICA,JOSÉ DA SILVA RIBEIRO,,Roubo a ônibus,-10.91744,-37.08131,ponto
+2014-07-16,,Aracaju,AMÉRICA,JOSÉ DA SILVA RIBEIRO,,Roubo a ônibus,-10.91744,-37.08132,ponto
+2014-07-17,,Nossa Senhora do Socorro,TAIÇOCA DE DENTRO,PRINCIPAL,,Roubo a ônibus,-10.83170,-37.07376,ponto
+2014-07-17,,Nossa Senhora do Socorro,TAIÇOCA DE DENTRO,PRINCIPAL,,Roubo a ônibus,-10.83170,-37.07376,ponto
+2014-07-18,,Aracaju,ZONA DE EXPANSÃO,PRINCIPAL,,Roubo a ônibus,-11.03853,-37.10144,ponto
+2014-07-18,,Aracaju,ZONA DE EXPANSÃO,PRINCIPAL,,Roubo a ônibus,-11.03854,-37.10144,ponto
+2014-07-19,,Aracaju,AMÉRICA,TACREDO NEVES,,Roubo a ônibus,-10.91744,-37.08131,ponto
+2014-07-19,,Aracaju,AMÉRICA,TACREDO NEVES,,Roubo a ônibus,-10.91744,-37.08132,ponto
+2014-07-19,,Aracaju,ZONA DE EXPANSÃO,B 1,,Roubo a ônibus,-11.03853,-37.10144,ponto
+2014-07-19,,Aracaju,ZONA DE EXPANSÃO,B 1,,Roubo a ônibus,-11.03854,-37.10144,ponto
+2014-07-19,,Laranjeiras,,BOM JESUS,,Roubo a ônibus,-10.80206,-37.16194,ponto
+2014-07-19,,Nossa Senhora do Socorro,FERNANDO COLLOR DE MELO,PRINCIPAL,,Roubo a ônibus,-10.86734,-37.09511,ponto
+2014-07-20,,Aracaju,AMÉRICA,TANCREDO NEVES,,Roubo a ônibus,-10.91816,-37.08481,ponto
+2014-07-20,,Aracaju,AMÉRICA,TANCREDO NEVES,,Roubo a ônibus,-10.91816,-37.08481,ponto
+2014-07-20,,Aracaju,ZONA DE EXPANSÃO,,,Roubo a ônibus,-11.03853,-37.10144,ponto
+2014-07-20,,Aracaju,ZONA DE EXPANSÃO,,,Roubo a ônibus,-11.03854,-37.10144,ponto
+2014-07-20,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,,,Roubo a ônibus,-10.91183,-37.13691,ponto
+2014-07-21,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-07-22,,Santo Amaro das Brotas,CENTRO,,,Roubo a ônibus,-10.78618,-37.05214,ponto
+2014-07-22,,Siriri,,PIRANHAS,,Roubo a ônibus,-10.61467,-37.11938,ponto
+2014-07-22,,Siriri,,PIRANHAS,,Roubo a ônibus,-10.61468,-37.11938,ponto
+2014-07-23,,Aracaju,AMÉRICA,JOSÉ DA SILVA,,Roubo a ônibus,-10.91728,-37.08037,ponto
+2014-07-23,,Aracaju,AMÉRICA,JOSÉ DA SILVA,,Roubo a ônibus,-10.91729,-37.08037,ponto
+2014-07-24,,Aracaju,SÃO CONRADO,,,Roubo a ônibus,-10.96742,-37.08258,ponto
+2014-07-24,,Aracaju,SÃO CONRADO,,,Roubo a ônibus,-10.96743,-37.08258,ponto
+2014-07-25,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-07-25,,Aracaju,SANTO ANTÔNIO,CLÁUDIO BATISTA,,Roubo a ônibus,-10.90163,-37.05798,ponto
+2014-07-25,,Aracaju,SANTO ANTÔNIO,CLÁUDIO BATISTA,,Roubo a ônibus,-10.90164,-37.05798,ponto
+2014-07-25,,Aracaju,SÃO CONRADO,HERACLITO ROLEMBERG,,Roubo a ônibus,-10.96742,-37.08258,ponto
+2014-07-25,,Aracaju,SÃO CONRADO,HERACLITO ROLEMBERG,,Roubo a ônibus,-10.96743,-37.08258,ponto
+2014-07-25,,Nossa Senhora do Socorro,JOÃO ALVES FILHO,PARALELA A PRINCIPAL,,Roubo a ônibus,-10.85927,-37.08266,ponto
+2014-07-26,,Aracaju,INÁCIO BARBOSA,,,Roubo a ônibus,-10.95076,-37.07239,ponto
+2014-07-26,,Aracaju,INÁCIO BARBOSA,,,Roubo a ônibus,-10.95077,-37.07239,ponto
+2014-07-27,,São Cristóvão,ROSA ELZE,,,Roubo a ônibus,-10.92801,-37.11113,ponto
+2014-07-29,,Aracaju,SÃO CONRADO,HERÁCLITO ROLLEMBERG,,Roubo a ônibus,-10.96742,-37.08258,ponto
+2014-07-29,,Aracaju,SÃO CONRADO,HERÁCLITO ROLLEMBERG,,Roubo a ônibus,-10.96743,-37.08258,ponto
+2014-07-31,,Aracaju,OLARIA,SANTA GLEIDE,,Roubo a ônibus,-10.90368,-37.09785,ponto
+2014-07-31,,Aracaju,SÃO CONRADO,HERACLITO ROLLEMBERG,,Roubo a ônibus,-10.96742,-37.08258,ponto
+2014-07-31,,Aracaju,SÃO CONRADO,HERACLITO ROLLEMBERG,,Roubo a ônibus,-10.96743,-37.08258,ponto
+2014-07-31,,Nossa Senhora do Socorro,FERNANDO COLLOR DE MELO,COLETORA,,Roubo a ônibus,-10.86734,-37.09511,ponto
+2014-08-01,,Aracaju,ZONA DE EXPANSÃO,MELICIO MACHADO,,Roubo a ônibus,-11.03853,-37.10144,ponto
+2014-08-01,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,24,,Roubo a ônibus,-10.91183,-37.13691,ponto
+2014-08-02,,Aracaju,JABOTIANA,,,Roubo a ônibus,-10.93222,-37.08290,ponto
+2014-08-02,,Aracaju,SANTA MARIA,ALEXANDRE ALCINO,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-08-03,,Aracaju,SÃO CONRADO,HERACLITO ROLLEMBERG,,Roubo a ônibus,-10.96743,-37.08258,ponto
+2014-08-03,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,,,Roubo a ônibus,-10.91183,-37.13691,ponto
+2014-08-04,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89107,-37.09482,ponto
+2014-08-04,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-08-04,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,,,Roubo a ônibus,-10.91183,-37.13691,ponto
+2014-08-06,,Aracaju,PONTO NOVO,,,Roubo a ônibus,-10.92799,-37.07811,ponto
+2014-08-06,,São Cristóvão,POVOADO CABRITA,JOÃO BEBE AGUA,,Roubo a ônibus,-11.01354,-37.20536,ponto
+2014-08-07,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-08-08,,São Cristóvão,ROSA ELZE,JOAO BEBE AGUA,,Roubo a ônibus,-10.92801,-37.11113,ponto
+2014-08-09,,Aracaju,AMÉRICA,ACRE,,Roubo a ônibus,-10.91877,-37.07898,ponto
+2014-08-09,,Aracaju,SANTA MARIA,CONJUNTO 17 DE MARÇO,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-08-09,,Aracaju,SÃO CONRADO,HERACLITO ROLLEMBERG,,Roubo a ônibus,-10.96743,-37.08258,ponto
+2014-08-09,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,,,Roubo a ônibus,-10.91183,-37.13691,ponto
+2014-08-09,,São Cristóvão,ROSA ELZE,,,Roubo a ônibus,-10.92801,-37.11113,ponto
+2014-08-10,,Aracaju,CAPUCHO,RODOVIARIA NOVA,,Roubo a ônibus,-10.91049,-37.09091,ponto
+2014-08-10,,Aracaju,SANTO ANTÔNIO,,,Roubo a ônibus,-10.89907,-37.05814,ponto
+2014-08-11,,Aracaju,CENTRO,IVO DO PRADO,,Roubo a ônibus,-10.91468,-37.04814,ponto
+2014-08-11,,Aracaju,JABOTIANA,,,Roubo a ônibus,-10.93222,-37.08290,ponto
+2014-08-11,,Aracaju,OLARIA,,,Roubo a ônibus,-10.90368,-37.09785,ponto
+2014-08-12,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,,,Roubo a ônibus,-10.91183,-37.13691,ponto
+2014-08-13,,Aracaju,PONTO NOVO,ACRE,,Roubo a ônibus,-10.92838,-37.07848,ponto
+2014-08-13,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,,,Roubo a ônibus,-10.91183,-37.13691,ponto
+2014-08-14,,Aracaju,AMÉRICA,MAYNARD,,Roubo a ônibus,-10.91877,-37.07898,ponto
+2014-08-14,,Maruim,BR-101,BR 101,,Roubo a ônibus,-10.73748,-37.08303,ponto
+2014-08-16,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-08-16,,Nossa Senhora do Socorro,TAIÇOCA DE DENTRO,,,Roubo a ônibus,-10.83170,-37.07376,ponto
+2014-08-17,,Aracaju,SANTA MARIA,ALEXANDRE ALCINO,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-08-17,,Aracaju,ZONA DE EXPANSÃO,MELICIO MACHADO,,Roubo a ônibus,-11.03853,-37.10144,ponto
+2014-08-18,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89088,-37.09457,ponto
+2014-08-18,,Aracaju,PONTO NOVO,ACRE,,Roubo a ônibus,-10.92849,-37.07831,ponto
+2014-08-20,,Aracaju,AMÉRICA,GUILHERME JOSE MARTINS,,Roubo a ônibus,-10.91901,-37.08015,ponto
+2014-08-20,,Aracaju,SANTA MARIA,ALEXSANDRO ALCINO,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-08-21,,Aracaju,OLARIA,OSVALDO ARANHA,,Roubo a ônibus,-10.90368,-37.09785,ponto
+2014-08-22,,Itabaiana,TORRE,BR 235,,Roubo a ônibus,-10.68595,-37.42503,ponto
+2014-08-22,,Siriri,,230,,Roubo a ônibus,-10.61468,-37.11938,ponto
+2014-08-22,,São Cristóvão,APICUM MERÉM,,,Roubo a ônibus,-11.01354,-37.20536,ponto
+2014-08-23,,Aracaju,AMÉRICA,MAYNARD,,Roubo a ônibus,-10.91834,-37.07885,ponto
+2014-08-23,,Aracaju,AMÉRICA,MAYNARD,,Roubo a ônibus,-10.91901,-37.08015,ponto
+2014-08-23,,Aracaju,FAROLÂNDIA,HERACLITO ROLLEMBERG,,Roubo a ônibus,-10.97315,-37.06453,ponto
+2014-08-23,,Aracaju,SIQUEIRA CAMPOS,ACRE,,Roubo a ônibus,-10.91465,-37.07313,ponto
+2014-08-23,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,,,Roubo a ônibus,-10.91183,-37.13691,ponto
+2014-08-24,,Aracaju,AMÉRICA,TERMINAL LEONEL BRIZOLA (ROD NOVA),,Roubo a ônibus,-10.91626,-37.08728,ponto
+2014-08-24,,Aracaju,SÃO CONRADO,HERACLITO ROLLEMBERG,,Roubo a ônibus,-10.96743,-37.08258,ponto
+2014-08-25,,São Cristóvão,LOTEAMENTO CRUZ ALVES I,,,Roubo a ônibus,-10.94159,-37.12681,ponto
+2014-08-26,,Aracaju,SANTA MARIA,ALESSANDRO ALCINO,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-08-26,,Aracaju,SANTA MARIA,PARAISO DO SUL,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-08-27,,Aracaju,DEZOITO DO FORTE,MARANHAO,,Roubo a ônibus,-10.90454,-37.06933,ponto
+2014-08-28,,Aracaju,GRAGERU,MARIA LEITE,,Roubo a ônibus,-10.94299,-37.06225,ponto
+2014-08-28,,Aracaju,PALESTINA,JUSCELINO KUBITSCHEK,,Roubo a ônibus,-10.89806,-37.06572,ponto
+2014-08-28,,Riachão do Dantas,,VIVALDO,,Roubo a ônibus,-11.06853,-37.72631,ponto
+2014-08-29,,Aracaju,AMÉRICA,MAYNARD,,Roubo a ônibus,-10.91860,-37.08105,ponto
+2014-08-29,,Aracaju,AMÉRICA,MAYNARD,,Roubo a ônibus,-10.91860,-37.08105,ponto
+2014-08-30,,Aracaju,AMÉRICA,MARECHAL RONDON,,Roubo a ônibus,-10.92021,-37.08757,ponto
+2014-08-30,,Aracaju,LUZIA,JOAO GOMES,,Roubo a ônibus,-10.93822,-37.06672,ponto
+2014-08-30,,Nossa Senhora do Socorro,FERNANDO COLLOR DE MELO,AV PRINCIPAL,,Roubo a ônibus,-10.86734,-37.09511,ponto
+2014-09-01,,Aracaju,SANTA MARIA,ALEXSANDRO ALCINO,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-09-02,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-09-02,,Aracaju,SANTA MARIA,ALEXSANDRO ALCINO,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-09-02,,Lagarto,,PASTORA,,Roubo a ônibus,-10.91529,-37.66382,ponto
+2014-09-03,,Aracaju,OLARIA,235,,Roubo a ônibus,-10.90368,-37.09785,ponto
+2014-09-04,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-09-04,,Itabaiana,,POV GANDÚ,,Roubo a ônibus,-10.68595,-37.42503,ponto
+2014-09-04,,Itabaiana,BR-235,BR - 235,,Roubo a ônibus,-10.68595,-37.42503,ponto
+2014-09-04,,Maruim,,TREVO DE MARUIM,,Roubo a ônibus,-10.73748,-37.08303,ponto
+2014-09-04,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE SÃO JOSÉ,,,Roubo a ônibus,-10.89712,-37.10677,ponto
+2014-09-04,,Nossa Senhora do Socorro,MARCOS FREIRE II,,,Roubo a ônibus,-10.85404,-37.05872,ponto
+2014-09-04,,Nossa Senhora do Socorro,MARCOS FREIRE II,,,Roubo a ônibus,-10.85404,-37.05872,ponto
+2014-09-05,,Aracaju,AMÉRICA,,,Roubo a ônibus,-10.90385,-37.07016,ponto
+2014-09-05,,Aracaju,DEZOITO DO FORTE,MARANHAO,,Roubo a ônibus,-10.90385,-37.07016,ponto
+2014-09-05,,Aracaju,JARDIM CENTENÁRIO,AV PRINCIPAL,,Roubo a ônibus,-10.89661,-37.09522,ponto
+2014-09-05,,Aracaju,PONTO NOVO,ACRE,,Roubo a ônibus,-10.92711,-37.07787,ponto
+2014-09-05,,Aracaju,PONTO NOVO,ACRE,,Roubo a ônibus,-10.93008,-37.07910,ponto
+2014-09-06,,Aracaju,AMÉRICA,MAYNARD,,Roubo a ônibus,-10.91821,-37.07954,ponto
+2014-09-06,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89042,-37.09349,ponto
+2014-09-07,,Barra dos Coqueiros,ATALAIA NOVA,,,Roubo a ônibus,-10.91190,-37.02970,ponto
+2014-09-07,,Barra dos Coqueiros,CENTRO,,,Roubo a ônibus,-10.91190,-37.02970,ponto
+2014-09-07,,Nossa Senhora do Socorro,FERNANDO COLLOR DE MELO,,,Roubo a ônibus,-10.86734,-37.09511,ponto
+2014-09-08,,Aracaju,JARDIM CENTENÁRIO,SANTA GLEIDE,,Roubo a ônibus,-10.89661,-37.09522,ponto
+2014-09-08,,Estância,ALBANO FRANCO,,,Roubo a ônibus,-11.26881,-37.44269,ponto
+2014-09-08,,Itabaiana,MIGUEL TELES - TORRE,,,Roubo a ônibus,-10.68595,-37.42503,ponto
+2014-09-08,,Itabaiana,TORRE,,,Roubo a ônibus,-10.68595,-37.42503,ponto
+2014-09-08,,Nossa Senhora do Socorro,JOÃO ALVES FILHO,,,Roubo a ônibus,-10.85927,-37.08266,ponto
+2014-09-09,,Aracaju,SANTA MARIA,ALEXSANDRO ALCINO,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-09-10,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-09-10,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-09-10,,Laranjeiras,,PASTORA,,Roubo a ônibus,-10.80206,-37.16194,ponto
+2014-09-10,,São Cristóvão,CAÍPE NOVO,,,Roubo a ônibus,-11.01354,-37.20536,ponto
+2014-09-11,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-09-11,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-09-11,,Aracaju,SANTA MARIA,- DEZESSETE DE MARÇO,,Roubo a ônibus,-10.98242,-37.09810,ponto
+2014-09-11,,Aracaju,SANTA MARIA,ALEXSANDRO ALCINO,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-09-11,,Aracaju,SANTA MARIA,ALEXSANDRO ALCINO,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-09-12,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-09-12,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-09-13,,Aracaju,CAPUCHO,,,Roubo a ônibus,-10.91049,-37.09091,ponto
+2014-09-13,,Aracaju,CAPUCHO,,,Roubo a ônibus,-10.91654,-37.08791,ponto
+2014-09-13,,Aracaju,OLARIA,235,,Roubo a ônibus,-10.90368,-37.09785,ponto
+2014-09-13,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-09-13,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-09-13,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-09-13,,Aracaju,SANTA MARIA,ALEXSANDRO ALCINO,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-09-13,,Itaporanga d'Ajuda,BR-101,"101, PROX. A FÁBRICA DE PAPEL",,Roubo a ônibus,-11.01354,-37.30910,ponto
+2014-09-13,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM PIABETA,,,Roubo a ônibus,-10.83434,-37.05269,ponto
+2014-09-13,,Nossa Senhora do Socorro,MARCOS FREIRE II,,,Roubo a ônibus,-10.85404,-37.05872,ponto
+2014-09-14,,Aracaju,GETÚLIO VARGAS,GENTIL TAVARES,,Roubo a ônibus,-10.91238,-37.06444,ponto
+2014-09-14,,Aracaju,JARDIM CENTENÁRIO,,,Roubo a ônibus,-10.89661,-37.09522,ponto
+2014-09-14,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-09-14,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-09-14,,Aracaju,SANTA MARIA,ALEXSANDRO ALCINO,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-09-14,,Nossa Senhora do Socorro,TAIÇOCA DE FORA,,,Roubo a ônibus,-10.84407,-37.10644,ponto
+2014-09-15,,Aracaju,CAPUCHO,RONDON,,Roubo a ônibus,-10.91851,-37.08454,ponto
+2014-09-16,,Aracaju,SANTA MARIA,A,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-09-16,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,,,Roubo a ônibus,-10.91183,-37.13691,ponto
+2014-09-17,,Aracaju,AMÉRICA,TANCREDO NEVES,,Roubo a ônibus,-10.92146,-37.07995,ponto
+2014-09-18,,Aracaju,CAPUCHO,SE 265,,Roubo a ônibus,-10.91049,-37.09091,ponto
+2014-09-18,,Aracaju,SÃO CONRADO,HERÁCLITO ROLLEMBERG,,Roubo a ônibus,-10.96743,-37.08258,ponto
+2014-09-18,,Nossa Senhora do Socorro,FERNANDO COLLOR DE MELO,COLETORA,,Roubo a ônibus,-10.86734,-37.09511,ponto
+2014-09-18,,Nossa Senhora do Socorro,JOÃO ALVES FILHO,PRINCIPAL,,Roubo a ônibus,-10.85927,-37.08266,ponto
+2014-09-18,,Nossa Senhora do Socorro,MARCOS FREIRE I,,,Roubo a ônibus,-10.85149,-37.07251,ponto
+2014-09-19,,Aracaju,AMÉRICA,TANCREDO NEVES,,Roubo a ônibus,-10.91922,-37.08328,ponto
+2014-09-19,,Aracaju,SANTOS DUMONT,SÃO FRANCISCO DE ASSIS,,Roubo a ônibus,-10.89499,-37.08363,ponto
+2014-09-19,,Nossa Senhora do Socorro,JOÃO ALVES FILHO,PRINCIPAL,,Roubo a ônibus,-10.85927,-37.08266,ponto
+2014-09-20,,Aracaju,OLARIA,,,Roubo a ônibus,-10.90368,-37.09785,ponto
+2014-09-20,,Aracaju,OLARIA,GLEIDE,,Roubo a ônibus,-10.90368,-37.09785,ponto
+2014-09-20,,Aracaju,ZONA DE EXPANSÃO,MELÍCIO MACHADO,,Roubo a ônibus,-11.03853,-37.10144,ponto
+2014-09-21,,Aracaju,JABOTIANA,TANCREDO NEVES,,Roubo a ônibus,-10.94394,-37.08149,ponto
+2014-09-22,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE SÃO JOSÉ,,,Roubo a ônibus,-10.89712,-37.10677,ponto
+2014-09-22,,Nossa Senhora do Socorro,MARCOS FREIRE III,PRINCIPAL,,Roubo a ônibus,-10.83437,-37.08002,ponto
+2014-09-23,,Aracaju,CAPUCHO,101,,Roubo a ônibus,-10.91049,-37.09091,ponto
+2014-09-23,,Aracaju,JABOTIANA,TANCREDO NEVES,,Roubo a ônibus,-10.94293,-37.07946,ponto
+2014-09-24,,Aracaju,OLARIA,,,Roubo a ônibus,-10.90368,-37.09785,ponto
+2014-09-25,,Aracaju,GETÚLIO VARGAS,AUGUSTO FRANCO,,Roubo a ônibus,-10.91161,-37.06520,ponto
+2014-09-25,,Aracaju,OLARIA,101,,Roubo a ônibus,-10.90368,-37.09785,ponto
+2014-09-26,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,24,,Roubo a ônibus,-10.91183,-37.13691,ponto
+2014-09-27,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89104,-37.08022,ponto
+2014-09-27,,Aracaju,SANTOS DUMONT,MARANHÃO,,Roubo a ônibus,-10.90257,-37.08110,ponto
+2014-09-28,,Aracaju,OLARIA,235,,Roubo a ônibus,-10.90368,-37.09785,ponto
+2014-09-28,,São Cristóvão,CENTRO,PRINCIPAL,,Roubo a ônibus,-11.01354,-37.20536,ponto
+2014-09-29,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-09-30,,Aracaju,SANTOS DUMONT,FRANCISCO,,Roubo a ônibus,-10.89574,-37.08399,ponto
+2014-10-02,,Aracaju,AMÉRICA,JOSÉ DA SILVA R,,Roubo a ônibus,-10.91533,-37.07634,ponto
+2014-10-02,,Aracaju,JABOTIANA,,,Roubo a ônibus,-10.94348,-37.08038,ponto
+2014-10-02,,Aracaju,LAMARÃO,PAULO FIGUEIREDO BARRETO,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-10-02,,Aracaju,SANTOS DUMONT,AV. BENJAMIN CONSTANT,,Roubo a ônibus,-10.89436,-37.08341,ponto
+2014-10-03,,Aracaju,JARDIM CENTENÁRIO,,,Roubo a ônibus,-10.89661,-37.09522,ponto
+2014-10-03,,Aracaju,Jardim Centenário,,,Roubo a ônibus,-10.89645,-37.09507,ponto
+2014-10-03,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-10-04,,Aracaju,OLARIA,OSVALDO ARANHA - VENEZA,,Roubo a ônibus,-10.90368,-37.09785,ponto
+2014-10-04,,Aracaju,Porto Dantas,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-10-04,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM PIABETA,CENTRAL,,Roubo a ônibus,-10.83434,-37.05269,ponto
+2014-10-05,,Aracaju,SANTA MARIA,A,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-10-05,,Aracaju,SÃO CONRADO,,,Roubo a ônibus,-10.96743,-37.08258,ponto
+2014-10-05,,São Cristóvão,ROSA ELZE,,,Roubo a ônibus,-10.92801,-37.11113,ponto
+2014-10-06,,Aracaju,ZONA DE EXPANSÃO,NAUFRAGOS - MOSQUEIRO,,Roubo a ônibus,-11.01086,-37.07734,ponto
+2014-10-07,,Aracaju,INDUSTRIAL,,,Roubo a ônibus,-10.89120,-37.05168,ponto
+2014-10-07,,Aracaju,OLARIA,101,,Roubo a ônibus,-10.90368,-37.09785,ponto
+2014-10-07,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM I,,,Roubo a ônibus,-10.89213,-37.14402,ponto
+2014-10-08,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-10-08,,São Cristóvão,ROSA ELZE,PRINCIPAL - EDUARDO GOMES,,Roubo a ônibus,-10.93637,-37.12298,ponto
+2014-10-09,,Aracaju,BUGIO,POÇO DO MERO,,Roubo a ônibus,-10.89086,-37.09410,ponto
+2014-10-09,,Aracaju,BUGIO,POÇO DO MERO,,Roubo a ônibus,-10.89153,-37.09363,ponto
+2014-10-10,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89315,-37.08670,ponto
+2014-10-10,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89552,-37.08632,ponto
+2014-10-11,,Aracaju,JARDIM CENTENÁRIO,,,Roubo a ônibus,-10.89768,-37.09698,ponto
+2014-10-11,,Aracaju,Jardim Centenário,,,Roubo a ônibus,-10.89661,-37.09522,ponto
+2014-10-11,,Aracaju,OLARIA,B,,Roubo a ônibus,-10.90633,-37.09524,ponto
+2014-10-11,,Aracaju,SANTA MARIA,ALEXANDRE ALCINO,,Roubo a ônibus,-10.98134,-37.09704,ponto
+2014-10-11,,Aracaju,SANTA MARIA,ALEXANDRE ALCINO,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-10-11,,Aracaju,SANTOS DUMONT,BENJAMIM CONSTANT,,Roubo a ônibus,-10.89370,-37.08550,ponto
+2014-10-11,,Aracaju,SANTOS DUMONT,BENJAMIM CONSTANT,,Roubo a ônibus,-10.89606,-37.08521,ponto
+2014-10-11,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89392,-37.08552,ponto
+2014-10-11,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89583,-37.08722,ponto
+2014-10-12,,Aracaju,CAPUCHO,TANCREDO NEVES,,Roubo a ônibus,-10.91640,-37.08794,ponto
+2014-10-12,,Aracaju,GETÚLIO VARGAS,DIVINA PASTORA,,Roubo a ônibus,-10.90945,-37.05335,ponto
+2014-10-12,,Aracaju,PONTO NOVO,TANCREDO NEVES,,Roubo a ônibus,-10.94510,-37.07591,ponto
+2014-10-12,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89984,-37.08601,ponto
+2014-10-12,,Aracaju,SOLEDADE,,,Roubo a ônibus,-10.87776,-37.08930,ponto
+2014-10-12,,Aracaju,SOLEDADE,,,Roubo a ônibus,-10.87970,-37.08855,ponto
+2014-10-12,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE SÃO JOSÉ,,,Roubo a ônibus,-10.89712,-37.10677,ponto
+2014-10-13,,Aracaju,JARDIM CENTENÁRIO,MATADOURO,,Roubo a ônibus,-10.90030,-37.09658,ponto
+2014-10-13,,Aracaju,SANTA MARIA,PRINCIPAL,,Roubo a ônibus,-10.98421,-37.09157,ponto
+2014-10-13,,Aracaju,SANTA MARIA,PRINCIPAL,,Roubo a ônibus,-10.99150,-37.10134,ponto
+2014-10-13,,Nossa Senhora do Socorro,JOÃO ALVES FILHO,1,,Roubo a ônibus,-10.86148,-37.08117,ponto
+2014-10-14,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,,,Roubo a ônibus,-10.90529,-37.12985,ponto
+2014-10-15,,Aracaju,AMÉRICA,TANCREDO NEVES,,Roubo a ônibus,-10.91850,-37.08606,ponto
+2014-10-15,,Aracaju,CAPUCHO,,,Roubo a ônibus,-10.91693,-37.08835,ponto
+2014-10-15,,Aracaju,PONTO NOVO,TANCREDO NEVES,,Roubo a ônibus,-10.94506,-37.07600,ponto
+2014-10-15,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89370,-37.08550,ponto
+2014-10-17,,Aracaju,JOSÉ CONRADO DE ARAÚJO,,,Roubo a ônibus,-10.90352,-37.08556,ponto
+2014-10-17,,Aracaju,OLARIA,OSVALDO ARANHA - VENEZA I,,Roubo a ônibus,-10.90751,-37.09640,ponto
+2014-10-19,,Aracaju,COROA DO MEIO,,,Roubo a ônibus,-10.96877,-37.04529,ponto
+2014-10-19,,Aracaju,JARDIM CENTENÁRIO,SANTA GLEIDE,,Roubo a ônibus,-10.90096,-37.09621,ponto
+2014-10-19,,Aracaju,LAMARÃO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87367,-37.07714,ponto
+2014-10-19,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89689,-37.08766,ponto
+2014-10-19,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89375,-37.08611,ponto
+2014-10-19,,Aracaju,SÃO CONRADO,,,Roubo a ônibus,-10.96743,-37.08258,ponto
+2014-10-20,,Aracaju,JARDIM CENTENÁRIO,MATADOURO,,Roubo a ônibus,-10.90015,-37.09680,ponto
+2014-10-21,,Aracaju,CAPUCHO,TANCREDO NEVES,,Roubo a ônibus,-10.91752,-37.08693,ponto
+2014-10-21,,Aracaju,FAROLÂNDIA,A-6,,Roubo a ônibus,-10.97324,-37.06678,ponto
+2014-10-21,,São Cristóvão,LUIZ ALVES I,ROD JOÃO BEBE AGUA,,Roubo a ônibus,-10.94011,-37.12676,ponto
+2014-10-25,,Aracaju,SANTA MARIA,A,,Roubo a ônibus,-10.98102,-37.09729,ponto
+2014-10-26,,Aracaju,SANTA MARIA,ALEXANDRE ALCINO,,Roubo a ônibus,-10.98651,-37.09413,ponto
+2014-10-26,,Aracaju,SANTA MARIA,ALEXSANDRO ALCINO,,Roubo a ônibus,-10.98421,-37.09157,ponto
+2014-10-27,,Nossa Senhora do Socorro,FERNANDO COLLOR DE MELO,COLETORA,,Roubo a ônibus,-10.86480,-37.09515,ponto
+2014-10-29,,Aracaju,Jardim Centenário,A,,Roubo a ônibus,-10.89499,-37.10227,ponto
+2014-10-29,,Aracaju,OLARIA,SÃO CARLOS,,Roubo a ônibus,-10.91318,-37.06679,ponto
+2014-10-29,,Aracaju,Santos Dumont,,,Roubo a ônibus,-10.89865,-37.08518,ponto
+2014-10-29,,Nossa Senhora do Socorro,FERNANDO COLLOR DE MELO,,,Roubo a ônibus,-10.86734,-37.09511,ponto
+2014-10-30,,Aracaju,SÃO CONRADO,HERÁCLITO ROLLEMBERGUE - ORLANDO DANTAS,,Roubo a ônibus,-10.96682,-37.08008,ponto
+2014-10-30,,Nossa Senhora do Socorro,JOÃO ALVES FILHO,1,,Roubo a ônibus,-10.86150,-37.08235,ponto
+2014-10-30,,Nossa Senhora do Socorro,LOTEAMENTO ITACANEMA III,PERIMETRAL A NORTE,,Roubo a ônibus,-10.90352,-37.12848,ponto
+2014-10-31,,Aracaju,OLARIA,Veneza II,,Roubo a ônibus,-10.90631,-37.09375,ponto
+2014-10-31,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM PIABETA,,,Roubo a ônibus,-10.83434,-37.05269,ponto
+2014-11-01,,Aracaju,BUGIO,PRINCIPAL,,Roubo a ônibus,-10.89001,-37.09332,ponto
+2014-11-01,,Aracaju,SANTA MARIA,ALEXANDRE ALCINO,,Roubo a ônibus,-10.98430,-37.09719,ponto
+2014-11-02,,Aracaju,GETÚLIO VARGAS,GENTIL TAVARES,,Roubo a ônibus,-10.91056,-37.06336,ponto
+2014-11-02,,Aracaju,SANTA MARIA,PADRE PEDRO,,Roubo a ônibus,-10.97851,-37.09596,ponto
+2014-11-02,,Aracaju,SANTOS DUMONT,MARANHÃO,,Roubo a ônibus,-10.90377,-37.07534,ponto
+2014-11-02,,Aracaju,SIQUEIRA CAMPOS,MARANHÃO,,Roubo a ônibus,-10.90399,-37.07379,ponto
+2014-11-03,,Aracaju,Jabotiana,,,Roubo a ônibus,-10.94391,-37.08738,ponto
+2014-11-04,,Barra dos Coqueiros,CENTRO,PRINCIPAL,,Roubo a ônibus,-10.91382,-37.04852,ponto
+2014-11-04,,Laranjeiras,BR-101,101,,Roubo a ônibus,-10.80328,-37.14087,ponto
+2014-11-05,,Aracaju,SANTOS DUMONT,MANOEL GOMES,,Roubo a ônibus,-10.88786,-37.07802,ponto
+2014-11-05,,Aracaju,SIQUEIRA CAMPOS,ACRE,,Roubo a ônibus,-10.91677,-37.07469,ponto
+2014-11-06,,Aracaju,ATALAIA,,,Roubo a ônibus,-10.98845,-37.05444,ponto
+2014-11-06,,Aracaju,santa maria,,,Roubo a ônibus,-10.95272,-37.07698,ponto
+2014-11-07,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89159,-37.09361,ponto
+2014-11-08,,Aracaju,JABOTIANA,TANCREDO NEVES,,Roubo a ônibus,-10.95156,-37.06525,ponto
+2014-11-08,,Aracaju,JARDIM CENTENÁRIO,SANTA GLEIDE,,Roubo a ônibus,-10.89763,-37.09623,ponto
+2014-11-08,,Aracaju,PORTO DANTAS,,,Roubo a ônibus,-10.87058,-37.05794,ponto
+2014-11-08,,Rosário do Catete,CENTRO,,,Roubo a ônibus,-10.70108,-37.03207,ponto
+2014-11-10,,Aracaju,SIQUEIRA CAMPOS,ACRE,,Roubo a ônibus,-10.91713,-37.07467,ponto
+2014-11-12,,Aracaju,SIQUEIRA CAMPOS,,,Roubo a ônibus,-10.91026,-37.07158,ponto
+2014-11-13,,Aracaju,INDUSTRIAL,BATISTINHA,,Roubo a ônibus,-10.89606,-37.05377,ponto
+2014-11-13,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89910,-37.09008,ponto
+2014-11-14,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89057,-37.09777,ponto
+2014-11-14,,Aracaju,OLARIA,BR - 235 - SÃO CARLOS,,Roubo a ônibus,-10.90463,-37.09713,ponto
+2014-11-14,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99136,-37.10119,ponto
+2014-11-14,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99341,-37.10251,ponto
+2014-11-14,,Barra dos Coqueiros,CENTRO,100,,Roubo a ônibus,-10.90792,-37.02680,ponto
+2014-11-14,,São Cristóvão,Apicum Merém,,,Roubo a ônibus,-11.00968,-37.21406,ponto
+2014-11-15,,Aracaju,COROA DO MEIO,ALOISIO CAMPOS,,Roubo a ônibus,-10.97580,-37.04670,ponto
+2014-11-15,,Aracaju,OLARIA,VENEZA I,,Roubo a ônibus,-10.90474,-37.09492,ponto
+2014-11-18,,São Cristóvão,LUIZ ALVES I,PRINCIPAL,,Roubo a ônibus,-10.94359,-37.12314,ponto
+2014-11-19,,Aracaju,PORTO DANTAS,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87341,-37.05440,ponto
+2014-11-21,,Aracaju,AMÉRICA,ACRE,,Roubo a ônibus,-10.91878,-37.08102,ponto
+2014-11-21,,Aracaju,AMÉRICA,JOSÉ DA SILVA R,,Roubo a ônibus,-10.91796,-37.08044,ponto
+2014-11-22,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89783,-37.08642,ponto
+2014-11-23,,Aracaju,CENTRO,GENTIL TAVARES,,Roubo a ônibus,-10.91370,-37.04972,ponto
+2014-11-23,,Aracaju,SANTA MARIA,PRINCIPAL,,Roubo a ônibus,-10.95262,-37.07694,ponto
+2014-11-23,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM PIABETA,PRINCIPAL,,Roubo a ônibus,-10.83434,-37.05269,ponto
+2014-11-24,,Aracaju,CAPUCHO,OSVALDO ARANHA,,Roubo a ônibus,-10.91337,-37.09282,ponto
+2014-11-24,,Aracaju,ZONA DE EXPANSÃO,ARUANDA,,Roubo a ônibus,-11.01061,-37.07733,ponto
+2014-11-25,,Aracaju,SANTA MARIA,PRINCIPAL,,Roubo a ônibus,-10.98821,-37.09961,ponto
+2014-11-25,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89852,-37.08824,ponto
+2014-11-25,,Aracaju,SIQUEIRA CAMPOS,PARAÍBA,,Roubo a ônibus,-10.91097,-37.07576,ponto
+2014-11-25,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM PIABETA,PRINCIPAL,,Roubo a ônibus,-10.83458,-37.05215,ponto
+2014-11-26,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.98594,-37.10038,ponto
+2014-11-26,,Aracaju,SANTA MARIA,PRINCIPAL,,Roubo a ônibus,-10.98479,-37.09950,ponto
+2014-11-26,,Laranjeiras,POVOADO MUSSUCA,,,Roubo a ônibus,-10.80859,-37.16647,ponto
+2014-11-26,,Nossa Senhora do Socorro,JOÃO ALVES FILHO,,,Roubo a ônibus,-10.85980,-37.08143,ponto
+2014-11-27,,Aracaju,JARDIM CENTENÁRIO,,,Roubo a ônibus,-10.89814,-37.09481,ponto
+2014-11-27,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.98828,-37.09510,ponto
+2014-11-27,,Aracaju,SANTOS DUMONT,JONALDO BONFIM,,Roubo a ônibus,-10.89876,-37.08503,ponto
+2014-11-28,,Aracaju,CIRURGIA,,,Roubo a ônibus,-10.91895,-37.05971,ponto
+2014-11-28,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.95362,-37.07648,ponto
+2014-11-28,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.97714,-37.08899,ponto
+2014-11-29,,Aracaju,CAPUCHO,TANCREDO ALMEIDA NEVES,,Roubo a ônibus,-10.91667,-37.08783,ponto
+2014-11-29,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.95300,-37.07715,ponto
+2014-11-29,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99015,-37.09575,ponto
+2014-11-29,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.90024,-37.08756,ponto
+2014-11-30,,Aracaju,DEZOITO DO FORTE,VISCONDE MARACAJU,,Roubo a ônibus,-10.89367,-37.07204,ponto
+2014-11-30,,Aracaju,OLARIA,VENEZA I,,Roubo a ônibus,-10.89975,-37.09824,ponto
+2014-11-30,,Aracaju,SANTA MARIA,ALEXANDRE ALCINO,,Roubo a ônibus,-10.98827,-37.09511,ponto
+2014-11-30,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.92080,-37.04701,ponto
+2014-11-30,,Aracaju,SANTOS DUMONT,MARANHAO,,Roubo a ônibus,-10.90375,-37.08298,ponto
+2014-11-30,,Nossa Senhora do Socorro,LOTEAMENTO JARDIM PIABETA,PRINCIPAL,,Roubo a ônibus,-10.83434,-37.05269,ponto
+2014-11-30,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,BR-101,,Roubo a ônibus,-10.90117,-37.14084,ponto
+2014-12-02,,Barra dos Coqueiros,CENTRO,,,Roubo a ônibus,-10.90772,-37.03377,ponto
+2014-12-02,,Nossa Senhora do Socorro,MARCOS FREIRE II,,,Roubo a ônibus,-10.85710,-37.05852,ponto
+2014-12-03,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.98900,-37.09526,ponto
+2014-12-04,,Aracaju,JOSÉ CONRADO DE ARAÚJO,MARANHÃO,,Roubo a ônibus,-10.90383,-37.08152,ponto
+2014-12-04,,Lagarto,CENTRO,,,Roubo de veículo,-10.80206,-37.16194,ponto
+2014-12-06,,São Cristóvão,ROSA ELZE,JOÃO BEBE ÁGUA,,Roubo a ônibus,-10.93377,-37.11468,ponto
+2014-12-07,,Aracaju,CIDADE NOVA,EUCLIDES FIGUEIREDO - JAPAOZINHO,,Roubo a ônibus,-10.88010,-37.07461,ponto
+2014-12-07,,Aracaju,SANTA MARIA,ALEXANDRE ALCINO,,Roubo a ônibus,-10.98811,-37.09488,ponto
+2014-12-07,,Aracaju,SANTOS DUMONT,VISCONDE MARACAJU,,Roubo a ônibus,-10.89036,-37.07743,ponto
+2014-12-07,,Itabaiana,GANDU II,,,Roubo a ônibus,-10.68374,-37.42796,ponto
+2014-12-08,,Aracaju,SANTA MARIA,PRINCIPAL,,Roubo a ônibus,-10.99354,-37.10160,ponto
+2014-12-09,,Aracaju,OLARIA,VENEZA - VENEZA,,Roubo a ônibus,-10.90759,-37.09665,ponto
+2014-12-09,,Aracaju,PORTO DANTAS,,,Roubo a ônibus,-10.87110,-37.05800,ponto
+2014-12-11,,Aracaju,JARDIM CENTENÁRIO,SANTA GLEIDE,,Roubo a ônibus,-10.90095,-37.09621,ponto
+2014-12-11,,Aracaju,SANTA MARIA,PRINCIPAL,,Roubo a ônibus,-10.99733,-37.10290,ponto
+2014-12-11,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89954,-37.07883,ponto
+2014-12-12,,Aracaju,BUGIO,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.88885,-37.08522,ponto
+2014-12-12,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.98500,-37.09350,ponto
+2014-12-12,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99120,-37.10053,ponto
+2014-12-13,,Aracaju,SALGADO FILHO,FRANCISCO PORTO,,Roubo a ônibus,-10.93508,-37.05295,ponto
+2014-12-13,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99170,-37.10074,ponto
+2014-12-13,,Aracaju,SANTOS DUMONT,SÃO FRANCISCO DE ASSIS,,Roubo a ônibus,-10.89274,-37.08155,ponto
+2014-12-13,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,,,Roubo a ônibus,-10.92042,-37.13404,ponto
+2014-12-14,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87118,-37.07854,ponto
+2014-12-14,,Aracaju,ZONA DE EXPANSÃO,MOSQUEIRO,,Roubo a ônibus,-11.09486,-37.14643,ponto
+2014-12-14,,Nossa Senhora do Socorro,LOTEAMENTO PARQUE DOS FARÓIS,,,Roubo a ônibus,-10.92181,-37.13376,ponto
+2014-12-15,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89097,-37.09352,ponto
+2014-12-15,,Nossa Senhora do Socorro,LOTEAMENTO GUAJARÁ,101,,Roubo a ônibus,-10.90141,-37.16004,ponto
+2014-12-16,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-11.00573,-37.11227,ponto
+2014-12-16,,Aracaju,ZONA DE EXPANSÃO,Náufragos - MOSQUEIRO,,Roubo a ônibus,-11.09451,-37.14329,ponto
+2014-12-18,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89892,-37.08903,ponto
+2014-12-18,,Aracaju,BUGIO,,,Roubo a ônibus,-10.90082,-37.09643,ponto
+2014-12-18,,São Cristóvão,ROSA ELZE,,,Roubo a ônibus,-10.93637,-37.12298,ponto
+2014-12-19,,Aracaju,SANTA MARIA,,,Roubo a ônibus,-10.99970,-37.10299,ponto
+2014-12-20,,Aracaju,BUGIO,POÇO DO MERO,,Roubo a ônibus,-10.89328,-37.09395,ponto
+2014-12-20,,Aracaju,OLARIA,VENEZA I,,Roubo a ônibus,-10.90761,-37.09537,ponto
+2014-12-20,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89398,-37.08021,ponto
+2014-12-21,,Aracaju,CIDADE NOVA,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.88051,-37.07994,ponto
+2014-12-21,,Aracaju,GRAGERU,HERMES FONTES,,Roubo a ônibus,-10.93337,-37.06202,ponto
+2014-12-21,,Barra dos Coqueiros,CENTRO,OCEANICA,,Roubo a ônibus,-10.90775,-37.03538,ponto
+2014-12-21,,São Cristóvão,ROSA ELZE,,,Roubo a ônibus,-10.92387,-37.10526,ponto
+2014-12-21,,São Cristóvão,ROSA ELZE,JOÃO BEBE ÁGUA,,Roubo a ônibus,-10.92356,-37.10536,ponto
+2014-12-22,,Aracaju,OLARIA,Veneza II,,Roubo a ônibus,-10.90663,-37.10418,ponto
+2014-12-23,,Aracaju,BUGIO,,,Roubo a ônibus,-10.89186,-37.09559,ponto
+2014-12-23,,Aracaju,JABOTIANA,SANTA LÚCIA,,Roubo a ônibus,-10.94540,-37.08869,ponto
+2014-12-24,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.87889,-37.07884,ponto
+2014-12-24,,São Cristóvão,ROSA ELZE,,,Roubo a ônibus,-10.92849,-37.10727,ponto
+2014-12-25,,Aracaju,LAMARÃO,,,Roubo a ônibus,-10.87291,-37.07800,ponto
+2014-12-25,,Laranjeiras,BR-235,235,,Roubo a ônibus,-10.77923,-37.13996,ponto
+2014-12-25,,Nossa Senhora do Socorro,TAIÇOCA DE DENTRO,,,Roubo a ônibus,-10.83548,-37.07427,ponto
+2014-12-26,,Aracaju,DEZOITO DO FORTE,,,Roubo a ônibus,-10.90000,-37.07799,ponto
+2014-12-26,,Aracaju,SIQUEIRA CAMPOS,MAYNARD,,Roubo a ônibus,-10.91890,-37.07201,ponto
+2014-12-27,,Aracaju,JARDIM CENTENÁRIO,SÃO PAULO,,Roubo a ônibus,-10.90018,-37.09677,ponto
+2014-12-27,,Aracaju,SANTOS DUMONT,MARANHÃO,,Roubo a ônibus,-10.90372,-37.08315,ponto
+2014-12-27,,Aracaju,SÃO CONRADO,HERACLITO ROLLLEMBERG,,Roubo a ônibus,-10.96965,-37.08197,ponto
+2014-12-27,,Aracaju,ZONA DE EXPANSÃO,MELICIO MACHADO - ARUANA,,Roubo a ônibus,-10.99554,-37.06506,ponto
+2014-12-27,,Nossa Senhora do Socorro,FERNANDO COLLOR DE MELO,,,Roubo a ônibus,-10.86792,-37.09500,ponto
+2014-12-28,,Aracaju,LAMARÃO,PAULO FIGUEIREDO,,Roubo a ônibus,-10.87065,-37.07877,ponto
+2014-12-28,,Aracaju,SANTOS DUMONT,,,Roubo a ônibus,-10.89754,-37.08483,ponto
+2014-12-29,,Aracaju,SANTA MARIA,DA PRAINHA,,Roubo a ônibus,-10.97923,-37.08641,ponto
+2014-12-30,,Aracaju,CAPUCHO,TANCREDO NEVES,,Roubo a ônibus,-10.90947,-37.09120,ponto
+2014-12-30,,Aracaju,SÃO CONRADO,HERACLITO ROLLEMBERG,,Roubo a ônibus,-10.96632,-37.07981,ponto
+2014-12-30,,Aracaju,TREZE DE JULHO,,,Roubo a ônibus,-10.93078,-37.04647,ponto
+2014-12-30,,Nossa Senhora do Socorro,TAIÇOCA DE FORA,,,Roubo a ônibus,-10.84407,-37.10644,ponto
+2014-12-31,,Aracaju,JABOTIANA,TANCREDO NEVES,,Roubo a ônibus,-10.94159,-37.08260,ponto
+2014-12-31,,Aracaju,SANTA MARIA,ALEXANDRE ALCINO,,Roubo a ônibus,-10.98810,-37.09492,ponto
+2014-12-31,,Aracaju,SANTOS DUMONT,EUCLIDES FIGUEIREDO,,Roubo a ônibus,-10.89498,-37.08714,ponto
+2014-12-31,,Aracaju,SANTOS DUMONT,MARANHÃO,,Roubo a ônibus,-10.90388,-37.07538,ponto

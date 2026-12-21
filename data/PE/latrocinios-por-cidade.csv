@@ -1,0 +1,391 @@
+ano,codigo,area,total
+2019,2600302,Agrestina,2
+2019,2600708,Aliança,1
+2019,2600807,Altinho,1
+2019,2600906,Amaraji,2
+2019,2601201,Arcoverde,3
+2019,2601706,Belo Jardim,1
+2019,2601904,Bezerros,2
+2019,2602001,Bodocó,1
+2019,2602100,Bom Conselho,1
+2019,2602308,Bonito,3
+2019,2602605,Brejo da Madre de Deus,2
+2019,2602803,Buíque,1
+2019,2602902,Cabo de Santo Agostinho,2
+2019,2603504,Camocim de São Félix,1
+2019,2603702,Canhotinho,1
+2019,2604106,Caruaru,5
+2019,2604601,Condado,1
+2019,2604809,Cortês,1
+2019,2605004,Cupira,2
+2019,2605103,Custódia,1
+2019,2605202,Escada,1
+2019,2605400,Feira Nova,1
+2019,2605509,Ferreiros,1
+2019,2605806,Frei Miguelinho,1
+2019,2606101,Glória do Goitá,2
+2019,2606200,Goiana,1
+2019,2606408,Gravatá,4
+2019,2606705,Ibirajuba,1
+2019,2606804,Igarassu,4
+2019,2607653,Itambé,2
+2019,2607752,Itapissuma,1
+2019,2607901,Jaboatão dos Guararapes,3
+2019,2608305,Jupi,1
+2019,2608404,Jurema,1
+2019,2608800,Lajedo,2
+2019,2608909,Limoeiro,1
+2019,2609105,Machados,1
+2019,2609402,Moreno,1
+2019,2609501,Nazaré da Mata,1
+2019,2609600,Olinda,3
+2019,2609808,Orocó,1
+2019,2610004,Palmares,2
+2019,2610202,Panelas,1
+2019,2610509,Passira,2
+2019,2610608,Paudalho,2
+2019,2610707,Paulista,1
+2019,2610905,Pesqueira,1
+2019,2611101,Petrolina,3
+2019,2611309,Pombos,3
+2019,2611533,Quixaba,1
+2019,2611606,Recife,22
+2019,2612000,Sairé,2
+2019,2612307,Saloá,1
+2019,2612505,Santa Cruz do Capibaribe,1
+2019,2612604,Santa Maria da Boa Vista,1
+2019,2614204,Sirinhaém,1
+2019,2614402,Solidão,2
+2019,2614501,Surubim,3
+2019,2613008,São Bento do Una,1
+2019,2613107,São Caitano,2
+2019,2613305,São Joaquim do Monte,1
+2019,2613404,São José da Coroa Grande,3
+2019,2613701,São Lourenço da Mata,2
+2019,2614600,Tabira,1
+2019,2614709,Tacaimbó,1
+2019,2614857,Tamandaré,1
+2019,2616407,Vitória de Santo Antão,5
+2019,2600500,Águas Belas,2
+2020,2600104,Afogados da Ingazeira,2
+2020,2600609,Alagoinha,1
+2020,2600708,Aliança,1
+2020,2600807,Altinho,1
+2020,2600906,Amaraji,1
+2020,2601102,Araripina,2
+2020,2601201,Arcoverde,1
+2020,2601300,Barra de Guabiraba,1
+2020,2601706,Belo Jardim,1
+2020,2601508,Belém de Maria,1
+2020,2601805,Betânia,1
+2020,2601904,Bezerros,1
+2020,2602100,Bom Conselho,1
+2020,2602308,Bonito,1
+2020,2602506,Brejinho,1
+2020,2602605,Brejo da Madre de Deus,1
+2020,2602407,Brejão,2
+2020,2602902,Cabo de Santo Agostinho,4
+2020,2603207,Caetés,1
+2020,2603306,Calçado,1
+2020,2603603,Camutanga,1
+2020,2603702,Canhotinho,1
+2020,2603900,Carnaíba,1
+2020,2604106,Caruaru,2
+2020,2604601,Condado,1
+2020,2605004,Cupira,1
+2020,2605202,Escada,1
+2020,2605806,Frei Miguelinho,1
+2020,2606002,Garanhuns,3
+2020,2606101,Glória do Goitá,2
+2020,2606200,Goiana,1
+2020,2606804,Igarassu,1
+2020,2607000,Inajá,2
+2020,2607208,Ipojuca,3
+2020,2607653,Itambé,2
+2020,2607703,Itapetim,1
+2020,2607901,Jaboatão dos Guararapes,7
+2020,2608008,Jataúba,1
+2020,2608107,João Alfredo,2
+2020,2608305,Jupi,1
+2020,2608503,Lagoa de Itaenga,1
+2020,2608800,Lajedo,1
+2020,2608909,Limoeiro,1
+2020,2609402,Moreno,1
+2020,2609600,Olinda,4
+2020,2610004,Palmares,1
+2020,2610509,Passira,1
+2020,2610608,Paudalho,1
+2020,2610707,Paulista,1
+2020,2611101,Petrolina,4
+2020,2611309,Pombos,1
+2020,2611507,Quipapá,1
+2020,2611606,Recife,21
+2020,2612000,Sairé,1
+2020,2614204,Sirinhaém,2
+2020,2614501,Surubim,2
+2020,2612901,São Benedito do Sul,1
+2020,2613107,São Caitano,1
+2020,2613305,São Joaquim do Monte,1
+2020,2613602,São José do Egito,1
+2020,2613206,São João,1
+2020,2613701,São Lourenço da Mata,2
+2020,2614600,Tabira,1
+2020,2614808,Tacaratu,1
+2020,2614857,Tamandaré,1
+2020,2615003,Taquaritinga do Norte,1
+2020,2615300,Timbaúba,3
+2020,2616100,Verdejante,2
+2020,2616407,Vitória de Santo Antão,2
+2020,2600401,Água Preta,1
+2021,2600302,Agrestina,1
+2021,2600609,Alagoinha,1
+2021,2600708,Aliança,1
+2021,2601201,Arcoverde,1
+2021,2602100,Bom Conselho,2
+2021,2602605,Brejo da Madre de Deus,1
+2021,2602902,Cabo de Santo Agostinho,8
+2021,2603454,Camaragibe,4
+2021,2603702,Canhotinho,1
+2021,2604106,Caruaru,2
+2021,2604403,Chã de Alegria,3
+2021,2605004,Cupira,3
+2021,2605707,Floresta,1
+2021,2606002,Garanhuns,3
+2021,2606101,Glória do Goitá,2
+2021,2606200,Goiana,4
+2021,2606408,Gravatá,1
+2021,2606705,Ibirajuba,1
+2021,2606804,Igarassu,6
+2021,2607000,Inajá,1
+2021,2607208,Ipojuca,6
+2021,2607307,Ipubi,2
+2021,2607653,Itambé,2
+2021,2607901,Jaboatão dos Guararapes,11
+2021,2608008,Jataúba,1
+2021,2608305,Jupi,1
+2021,2608404,Jurema,1
+2021,2608909,Limoeiro,1
+2021,2609600,Olinda,2
+2021,2610004,Palmares,1
+2021,2610202,Panelas,2
+2021,2610608,Paudalho,1
+2021,2610707,Paulista,2
+2021,2611101,Petrolina,7
+2021,2611606,Recife,15
+2021,2611804,Ribeirão,1
+2021,2612406,Sanharó,2
+2021,2614204,Sirinhaém,1
+2021,2614501,Surubim,2
+2021,2613008,São Bento do Una,3
+2021,2613107,São Caitano,1
+2021,2613701,São Lourenço da Mata,1
+2021,2613800,São Vicente Férrer,3
+2021,2614600,Tabira,1
+2021,2615003,Taquaritinga do Norte,1
+2021,2615300,Timbaúba,1
+2021,2616001,Venturosa,1
+2021,2616308,Vicência,1
+2021,2616407,Vitória de Santo Antão,1
+2021,2616506,Xexéu,1
+2021,2600500,Águas Belas,1
+2022,2600054,Abreu e Lima,1
+2022,2600708,Aliança,1
+2022,2600906,Amaraji,1
+2022,2601102,Araripina,3
+2022,2601201,Arcoverde,2
+2022,2601706,Belo Jardim,1
+2022,2602001,Bodocó,1
+2022,2602308,Bonito,1
+2022,2602902,Cabo de Santo Agostinho,1
+2022,2603108,Cachoeirinha,1
+2022,2603454,Camaragibe,1
+2022,2603504,Camocim de São Félix,1
+2022,2604007,Carpina,3
+2022,2604106,Caruaru,6
+2022,2605004,Cupira,1
+2022,2605202,Escada,1
+2022,2605400,Feira Nova,1
+2022,2605509,Ferreiros,1
+2022,2605608,Flores,1
+2022,2606002,Garanhuns,4
+2022,2606200,Goiana,4
+2022,2606408,Gravatá,1
+2022,2606705,Ibirajuba,2
+2022,2606804,Igarassu,2
+2022,2607604,Ilha de Itamaracá,1
+2022,2607208,Ipojuca,1
+2022,2607307,Ipubi,2
+2022,2607653,Itambé,2
+2022,2607901,Jaboatão dos Guararapes,5
+2022,2608107,João Alfredo,2
+2022,2608255,Jucati,1
+2022,2608305,Jupi,1
+2022,2608701,Lagoa dos Gatos,1
+2022,2608909,Limoeiro,1
+2022,2609006,Macaparana,2
+2022,2609204,Maraial,1
+2022,2609600,Olinda,2
+2022,2610301,Paranatama,1
+2022,2610509,Passira,1
+2022,2610707,Paulista,5
+2022,2610905,Pesqueira,1
+2022,2611002,Petrolândia,1
+2022,2611200,Poção,1
+2022,2611606,Recife,14
+2022,2611705,Riacho das Almas,1
+2022,2612307,Saloá,2
+2022,2612703,Santa Maria do Cambucá,1
+2022,2614204,Sirinhaém,1
+2022,2613008,São Bento do Una,2
+2022,2613107,São Caitano,1
+2022,2613701,São Lourenço da Mata,1
+2022,2614808,Tacaratu,1
+2022,2614857,Tamandaré,1
+2022,2615300,Timbaúba,2
+2022,2616308,Vicência,1
+2022,2616407,Vitória de Santo Antão,2
+2023,2600054,Abreu e Lima,1
+2023,2600807,Altinho,1
+2023,2601508,Belém de Maria,1
+2023,2602308,Bonito,1
+2023,2602605,Brejo da Madre de Deus,1
+2023,2602902,Cabo de Santo Agostinho,3
+2023,2603108,Cachoeirinha,1
+2023,2603454,Camaragibe,1
+2023,2604007,Carpina,1
+2023,2604106,Caruaru,4
+2023,2605202,Escada,1
+2023,2606002,Garanhuns,1
+2023,2606101,Glória do Goitá,1
+2023,2606200,Goiana,1
+2023,2606408,Gravatá,2
+2023,2606804,Igarassu,1
+2023,2607208,Ipojuca,3
+2023,2607653,Itambé,3
+2023,2607752,Itapissuma,1
+2023,2607802,Itaquitinga,1
+2023,2607901,Jaboatão dos Guararapes,9
+2023,2608107,João Alfredo,1
+2023,2608255,Jucati,1
+2023,2608305,Jupi,1
+2023,2608453,Lagoa do Carro,2
+2023,2608800,Lajedo,1
+2023,2609154,Manari,2
+2023,2609402,Moreno,1
+2023,2609501,Nazaré da Mata,2
+2023,2609600,Olinda,1
+2023,2610202,Panelas,1
+2023,2610707,Paulista,2
+2023,2611309,Pombos,2
+2023,2611606,Recife,14
+2023,2611903,Rio Formoso,1
+2023,2612208,Salgueiro,1
+2023,2612505,Santa Cruz do Capibaribe,2
+2023,2613909,Serra Talhada,1
+2023,2614501,Surubim,1
+2023,2613008,São Bento do Una,1
+2023,2613701,São Lourenço da Mata,1
+2023,2614600,Tabira,1
+2023,2614808,Tacaratu,1
+2023,2615003,Taquaritinga do Norte,1
+2023,2615607,Trindade,1
+2023,2616209,Vertentes,2
+2023,2616308,Vicência,1
+2023,2616407,Vitória de Santo Antão,2
+2024,2600054,Abreu e Lima,1
+2024,2600302,Agrestina,1
+2024,2600708,Aliança,1
+2024,2600906,Amaraji,1
+2024,2601904,Bezerros,1
+2024,2602605,Brejo da Madre de Deus,1
+2024,2602902,Cabo de Santo Agostinho,1
+2024,2603207,Caetés,2
+2024,2603454,Camaragibe,2
+2024,2604007,Carpina,1
+2024,2604106,Caruaru,7
+2024,2604205,Catende,1
+2024,2604403,Chã de Alegria,1
+2024,2604700,Correntes,1
+2024,2605202,Escada,1
+2024,2606101,Glória do Goitá,1
+2024,2606408,Gravatá,1
+2024,2606804,Igarassu,2
+2024,2607901,Jaboatão dos Guararapes,3
+2024,2608107,João Alfredo,2
+2024,2608503,Lagoa de Itaenga,1
+2024,2608453,Lagoa do Carro,1
+2024,2609600,Olinda,6
+2024,2609907,Ouricuri,1
+2024,2610400,Parnamirim,2
+2024,2610707,Paulista,3
+2024,2610905,Pesqueira,1
+2024,2611606,Recife,20
+2024,2612208,Salgueiro,1
+2024,2612802,Santa Terezinha,1
+2024,2613909,Serra Talhada,1
+2024,2614105,Sertânia,1
+2024,2614501,Surubim,1
+2024,2613008,São Bento do Una,2
+2024,2613107,São Caitano,1
+2024,2615003,Taquaritinga do Norte,1
+2024,2615409,Toritama,1
+2025,2601102,Araripina,1
+2025,2601052,Araçoiaba,1
+2025,2602902,Cabo de Santo Agostinho,7
+2025,2604106,Caruaru,7
+2025,2605202,Escada,2
+2025,2605400,Feira Nova,1
+2025,2606200,Goiana,1
+2025,2606804,Igarassu,1
+2025,2607604,Ilha de Itamaracá,1
+2025,2607208,Ipojuca,1
+2025,2607901,Jaboatão dos Guararapes,5
+2025,2608107,João Alfredo,1
+2025,2608503,Lagoa de Itaenga,1
+2025,2608701,Lagoa dos Gatos,1
+2025,2608800,Lajedo,2
+2025,2608909,Limoeiro,1
+2025,2609402,Moreno,1
+2025,2609600,Olinda,1
+2025,2609907,Ouricuri,1
+2025,2610202,Panelas,1
+2025,2611101,Petrolina,1
+2025,2611606,Recife,8
+2025,2611705,Riacho das Almas,1
+2025,2611804,Ribeirão,1
+2025,2612505,Santa Cruz do Capibaribe,1
+2025,2613909,Serra Talhada,1
+2025,2614501,Surubim,1
+2025,2613008,São Bento do Una,1
+2025,2613305,São Joaquim do Monte,1
+2025,2613503,São José do Belmonte,1
+2025,2613701,São Lourenço da Mata,1
+2025,2615003,Taquaritinga do Norte,1
+2025,2616308,Vicência,1
+2026,2600054,Abreu e Lima,2
+2026,2600302,Agrestina,2
+2026,2600807,Altinho,2
+2026,2601409,Barreiros,1
+2026,2602001,Bodocó,1
+2026,2602902,Cabo de Santo Agostinho,1
+2026,2603009,Cabrobó,1
+2026,2603108,Cachoeirinha,1
+2026,2604106,Caruaru,1
+2026,2604155,Casinhas,1
+2026,2604205,Catende,1
+2026,2604700,Correntes,1
+2026,2606002,Garanhuns,1
+2026,2606200,Goiana,1
+2026,2606804,Igarassu,1
+2026,2607653,Itambé,2
+2026,2607901,Jaboatão dos Guararapes,3
+2026,2609600,Olinda,5
+2026,2610509,Passira,2
+2026,2610707,Paulista,1
+2026,2611101,Petrolina,1
+2026,2611002,Petrolândia,1
+2026,2611606,Recife,8
+2026,2611804,Ribeirão,1
+2026,2612208,Salgueiro,1
+2026,2612703,Santa Maria do Cambucá,1
+2026,2613206,São João,1

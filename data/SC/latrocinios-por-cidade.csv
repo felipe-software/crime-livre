@@ -1,0 +1,134 @@
+ano,codigo,area,total
+2019,4200705,Alfredo Wagner,1
+2019,4201406,Araranguá,2
+2019,4202008,Balneário Camboriú,1
+2019,4202107,Barra Velha,1
+2019,4202404,Blumenau,1
+2019,4203204,Camboriú,1
+2019,4203808,Canoinhas,1
+2019,4204608,Criciúma,2
+2019,4205506,Fraiburgo,1
+2019,4208302,Itapema,1
+2019,4208500,Ituporanga,1
+2019,4207007,Içara,1
+2019,4209102,Joinville,2
+2019,4209300,Lages,1
+2019,4209409,Laguna,1
+2019,4210605,Massaranduba,1
+2019,4211603,Nova Veneza,1
+2019,4212205,Papanduva,1
+2019,4212254,Passo de Torres,1
+2019,4214805,Rio do Sul,1
+2019,4214706,Rio dos Cedros,1
+2019,4215505,Santa Cecília,2
+2019,4219309,Videira,1
+2019,4219507,Xanxerê,1
+2020,4202305,Biguaçu,1
+2020,4202404,Blumenau,1
+2020,4202800,Braço do Norte,1
+2020,4203204,Camboriú,1
+2020,4204459,Coronel Martins,1
+2020,4204608,Criciúma,1
+2020,4205407,Florianópolis,1
+2020,4205704,Garopaba,1
+2020,4207304,Imbituba,2
+2020,4207403,Imbuia,1
+2020,4207684,Ipuaçu,1
+2020,4208104,Itaiópolis,1
+2020,4208450,Itapoá,1
+2020,4207007,Içara,1
+2020,4209300,Lages,1
+2020,4210100,Mafra,1
+2020,4212205,Papanduva,1
+2020,4216602,São José,1
+2020,4219002,Urussanga,1
+2021,4200101,Abelardo Luz,1
+2021,4201505,Armazém,1
+2021,4202008,Balneário Camboriú,1
+2021,4202107,Barra Velha,1
+2021,4202404,Blumenau,1
+2021,4202800,Braço do Norte,1
+2021,4205001,Dionísio Cerqueira,1
+2021,4208450,Itapoá,1
+2021,4209102,Joinville,1
+2021,4209409,Laguna,1
+2021,4210001,Luiz Alves,1
+2021,4211207,Morro da Fumaça,1
+2021,4211751,Otacílio Costa,1
+2021,4211900,Palhoça,1
+2021,4212502,Penha,1
+2021,4214201,Quilombo,3
+2021,4214409,Rio das Antas,1
+2021,4216602,São José,2
+2021,4218251,Timbó Grande,1
+2021,4218855,União do Oeste,1
+2022,4201208,Antônio Carlos,1
+2022,4203204,Camboriú,1
+2022,4203808,Canoinhas,1
+2022,4203006,Caçador,1
+2022,4204558,Correia Pinto,1
+2022,4204806,Curitibanos,2
+2022,4205407,Florianópolis,2
+2022,4205506,Fraiburgo,2
+2022,4207502,Indaial,1
+2022,4209102,Joinville,3
+2022,4209300,Lages,1
+2022,4209409,Laguna,1
+2022,4210407,Maracajá,1
+2022,4214003,Presidente Getúlio,1
+2022,4216206,São Francisco do Sul,1
+2022,4216602,São José,2
+2022,4218202,Timbó,2
+2022,4219507,Xanxerê,1
+2023,4202008,Balneário Camboriú,1
+2023,4202602,Bom Retiro,1
+2023,4203808,Canoinhas,1
+2023,4204608,Criciúma,1
+2023,4205407,Florianópolis,1
+2023,4206702,Herval d'Oeste,1
+2023,4208203,Itajaí,1
+2023,4209409,Laguna,1
+2023,4213609,Porto União,1
+2023,4217808,Taió,1
+2023,4218756,Tunápolis,1
+2024,4203204,Camboriú,1
+2024,4203808,Canoinhas,3
+2024,4207304,Imbituba,1
+2024,4208203,Itajaí,1
+2024,4208807,Jaguaruna,1
+2024,4209300,Lages,1
+2024,4210605,Massaranduba,1
+2024,4212205,Papanduva,1
+2024,4212908,Pinhalzinho,1
+2024,4216602,São José,2
+2024,4216800,São José do Cerrito,1
+2024,4219309,Videira,1
+2024,4219705,Xaxim,2
+2025,4201406,Araranguá,2
+2025,4202073,Balneário Gaivota,1
+2025,4202107,Barra Velha,1
+2025,4204608,Criciúma,1
+2025,4206504,Guaramirim,1
+2025,4208203,Itajaí,1
+2025,4208302,Itapema,1
+2025,4209300,Lages,2
+2025,4210100,Mafra,1
+2025,4214805,Rio do Sul,1
+2025,4215703,Santo Amaro da Imperatriz,1
+2025,4216503,São Joaquim,1
+2025,4216909,São Lourenço do Oeste,1
+2025,4217204,São Miguel do Oeste,1
+2025,4218103,Timbé do Sul,1
+2025,4200507,Águas de Chapecó,1
+2026,4202107,Barra Velha,1
+2026,4203907,Capinzal,1
+2026,4204202,Chapecó,1
+2026,4208203,Itajaí,2
+2026,4208708,Jacinto Machado,1
+2026,4209300,Lages,1
+2026,4209409,Laguna,1
+2026,4214003,Presidente Getúlio,1
+2026,4214805,Rio do Sul,2
+2026,4215505,Santa Cecília,1
+2026,4217907,Tangará,1
+2026,4200408,Água Doce,2

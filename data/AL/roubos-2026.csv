@@ -1,0 +1,6 @@
+data,hora,cidade,bairro,rua,local,tipo,latitude,longitude,precisao
+2026-02-15,18:00,Maceió,Tabuleiro do Martins,,,Roubo seguido de morte,-9.57031,-35.75781,bairro
+2026-08-27,14:06,Jacaré dos Homens,Zona Rural,,,Roubo seguido de morte,,,cidade
+2026-09-07,02:45,Maceió,Cidade Universitária,,,Roubo seguido de morte,-9.53969,-35.76844,bairro
+2026-09-17,21:00,Palmeira dos Índios,Vila Maria,,,Roubo seguido de morte,-9.42093,-36.64214,bairro
+2026-09-23,15:58,Olho d'Água das Flores,Zona Rural,,,Roubo seguido de morte,,,cidade

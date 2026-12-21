@@ -1,0 +1,19 @@
+data,hora,cidade,bairro,rua,local,tipo,latitude,longitude,precisao
+2023-01-04,20:48,Maceió,Jacintinho,,,Roubo seguido de morte,-9.64145,-35.71859,bairro
+2023-01-14,15:33,Penedo,Zona Rural,,,Roubo seguido de morte,,,cidade
+2023-01-16,00:00,Igreja Nova,Zona Rural,,,Roubo seguido de morte,,,cidade
+2023-01-31,11:42,Maceió,Feitosa,,,Roubo seguido de morte,-9.63526,-35.72442,bairro
+2023-02-16,05:46,Igaci,Zona Rural,,,Roubo seguido de morte,,,cidade
+2023-02-20,08:41,União dos Palmares,Zona Rural,,,Roubo seguido de morte,,,cidade
+2023-03-10,11:00,Branquinha,Zona Rural,,,Roubo seguido de morte,,,cidade
+2023-03-31,20:40,Messias,Zona Rural,,,Roubo seguido de morte,,,cidade
+2023-04-15,05:00,Palmeira dos Índios,Juca Sampaio,,,Roubo seguido de morte,-9.42075,-36.62971,bairro
+2023-04-23,20:49,Maceió,Jatiúca,,,Roubo seguido de morte,-9.64972,-35.70694,bairro
+2023-05-05,04:00,São Miguel dos Campos,Centro,,,Roubo seguido de morte,-9.78030,-36.09595,bairro
+2023-08-15,17:58,São Miguel dos Milagres,Zona Rural,,,Roubo seguido de morte,,,cidade
+2023-09-19,18:38,Craíbas,Zona Rural,,,Roubo seguido de morte,,,cidade
+2023-10-06,15:33,Maceió,Centro,,,Roubo seguido de morte,-9.66478,-35.73816,bairro
+2023-10-11,19:12,Girau do Ponciano,Zona Rural,,,Roubo seguido de morte,,,cidade
+2023-12-03,23:22,Arapiraca,Brasília,,,Roubo seguido de morte,-9.75009,-36.65130,bairro
+2023-12-13,03:23,Traipu,Zona Rural,,,Roubo seguido de morte,,,cidade
+2023-12-23,03:30,Chã Preta,Centro,,,Roubo seguido de morte,-9.25705,-36.29810,bairro

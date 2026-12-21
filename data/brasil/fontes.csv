@@ -1,0 +1,50 @@
+uf,dado,fonte,link,de,ate,aviso
+AC,Roubos,SEJUSP-AC,https://sejusp.ac.gov.br/estatisticas/,2019,2026,"A fonte dá só o total por mês e bairro, sem dia nem hora."
+AC,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+AL,"Roubo seguido de morte, por bairro",SSP-AL,https://dados.al.gov.br/catalogo/dataset/84d4489d-edb6-4b87-97d7-fe48d410c684,2019,2026,Só roubo seguido de morte. O estado não publica os outros roubos por local.
+AL,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+AM,Roubos em Manaus,SSP-AM,https://services3.arcgis.com/5yrshRp0yzXAppIi/arcgis/rest/services/Roubos_Manaus_2021/FeatureServer,2021,2025,"Só Manaus, em 2021 e 2025. Em 2021, quase tudo é de janeiro a julho. Os pontos de 2025 não têm data, rua nem tipo."
+AM,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+AP,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+BA,Roubos de veículo,SSP-BA,https://www.ba.gov.br/ssp/publicacoes/87697/microdados-veiculos,2026,2026,Só roubo de veículo.
+BA,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+CE,Crimes violentos contra o patrimônio,SSPDS-CE,https://www.ce.gov.br/sspds/estatisticas/dados-detalhados/,2019,2026,A fonte junta roubo e outros crimes violentos contra o patrimônio.
+CE,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+DF,Roubos por Região Administrativa,SSP-DF,https://www.ssp.df.gov.br/dados-por-regiao-administrativa,2024,2026,
+DF,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+ES,Roubos,SESP-ES,https://dados.es.gov.br/dataset?q=roubo,2023,2025,A fonte não dá coordenada: a posição vem do nome da rua ou do bairro.
+ES,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+GO,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+MA,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+MG,Roubos,SEJUSP-MG,https://github.com/Observatorio-de-Seguranca-Publica/dados_abertos_sosp/releases/tag/v2026.10,2019,2026,Inclui tentativas.
+MG,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+MS,Roubos de veículo,SEJUSP-MS,https://www.dados.ms.gov.br/datastore/dump/veiculos-roubo-sejusp,2019,2026,Só roubo de veículo.
+MS,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+MT,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+PA,Roubos,SEGUP-PA,https://codec.segup.pa.gov.br/,2019,2026,"Até 2021, boa parte dos registros só tem o bairro."
+PA,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+PB,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+PE,Crimes contra o patrimônio no Recife,Camada ArcGIS de conta pessoal,https://www.sds.pe.gov.br/estatisticas/indicadores-criminais/crimes-contra-o-patrimonio,2022,2022,"Só Recife, de janeiro a julho de 2022. A camada é de uma conta pessoal: a origem oficial não foi confirmada."
+PE,Crimes violentos contra o patrimônio,SDS-PE,https://www.sds.pe.gov.br/estatisticas/indicadores-criminais/crimes-contra-o-patrimonio,2019,2026,A fonte junta roubo e outros crimes violentos contra o patrimônio.
+PE,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+PI,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+PR,Roubos em Curitiba,Guarda Municipal de Curitiba,http://dadosabertos.c3sl.ufpr.br/curitiba/Sigesguarda/,2022,2026,"Só Curitiba, e só os casos que a Guarda Municipal atendeu."
+PR,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+RJ,Roubos por delegacia,ISP-RJ,https://www.ispdados.rj.gov.br/Arquivos/BaseDPEvolucaoMensalCisp.csv,2024,2026,
+RJ,Roubos por município,ISP-RJ,https://www.ispdados.rj.gov.br/Arquivos/BaseDPEvolucaoMensalCisp.csv,2024,2026,19 cidades dividem delegacia com a vizinha: 387 roubos dessas áreas só aparecem no mapa por delegacia.
+RJ,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+RN,Roubos,SESED-RN,https://www.seguranca.rn.gov.br/postagem/coine/,2025,2026,
+RN,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+RO,Roubos,SESDEC-RO,https://observatorio.sepog.ro.gov.br/segurancapublica/indicadores,2019,2026,
+RO,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+RR,Roubos de celular e de veículo,Polícia Civil de Roraima,https://policiacivil.rr.gov.br/estatisticas/,2019,2025,Só roubo de celular e de veículo. Um mesmo roubo pode aparecer nos dois arquivos e contar duas vezes.
+RR,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+RS,Roubos,SSP-RS,https://www.ssp.rs.gov.br/dados-abertos,2022,2026,
+RS,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+SC,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+SE,Roubos de 2014 e 2015,SSP-SE,https://www.arcgis.com/home/item.html?id=446545c4cf444fe7b4c44767ce451087,2014,2015,"Dado antigo: só 2014 e 2015, principalmente ônibus e veículos."
+SE,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+SP,Roubos,SSP-SP,https://www.ssp.sp.gov.br/estatistica/consultas,2022,2026,
+SP,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.
+TO,Roubos,SSP-TO,http://www.to.gov.br/ssp/estatisticas/37s2impwz72k,2020,2026,
+TO,Roubo seguido de morte (latrocínio),"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2019,2026,Número de vítimas.

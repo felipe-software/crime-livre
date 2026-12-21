@@ -1,0 +1,263 @@
+ano,codigo,area,total
+2019,4300604,Alvorada,1
+2019,4301206,Arroio do Tigre,1
+2019,4302105,Bento Gonçalves,1
+2019,4302303,Bom Jesus,1
+2019,4304606,Canoas,1
+2019,4305108,Caxias do Sul,6
+2019,4302808,Caçapava do Sul,1
+2019,4306767,Eldorado do Sul,1
+2019,4306908,Encruzilhada do Sul,1
+2019,4307005,Erechim,1
+2019,4307559,Estação,1
+2019,4307609,Estância Velha,2
+2019,4307906,Farroupilha,1
+2019,4308300,Fontoura Xavier,2
+2019,4309209,Gravataí,2
+2019,4309308,Guaíba,1
+2019,4312153,Mato Leitão,1
+2019,4312708,Nonoai,1
+2019,4313102,Nova Palma,1
+2019,4314100,Passo Fundo,2
+2019,4314407,Pelotas,7
+2019,4314902,Porto Alegre,15
+2019,4314803,Portão,1
+2019,4315404,Redentora,1
+2019,4315503,Restinga Sêca,1
+2019,4315602,Rio Grande,2
+2019,4316808,Santa Cruz do Sul,1
+2019,4316907,Santa Maria,2
+2019,4317756,Santo Antônio do Planalto,1
+2019,4320008,Sapucaia do Sul,1
+2019,4320107,Sarandi,1
+2019,4320800,Soledade,1
+2019,4319000,São Marcos,1
+2019,4320453,Sério,1
+2019,4321105,Tapes,1
+2019,4321402,Tenente Portela,1
+2019,4322004,Triunfo,1
+2019,4322202,Tupanciretã,1
+2019,4322707,Vera Cruz,1
+2019,4323002,Viamão,3
+2020,4300604,Alvorada,1
+2020,4300646,Ametista do Sul,1
+2020,4301008,Arroio do Meio,1
+2020,4301404,Arvorezinha,1
+2020,4301602,Bagé,2
+2020,4303103,Cachoeirinha,1
+2020,4304408,Canela,1
+2020,4304606,Canoas,3
+2020,4304705,Carazinho,1
+2020,4305108,Caxias do Sul,3
+2020,4306106,Cruz Alta,1
+2020,4306502,Dom Feliciano,1
+2020,4306601,Dom Pedrito,1
+2020,4307906,Farroupilha,1
+2020,4309100,Gramado,2
+2020,4309209,Gravataí,3
+2020,4309407,Guaporé,1
+2020,4309308,Guaíba,2
+2020,4310009,Ibirubá,1
+2020,4310207,Ijuí,1
+2020,4310405,Independência,1
+2020,4311239,Lagoa Bonita do Sul,1
+2020,4312401,Montenegro,1
+2020,4313060,Nova Hartz,1
+2020,4314050,Parobé,1
+2020,4314100,Passo Fundo,2
+2020,4314407,Pelotas,4
+2020,4314902,Porto Alegre,8
+2020,4315008,Porto Lucena,2
+2020,4314803,Portão,1
+2020,4315602,Rio Grande,5
+2020,4316451,Salto do Jacuí,2
+2020,4317103,Sant'Ana do Livramento,1
+2020,4316907,Santa Maria,4
+2020,4317202,Santa Rosa,1
+2020,4317400,Santiago,1
+2020,4317509,Santo Ângelo,1
+2020,4319901,Sapiranga,1
+2020,4320305,Selbach,1
+2020,4318432,São João do Polêsine,1
+2020,4318705,São Leopoldo,1
+2020,4319604,São Sepé,1
+2020,4322608,Venâncio Aires,1
+2020,4323002,Viamão,3
+2021,4301404,Arvorezinha,1
+2021,4301602,Bagé,1
+2021,4302006,Barros Cassal,1
+2021,4302105,Bento Gonçalves,1
+2021,4302402,Bom Retiro do Sul,1
+2021,4304200,Candelária,1
+2021,4304606,Canoas,2
+2021,4304705,Carazinho,2
+2021,4305108,Caxias do Sul,2
+2021,4305454,Cidreira,1
+2021,4307906,Farroupilha,2
+2021,4309209,Gravataí,1
+2021,4309308,Guaíba,1
+2021,4311304,Lagoa Vermelha,1
+2021,4311403,Lajeado,2
+2021,4312401,Montenegro,1
+2021,4313201,Nova Petrópolis,1
+2021,4313706,Palmeira das Missões,2
+2021,4314407,Pelotas,4
+2021,4314902,Porto Alegre,16
+2021,4315354,Quinze de Novembro,2
+2021,4315602,Rio Grande,3
+2021,4317103,Sant'Ana do Livramento,1
+2021,4316907,Santa Maria,4
+2021,4320008,Sapucaia do Sul,1
+2021,4318408,São Jerônimo,1
+2021,4318507,São José do Norte,1
+2021,4318903,São Luiz Gonzaga,1
+2021,4321600,Tramandaí,1
+2021,4321667,Três Cachoeiras,1
+2021,4321709,Três Coroas,1
+2021,4321832,Três Forquilhas,1
+2021,4322103,Tucunduva,1
+2021,4322400,Uruguaiana,1
+2021,4323002,Viamão,2
+2021,4323101,Vicente Dutra,1
+2022,4300406,Alegrete,1
+2022,4300604,Alvorada,3
+2022,4301602,Bagé,1
+2022,4302105,Bento Gonçalves,1
+2022,4302303,Bom Jesus,2
+2022,4302352,Bom Princípio,2
+2022,4303509,Camaquã,1
+2022,4304408,Canela,1
+2022,4306007,Crissiumal,1
+2022,4306403,Dois Irmãos,1
+2022,4306767,Eldorado do Sul,1
+2022,4309209,Gravataí,2
+2022,4309308,Guaíba,1
+2022,4310108,Igrejinha,1
+2022,4311601,Liberato Salzano,2
+2022,4312401,Montenegro,2
+2022,4312476,Morro Reuter,1
+2022,4313409,Novo Hamburgo,1
+2022,4314100,Passo Fundo,1
+2022,4314159,Paverama,1
+2022,4314407,Pelotas,1
+2022,4314902,Porto Alegre,9
+2022,4315602,Rio Grande,2
+2022,4317103,Sant'Ana do Livramento,1
+2022,4316808,Santa Cruz do Sul,1
+2022,4316907,Santa Maria,2
+2022,4317202,Santa Rosa,1
+2022,4318622,São José dos Ausentes,2
+2022,4319505,São Sebastião do Caí,1
+2022,4320909,Tapejara,1
+2022,4321352,Tavares,1
+2022,4321907,Três Passos,1
+2022,4322400,Uruguaiana,1
+2022,4322608,Venâncio Aires,1
+2022,4323002,Viamão,1
+2023,4301057,Arroio do Sal,1
+2023,4301636,Balneário Pinhal,1
+2023,4303509,Camaquã,1
+2023,4304705,Carazinho,1
+2023,4305108,Caxias do Sul,1
+2023,4305124,Cerrito,1
+2023,4305207,Cerro Largo,1
+2023,4305454,Cidreira,1
+2023,4306502,Dom Feliciano,1
+2023,4306809,Encantado,1
+2023,4309605,Horizontina,1
+2023,4309951,Ibirapuitã,1
+2023,4310603,Itaqui,1
+2023,4310751,Ivorá,1
+2023,4311205,Júlio de Castilhos,1
+2023,4311775,Maquiné,1
+2023,4312252,Minas do Leão,1
+2023,4313409,Novo Hamburgo,1
+2023,4314100,Passo Fundo,1
+2023,4314407,Pelotas,2
+2023,4314902,Porto Alegre,7
+2023,4315602,Rio Grande,1
+2023,4315701,Rio Pardo,1
+2023,4317301,Santa Vitória do Palmar,1
+2023,4318408,São Jerônimo,1
+2023,4318705,São Leopoldo,1
+2023,4319604,São Sepé,1
+2023,4321204,Taquara,1
+2023,4321469,Tio Hugo,1
+2023,4322202,Tupanciretã,1
+2023,4322400,Uruguaiana,2
+2023,4322509,Vacaria,1
+2023,4323002,Viamão,2
+2024,4302006,Barros Cassal,1
+2024,4302105,Bento Gonçalves,1
+2024,4303004,Cachoeira do Sul,1
+2024,4304606,Canoas,1
+2024,4305108,Caxias do Sul,1
+2024,4305124,Cerrito,1
+2024,4306106,Cruz Alta,1
+2024,4307807,Estrela,1
+2024,4311403,Lajeado,2
+2024,4312138,Mato Castelhano,2
+2024,4312401,Montenegro,1
+2024,4312625,Muliterno,2
+2024,4313060,Nova Hartz,1
+2024,4313409,Novo Hamburgo,3
+2024,4312658,Não-Me-Toque,1
+2024,4314407,Pelotas,1
+2024,4314902,Porto Alegre,4
+2024,4314803,Portão,1
+2024,4315750,Riozinho,1
+2024,4316006,Rolante,1
+2024,4316600,Sananduva,1
+2024,4321501,Torres,1
+2024,4322509,Vacaria,1
+2025,4300406,Alegrete,1
+2025,4300604,Alvorada,2
+2025,4302105,Bento Gonçalves,1
+2025,4303004,Cachoeira do Sul,1
+2025,4303509,Camaquã,1
+2025,4304200,Candelária,1
+2025,4304507,Canguçu,1
+2025,4304713,Caraá,1
+2025,4307559,Estação,1
+2025,4309209,Gravataí,1
+2025,4313508,Osório,1
+2025,4314100,Passo Fundo,1
+2025,4314159,Paverama,1
+2025,4314902,Porto Alegre,3
+2025,4316436,Saldanha Marinho,1
+2025,4317103,Sant'Ana do Livramento,1
+2025,4316808,Santa Cruz do Sul,1
+2025,4316907,Santa Maria,3
+2025,4317202,Santa Rosa,1
+2025,4317004,Santana da Boa Vista,1
+2025,4317608,Santo Antônio da Patrulha,1
+2025,4320206,Seberi,1
+2025,4321501,Torres,1
+2025,4321600,Tramandaí,1
+2025,4322608,Venâncio Aires,1
+2025,4323002,Viamão,2
+2026,4300406,Alegrete,1
+2026,4300604,Alvorada,1
+2026,4301107,Arroio dos Ratos,1
+2026,4302451,Boqueirão do Leão,1
+2026,4302659,Brochier,2
+2026,4303004,Cachoeira do Sul,1
+2026,4303509,Camaquã,1
+2026,4304606,Canoas,2
+2026,4304630,Capão da Canoa,1
+2026,4305108,Caxias do Sul,3
+2026,4305355,Charqueadas,1
+2026,4306106,Cruz Alta,1
+2026,4307807,Estrela,1
+2026,4309209,Gravataí,2
+2026,4309506,Guarani das Missões,1
+2026,4310330,Imbé,1
+2026,4313300,Nova Prata,1
+2026,4313508,Osório,1
+2026,4313706,Palmeira das Missões,1
+2026,4314407,Pelotas,1
+2026,4314902,Porto Alegre,4
+2026,4315602,Rio Grande,1
+2026,4317301,Santa Vitória do Palmar,1
+2026,4322202,Tupanciretã,1
+2026,4322608,Venâncio Aires,1

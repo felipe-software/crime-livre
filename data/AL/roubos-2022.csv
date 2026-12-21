@@ -1,0 +1,26 @@
+data,hora,cidade,bairro,rua,local,tipo,latitude,longitude,precisao
+2022-01-06,17:00,Dois Riachos,Zona Rural,,,Roubo seguido de morte,,,cidade
+2022-02-23,19:34,Maceió,Cidade Universitária,,,Roubo seguido de morte,-9.53969,-35.76844,bairro
+2022-02-28,00:15,Maceió,Benedito Bentes,,,Roubo seguido de morte,-9.55544,-35.72492,bairro
+2022-03-08,15:36,Paripueira,Centro,,,Roubo seguido de morte,-9.46374,-35.54871,bairro
+2022-03-08,16:22,São Sebastião,Zona Rural,,,Roubo seguido de morte,,,cidade
+2022-03-10,02:29,Arapiraca,João Paulo II,,,Roubo seguido de morte,-9.77258,-36.66320,bairro
+2022-03-18,02:00,São Sebastião,Zona Rural,,,Roubo seguido de morte,,,cidade
+2022-04-02,21:15,Barra de Santo Antônio,Zona Rural,,,Roubo seguido de morte,,,cidade
+2022-04-02,21:15,Barra de Santo Antônio,Zona Rural,,,Roubo seguido de morte,,,cidade
+2022-04-16,11:50,Maceió,Tabuleiro do Martins,,,Roubo seguido de morte,-9.57031,-35.75781,bairro
+2022-04-23,20:00,Coruripe,Zona Rural,,,Roubo seguido de morte,,,cidade
+2022-05-04,19:40,Passo de Camaragibe,Zona Rural,,,Roubo seguido de morte,,,cidade
+2022-05-04,19:40,Passo de Camaragibe,Zona Rural,,,Roubo seguido de morte,,,cidade
+2022-05-28,21:28,Santana do Ipanema,Centro,,,Roubo seguido de morte,-9.37172,-37.24400,bairro
+2022-06-07,22:00,Maceió,Rio Novo,,,Roubo seguido de morte,-9.57608,-35.80832,bairro
+2022-07-01,06:32,Maceió,Benedito Bentes,,,Roubo seguido de morte,-9.55544,-35.72492,bairro
+2022-07-11,08:13,Coruripe,Centro,,,Roubo seguido de morte,-10.12809,-36.17542,bairro
+2022-07-18,17:36,Girau do Ponciano,Zona Rural,,,Roubo seguido de morte,,,cidade
+2022-08-15,17:45,Maceió,Benedito Bentes,,,Roubo seguido de morte,-9.55544,-35.72492,bairro
+2022-08-21,14:27,São José da Laje,Zona Rural,,,Roubo seguido de morte,,,cidade
+2022-09-04,04:00,Maceió,Tabuleiro do Martins,,,Roubo seguido de morte,-9.57031,-35.75781,bairro
+2022-10-11,20:13,Pilar,Chã do Pilar,,,Roubo seguido de morte,-9.58949,-35.95784,bairro
+2022-10-11,20:13,Pilar,Chã do Pilar,,,Roubo seguido de morte,-9.58949,-35.95784,bairro
+2022-10-15,23:48,Flexeiras,Centro,,,Roubo seguido de morte,-9.27621,-35.72328,bairro
+2022-10-23,19:00,Arapiraca,Santa Edwiges,,,Roubo seguido de morte,-9.73699,-36.66033,bairro

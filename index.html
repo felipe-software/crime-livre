@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roubo por estado</title>
+<style>
+:root { color-scheme: light dark; }
+body { font: 16px/1.5 system-ui, sans-serif; max-width: 960px; margin: 0 auto; padding: 24px 16px; }
+.t { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #8884; }
+.n { white-space: nowrap; }
+.n, th:nth-child(n+5) { text-align: right; font-variant-numeric: tabular-nums; }
+details { border-bottom: 1px solid #8884; padding: 8px 0; overflow-wrap: anywhere; }
+summary { cursor: pointer; }
+summary span { opacity: .75; }
+h3 { font-size: 1rem; margin: 16px 0 4px; }
+</style>
+</head>
+<body>
+<h1>Roubo por estado</h1>
+<p>O que dá para achar em fonte pública: onde o roubo aconteceu e o texto dos processos. Atualizado em 20/12/2026.</p>
+<p><a href="mapa.html"><b>Abrir o mapa do Brasil</b></a> · <a href="mapa.html?uf=RR&amp;cidade=Boa%20Vista"><b>Boa Vista e Roraima</b></a></p>
+<div class="t"><table>
+<thead><tr><th scope="col">Estado</th><th scope="col">Onde aconteceu</th><th scope="col">Mapa</th><th scope="col">Conferido</th><th scope="col">Ações no DataJud</th><th scope="col">Com publicação</th><th scope="col">Texto longo</th></tr></thead>
+<tbody>
+<tr><td><a href="#PA">Pará</a></td><td>Ponto exato</td><td><a href="mapa.html?uf=PA">abrir</a></td><td>sim</td><td class=n>785</td><td class=n>5 de 10</td><td class=n>2</td></tr>
+<tr><td><a href="#SP">São Paulo</a></td><td>Ponto exato</td><td><a href="mapa.html?uf=SP">abrir</a></td><td>sim</td><td class=n>4.128</td><td class=n>8 de 10</td><td class=n>0</td></tr>
+<tr><td><a href="#AM">Amazonas</a></td><td>Ponto exato, só Manaus em 2021</td><td><a href="mapa.html?uf=AM">abrir</a></td><td>sim</td><td class=n>371</td><td class=n>10 de 10</td><td class=n>2</td></tr>
+<tr><td><a href="#SE">Sergipe</a></td><td>Ponto exato, só 2014 e 2015</td><td><a href="mapa.html?uf=SE">abrir</a></td><td>não</td><td class=n>182</td><td class=n>8 de 10</td><td class=n>3</td></tr>
+<tr><td><a href="#ES">Espírito Santo</a></td><td>Rua</td><td><a href="mapa.html?uf=ES">abrir</a></td><td>sim</td><td class=n>300</td><td class=n>6 de 10</td><td class=n>2</td></tr>
+<tr><td><a href="#PR">Paraná</a></td><td>Rua, só Curitiba</td><td><a href="mapa.html?uf=PR">abrir</a></td><td>sim</td><td class=n>685</td><td class=n>10 de 10</td><td class=n>9</td></tr>
+<tr><td><a href="#MG">Minas Gerais</a></td><td>Bairro</td><td><a href="mapa.html?uf=MG">abrir</a></td><td>sim</td><td class=n>1.852</td><td class=n>9 de 10</td><td class=n>5</td></tr>
+<tr><td><a href="#RS">Rio Grande do Sul</a></td><td>Bairro</td><td><a href="mapa.html?uf=RS">abrir</a></td><td>sim</td><td class=n>691</td><td class=n>8 de 10</td><td class=n>0</td></tr>
+<tr><td><a href="#AC">Acre</a></td><td>Bairro</td><td><a href="mapa.html?uf=AC">abrir</a></td><td>não</td><td class=n>129</td><td class=n>3 de 9</td><td class=n>1</td></tr>
+<tr><td><a href="#AL">Alagoas</a></td><td>Bairro, só roubo seguido de morte</td><td><a href="mapa.html?uf=AL">abrir</a></td><td>não</td><td class=n>119</td><td class=n>8 de 10</td><td class=n>2</td></tr>
+<tr><td><a href="#BA">Bahia</a></td><td>Bairro, só roubo de veículo</td><td><a href="mapa.html?uf=BA">abrir</a></td><td>sim</td><td class=n>734</td><td class=n>9 de 10</td><td class=n>5</td></tr>
+<tr><td><a href="#MS">Mato Grosso do Sul</a></td><td>Bairro, só roubo de veículo</td><td><a href="mapa.html?uf=MS">abrir</a></td><td>sim</td><td class=n>252</td><td class=n>5 de 10</td><td class=n>2</td></tr>
+<tr><td><a href="#RR">Roraima</a></td><td>Bairro, só celular e veículo</td><td><a href="mapa.html?uf=RR">abrir</a></td><td>sim</td><td class=n>74</td><td class=n>4 de 10</td><td class=n>1</td></tr>
+<tr><td><a href="#DF">Distrito Federal</a></td><td>Região Administrativa</td><td><a href="mapa.html?uf=DF">abrir</a></td><td>não</td><td class=n>264</td><td class=n>8 de 10</td><td class=n>7</td></tr>
+<tr><td><a href="#CE">Ceará</a></td><td>Área policial</td><td><a href="mapa.html?uf=CE">abrir</a></td><td>sim</td><td class=n>689</td><td class=n>4 de 10</td><td class=n>0</td></tr>
+<tr><td><a href="#RJ">Rio de Janeiro</a></td><td>Área de delegacia</td><td><a href="mapa.html?uf=RJ">abrir</a></td><td>sim</td><td class=n>1.897</td><td class=n>8 de 10</td><td class=n>3</td></tr>
+<tr><td><a href="#PI">Piauí</a></td><td>Município</td><td><a href="mapa.html?uf=PI">abrir</a></td><td>não</td><td class=n>429</td><td class=n>10 de 10</td><td class=n>7</td></tr>
+<tr><td><a href="#RN">Rio Grande do Norte</a></td><td>Município</td><td><a href="mapa.html?uf=RN">abrir</a></td><td>não</td><td class=n>404</td><td class=n>8 de 10</td><td class=n>5</td></tr>
+<tr><td><a href="#RO">Rondônia</a></td><td>Município</td><td><a href="mapa.html?uf=RO">abrir</a></td><td>não</td><td class=n>202</td><td class=n>8 de 10</td><td class=n>3</td></tr>
+<tr><td><a href="#TO">Tocantins</a></td><td>Município</td><td><a href="mapa.html?uf=TO">abrir</a></td><td>não</td><td class=n>122</td><td class=n>7 de 10</td><td class=n>0</td></tr>
+<tr><td><a href="#PE">Pernambuco</a></td><td>Município; ponto só no Recife em 2022</td><td><a href="mapa.html?uf=PE">abrir</a></td><td>sim</td><td class=n>1.237</td><td class=n>5 de 10</td><td class=n>2</td></tr>
+<tr><td><a href="#MT">Mato Grosso</a></td><td>Região policial</td><td><a href="mapa.html?uf=MT">abrir</a></td><td>não</td><td class=n>168</td><td class=n>5 de 10</td><td class=n>3</td></tr>
+<tr><td><a href="#GO">Goiás</a></td><td>Total do estado</td><td><a href="mapa.html?uf=GO">abrir</a></td><td>não</td><td class=n>328</td><td class=n>4 de 10</td><td class=n>2</td></tr>
+<tr><td><a href="#SC">Santa Catarina</a></td><td>Total do estado</td><td><a href="mapa.html?uf=SC">abrir</a></td><td>não</td><td class=n>388</td><td class=n>10 de 10</td><td class=n>6</td></tr>
+<tr><td><a href="#AP">Amapá</a></td><td>Não conferido</td><td><a href="mapa.html?uf=AP">abrir</a></td><td>não</td><td class=n>155</td><td class=n>7 de 10</td><td class=n>4</td></tr>
+<tr><td><a href="#PB">Paraíba</a></td><td>Não conferido</td><td><a href="mapa.html?uf=PB">abrir</a></td><td>não</td><td class=n>307</td><td class=n>9 de 10</td><td class=n>6</td></tr>
+<tr><td><a href="#MA">Maranhão</a></td><td>Nada achado</td><td><a href="mapa.html?uf=MA">abrir</a></td><td>não</td><td class=n>621</td><td class=n>8 de 10</td><td class=n>6</td></tr>
+</tbody></table></div>
+<h2>Detalhes</h2>
+<details id="PA"><summary><b>Pará</b> <span>Ponto exato</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://codec.segup.pa.gov.br/">SEGUP-PA / SIAC, sistema CODEC</a></p>
+<ul>
+<li>401.499 roubos no estado inteiro, de 2019 a 2026, com bairro, hora, tipo de local e coordenada.</li>
+<li>Desde 2022, 98% ou mais têm ponto exato. De 2019 a 2021 são de 43% a 56%; a maior parte do resto fica no centro do bairro.</li>
+<li>Consulta pública, sem login. Cada consulta cobre no máximo um ano, e o sistema para às quartas, das 18h às 22h.</li>
+<li><a href="mapa.html?uf=PA">Abrir no mapa</a>: roubos (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 785 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 5 têm alguma publicação e 2 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 502 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 90 processos lidos dessa busca, a rua do fato parece aparecer em 5 e o número do BO em 24. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Foi esta página que levou ao sistema do Pará. Diz que 21% dos registros desde 2020 vêm sem coordenada. <a href="https://crimebrasil.com.br/fontes/segup-pa">Página da fonte</a>.</p>
+<h3>Próximo passo</h3>
+<p>Atualizar todo mês.</p>
+</details>
+<details id="SP"><summary><b>São Paulo</b> <span>Ponto exato</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://www.ssp.sp.gov.br/estatistica/consultas">SSP-SP, dados criminais</a></p>
+<ul>
+<li>1.084.595 roubos de 2022 a 2026 (2026 vai de janeiro a outubro), com rua, número, bairro e coordenada.</li>
+<li>Ponto exato em 87%; quase todo o resto fica no centro do bairro.</li>
+<li>O número do BO às vezes aparece no processo: de 11 BOs de 2025 e 2026 citados em publicações, 4 estavam na planilha de 2026 (2 de roubo, 2 de furto).</li>
+<li><a href="mapa.html?uf=SP">Abrir no mapa</a>: roubos (2022 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 4.128 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 8 têm alguma publicação e 0 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 7.100 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 100 processos lidos dessa busca, a rua do fato parece aparecer em 2 e o número do BO em 14. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Diz ter BOs antigos obtidos por pedido formal, com bairro e coordenada. Diz que a série nova não tem bairro, mas a planilha de 2026 tem a coluna preenchida. <a href="https://crimebrasil.com.br/fontes/ssp-sp">Página da fonte</a>.</p>
+<h3>Próximo passo</h3>
+<p>Atualizar todo mês.</p>
+</details>
+<details id="AM"><summary><b>Amazonas</b> <span>Ponto exato, só Manaus em 2021</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://services3.arcgis.com/5yrshRp0yzXAppIi/arcgis/rest/services/Roubos_Manaus_2021/FeatureServer">SSP-AM, camada de mapa no ArcGIS</a></p>
+<ul>
+<li>19.960 roubos de janeiro a dezembro de 2021, com rua, bairro, data e número do BO.</li>
+<li>Coordenada válida em 19.329 (97%).</li>
+<li>Existe uma camada de 2025 com 19.277 pontos, mas sem data, rua ou tipo.</li>
+<li><a href="mapa.html?uf=AM">Abrir no mapa</a>: roubos em Manaus (2021 a 2025); roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 371 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 10 têm alguma publicação e 2 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 86 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 86 processos lidos dessa busca, a rua do fato parece aparecer em 7 e o número do BO em 12. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Cita a secretaria como fonte, com nível de bairro, mas <a href="https://crimebrasil.com.br/fontes/ssp">não dá link nem diz como obteve</a>.</p>
+<h3>Próximo passo</h3>
+<p>Achar 2022 a 2026 e o interior.</p>
+</details>
+<details id="SE"><summary><b>Sergipe</b> <span>Ponto exato, só 2014 e 2015</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://www.arcgis.com/home/item.html?id=446545c4cf444fe7b4c44767ce451087">SSP-SE, mapas no ArcGIS</a></p>
+<ul>
+<li>3.942 roubos com coordenada, principalmente de ônibus e de veículo, em Aracaju e no interior.</li>
+<li>Nada mais novo foi achado. Serve como histórico, não como retrato atual.</li>
+<li><a href="mapa.html?uf=SE">Abrir no mapa</a>: roubos de 2014 e 2015 (2014 a 2015); roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 182 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 8 têm alguma publicação e 3 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 59 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 58 processos lidos dessa busca, a rua do fato parece aparecer em 1 e o número do BO em 7. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Cita a secretaria como fonte, com nível de bairro, mas <a href="https://crimebrasil.com.br/fontes/ssp">não dá link nem diz como obteve</a>.</p>
+<h3>Próximo passo</h3>
+<p>Pedir microdados atuais à SSP-SE (CEACRIM).</p>
+</details>
+<details id="ES"><summary><b>Espírito Santo</b> <span>Rua</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://dados.es.gov.br/dataset?q=roubo">SESP-ES, portal de dados abertos</a></p>
+<ul>
+<li>Uma linha por registro, com data, hora, município, bairro e rua. Sem número e sem coordenada.</li>
+<li>49.056 boletins distintos somando roubo a pessoa, de celular e de veículo, de 2023 a 2025.</li>
+<li>Rua preenchida: 71,1% (pessoa), 70,8% (celular), 77,3% (veículo). Bairro em 98% ou mais.</li>
+<li>Os arquivos se sobrepõem: 18.608 boletins estão em pessoa e em celular. É preciso contar por número do boletim.</li>
+<li>Há também arquivos de roubo em residência, comércio, bicicleta e transporte coletivo, ainda não abertos.</li>
+<li><a href="mapa.html?uf=ES">Abrir no mapa</a>: roubos (2023 a 2025); roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 300 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 6 têm alguma publicação e 2 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 317 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 87 processos lidos dessa busca, a rua do fato parece aparecer em 16 e o número do BO em 42. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Diz ter registros de 2020 a setembro de 2026, com bairro e quase nenhuma coordenada (0,6%). <a href="https://crimebrasil.com.br/fontes/sesp-es">Página da fonte</a>.</p>
+<h3>Próximo passo</h3>
+<p>Procurar dados de 2026.</p>
+</details>
+<details id="PR"><summary><b>Paraná</b> <span>Rua, só Curitiba</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="http://dadosabertos.c3sl.ufpr.br/curitiba/Sigesguarda/">Guarda Municipal de Curitiba, SiGesGuarda</a></p>
+<ul>
+<li>1.574 roubos do fim de 2022 a novembro de 2026; rua em 99% e bairro em 100%. Sem número e sem coordenada.</li>
+<li>Só inclui casos atendidos pela Guarda Municipal, uma fração dos roubos da cidade.</li>
+<li>No resto do estado, a secretaria publica <a href="https://www.seguranca.pr.gov.br/CAPE/Estatisticas">relatórios em PDF</a>, ainda não abertos.</li>
+<li><a href="mapa.html?uf=PR">Abrir no mapa</a>: roubos em Curitiba (2022 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 685 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 10 têm alguma publicação e 9 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 2.297 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 100 processos lidos dessa busca, a rua do fato parece aparecer em 9 e o número do BO em 43. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Cita a secretaria como fonte, com nível de bairro, mas <a href="https://crimebrasil.com.br/fontes/ssp">não dá link nem diz como obteve</a>.</p>
+<h3>Próximo passo</h3>
+<p>Abrir os PDFs e pedir os microdados do estado.</p>
+</details>
+<details id="MG"><summary><b>Minas Gerais</b> <span>Bairro</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://github.com/Observatorio-de-Seguranca-Publica/dados_abertos_sosp/releases/tag/v2026.10">SEJUSP-MG, Observatório de Segurança Pública</a></p>
+<ul>
+<li>Uma linha por registro. Não traz nome de rua nem coordenada.</li>
+<li>90.411 roubos (consumados e tentados) de janeiro de 2022 a novembro de 2026.</li>
+<li>Bairro conhecido em 89%: 9.660 linhas vêm como DESCONHECIDO.</li>
+<li>Há arquivo de 2012 a 2021 e outros por tipo de alvo e de veículo.</li>
+<li>O número do boletim (REDS) vem anonimizado, então não liga com o processo.</li>
+<li><a href="mapa.html?uf=MG">Abrir no mapa</a>: roubos (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 1.852 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 9 têm alguma publicação e 5 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 944 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 100 processos lidos dessa busca, a rua do fato parece aparecer em 14 e o número do BO em 40. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Aponta a mesma secretaria e confirma o nível de bairro para roubo. <a href="https://crimebrasil.com.br/fontes/sejusp-mg">Página da fonte</a>.</p>
+<h3>Próximo passo</h3>
+<p>Conseguir o contorno dos bairros.</p>
+</details>
+<details id="RS"><summary><b>Rio Grande do Sul</b> <span>Bairro</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://www.ssp.rs.gov.br/dados-abertos">SSP-RS, dados abertos (Lei 15.610/2021)</a></p>
+<ul>
+<li>Uma linha por registro, com data, hora e tipo de local. Sem rua e sem coordenada.</li>
+<li>14.548 roubos de janeiro a novembro de 2026; bairro em 13.032 (89,6%).</li>
+<li>A página lista arquivos desde outubro de 2021; só o de 2026 foi aberto.</li>
+<li><a href="mapa.html?uf=RS">Abrir no mapa</a>: roubos (2022 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 691 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 8 têm alguma publicação e 0 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 397 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 100 processos lidos dessa busca, a rua do fato parece aparecer em 1 e o número do BO em 24. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Aponta a mesma página que usamos. Avisa que há centenas de grafias para os mesmos bairros. <a href="https://crimebrasil.com.br/fontes/ssp-rs">Página da fonte</a>.</p>
+<h3>Próximo passo</h3>
+<p>Conseguir o contorno dos bairros.</p>
+</details>
+<details id="AC"><summary><b>Acre</b> <span>Bairro</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://sejusp.ac.gov.br/estatisticas/">SEJUSP-AC, painel Roubos e Furtos</a></p>
+<ul>
+<li>37.890 roubos de janeiro de 2019 a novembro de 2026, por mês e bairro. Sem dia, hora ou rua.</li>
+<li>Cerca de 87% têm posição no mapa, no centro do bairro.</li>
+<li>O total não bate com os 61.630 roubos de 2013 a 2025 que a imprensa atribui ao Ministério Público do Acre. O painel do MP não foi achado.</li>
+<li><a href="mapa.html?uf=AC">Abrir no mapa</a>: roubos (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 129 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 9 desses processos, 3 têm alguma publicação e 1 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 24 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 23 processos lidos dessa busca, a rua do fato parece aparecer em 1 e o número do BO em 4. Contagem automática, aproximada.</li>
+<li>Uma das 10 consultas do Acre falhou, por isso a amostra tem 9.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Cita a secretaria como fonte, com nível de bairro, mas <a href="https://crimebrasil.com.br/fontes/ssp">não dá link nem diz como obteve</a>.</p>
+<h3>Próximo passo</h3>
+<p>Entender a diferença para o número do Ministério Público.</p>
+</details>
+<details id="AL"><summary><b>Alagoas</b> <span>Bairro, só roubo seguido de morte</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://dados.al.gov.br/">SSP-AL / NEAC, microdados de mortes violentas</a></p>
+<ul>
+<li>578 casos de roubo seguido de morte de 2012 a setembro de 2026, com cidade e bairro.</li>
+<li>Não há dado de roubo comum no portal.</li>
+<li><a href="mapa.html?uf=AL">Abrir no mapa</a>: roubo seguido de morte, por bairro (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 119 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 8 têm alguma publicação e 2 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 271 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 93 processos lidos dessa busca, a rua do fato parece aparecer em 4 e o número do BO em 11. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Cita a secretaria como fonte, com nível de bairro, mas <a href="https://crimebrasil.com.br/fontes/ssp">não dá link nem diz como obteve</a>.</p>
+<h3>Próximo passo</h3>
+<p>Pedir os microdados de roubo.</p>
+</details>
+<details id="BA"><summary><b>Bahia</b> <span>Bairro, só roubo de veículo</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://www.ba.gov.br/ssp/publicacoes/87697/microdados-veiculos">SSP-BA, microdados de veículos</a></p>
+<ul>
+<li>5.575 roubos de veículo de janeiro a outubro de 2026; bairro em 90%.</li>
+<li>Os outros roubos saem em <a href="https://www.ba.gov.br/ssp/publicacoes/87700/outros-delitos-estado">PDF</a> com totais por município.</li>
+<li><a href="mapa.html?uf=BA">Abrir no mapa</a>: roubos de veículo (2026); roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 734 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 9 têm alguma publicação e 5 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 987 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 88 processos lidos dessa busca, a rua do fato parece aparecer em 11 e o número do BO em 30. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Cita a secretaria como fonte, com nível de bairro, mas <a href="https://crimebrasil.com.br/fontes/ssp">não dá link nem diz como obteve</a>.</p>
+<h3>Próximo passo</h3>
+<p>Pedir os microdados dos outros tipos de roubo.</p>
+</details>
+<details id="MS"><summary><b>Mato Grosso do Sul</b> <span>Bairro, só roubo de veículo</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://www.dados.ms.gov.br/datastore/dump/veiculos-roubo-sejusp">SEJUSP-MS, portal de dados abertos</a></p>
+<ul>
+<li>5.631 roubos de veículo de 2016 a 2026; bairro em 83%.</li>
+<li>O portal só abre com www no endereço.</li>
+<li>Roubo em geral não está no portal. O Crime Brasil diz ter recebido esses microdados (2022 a 2026) direto da SEJUSP-MS.</li>
+<li><a href="mapa.html?uf=MS">Abrir no mapa</a>: roubos de veículo (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 252 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 5 têm alguma publicação e 2 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 109 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 100 processos lidos dessa busca, a rua do fato parece aparecer em 0 e o número do BO em 9. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Diz ter recebido da SEJUSP-MS os microdados de roubo de 2022 a 2026. <a href="https://crimebrasil.com.br/fontes/sejusp-ms">Página da fonte</a>.</p>
+<h3>Próximo passo</h3>
+<p>Pedir à SEJUSP-MS os microdados de roubo, que já foram entregues a terceiros.</p>
+</details>
+<details id="RR"><summary><b>Roraima</b> <span>Bairro, só celular e veículo</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://policiacivil.rr.gov.br/estatisticas/">Polícia Civil de Roraima, planilhas do NEAC</a></p>
+<ul>
+<li>12.143 registros de roubo de celular e de veículo, de 2019 a 2025, com data, turno, tipo de local e bairro.</li>
+<li>Cerca de 94% têm posição no mapa, sempre no centro do bairro. A maioria é de Boa Vista.</li>
+<li>Um mesmo roubo pode estar nos dois arquivos e contar duas vezes.</li>
+<li>Os outros tipos de roubo não saem por bairro. Não há rua nem coordenada.</li>
+<li><a href="mapa.html?uf=RR">Abrir no mapa</a>: roubos de celular e de veículo (2019 a 2025); roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 74 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 4 têm alguma publicação e 1 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 66 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 40 processos lidos dessa busca, a rua do fato parece aparecer em 8 e o número do BO em 35. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Cita a secretaria como fonte, com nível de bairro, mas <a href="https://crimebrasil.com.br/fontes/ssp">não dá link nem diz como obteve</a>.</p>
+<h3>Próximo passo</h3>
+<p>Pedir à Polícia Civil os outros tipos de roubo e os dados de 2026.</p>
+</details>
+<details id="DF"><summary><b>Distrito Federal</b> <span>Região Administrativa</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://www.ssp.df.gov.br/dados-por-regiao-administrativa">SSP-DF, balanço por região</a></p>
+<ul>
+<li>30.179 roubos de janeiro de 2024 a novembro de 2026, em 33 Regiões Administrativas e cinco tipos.</li>
+<li>Não há linha por ocorrência. Arapoanga e Água Quente não têm dado na fonte.</li>
+<li>O contorno das regiões vem de uma camada do DER-DF.</li>
+<li><a href="mapa.html?uf=DF">Abrir no mapa</a>: roubos por Região Administrativa (2024 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 264 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 8 têm alguma publicação e 7 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 1.314 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> não medido. As 100 publicações lidas eram a mesma pauta de julgamento, repetida para processos diferentes.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Aponta a mesma página e confirma o nível de Região Administrativa. <a href="https://crimebrasil.com.br/fontes/ssp-df">Página da fonte</a>.</p>
+<h3>Próximo passo</h3>
+<p>Pedir microdados à SSP-DF.</p>
+</details>
+<details id="CE"><summary><b>Ceará</b> <span>Área policial</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://www.ce.gov.br/sspds/estatisticas/dados-detalhados/">SSPDS-CE, dados detalhados</a></p>
+<ul>
+<li>Uma linha por caso, com município, área policial (AIS), data e hora. 12.207 casos em 2026.</li>
+<li>Há arquivo de 2009 a 2025.</li>
+<li>Mistura roubo com outros crimes violentos contra o patrimônio, sem coluna de tipo.</li>
+<li><a href="mapa.html?uf=CE">Abrir no mapa</a>: crimes violentos contra o patrimônio (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 689 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 4 têm alguma publicação e 0 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 1.158 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 77 processos lidos dessa busca, a rua do fato parece aparecer em 11 e o número do BO em 28. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Não lista fonte estadual. Diz usar o SINESP, do governo federal, que não chega a bairro.</p>
+<h3>Próximo passo</h3>
+<p>Pedir tipo de crime e bairro.</p>
+</details>
+<details id="RJ"><summary><b>Rio de Janeiro</b> <span>Área de delegacia</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://www.ispdados.rj.gov.br/Arquivos/BaseDPEvolucaoMensalCisp.csv">ISP-RJ, séries por CISP</a></p>
+<ul>
+<li>Total de roubos por delegacia: 106.919 em 2024, 98.459 em 2025 e 78.620 de janeiro a novembro de 2026.</li>
+<li>São 137 áreas de delegacia (CISP), com contorno publicado pelo ISP. Não há linha por ocorrência.</li>
+<li>A série da fonte começa em 2003; o mapa usa de 2024 em diante.</li>
+<li><a href="mapa.html?uf=RJ">Abrir no mapa</a>: roubos por delegacia (2024 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 1.897 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 8 têm alguma publicação e 3 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 1.332 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 100 processos lidos dessa busca, a rua do fato parece aparecer em 10 e o número do BO em 19. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Aponta a mesma fonte e confirma que o menor recorte é a área da delegacia. <a href="https://crimebrasil.com.br/fontes/isp-rj">Página da fonte</a>.</p>
+<h3>Próximo passo</h3>
+<p>Pedir microdados ao ISP-RJ.</p>
+</details>
+<details id="PI"><summary><b>Piauí</b> <span>Município</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://dashboards.dados.ssp.pi.gov.br/policia">SSP-PI, painel Roubos e Furtos</a></p>
+<ul>
+<li>O painel tem filtro de roubo, município e área policial.</li>
+<li>Todas as consultas deram erro no servidor deles em 18/12/2026.</li>
+<li><a href="mapa.html?uf=PI">Abrir no mapa</a>: roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 429 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 10 têm alguma publicação e 7 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 1.710 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 91 processos lidos dessa busca, a rua do fato parece aparecer em 3 e o número do BO em 12. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Cita a secretaria como fonte, com nível de bairro, mas <a href="https://crimebrasil.com.br/fontes/ssp">não dá link nem diz como obteve</a>.</p>
+<h3>Próximo passo</h3>
+<p>Tentar de novo quando o painel voltar.</p>
+</details>
+<details id="RN"><summary><b>Rio Grande do Norte</b> <span>Município</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://www.seguranca.rn.gov.br/postagem/coine/">SESED-RN / COINE, painel</a></p>
+<ul>
+<li>16.762 roubos registrados pela Polícia Civil em 2025 e 2026, por município.</li>
+<li>O painel não tem campo de bairro, rua ou coordenada, nem arquivo para baixar.</li>
+<li><a href="mapa.html?uf=RN">Abrir no mapa</a>: roubos (2025 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 404 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 8 têm alguma publicação e 5 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 602 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 67 processos lidos dessa busca, a rua do fato parece aparecer em 12 e o número do BO em 28. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Cita a secretaria como fonte, com nível de bairro, mas <a href="https://crimebrasil.com.br/fontes/ssp">não dá link nem diz como obteve</a>.</p>
+<h3>Próximo passo</h3>
+<p>Pedir microdados à SESED-RN.</p>
+</details>
+<details id="RO"><summary><b>Rondônia</b> <span>Município</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://observatorio.sepog.ro.gov.br/segurancapublica/indicadores">SESDEC-RO, observatório</a></p>
+<ul>
+<li>121.729 roubos de 2019 a 15/12/2026, por mês e município.</li>
+<li>Não há bairro, rua ou coordenada.</li>
+<li><a href="mapa.html?uf=RO">Abrir no mapa</a>: roubos (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 202 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 8 têm alguma publicação e 3 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 122 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 97 processos lidos dessa busca, a rua do fato parece aparecer em 6 e o número do BO em 27. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Cita a secretaria como fonte, com nível de bairro, mas <a href="https://crimebrasil.com.br/fontes/ssp">não dá link nem diz como obteve</a>.</p>
+<h3>Próximo passo</h3>
+<p>Pedir os registros com bairro à SESDEC-RO.</p>
+</details>
+<details id="TO"><summary><b>Tocantins</b> <span>Município</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="http://www.to.gov.br/ssp/estatisticas/37s2impwz72k">SSP-TO, painel de incidência criminal</a></p>
+<ul>
+<li>17.208 roubos de 2020 a 2026, por mês e município.</li>
+<li>O painel não tem campo de bairro, rua ou coordenada, nem arquivo para baixar.</li>
+<li><a href="mapa.html?uf=TO">Abrir no mapa</a>: roubos (2020 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 122 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 7 têm alguma publicação e 0 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 140 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 96 processos lidos dessa busca, a rua do fato parece aparecer em 14 e o número do BO em 28. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Cita a secretaria como fonte, com nível de bairro, mas <a href="https://crimebrasil.com.br/fontes/ssp">não dá link nem diz como obteve</a>.</p>
+<h3>Próximo passo</h3>
+<p>Pedir microdados à SSP-TO.</p>
+</details>
+<details id="PE"><summary><b>Pernambuco</b> <span>Município; ponto só no Recife em 2022</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://www.sds.pe.gov.br/estatisticas/indicadores-criminais/crimes-contra-o-patrimonio">SDS-PE, microdados de CVP</a></p>
+<ul>
+<li>Totais por dia e município, de 2014 a novembro de 2026. Reúne roubo e crimes próximos, sem separar o tipo.</li>
+<li>Recife, janeiro a julho de 2022: 3.259 pontos numa camada ArcGIS de conta pessoal. A origem oficial não foi confirmada.</li>
+<li><a href="mapa.html?uf=PE">Abrir no mapa</a>: crimes contra o patrimônio no Recife (2022); crimes violentos contra o patrimônio (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 1.237 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 5 têm alguma publicação e 2 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 265 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 84 processos lidos dessa busca, a rua do fato parece aparecer em 12 e o número do BO em 47. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Diz que o painel oficial filtra por bairro. Não confirmamos: os gráficos públicos só usam município. <a href="https://crimebrasil.com.br/fontes/sds-pe">Página da fonte</a>.</p>
+<h3>Próximo passo</h3>
+<p>Pedir os registros com bairro.</p>
+</details>
+<details id="MT"><summary><b>Mato Grosso</b> <span>Região policial</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://www.sesp.mt.gov.br/estatisticas-mt">SESP-MT, estatísticas</a></p>
+<ul>
+<li>Totais por ano em cada região policial (RISP), de 2013 a 2024.</li>
+<li><a href="mapa.html?uf=MT">Abrir no mapa</a>: roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 168 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 5 têm alguma publicação e 3 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 392 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 80 processos lidos dessa busca, a rua do fato parece aparecer em 7 e o número do BO em 38. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Cita a secretaria como fonte, com nível de município, mas <a href="https://crimebrasil.com.br/fontes/ssp">não dá link nem diz como obteve</a>.</p>
+<h3>Próximo passo</h3>
+<p>Pedir microdados à SESP-MT.</p>
+</details>
+<details id="GO"><summary><b>Goiás</b> <span>Total do estado</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://goias.gov.br/seguranca/estatisticas/">SSP-GO, estatísticas</a></p>
+<ul>
+<li>PDFs anuais com totais do estado por mês e tipo de roubo, de 2018 a 2025.</li>
+<li>A API do portal de dados abertos do estado recusou o acesso.</li>
+<li><a href="mapa.html?uf=GO">Abrir no mapa</a>: roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 328 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 4 têm alguma publicação e 2 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 1.137 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 61 processos lidos dessa busca, a rua do fato parece aparecer em 4 e o número do BO em 20. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Não lista fonte estadual. Diz usar o SINESP, do governo federal, que não chega a bairro.</p>
+<h3>Próximo passo</h3>
+<p>Ver o catálogo do portal no navegador e pedir microdados.</p>
+</details>
+<details id="SC"><summary><b>Santa Catarina</b> <span>Total do estado</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://ssp.sc.gov.br/segurancaemnumeros/">SSP-SC, Segurança em Números</a></p>
+<ul>
+<li>PDFs mensais com o total do estado: 4.310 roubos de janeiro a novembro de 2026.</li>
+<li><a href="mapa.html?uf=SC">Abrir no mapa</a>: roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 388 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 10 têm alguma publicação e 6 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 345 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 99 processos lidos dessa busca, a rua do fato parece aparecer em 3 e o número do BO em 19. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Cita a secretaria como fonte, com nível de bairro, mas <a href="https://crimebrasil.com.br/fontes/ssp">não dá link nem diz como obteve</a>.</p>
+<h3>Próximo passo</h3>
+<p>Pedir microdados à SSP-SC.</p>
+</details>
+<details id="AP"><summary><b>Amapá</b> <span>Não conferido</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://sejusp.portal.ap.gov.br">SEJUSP-AP, painel</a></p>
+<ul>
+<li>O painel (Looker Studio) não pôde ser lido fora do navegador.</li>
+<li><a href="mapa.html?uf=AP">Abrir no mapa</a>: roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 155 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 7 têm alguma publicação e 4 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 101 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 78 processos lidos dessa busca, a rua do fato parece aparecer em 26 e o número do BO em 32. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Não lista fonte estadual. Diz usar o SINESP, do governo federal, que não chega a bairro.</p>
+<h3>Próximo passo</h3>
+<p>Abrir o painel no navegador.</p>
+</details>
+<details id="PB"><summary><b>Paraíba</b> <span>Não conferido</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://paraiba.pb.gov.br/diretas/secretaria-da-seguranca-e-defesa-social/indicadores-criminais">SESDS-PB, indicadores criminais</a></p>
+<ul>
+<li>A página bloqueia acesso automático. O bloqueio não foi contornado.</li>
+<li>O portal de dados abertos do estado não tem nada sobre roubo.</li>
+<li><a href="mapa.html?uf=PB">Abrir no mapa</a>: roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 307 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 9 têm alguma publicação e 6 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 295 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 75 processos lidos dessa busca, a rua do fato parece aparecer em 10 e o número do BO em 25. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Não lista fonte estadual. Diz usar o SINESP, do governo federal, que não chega a bairro.</p>
+<h3>Próximo passo</h3>
+<p>Abrir a página no navegador.</p>
+</details>
+<details id="MA"><summary><b>Maranhão</b> <span>Nada achado</span></summary>
+<h3>Onde o roubo aconteceu</h3>
+<p>Fonte: <a href="https://www.ssp.ma.gov.br/estatisticas/estatisticas-grande-sao-luis/">SSP-MA, estatísticas</a></p>
+<ul>
+<li>A página só traz homicídios e mortes violentas na Grande São Luís.</li>
+<li>Os endereços testados para um portal de dados do estado não responderam.</li>
+<li><a href="mapa.html?uf=MA">Abrir no mapa</a>: roubo seguido de morte (latrocínio) (2019 a 2026).</li>
+</ul>
+<h3>Processos</h3>
+<ul>
+<li><b>DataJud:</b> 621 registros de ação penal de roubo ajuizados no 1º semestre de 2025 (classes 283 e 10944). Só metadados.</li>
+<li><b>DJEN:</b> de 10 desses processos, 8 têm alguma publicação e 6 têm texto com mais de 5 mil caracteres.</li>
+<li><b>Volume:</b> 1.271 publicações que citam roubo de 1 a 17/12/2026.</li>
+<li><b>Local no texto:</b> em 67 processos lidos dessa busca, a rua do fato parece aparecer em 19 e o número do BO em 32. Contagem automática, aproximada.</li>
+</ul>
+<h3>O que diz o Crime Brasil</h3>
+<p>Cita a secretaria como fonte, com nível de bairro, mas <a href="https://crimebrasil.com.br/fontes/ssp">não dá link nem diz como obteve</a>.</p>
+<h3>Próximo passo</h3>
+<p>Pedir microdados à SSP-MA.</p>
+</details>
+
+<h2>Como ler</h2>
+<ul>
+<li><b>Onde aconteceu:</b> menor recorte de local achado em fonte pública oficial.</li>
+<li><b>Mapa:</b> abre com todos os anos juntos e todas as cidades; dá para escolher um ano só. Tem 3.163.842 registros de roubo em 3.353 cidades de 19 estados.</li>
+<li><b>Um mapa só:</b> as cidades coloridas e os pontos de roubo aparecem juntos. É só aproximar, do Brasil até a rua, sem trocar de mapa.</li>
+<li><b>Sem coordenada:</b> quando a fonte só dá a rua, o mapa pinta a rua inteira, com o traçado do Mapbox. Sem rua, o registro fica no centro do bairro. Sem bairro, na cidade.</li>
+<li><b>Sem roubo por cidade:</b> Alagoas, Amapá, Goiás, Maranhão, Mato Grosso, Paraíba, Piauí e Santa Catarina não têm fonte pública achada. Amazonas e Paraná só têm a capital. Nesses lugares, o mapa mostra só roubo seguido de morte por cidade e roubo de veículo por estado, da base do Ministério da Justiça, de 2019 a novembro de 2026.</li>
+<li><b>Posição no mapa:</b> quando a fonte só dá rua ou bairro, o ponto fica no centro deles, calculado com os endereços do Censo 2022 do IBGE. A página sempre diz a precisão.</li>
+<li><b>Conferido:</b> &quot;não&quot; quer dizer que o dado veio de um agente e não passou por segunda conferência.</li>
+<li><b>Ações no DataJud:</b> registros de ação penal de roubo ajuizados no 1º semestre de 2025, classes 283 e 10944, assuntos 3419, 5566, 9678, 9699, 10832, 10850, 10851, 11149, 11160, 11161 e 12009. São processos, não crimes nem réus.</li>
+<li><b>Com publicação e texto longo:</b> amostra de 10 processos por estado, os primeiros que a API devolveu. É um indício, não uma taxa do estado.</li>
+<li>BO e processo são bases diferentes. Só em São Paulo houve ligação entre os dois, e em poucos casos.</li>
+</ul>
+<h2>Limites de uso</h2>
+<ul>
+<li><b>DJEN:</b> a API informa limite de 20 consultas por janela e responde 429 acima disso.</li>
+<li><b>DataJud:</b> a chave pública muda. A atual fica na <a href="https://datajud-wiki.cnj.jus.br/api-publica/acesso/">wiki do CNJ</a>.</li>
+<li>Os textos e os boletins podem trazer dados pessoais. Esconda nomes antes de publicar.</li>
+</ul>
+<h2>Crime Brasil</h2>
+<p>O site diz usar fonte estadual em 23 estados e o SINESP nos outros 4 (CE, GO, PB e AP). Só 9 têm página própria com o portal oficial. Nos outros 14 não há link, e o site diz que parte dos dados vem de pedido formal. <a href="https://crimebrasil.com.br/fontes">Índice de fontes</a>, <a href="https://crimebrasil.com.br/fontes/ssp">secretarias</a>.</p>
+<script>
+const abrir = () => { const d = document.getElementById(location.hash.slice(1)); if (d) { d.open = true; d.scrollIntoView(); } };
+addEventListener("hashchange", abrir); abrir();
+</script>
+</body>
+</html>
