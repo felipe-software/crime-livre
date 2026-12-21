@@ -1,0 +1,374 @@
+ano,codigo,area,total
+2019,2900306,Acajutiba,3
+2019,2900702,Alagoinhas,5
+2019,2901700,Antônio Cardoso,1
+2019,2901908,Aporá,1
+2019,2902005,Aracatu,1
+2019,2902708,Barra,1
+2019,2902807,Barra da Estiva,1
+2019,2904100,Boquira,1
+2019,2904902,Cachoeira,2
+2019,2905404,Cairu,1
+2019,2905602,Camacan,3
+2019,2905800,Camamu,3
+2019,2905701,Camaçari,3
+2019,2906006,Campo Formoso,1
+2019,2906303,Canavieiras,1
+2019,2906501,Candeias,1
+2019,2907509,Catu,1
+2019,2908002,Coaraci,1
+2019,2908408,Conceição do Coité,1
+2019,2908606,Conde,3
+2019,2910057,Dias d'Ávila,1
+2019,2910727,Eunápolis,4
+2019,2910800,Feira de Santana,14
+2019,2913606,Ilhéus,3
+2019,2913705,Inhambupe,1
+2019,2914000,Ipirá,1
+2019,2914505,Irará,1
+2019,2915106,Itagi,2
+2019,2915353,Itaguaçu da Bahia,1
+2019,2915601,Itamaraju,4
+2019,2916302,Itapebi,1
+2019,2916500,Itapicuru,1
+2019,2917003,Itiúba,1
+2019,2917201,Ituaçu,1
+2019,2918001,Jequié,2
+2019,2918100,Jeremoabo,1
+2019,2918357,João Dourado,1
+2019,2918407,Juazeiro,2
+2019,2919207,Lauro de Freitas,5
+2019,2919553,Luís Eduardo Magalhães,1
+2019,2921005,Mata de São João,1
+2019,2921500,Monte Santo,1
+2019,2921708,Morro do Chapéu,1
+2019,2921807,Mortugaba,1
+2019,2922607,Nilo Peçanha,2
+2019,2923050,Novo Triunfo,1
+2019,2923605,Paramirim,1
+2019,2925303,Porto Seguro,1
+2019,2925105,Poções,2
+2019,2925600,Presidente Dutra,2
+2019,2927002,Rio Real,2
+2019,2927101,Rodelas,1
+2019,2927200,Ruy Barbosa,1
+2019,2927408,Salvador,18
+2019,2927705,Santa Cruz Cabrália,3
+2019,2928604,Santo Amaro,1
+2019,2928703,Santo Antônio de Jesus,2
+2019,2928802,Santo Estêvão,2
+2019,2929909,Seabra,1
+2019,2930105,Senhor do Bonfim,1
+2019,2930501,Serrinha,1
+2019,2928901,São Desidério,1
+2019,2929503,São Sebastião do Passé,1
+2019,2931202,Taperoá,1
+2019,2931350,Teixeira de Freitas,1
+2019,2931806,Tremedal,1
+2019,2931905,Tucano,2
+2019,2932507,Una,1
+2019,2932705,Uruçuca,1
+2019,2933307,Vitória da Conquista,2
+2019,2933158,Várzea Nova,1
+2019,2933406,Wagner,1
+2020,2900702,Alagoinhas,2
+2020,2901007,Amargosa,1
+2020,2901106,Amélia Rodrigues,1
+2020,2901304,Andaraí,1
+2020,2902104,Araci,1
+2020,2902203,Aramari,1
+2020,2902401,Aurelino Leal,1
+2020,2902708,Barra,2
+2020,2903201,Barreiras,1
+2020,2903607,Biritinga,1
+2020,2905701,Camaçari,4
+2020,2906204,Canarana,1
+2020,2906303,Canavieiras,1
+2020,2906808,Cansanção,1
+2020,2906873,Capim Grosso,1
+2020,2907707,Chorrochó,1
+2020,2908408,Conceição do Coité,3
+2020,2909901,Curaçá,1
+2020,2910057,Dias d'Ávila,1
+2020,2910404,Encruzilhada,1
+2020,2910602,Esplanada,2
+2020,2910727,Eunápolis,2
+2020,2910800,Feira de Santana,12
+2020,2911105,Formosa do Rio Preto,1
+2020,2911501,Gongogi,1
+2020,2911600,Governador Mangabeira,2
+2020,2913606,Ilhéus,1
+2020,2914000,Ipirá,1
+2020,2914505,Irará,1
+2020,2914703,Itaberaba,1
+2020,2915908,Itanagra,1
+2020,2917607,Jaguaquara,1
+2020,2917805,Jaguaripe,1
+2020,2918001,Jequié,1
+2020,2918407,Juazeiro,2
+2020,2920700,Maraú,1
+2020,2921500,Monte Santo,1
+2020,2921708,Morro do Chapéu,1
+2020,2922755,Nova Ibiá,1
+2020,2924603,Pindobaçu,1
+2020,2925303,Porto Seguro,1
+2020,2925758,Presidente Tancredo Neves,1
+2020,2926004,Remanso,1
+2020,2927408,Salvador,17
+2020,2928000,Santaluz,1
+2020,2928703,Santo Antônio de Jesus,1
+2020,2928802,Santo Estêvão,1
+2020,2929909,Seabra,1
+2020,2930105,Senhor do Bonfim,1
+2020,2930709,Simões Filho,6
+2020,2930808,Souto Soares,1
+2020,2929305,São Gonçalo dos Campos,2
+2020,2931202,Taperoá,1
+2020,2931350,Teixeira de Freitas,1
+2020,2931905,Tucano,1
+2020,2932705,Uruçuca,1
+2020,2932804,Utinga,1
+2020,2932903,Valença,3
+2020,2933208,Vera Cruz,1
+2020,2933307,Vitória da Conquista,3
+2021,2900306,Acajutiba,2
+2021,2900355,Adustina,1
+2021,2900702,Alagoinhas,3
+2021,2901809,Antônio Gonçalves,1
+2021,2903201,Barreiras,2
+2021,2904407,Brejolândia,1
+2021,2904753,Buritirama,1
+2021,2905206,Caetité,1
+2021,2905800,Camamu,2
+2021,2905701,Camaçari,2
+2021,2905909,Campo Alegre de Lourdes,1
+2021,2906006,Campo Formoso,1
+2021,2906501,Candeias,3
+2021,2906873,Capim Grosso,1
+2021,2907202,Casa Nova,1
+2021,2908200,Conceição da Feira,2
+2021,2908903,Coração de Maria,1
+2021,2907806,Cícero Dantas,1
+2021,2910727,Eunápolis,2
+2021,2910800,Feira de Santana,8
+2021,2911600,Governador Mangabeira,1
+2021,2913200,Ibotirama,1
+2021,2913606,Ilhéus,2
+2021,2914000,Ipirá,2
+2021,2914802,Itabuna,3
+2021,2915502,Itajuípe,1
+2021,2916005,Itanhém,2
+2021,2916104,Itaparica,1
+2021,2918001,Jequié,3
+2021,2918407,Juazeiro,5
+2021,2918803,Laje,1
+2021,2919207,Lauro de Freitas,2
+2021,2920700,Maraú,1
+2021,2921005,Mata de São João,2
+2021,2921302,Milagres,1
+2021,2921500,Monte Santo,1
+2021,2922730,Nova Fátima,2
+2021,2923605,Paramirim,1
+2021,2924009,Paulo Afonso,2
+2021,2925303,Porto Seguro,3
+2021,2925501,Prado,1
+2021,2925758,Presidente Tancredo Neves,1
+2021,2926301,Riachão do Jacuípe,1
+2021,2926608,Ribeira do Pombal,2
+2021,2927408,Salvador,29
+2021,2927705,Santa Cruz Cabrália,4
+2021,2928703,Santo Antônio de Jesus,1
+2021,2928802,Santo Estêvão,1
+2021,2930105,Senhor do Bonfim,1
+2021,2930501,Serrinha,1
+2021,2930709,Simões Filho,4
+2021,2929305,São Gonçalo dos Campos,1
+2021,2929503,São Sebastião do Passé,1
+2021,2930758,Sítio do Mato,1
+2021,2931103,Tanquinho,1
+2021,2931350,Teixeira de Freitas,3
+2021,2931905,Tucano,1
+2021,2932804,Utinga,1
+2021,2932903,Valença,3
+2021,2933208,Vera Cruz,1
+2021,2933307,Vitória da Conquista,3
+2021,2933505,Wenceslau Guimarães,1
+2022,2900702,Alagoinhas,1
+2022,2901601,Antas,1
+2022,2903201,Barreiras,2
+2022,2905602,Camacan,1
+2022,2905701,Camaçari,1
+2022,2906873,Capim Grosso,1
+2022,2906899,Caraíbas,1
+2022,2908408,Conceição do Coité,1
+2022,2910404,Encruzilhada,1
+2022,2910503,Entre Rios,1
+2022,2910602,Esplanada,1
+2022,2910727,Eunápolis,2
+2022,2910800,Feira de Santana,5
+2022,2911204,Gandu,1
+2022,2911907,Iaçu,1
+2022,2912103,Ibicaraí,1
+2022,2912301,Ibicuí,1
+2022,2913606,Ilhéus,1
+2022,2913705,Inhambupe,2
+2022,2914000,Ipirá,1
+2022,2914802,Itabuna,2
+2022,2914901,Itacaré,1
+2022,2915502,Itajuípe,2
+2022,2915601,Itamaraju,2
+2022,2916302,Itapebi,1
+2022,2916856,Itatim,1
+2022,2918100,Jeremoabo,2
+2022,2918407,Juazeiro,2
+2022,2918803,Laje,1
+2022,2919207,Lauro de Freitas,2
+2022,2919553,Luís Eduardo Magalhães,1
+2022,2919702,Macarani,1
+2022,2920502,Maracás,1
+2022,2920700,Maraú,1
+2022,2921203,Miguel Calmon,1
+2022,2925204,Pojuca,1
+2022,2925501,Prado,1
+2022,2925758,Presidente Tancredo Neves,1
+2022,2926103,Retirolândia,1
+2022,2927002,Rio Real,2
+2022,2927200,Ruy Barbosa,1
+2022,2927408,Salvador,18
+2022,2927606,Santa Brígida,1
+2022,2927705,Santa Cruz Cabrália,1
+2022,2927903,Santa Inês,1
+2022,2928703,Santo Antônio de Jesus,2
+2022,2930709,Simões Filho,2
+2022,2928950,São Domingos,1
+2022,2931202,Taperoá,3
+2022,2932705,Uruçuca,1
+2022,2932804,Utinga,1
+2022,2933307,Vitória da Conquista,1
+2023,2900702,Alagoinhas,1
+2023,2901502,Anguera,2
+2023,2901700,Antônio Cardoso,1
+2023,2902054,Araçás,1
+2023,2902708,Barra,1
+2023,2905701,Camaçari,2
+2023,2906501,Candeias,2
+2023,2908200,Conceição da Feira,1
+2023,2908309,Conceição do Almeida,1
+2023,2908705,Condeúba,1
+2023,2910057,Dias d'Ávila,2
+2023,2910404,Encruzilhada,1
+2023,2910800,Feira de Santana,7
+2023,2911204,Gandu,1
+2023,2913606,Ilhéus,2
+2023,2913804,Ipecaetá,1
+2023,2914653,Itabela,1
+2023,2914703,Itaberaba,1
+2023,2918001,Jequié,2
+2023,2918308,Jitaúna,1
+2023,2919553,Luís Eduardo Magalhães,1
+2023,2919926,Madre de Deus,1
+2023,2920700,Maraú,1
+2023,2922904,Nova Soure,1
+2023,2924009,Paulo Afonso,1
+2023,2925303,Porto Seguro,1
+2023,2925956,Rafael Jambeiro,1
+2023,2926004,Remanso,1
+2023,2927002,Rio Real,1
+2023,2927408,Salvador,15
+2023,2929800,Saúde,1
+2023,2930402,Serra Preta,1
+2023,2930709,Simões Filho,1
+2023,2929305,São Gonçalo dos Campos,2
+2023,2929503,São Sebastião do Passé,1
+2023,2931350,Teixeira de Freitas,2
+2023,2931400,Teodoro Sampaio,1
+2023,2932903,Valença,2
+2023,2933208,Vera Cruz,1
+2023,2933307,Vitória da Conquista,1
+2024,2900801,Alcobaça,1
+2024,2905503,Caldeirão Grande,1
+2024,2905800,Camamu,2
+2024,2905701,Camaçari,4
+2024,2906006,Campo Formoso,1
+2024,2906501,Candeias,1
+2024,2908309,Conceição do Almeida,1
+2024,2908408,Conceição do Coité,1
+2024,2908507,Conceição do Jacuípe,2
+2024,2906709,Cândido Sales,1
+2024,2910404,Encruzilhada,1
+2024,2910602,Esplanada,1
+2024,2910727,Eunápolis,1
+2024,2910800,Feira de Santana,4
+2024,2910859,Filadélfia,1
+2024,2912707,Ibirapitanga,2
+2024,2913457,Igrapiúna,1
+2024,2913606,Ilhéus,3
+2024,2914000,Ipirá,1
+2024,2914802,Itabuna,1
+2024,2917607,Jaguaquara,1
+2024,2918001,Jequié,2
+2024,2918100,Jeremoabo,1
+2024,2918407,Juazeiro,3
+2024,2919207,Lauro de Freitas,1
+2024,2920700,Maraú,1
+2024,2921005,Mata de São João,1
+2024,2922706,Nova Canaã,1
+2024,2925303,Porto Seguro,2
+2024,2925758,Presidente Tancredo Neves,1
+2024,2927101,Rodelas,1
+2024,2927408,Salvador,18
+2024,2927705,Santa Cruz Cabrália,1
+2024,2928604,Santo Amaro,1
+2024,2932200,Ubaitaba,1
+2024,2932903,Valença,3
+2024,2933307,Vitória da Conquista,4
+2024,2933455,Wanderley,1
+2025,2901502,Anguera,3
+2025,2903904,Bom Jesus da Lapa,1
+2025,2905800,Camamu,1
+2025,2905701,Camaçari,6
+2025,2906600,Candiba,1
+2025,2907202,Casa Nova,1
+2025,2910057,Dias d'Ávila,3
+2025,2910800,Feira de Santana,7
+2025,2913606,Ilhéus,2
+2025,2914653,Itabela,2
+2025,2917300,Ituberá,1
+2025,2917508,Jacobina,2
+2025,2919553,Luís Eduardo Magalhães,1
+2025,2919801,Macaúbas,1
+2025,2920403,Manoel Vitorino,1
+2025,2923100,Olindina,1
+2025,2924652,Pintadas,1
+2025,2925303,Porto Seguro,1
+2025,2925758,Presidente Tancredo Neves,1
+2025,2926004,Remanso,1
+2025,2926608,Ribeira do Pombal,1
+2025,2927408,Salvador,14
+2025,2927705,Santa Cruz Cabrália,1
+2025,2928703,Santo Antônio de Jesus,2
+2025,2928901,São Desidério,1
+2025,2929107,São Felipe,1
+2025,2931202,Taperoá,1
+2025,2932705,Uruçuca,1
+2026,2901205,Anagé,1
+2026,2903201,Barreiras,1
+2026,2905701,Camaçari,1
+2026,2906501,Candeias,1
+2026,2906873,Capim Grosso,1
+2026,2906899,Caraíbas,1
+2026,2907202,Casa Nova,1
+2026,2910800,Feira de Santana,3
+2026,2913309,Ichu,1
+2026,2913606,Ilhéus,3
+2026,2914703,Itaberaba,1
+2026,2915601,Itamaraju,1
+2026,2916104,Itaparica,1
+2026,2916401,Itapetinga,1
+2026,2917805,Jaguaripe,1
+2026,2919207,Lauro de Freitas,2
+2026,2921104,Medeiros Neto,1
+2026,2927408,Salvador,9
+2026,2928406,Santa Rita de Cássia,1
+2026,2929305,São Gonçalo dos Campos,1
+2026,2933208,Vera Cruz,1

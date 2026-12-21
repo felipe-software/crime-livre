@@ -1,0 +1,267 @@
+ano,codigo,area,total
+2025,2400109,Acari,5
+2025,2400307,Afonso Bezerra,4
+2025,2400505,Alexandria,5
+2025,2400604,Almino Afonso,1
+2025,2400703,Alto do Rodrigues,12
+2025,2400802,Angicos,14
+2025,2400901,Antônio Martins,1
+2025,2401008,Apodi,8
+2025,2401107,Areia Branca,22
+2025,2401206,Arez,16
+2025,2400208,Assú,25
+2025,2401453,Baraúna,14
+2025,2401503,Barcelona,5
+2025,2401404,Baía Formosa,2
+2025,2401602,Bento Fernandes,1
+2025,2401701,Bom Jesus,7
+2025,2401800,Brejinho,13
+2025,2402006,Caicó,78
+2025,2401859,Caiçara do Norte,1
+2025,2401909,Caiçara do Rio do Vento,5
+2025,2401305,Campo Grande,3
+2025,2402105,Campo Redondo,3
+2025,2402204,Canguaretama,26
+2025,2402303,Caraúbas,7
+2025,2402501,Carnaubais,5
+2025,2402402,Carnaúba dos Dantas,3
+2025,2402600,Ceará-Mirim,109
+2025,2402709,Cerro Corá,4
+2025,2402808,Coronel Ezequiel,1
+2025,2403004,Cruzeta,5
+2025,2403103,Currais Novos,26
+2025,2403509,Espírito Santo,4
+2025,2403608,Extremoz,207
+2025,2403707,Felipe Guerra,3
+2025,2403905,Francisco Dantas,1
+2025,2404101,Galinhos,4
+2025,2404200,Goianinha,66
+2025,2404309,Governador Dix-Sept Rosado,8
+2025,2404408,Grossos,1
+2025,2404507,Guamaré,6
+2025,2404606,Ielmo Marinho,5
+2025,2404705,Ipanguaçu,6
+2025,2404853,Itajá,4
+2025,2405108,Jandaíra,2
+2025,2405306,Januário Cicco,6
+2025,2405405,Japi,1
+2025,2405603,Jardim de Piranhas,6
+2025,2405702,Jardim do Seridó,8
+2025,2405009,Jaçanã,1
+2025,2406007,José da Penha,3
+2025,2405801,João Câmara,33
+2025,2405900,João Dias,1
+2025,2406106,Jucurutu,1
+2025,2406155,Jundiá,4
+2025,2406502,Lagoa Nova,6
+2025,2406601,Lagoa Salgada,10
+2025,2406205,Lagoa d'Anta,3
+2025,2406304,Lagoa de Pedras,6
+2025,2406403,Lagoa de Velhos,2
+2025,2406700,Lajes,17
+2025,2406809,Lajes Pintadas,5
+2025,2406908,Lucrécia,1
+2025,2407005,Luís Gomes,1
+2025,2407203,Macau,9
+2025,2407104,Macaíba,453
+2025,2407252,Major Sales,1
+2025,2407302,Marcelino Vieira,4
+2025,2407401,Martins,2
+2025,2407500,Maxaranguape,15
+2025,2407609,Messias Targino,1
+2025,2407708,Montanhas,6
+2025,2407807,Monte Alegre,67
+2025,2407906,Monte das Gameleiras,1
+2025,2408003,Mossoró,648
+2025,2408102,Natal,4623
+2025,2408300,Nova Cruz,29
+2025,2408201,Nísia Floresta,80
+2025,2408409,Olho d'Água do Borges,1
+2025,2408508,Ouro Branco,1
+2025,2408607,Paraná,1
+2025,2408805,Parazinho,4
+2025,2408904,Parelhas,9
+2025,2403251,Parnamirim,1837
+2025,2409100,Passa e Fica,7
+2025,2409209,Passagem,3
+2025,2409308,Patu,4
+2025,2409407,Pau dos Ferros,26
+2025,2409605,Pedra Preta,1
+2025,2409704,Pedro Avelino,3
+2025,2409803,Pedro Velho,9
+2025,2409902,Pendências,6
+2025,2410009,Pilões,1
+2025,2410207,Portalegre,1
+2025,2410256,Porto do Mangue,3
+2025,2410108,Poço Branco,4
+2025,2410405,Pureza,4
+2025,2410603,Rafael Godeiro,1
+2025,2410702,Riacho da Cruz,1
+2025,2410900,Riachuelo,9
+2025,2408953,Rio do Fogo,20
+2025,2411007,Rodolfo Fernandes,2
+2025,2411106,Ruy Barbosa,10
+2025,2411205,Santa Cruz,28
+2025,2409332,Santa Maria,4
+2025,2411403,Santana do Matos,5
+2025,2411429,Santana do Seridó,1
+2025,2411502,Santo Antônio,16
+2025,2413102,Senador Elói de Souza,10
+2025,2413201,Senador Georgino Avelino,3
+2025,2410306,Serra Caiada,5
+2025,2413409,Serra Negra do Norte,3
+2025,2413300,Serra de São Bento,5
+2025,2413359,Serra do Mel,12
+2025,2413508,Serrinha,2
+2025,2411601,São Bento do Norte,2
+2025,2411809,São Fernando,4
+2025,2412005,São Gonçalo do Amarante,444
+2025,2412203,São José de Mipibu,210
+2025,2412302,São José do Campestre,3
+2025,2412401,São José do Seridó,5
+2025,2412500,São Miguel,3
+2025,2412559,São Miguel do Gostoso,6
+2025,2412609,São Paulo do Potengi,26
+2025,2412708,São Pedro,17
+2025,2412807,São Rafael,2
+2025,2412906,São Tomé,2
+2025,2413003,São Vicente,3
+2025,2413706,Sítio Novo,1
+2025,2413904,Taipu,6
+2025,2414001,Tangará,7
+2025,2414159,Tenente Laurentino Cruz,1
+2025,2411056,Tibau,9
+2025,2414209,Tibau do Sul,31
+2025,2414308,Timbaúba dos Batistas,2
+2025,2414407,Touros,44
+2025,2414506,Umarizal,3
+2025,2414605,Upanema,1
+2025,2414803,Vera Cruz,26
+2025,2415008,Vila Flor,2
+2025,2414704,Várzea,3
+2026,2400109,Acari,6
+2026,2400307,Afonso Bezerra,4
+2026,2400505,Alexandria,3
+2026,2400604,Almino Afonso,1
+2026,2400703,Alto do Rodrigues,6
+2026,2400802,Angicos,8
+2026,2401008,Apodi,7
+2026,2401107,Areia Branca,21
+2026,2401206,Arez,25
+2026,2400208,Assú,23
+2026,2401453,Baraúna,9
+2026,2401503,Barcelona,1
+2026,2401404,Baía Formosa,6
+2026,2401602,Bento Fernandes,3
+2026,2401701,Bom Jesus,2
+2026,2401800,Brejinho,8
+2026,2402006,Caicó,90
+2026,2401859,Caiçara do Norte,2
+2026,2401305,Campo Grande,3
+2026,2402105,Campo Redondo,1
+2026,2402204,Canguaretama,30
+2026,2402303,Caraúbas,7
+2026,2402501,Carnaubais,6
+2026,2402402,Carnaúba dos Dantas,1
+2026,2402600,Ceará-Mirim,121
+2026,2402709,Cerro Corá,3
+2026,2403004,Cruzeta,8
+2026,2403103,Currais Novos,26
+2026,2403400,Equador,1
+2026,2403509,Espírito Santo,1
+2026,2403608,Extremoz,193
+2026,2403707,Felipe Guerra,2
+2026,2403756,Fernando Pedroza,1
+2026,2403806,Florânia,2
+2026,2404200,Goianinha,75
+2026,2404309,Governador Dix-Sept Rosado,3
+2026,2404408,Grossos,2
+2026,2404507,Guamaré,6
+2026,2404606,Ielmo Marinho,8
+2026,2404705,Ipanguaçu,6
+2026,2404804,Ipueira,1
+2026,2404853,Itajá,4
+2026,2405108,Jandaíra,5
+2026,2405207,Janduís,2
+2026,2405306,Januário Cicco,1
+2026,2405603,Jardim de Piranhas,6
+2026,2405702,Jardim do Seridó,1
+2026,2406007,José da Penha,2
+2026,2405801,João Câmara,33
+2026,2406106,Jucurutu,4
+2026,2406155,Jundiá,1
+2026,2406502,Lagoa Nova,4
+2026,2406601,Lagoa Salgada,7
+2026,2406205,Lagoa d'Anta,2
+2026,2406304,Lagoa de Pedras,4
+2026,2406403,Lagoa de Velhos,1
+2026,2406700,Lajes,14
+2026,2406809,Lajes Pintadas,1
+2026,2407005,Luís Gomes,1
+2026,2407203,Macau,15
+2026,2407104,Macaíba,293
+2026,2407252,Major Sales,2
+2026,2407302,Marcelino Vieira,3
+2026,2407500,Maxaranguape,9
+2026,2407708,Montanhas,6
+2026,2407807,Monte Alegre,29
+2026,2407906,Monte das Gameleiras,3
+2026,2408003,Mossoró,570
+2026,2408102,Natal,3290
+2026,2408300,Nova Cruz,16
+2026,2408201,Nísia Floresta,65
+2026,2408508,Ouro Branco,1
+2026,2408805,Parazinho,3
+2026,2408904,Parelhas,4
+2026,2403251,Parnamirim,1076
+2026,2409100,Passa e Fica,2
+2026,2409209,Passagem,2
+2026,2409308,Patu,3
+2026,2409407,Pau dos Ferros,19
+2026,2409506,Pedra Grande,1
+2026,2409704,Pedro Avelino,4
+2026,2409803,Pedro Velho,6
+2026,2409902,Pendências,15
+2026,2410207,Portalegre,1
+2026,2410256,Porto do Mangue,5
+2026,2410108,Poço Branco,5
+2026,2410405,Pureza,8
+2026,2410603,Rafael Godeiro,2
+2026,2410900,Riachuelo,5
+2026,2408953,Rio do Fogo,10
+2026,2411106,Ruy Barbosa,2
+2026,2411205,Santa Cruz,20
+2026,2409332,Santa Maria,3
+2026,2411403,Santana do Matos,2
+2026,2411502,Santo Antônio,8
+2026,2413102,Senador Elói de Souza,7
+2026,2413201,Senador Georgino Avelino,3
+2026,2410306,Serra Caiada,8
+2026,2413300,Serra de São Bento,2
+2026,2413359,Serra do Mel,7
+2026,2413508,Serrinha,2
+2026,2411601,São Bento do Norte,3
+2026,2411809,São Fernando,2
+2026,2411908,São Francisco do Oeste,2
+2026,2412005,São Gonçalo do Amarante,331
+2026,2412203,São José de Mipibu,124
+2026,2412401,São José do Seridó,7
+2026,2412104,São João do Sabugi,2
+2026,2412500,São Miguel,12
+2026,2412559,São Miguel do Gostoso,10
+2026,2412609,São Paulo do Potengi,23
+2026,2412708,São Pedro,9
+2026,2412807,São Rafael,1
+2026,2412906,São Tomé,5
+2026,2413003,São Vicente,1
+2026,2413904,Taipu,6
+2026,2414001,Tangará,11
+2026,2414100,Tenente Ananias,3
+2026,2414159,Tenente Laurentino Cruz,3
+2026,2411056,Tibau,7
+2026,2414209,Tibau do Sul,47
+2026,2414308,Timbaúba dos Batistas,1
+2026,2414407,Touros,39
+2026,2414506,Umarizal,6
+2026,2414803,Vera Cruz,13
+2026,2414704,Várzea,5

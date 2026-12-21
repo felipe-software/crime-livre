@@ -1,0 +1,21 @@
+data,hora,cidade,bairro,rua,local,tipo,latitude,longitude,precisao
+2019-01-26,16:30,Santana do Ipanema,Centro,,,Roubo seguido de morte,-9.37172,-37.24400,bairro
+2019-02-03,03:30,Roteiro,Centro,,,Roubo seguido de morte,-9.83460,-35.97915,bairro
+2019-02-08,04:30,Palmeira dos Índios,Zona Rural,,,Roubo seguido de morte,,,cidade
+2019-02-13,20:35,Maceió,Tabuleiro do Martins,,,Roubo seguido de morte,-9.57031,-35.75781,bairro
+2019-03-27,16:20,Canapi,Zona Rural,,,Roubo seguido de morte,,,cidade
+2019-03-30,19:00,São José da Tapera,Zona Rural,,,Roubo seguido de morte,,,cidade
+2019-04-19,17:40,Boca da Mata,Zona Rural,,,Roubo seguido de morte,,,cidade
+2019-05-15,04:45,Coruripe,Centro,,,Roubo seguido de morte,-10.12809,-36.17542,bairro
+2019-06-26,19:57,Feira Grande,Zona Rural,,,Roubo seguido de morte,,,cidade
+2019-07-10,08:00,Maceió,Poço,,,Roubo seguido de morte,-9.66108,-35.72024,bairro
+2019-07-15,20:30,Traipu,Zona Rural,,,Roubo seguido de morte,,,cidade
+2019-08-01,22:30,Palmeira dos Índios,Jardim Brasil,,,Roubo seguido de morte,-9.41480,-36.64097,bairro
+2019-09-15,18:05,Chã Preta,Zona Rural,,,Roubo seguido de morte,,,cidade
+2019-11-19,15:20,Jacuípe,Zona Rural,,,Roubo seguido de morte,,,cidade
+2019-11-21,16:33,Arapiraca,João Paulo II,,,Roubo seguido de morte,-9.77258,-36.66320,bairro
+2019-11-24,17:00,Arapiraca,Sítio Bom Jardim,,,Roubo seguido de morte,,,cidade
+2019-11-27,23:00,Arapiraca,Olho d Água dos Cazuzinhos,,,Roubo seguido de morte,-9.77464,-36.67510,bairro
+2019-12-03,19:56,Maceió,Cidade Universitária,,,Roubo seguido de morte,-9.53969,-35.76844,bairro
+2019-12-11,02:15,Canapi,Zona Rural,,,Roubo seguido de morte,,,cidade
+2019-12-26,10:50,Igreja Nova,Centro,,,Roubo seguido de morte,-10.12721,-36.65725,bairro

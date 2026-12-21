@@ -1,0 +1,43 @@
+data,hora,cidade,bairro,rua,local,tipo,latitude,longitude,precisao
+2022-12-12,00:00,Curitiba,Jardim Botânico,Avenida Prefeito Omar Sabbag,,Roubo,-25.44068,-49.24854,rua
+2022-12-12,00:00,Curitiba,Tatuquara,Rua Wacílio Zacachuka,,Roubo,-25.55837,-49.33830,rua
+2022-12-13,00:00,Curitiba,Uberaba,Rua Cabo Cornélio de Souza Martins,,Roubo,-25.48698,-49.20494,rua
+2022-12-13,12:11,Curitiba,Sítio Cercado,Rua Campina Grande do Sul,,Roubo,-25.53610,-49.26915,rua
+2022-12-16,01:40,Curitiba,Centro,Alameda Doutor Muricy,,Roubo,-25.43382,-49.27164,rua
+2022-12-16,23:19,Curitiba,Centro,Rua Pedro Ivo,,Roubo,-25.43321,-49.26887,rua
+2022-12-16,23:46,Curitiba,Centro,Rua João Negrão,,Roubo,-25.43249,-49.26532,rua
+2022-12-17,16:00,Curitiba,Centro Cívico,Avenida Cândido de Abreu,,Roubo,-25.42062,-49.26902,rua
+2022-12-17,19:41,Curitiba,Portão,Avenida República Argentina,,Roubo,-25.47060,-49.29445,rua
+2022-12-17,21:20,Curitiba,Cidade Industrial,Avenida Juscelino Kubitschek de Oliveira (Marginal Oeste),,Roubo,-25.43535,-49.37792,bairro
+2022-12-17,23:50,Curitiba,Água Verde,Rua Engenheiros Rebouças,,Roubo,-25.44302,-49.26278,rua
+2022-12-18,01:00,Curitiba,São Francisco,Rua Kellers,,Roubo,-25.42669,-49.27674,rua
+2022-12-18,02:27,Curitiba,São Francisco,Rua Kellers,,Roubo,-25.42669,-49.27674,rua
+2022-12-18,08:23,Curitiba,Centro,Rua André de Barros,,Roubo,-25.43462,-49.26810,rua
+2022-12-18,21:26,Curitiba,Centro,Rua Lamenha Lins,,Roubo,-25.43709,-49.27696,rua
+2022-12-18,23:25,Curitiba,Alto Boqueirão,Rua Marilândia do Sul,,Roubo,-25.52699,-49.23468,rua
+2022-12-19,21:00,Curitiba,Centro,Rua André de Barros,,Roubo,-25.43462,-49.26810,rua
+2022-12-20,11:50,Curitiba,São Lourenço,Rua Padre Bernardo Peirick,,Roubo,-25.38500,-49.26384,rua
+2022-12-20,12:35,Curitiba,Centro,Rua Riachuelo,,Roubo,-25.42730,-49.26934,rua
+2022-12-20,12:48,Curitiba,Lindóia,Avenida Presidente Wenceslau Braz,,Roubo,-25.47607,-49.27779,rua
+2022-12-20,23:06,Curitiba,Alto Boqueirão,Rua Wilson Dacheux Pereira,,Roubo,-25.52667,-49.23669,rua
+2022-12-20,23:58,Curitiba,Campo Comprido,Rua Luiz Tramontin,,Roubo,-25.45612,-49.33372,rua
+2022-12-21,18:15,Curitiba,Capão Raso,Avenida Winston Churchill,,Roubo,-25.50656,-49.29606,rua
+2022-12-21,18:20,Curitiba,Rebouças,Avenida Iguaçu,,Roubo,-25.44158,-49.26738,rua
+2022-12-21,19:00,Curitiba,Seminário,Rua General Mário Tourinho,,Roubo,-25.44709,-49.30456,rua
+2022-12-21,22:23,Curitiba,Rebouças,Avenida Presidente Kennedy,,Roubo,-25.45392,-49.26598,rua
+2022-12-22,10:28,Curitiba,Rebouças,Rua Engenheiros Rebouças,,Roubo,-25.44302,-49.26278,rua
+2022-12-22,14:11,Curitiba,Centro,Rua Barão do Rio Branco,,Roubo,-25.43361,-49.26764,rua
+2022-12-22,21:39,Curitiba,Rebouças,Avenida Silva Jardim,,Roubo,-25.44013,-49.26896,rua
+2022-12-23,16:50,Curitiba,Boqueirão,Avenida Marechal Floriano Peixoto,,Roubo,-25.50583,-49.23563,rua
+2022-12-25,11:20,Curitiba,Alto da Rua XV,,,Roubo,,,cidade
+2022-12-25,21:01,Curitiba,Prado Velho,Rua Conselheiro Dantas,,Roubo,-25.45006,-49.26052,rua
+2022-12-26,21:28,Curitiba,Alto Boqueirão,Rua Wilson Dacheux Pereira,,Roubo,-25.52667,-49.23669,rua
+2022-12-27,20:41,Curitiba,Portão,Avenida República Argentina,,Roubo,-25.47060,-49.29445,rua
+2022-12-28,00:06,Curitiba,Centro,Rua Barão do Rio Branco,,Roubo,-25.43361,-49.26764,rua
+2022-12-28,19:45,Curitiba,Centro,Avenida Sete de Setembro,,Roubo,-25.43804,-49.26804,rua
+2022-12-29,09:36,Curitiba,Água Verde,Rua Castro,,Tentativa de roubo,-25.45857,-49.27899,rua
+2022-12-29,23:08,Curitiba,São Francisco,Rua Trajano Reis,,Roubo,-25.42308,-49.27437,rua
+2022-12-30,01:00,Curitiba,Centro,Avenida Luiz Xavier,,Roubo,-25.43297,-49.27538,rua
+2022-12-31,07:50,Curitiba,Alto Boqueirão,Rua Pastor Antônio Polito,,Roubo,-25.52500,-49.23660,rua
+2022-12-31,10:05,Curitiba,Xaxim,Rua 1º de Maio,,Roubo,-25.50983,-49.26767,bairro
+2022-12-31,22:30,Curitiba,Centro,Rua Barão do Rio Branco,,Roubo,-25.43361,-49.26764,rua

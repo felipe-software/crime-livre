@@ -1,0 +1,158 @@
+ano,codigo,area,total
+2019,5200050,Abadia de Goiás,1
+2019,5200852,Americano do Brasil,1
+2019,5201306,Anicuns,1
+2019,5201108,Anápolis,1
+2019,5201405,Aparecida de Goiânia,3
+2019,5202155,Araguapaz,1
+2019,5203302,Bela Vista de Goiás,2
+2019,5203401,Bom Jardim de Goiás,1
+2019,5204102,Cachoeira Alta,1
+2019,5204409,Caiapônia,1
+2019,5204805,Campo Alegre de Goiás,1
+2019,5204953,Campos Verdes,1
+2019,5205109,Catalão,1
+2019,5205208,Caturaí,1
+2019,5205497,Cidade Ocidental,1
+2019,5205513,Cocalzinho de Goiás,2
+2019,5205901,Corumbaíba,1
+2019,5206206,Cristalina,2
+2019,5208004,Formosa,2
+2019,5209101,Goiatuba,1
+2019,5208707,Goiânia,4
+2019,5209150,Gouvelândia,1
+2019,5209200,Guapó,2
+2019,5210406,Itaberaí,1
+2019,5211008,Itapirapuã,1
+2019,5213103,Mineiros,1
+2019,5215231,Novo Gama,1
+2019,5215603,Padre Bernardo,1
+2019,5217203,Piranhas,1
+2019,5217609,Planaltina,4
+2019,5218805,Rio Verde,4
+2019,5220454,Senador Canedo,1
+2019,5220108,São Luís de Montes Belos,3
+2019,5221601,Uruaçu,1
+2019,5221858,Valparaíso de Goiás,3
+2019,5222203,Vila Boa,1
+2019,5200258,Águas Lindas de Goiás,3
+2020,5200100,Abadiânia,1
+2020,5200134,Acreúna,2
+2020,5200308,Alexânia,5
+2020,5200506,Aloândia,1
+2020,5200605,Alto Paraíso de Goiás,1
+2020,5201207,Anhanguera,2
+2020,5201454,Aparecida do Rio Doce,4
+2020,5203575,Bonópolis,1
+2020,5204508,Caldas Novas,3
+2020,5204805,Campo Alegre de Goiás,2
+2020,5205513,Cocalzinho de Goiás,3
+2020,5206305,Cristianópolis,1
+2020,5208103,Formoso,1
+2020,5208806,Goianira,5
+2020,5209291,Guaraíta,1
+2020,5211305,Itarumã,1
+2020,5212600,Mairipotaba,1
+2020,5212709,Mambaí,1
+2020,5213855,Morro Agudo de Goiás,1
+2020,5214051,Mundo Novo,1
+2020,5215256,Novo Planalto,2
+2020,5217708,Pontalina,2
+2020,5218052,Porteirão,1
+2020,5221452,Trombas,1
+2020,5221700,Uruana,1
+2020,5221908,Varjão,1
+2021,5200308,Alexânia,1
+2021,5201108,Anápolis,2
+2021,5201405,Aparecida de Goiânia,1
+2021,5205513,Cocalzinho de Goiás,2
+2021,5205802,Corumbá de Goiás,2
+2021,5207535,Faina,1
+2021,5208806,Goianira,2
+2021,5208707,Goiânia,7
+2021,5210000,Inhumas,1
+2021,5211503,Itumbiara,1
+2021,5211909,Jataí,1
+2021,5212501,Luziânia,1
+2021,5213103,Mineiros,1
+2021,5213772,Montividiu do Norte,1
+2021,5215231,Novo Gama,1
+2021,5217609,Planaltina,1
+2021,5219753,Santo Antônio do Descoberto,1
+2021,5220454,Senador Canedo,2
+2021,5220108,São Luís de Montes Belos,1
+2021,5221403,Trindade,2
+2021,5221858,Valparaíso de Goiás,1
+2021,5222005,Vianópolis,1
+2022,5200134,Acreúna,1
+2022,5201108,Anápolis,2
+2022,5201405,Aparecida de Goiânia,1
+2022,5201702,Aragarças,1
+2022,5203962,Buritinópolis,1
+2022,5205109,Catalão,2
+2022,5205497,Cidade Ocidental,1
+2022,5205802,Corumbá de Goiás,1
+2022,5208707,Goiânia,10
+2022,5211909,Jataí,1
+2022,5212501,Luziânia,1
+2022,5212808,Mara Rosa,1
+2022,5217609,Planaltina,1
+2022,5218607,Rialma,1
+2022,5218805,Rio Verde,1
+2022,5218904,Rubiataba,1
+2022,5220454,Senador Canedo,1
+2022,5219803,São Domingos,2
+2022,5221403,Trindade,1
+2022,5221858,Valparaíso de Goiás,1
+2022,5200258,Águas Lindas de Goiás,1
+2023,5201405,Aparecida de Goiânia,1
+2023,5208004,Formosa,1
+2023,5208707,Goiânia,7
+2023,5213905,Mossâmedes,1
+2023,5215306,Orizona,1
+2023,5218805,Rio Verde,2
+2023,5221403,Trindade,1
+2023,5221858,Valparaíso de Goiás,1
+2023,5200258,Águas Lindas de Goiás,1
+2024,5201108,Anápolis,1
+2024,5201405,Aparecida de Goiânia,2
+2024,5201504,Aporé,1
+2024,5204508,Caldas Novas,1
+2024,5205109,Catalão,1
+2024,5205471,Chapadão do Céu,2
+2024,5206206,Cristalina,1
+2024,5207907,Flores de Goiás,1
+2024,5208707,Goiânia,3
+2024,5211909,Jataí,1
+2024,5212501,Luziânia,2
+2024,5215231,Novo Gama,1
+2024,5218805,Rio Verde,1
+2024,5221601,Uruaçu,1
+2025,5201108,Anápolis,1
+2025,5201405,Aparecida de Goiânia,1
+2025,5204508,Caldas Novas,1
+2025,5205109,Catalão,2
+2025,5205521,Colinas do Sul,1
+2025,5208707,Goiânia,3
+2025,5210109,Ipameri,1
+2025,5210158,Ipiranga de Goiás,1
+2025,5211909,Jataí,1
+2025,5212501,Luziânia,2
+2025,5218805,Rio Verde,1
+2025,5219308,Santa Helena de Goiás,1
+2025,5221403,Trindade,1
+2025,5221551,Turvelândia,1
+2025,5221601,Uruaçu,1
+2026,5200852,Americano do Brasil,1
+2026,5201108,Anápolis,1
+2026,5201405,Aparecida de Goiânia,1
+2026,5205497,Cidade Ocidental,1
+2026,5208707,Goiânia,5
+2026,5210208,Iporá,1
+2026,5211909,Jataí,1
+2026,5214002,Mozarlândia,1
+2026,5215306,Orizona,1
+2026,5216809,Petrolina de Goiás,1
+2026,5218508,Quirinópolis,1
+2026,5220454,Senador Canedo,1
+2026,5221858,Valparaíso de Goiás,1

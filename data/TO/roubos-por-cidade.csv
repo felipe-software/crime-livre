@@ -1,0 +1,706 @@
+ano,codigo,area,total
+2020,1700301,Aguiarnópolis,20
+2020,1700350,Aliança do Tocantins,6
+2020,1700400,Almas,8
+2020,1700707,Alvorada,10
+2020,1701002,Ananás,12
+2020,1701051,Angico,1
+2020,1701101,Aparecida do Rio Negro,3
+2020,1702158,Araguanã,2
+2020,1702208,Araguatins,29
+2020,1702000,Araguaçu,6
+2020,1702109,Araguaína,1244
+2020,1702307,Arapoema,1
+2020,1702406,Arraias,5
+2020,1702554,Augustinópolis,16
+2020,1702703,Aurora do Tocantins,2
+2020,1702901,Axixá do Tocantins,6
+2020,1703008,Babaçulândia,2
+2020,1703057,Bandeirantes do Tocantins,3
+2020,1703073,Barra do Ouro,2
+2020,1703107,Barrolândia,9
+2020,1703305,Bom Jesus do Tocantins,6
+2020,1703602,Brasilândia do Tocantins,2
+2020,1703701,Brejinho de Nazaré,3
+2020,1703842,Campos Lindos,4
+2020,1703867,Cariri do Tocantins,6
+2020,1703909,Caseara,3
+2020,1704105,Centenário,1
+2020,1705102,Chapada da Natividade,2
+2020,1705508,Colinas do Tocantins,112
+2020,1716703,Colméia,6
+2020,1705557,Combinado,1
+2020,1705607,Conceição do Tocantins,3
+2020,1706001,Couto Magalhães,7
+2020,1706100,Cristalândia,4
+2020,1706506,Darcinópolis,5
+2020,1707009,Dianópolis,20
+2020,1707108,Divinópolis do Tocantins,7
+2020,1707207,Dois Irmãos do Tocantins,2
+2020,1707306,Dueré,6
+2020,1707405,Esperantina,2
+2020,1707652,Figueirópolis,9
+2020,1707702,Filadélfia,8
+2020,1708205,Formoso do Araguaia,30
+2020,1707553,Fátima,2
+2020,1708304,Goianorte,2
+2020,1709005,Goiatins,7
+2020,1709302,Guaraí,22
+2020,1709500,Gurupi,295
+2020,1709807,Ipueiras,1
+2020,1710508,Itacajá,1
+2020,1710706,Itaguatins,1
+2020,1710904,Itapiratins,1
+2020,1711100,Itaporã do Tocantins,1
+2020,1711506,Jaú do Tocantins,1
+2020,1711803,Juarina,1
+2020,1711902,Lagoa da Confusão,22
+2020,1712009,Lajeado,2
+2020,1712454,Luzinópolis,1
+2020,1712504,Marianópolis do Tocantins,8
+2020,1713205,Miracema do Tocantins,91
+2020,1713304,Miranorte,55
+2020,1713700,Monte Santo do Tocantins,2
+2020,1713601,Monte do Carmo,6
+2020,1714203,Natividade,5
+2020,1714880,Nova Olinda,14
+2020,1715002,Nova Rosalândia,2
+2020,1715101,Novo Acordo,2
+2020,1715259,Novo Jardim,3
+2020,1721000,Palmas,1669
+2020,1715705,Palmeirante,1
+2020,1713809,Palmeiras do Tocantins,3
+2020,1715754,Palmeirópolis,2
+2020,1716208,Paranã,1
+2020,1716109,Paraíso do Tocantins,111
+2020,1716505,Pedro Afonso,14
+2020,1716604,Peixe,12
+2020,1716653,Pequizeiro,6
+2020,1717008,Pindorama do Tocantins,1
+2020,1717503,Pium,7
+2020,1717800,Ponte Alta do Bom Jesus,2
+2020,1717909,Ponte Alta do Tocantins,2
+2020,1718006,Porto Alegre do Tocantins,2
+2020,1718204,Porto Nacional,175
+2020,1718402,Presidente Kennedy,4
+2020,1718451,Pugmil,3
+2020,1718550,Riachinho,2
+2020,1718758,Rio Sono,1
+2020,1718709,Rio dos Bois,5
+2020,1718808,Sampaio,4
+2020,1718840,Sandolândia,1
+2020,1718865,Santa Fé do Araguaia,1
+2020,1718881,Santa Maria do Tocantins,1
+2020,1718899,Santa Rita do Tocantins,3
+2020,1718907,Santa Rosa do Tocantins,1
+2020,1719004,Santa Tereza do Tocantins,1
+2020,1720655,Silvanópolis,4
+2020,1720853,Sucupira,3
+2020,1720101,São Bento do Tocantins,2
+2020,1720200,São Miguel do Tocantins,3
+2020,1720259,São Salvador do Tocantins,1
+2020,1720804,Sítio Novo do Tocantins,7
+2020,1708254,Tabocão,4
+2020,1720903,Taguatinga,8
+2020,1721208,Tocantinópolis,14
+2020,1721109,Tocantínia,2
+2020,1721257,Tupirama,3
+2020,1722081,Wanderlândia,16
+2020,1722107,Xambioá,14
+2021,1700301,Aguiarnópolis,13
+2021,1700350,Aliança do Tocantins,6
+2021,1700400,Almas,2
+2021,1700707,Alvorada,10
+2021,1701002,Ananás,6
+2021,1701051,Angico,1
+2021,1701101,Aparecida do Rio Negro,2
+2021,1701903,Araguacema,2
+2021,1702158,Araguanã,1
+2021,1702208,Araguatins,21
+2021,1702000,Araguaçu,8
+2021,1702109,Araguaína,753
+2021,1702307,Arapoema,1
+2021,1702406,Arraias,1
+2021,1702554,Augustinópolis,14
+2021,1702703,Aurora do Tocantins,2
+2021,1702901,Axixá do Tocantins,5
+2021,1703008,Babaçulândia,1
+2021,1703107,Barrolândia,6
+2021,1703206,Bernardo Sayão,1
+2021,1703305,Bom Jesus do Tocantins,4
+2021,1703602,Brasilândia do Tocantins,2
+2021,1703701,Brejinho de Nazaré,4
+2021,1703800,Buriti do Tocantins,3
+2021,1703842,Campos Lindos,6
+2021,1703867,Cariri do Tocantins,9
+2021,1703883,Carmolândia,1
+2021,1703909,Caseara,1
+2021,1704105,Centenário,1
+2021,1705102,Chapada da Natividade,3
+2021,1705508,Colinas do Tocantins,121
+2021,1716703,Colméia,4
+2021,1705557,Combinado,1
+2021,1705607,Conceição do Tocantins,1
+2021,1706001,Couto Magalhães,3
+2021,1706100,Cristalândia,2
+2021,1706258,Crixás do Tocantins,2
+2021,1706506,Darcinópolis,7
+2021,1707009,Dianópolis,19
+2021,1707108,Divinópolis do Tocantins,3
+2021,1707207,Dois Irmãos do Tocantins,3
+2021,1707306,Dueré,5
+2021,1707405,Esperantina,2
+2021,1707652,Figueirópolis,1
+2021,1707702,Filadélfia,4
+2021,1708205,Formoso do Araguaia,16
+2021,1707553,Fátima,3
+2021,1708304,Goianorte,4
+2021,1709005,Goiatins,4
+2021,1709302,Guaraí,23
+2021,1709500,Gurupi,252
+2021,1710508,Itacajá,2
+2021,1710706,Itaguatins,1
+2021,1711100,Itaporã do Tocantins,2
+2021,1711803,Juarina,1
+2021,1711902,Lagoa da Confusão,13
+2021,1711951,Lagoa do Tocantins,3
+2021,1712009,Lajeado,6
+2021,1712405,Lizarda,2
+2021,1712504,Marianópolis do Tocantins,5
+2021,1712702,Mateiros,1
+2021,1712801,Maurilândia do Tocantins,1
+2021,1713205,Miracema do Tocantins,58
+2021,1713304,Miranorte,41
+2021,1713601,Monte do Carmo,6
+2021,1714203,Natividade,12
+2021,1714302,Nazaré,3
+2021,1714880,Nova Olinda,8
+2021,1715002,Nova Rosalândia,2
+2021,1715101,Novo Acordo,3
+2021,1715259,Novo Jardim,1
+2021,1715507,Oliveira de Fátima,1
+2021,1721000,Palmas,1477
+2021,1715705,Palmeirante,7
+2021,1713809,Palmeiras do Tocantins,5
+2021,1716208,Paranã,2
+2021,1716109,Paraíso do Tocantins,124
+2021,1716307,Pau D'Arco,2
+2021,1716505,Pedro Afonso,16
+2021,1716604,Peixe,7
+2021,1716653,Pequizeiro,1
+2021,1717008,Pindorama do Tocantins,2
+2021,1717503,Pium,3
+2021,1717800,Ponte Alta do Bom Jesus,1
+2021,1717909,Ponte Alta do Tocantins,2
+2021,1718204,Porto Nacional,232
+2021,1718402,Presidente Kennedy,2
+2021,1718451,Pugmil,1
+2021,1718550,Riachinho,2
+2021,1718758,Rio Sono,4
+2021,1718709,Rio dos Bois,5
+2021,1718808,Sampaio,3
+2021,1718865,Santa Fé do Araguaia,1
+2021,1718881,Santa Maria do Tocantins,1
+2021,1718899,Santa Rita do Tocantins,1
+2021,1718907,Santa Rosa do Tocantins,4
+2021,1720655,Silvanópolis,12
+2021,1720853,Sucupira,1
+2021,1720101,São Bento do Tocantins,4
+2021,1720200,São Miguel do Tocantins,9
+2021,1720259,São Salvador do Tocantins,3
+2021,1720499,São Valério,6
+2021,1720804,Sítio Novo do Tocantins,6
+2021,1708254,Tabocão,3
+2021,1720903,Taguatinga,6
+2021,1720937,Taipas do Tocantins,2
+2021,1720978,Talismã,1
+2021,1721208,Tocantinópolis,24
+2021,1721109,Tocantínia,5
+2021,1722081,Wanderlândia,21
+2021,1722107,Xambioá,16
+2022,1700251,Abreulândia,1
+2022,1700301,Aguiarnópolis,5
+2022,1700350,Aliança do Tocantins,6
+2022,1700400,Almas,9
+2022,1700707,Alvorada,14
+2022,1701002,Ananás,3
+2022,1701101,Aparecida do Rio Negro,7
+2022,1701903,Araguacema,3
+2022,1702158,Araguanã,2
+2022,1702208,Araguatins,8
+2022,1702000,Araguaçu,6
+2022,1702109,Araguaína,687
+2022,1702307,Arapoema,2
+2022,1702406,Arraias,1
+2022,1702554,Augustinópolis,6
+2022,1702703,Aurora do Tocantins,1
+2022,1702901,Axixá do Tocantins,6
+2022,1703008,Babaçulândia,3
+2022,1703057,Bandeirantes do Tocantins,1
+2022,1703073,Barra do Ouro,3
+2022,1703107,Barrolândia,2
+2022,1703305,Bom Jesus do Tocantins,6
+2022,1703602,Brasilândia do Tocantins,3
+2022,1703701,Brejinho de Nazaré,1
+2022,1703800,Buriti do Tocantins,4
+2022,1703842,Campos Lindos,3
+2022,1703867,Cariri do Tocantins,2
+2022,1703909,Caseara,2
+2022,1705102,Chapada da Natividade,1
+2022,1705508,Colinas do Tocantins,93
+2022,1716703,Colméia,3
+2022,1705607,Conceição do Tocantins,2
+2022,1706001,Couto Magalhães,5
+2022,1706100,Cristalândia,10
+2022,1706258,Crixás do Tocantins,1
+2022,1706506,Darcinópolis,10
+2022,1707009,Dianópolis,14
+2022,1707108,Divinópolis do Tocantins,3
+2022,1707207,Dois Irmãos do Tocantins,6
+2022,1707405,Esperantina,1
+2022,1707652,Figueirópolis,4
+2022,1707702,Filadélfia,9
+2022,1708205,Formoso do Araguaia,12
+2022,1707553,Fátima,5
+2022,1708304,Goianorte,6
+2022,1709005,Goiatins,5
+2022,1709302,Guaraí,18
+2022,1709500,Gurupi,150
+2022,1709807,Ipueiras,3
+2022,1710508,Itacajá,1
+2022,1710706,Itaguatins,3
+2022,1711902,Lagoa da Confusão,11
+2022,1711951,Lagoa do Tocantins,1
+2022,1712009,Lajeado,3
+2022,1712405,Lizarda,1
+2022,1712504,Marianópolis do Tocantins,10
+2022,1712801,Maurilândia do Tocantins,1
+2022,1713205,Miracema do Tocantins,34
+2022,1713304,Miranorte,33
+2022,1713700,Monte Santo do Tocantins,1
+2022,1713601,Monte do Carmo,3
+2022,1714203,Natividade,7
+2022,1714880,Nova Olinda,7
+2022,1715002,Nova Rosalândia,1
+2022,1715101,Novo Acordo,8
+2022,1715259,Novo Jardim,3
+2022,1721000,Palmas,1465
+2022,1715705,Palmeirante,2
+2022,1713809,Palmeiras do Tocantins,4
+2022,1716208,Paranã,3
+2022,1716109,Paraíso do Tocantins,121
+2022,1716307,Pau D'Arco,5
+2022,1716505,Pedro Afonso,10
+2022,1716604,Peixe,9
+2022,1716653,Pequizeiro,2
+2022,1717008,Pindorama do Tocantins,8
+2022,1717206,Piraquê,1
+2022,1717503,Pium,2
+2022,1717800,Ponte Alta do Bom Jesus,1
+2022,1717909,Ponte Alta do Tocantins,4
+2022,1718006,Porto Alegre do Tocantins,2
+2022,1718204,Porto Nacional,149
+2022,1718303,Praia Norte,2
+2022,1718451,Pugmil,3
+2022,1718550,Riachinho,2
+2022,1718758,Rio Sono,3
+2022,1718659,Rio da Conceição,1
+2022,1718709,Rio dos Bois,5
+2022,1718840,Sandolândia,1
+2022,1718865,Santa Fé do Araguaia,2
+2022,1718881,Santa Maria do Tocantins,2
+2022,1718899,Santa Rita do Tocantins,5
+2022,1720655,Silvanópolis,9
+2022,1720101,São Bento do Tocantins,1
+2022,1720150,São Félix do Tocantins,1
+2022,1720200,São Miguel do Tocantins,19
+2022,1720309,São Sebastião do Tocantins,2
+2022,1720804,Sítio Novo do Tocantins,3
+2022,1708254,Tabocão,6
+2022,1720903,Taguatinga,5
+2022,1720937,Taipas do Tocantins,1
+2022,1721208,Tocantinópolis,12
+2022,1721109,Tocantínia,1
+2022,1721257,Tupirama,1
+2022,1722081,Wanderlândia,4
+2022,1722107,Xambioá,12
+2023,1700301,Aguiarnópolis,3
+2023,1700350,Aliança do Tocantins,1
+2023,1700400,Almas,7
+2023,1700707,Alvorada,8
+2023,1701051,Angico,1
+2023,1701101,Aparecida do Rio Negro,3
+2023,1702158,Araguanã,3
+2023,1702208,Araguatins,16
+2023,1702109,Araguaína,379
+2023,1702307,Arapoema,4
+2023,1702406,Arraias,8
+2023,1702554,Augustinópolis,8
+2023,1702703,Aurora do Tocantins,1
+2023,1702901,Axixá do Tocantins,4
+2023,1703008,Babaçulândia,3
+2023,1703057,Bandeirantes do Tocantins,5
+2023,1703073,Barra do Ouro,1
+2023,1703206,Bernardo Sayão,1
+2023,1703305,Bom Jesus do Tocantins,3
+2023,1703602,Brasilândia do Tocantins,2
+2023,1703701,Brejinho de Nazaré,5
+2023,1703842,Campos Lindos,7
+2023,1703867,Cariri do Tocantins,1
+2023,1703909,Caseara,1
+2023,1705102,Chapada da Natividade,2
+2023,1704600,Chapada de Areia,2
+2023,1705508,Colinas do Tocantins,81
+2023,1716703,Colméia,2
+2023,1705557,Combinado,1
+2023,1706001,Couto Magalhães,9
+2023,1706100,Cristalândia,3
+2023,1706258,Crixás do Tocantins,2
+2023,1706506,Darcinópolis,7
+2023,1707009,Dianópolis,11
+2023,1707108,Divinópolis do Tocantins,3
+2023,1707306,Dueré,4
+2023,1707405,Esperantina,1
+2023,1707652,Figueirópolis,2
+2023,1707702,Filadélfia,7
+2023,1708205,Formoso do Araguaia,4
+2023,1709005,Goiatins,5
+2023,1709302,Guaraí,20
+2023,1709500,Gurupi,89
+2023,1709807,Ipueiras,1
+2023,1710706,Itaguatins,1
+2023,1711803,Juarina,1
+2023,1711902,Lagoa da Confusão,3
+2023,1711951,Lagoa do Tocantins,1
+2023,1712009,Lajeado,1
+2023,1712504,Marianópolis do Tocantins,3
+2023,1713205,Miracema do Tocantins,33
+2023,1713304,Miranorte,15
+2023,1713700,Monte Santo do Tocantins,3
+2023,1713601,Monte do Carmo,4
+2023,1713957,Muricilândia,1
+2023,1714203,Natividade,3
+2023,1714880,Nova Olinda,8
+2023,1715002,Nova Rosalândia,5
+2023,1715259,Novo Jardim,4
+2023,1715507,Oliveira de Fátima,1
+2023,1721000,Palmas,865
+2023,1715705,Palmeirante,1
+2023,1713809,Palmeiras do Tocantins,2
+2023,1716109,Paraíso do Tocantins,54
+2023,1716307,Pau D'Arco,3
+2023,1716505,Pedro Afonso,5
+2023,1716604,Peixe,2
+2023,1716653,Pequizeiro,4
+2023,1717008,Pindorama do Tocantins,2
+2023,1717206,Piraquê,1
+2023,1717503,Pium,2
+2023,1717800,Ponte Alta do Bom Jesus,2
+2023,1718006,Porto Alegre do Tocantins,2
+2023,1718204,Porto Nacional,98
+2023,1718303,Praia Norte,1
+2023,1718402,Presidente Kennedy,1
+2023,1718758,Rio Sono,2
+2023,1718709,Rio dos Bois,4
+2023,1718808,Sampaio,2
+2023,1718865,Santa Fé do Araguaia,2
+2023,1718899,Santa Rita do Tocantins,2
+2023,1718907,Santa Rosa do Tocantins,2
+2023,1719004,Santa Tereza do Tocantins,1
+2023,1720655,Silvanópolis,6
+2023,1720853,Sucupira,2
+2023,1720101,São Bento do Tocantins,1
+2023,1720200,São Miguel do Tocantins,12
+2023,1720259,São Salvador do Tocantins,1
+2023,1720309,São Sebastião do Tocantins,2
+2023,1720804,Sítio Novo do Tocantins,5
+2023,1708254,Tabocão,3
+2023,1720903,Taguatinga,6
+2023,1720978,Talismã,4
+2023,1721208,Tocantinópolis,10
+2023,1721109,Tocantínia,3
+2023,1721307,Tupiratins,1
+2023,1722081,Wanderlândia,7
+2023,1722107,Xambioá,8
+2024,1700301,Aguiarnópolis,8
+2024,1700350,Aliança do Tocantins,9
+2024,1700400,Almas,7
+2024,1700707,Alvorada,5
+2024,1701002,Ananás,5
+2024,1701051,Angico,1
+2024,1701101,Aparecida do Rio Negro,3
+2024,1701903,Araguacema,2
+2024,1702158,Araguanã,4
+2024,1702208,Araguatins,8
+2024,1702000,Araguaçu,1
+2024,1702109,Araguaína,301
+2024,1702406,Arraias,2
+2024,1702554,Augustinópolis,8
+2024,1702901,Axixá do Tocantins,4
+2024,1703008,Babaçulândia,2
+2024,1703107,Barrolândia,3
+2024,1703206,Bernardo Sayão,2
+2024,1703602,Brasilândia do Tocantins,1
+2024,1703701,Brejinho de Nazaré,8
+2024,1703800,Buriti do Tocantins,1
+2024,1703842,Campos Lindos,1
+2024,1703867,Cariri do Tocantins,2
+2024,1705102,Chapada da Natividade,1
+2024,1704600,Chapada de Areia,4
+2024,1705508,Colinas do Tocantins,64
+2024,1716703,Colméia,5
+2024,1705607,Conceição do Tocantins,2
+2024,1706001,Couto Magalhães,4
+2024,1706100,Cristalândia,5
+2024,1707009,Dianópolis,7
+2024,1707108,Divinópolis do Tocantins,4
+2024,1707207,Dois Irmãos do Tocantins,4
+2024,1707306,Dueré,2
+2024,1707405,Esperantina,2
+2024,1707702,Filadélfia,2
+2024,1708205,Formoso do Araguaia,1
+2024,1707553,Fátima,1
+2024,1708304,Goianorte,1
+2024,1709005,Goiatins,2
+2024,1709302,Guaraí,19
+2024,1709500,Gurupi,70
+2024,1710508,Itacajá,1
+2024,1710706,Itaguatins,1
+2024,1711803,Juarina,1
+2024,1711902,Lagoa da Confusão,4
+2024,1711951,Lagoa do Tocantins,1
+2024,1712009,Lajeado,1
+2024,1712454,Luzinópolis,1
+2024,1712504,Marianópolis do Tocantins,2
+2024,1712702,Mateiros,1
+2024,1713205,Miracema do Tocantins,9
+2024,1713304,Miranorte,17
+2024,1713700,Monte Santo do Tocantins,3
+2024,1713601,Monte do Carmo,5
+2024,1713957,Muricilândia,1
+2024,1714203,Natividade,4
+2024,1714302,Nazaré,2
+2024,1714880,Nova Olinda,8
+2024,1715002,Nova Rosalândia,1
+2024,1715101,Novo Acordo,4
+2024,1715259,Novo Jardim,6
+2024,1715507,Oliveira de Fátima,1
+2024,1721000,Palmas,763
+2024,1715705,Palmeirante,2
+2024,1713809,Palmeiras do Tocantins,5
+2024,1715754,Palmeirópolis,1
+2024,1716208,Paranã,3
+2024,1716109,Paraíso do Tocantins,65
+2024,1716505,Pedro Afonso,6
+2024,1716604,Peixe,1
+2024,1716653,Pequizeiro,1
+2024,1717206,Piraquê,1
+2024,1717503,Pium,3
+2024,1717800,Ponte Alta do Bom Jesus,1
+2024,1717909,Ponte Alta do Tocantins,2
+2024,1718006,Porto Alegre do Tocantins,1
+2024,1718204,Porto Nacional,97
+2024,1718303,Praia Norte,1
+2024,1718402,Presidente Kennedy,2
+2024,1718501,Recursolândia,1
+2024,1718709,Rio dos Bois,1
+2024,1718808,Sampaio,2
+2024,1718865,Santa Fé do Araguaia,1
+2024,1718881,Santa Maria do Tocantins,1
+2024,1718899,Santa Rita do Tocantins,4
+2024,1718907,Santa Rosa do Tocantins,1
+2024,1720655,Silvanópolis,7
+2024,1720200,São Miguel do Tocantins,3
+2024,1720309,São Sebastião do Tocantins,1
+2024,1720499,São Valério,1
+2024,1720804,Sítio Novo do Tocantins,1
+2024,1708254,Tabocão,1
+2024,1720903,Taguatinga,1
+2024,1720978,Talismã,1
+2024,1721208,Tocantinópolis,11
+2024,1721109,Tocantínia,5
+2024,1722081,Wanderlândia,10
+2024,1722107,Xambioá,10
+2025,1700301,Aguiarnópolis,2
+2025,1700350,Aliança do Tocantins,2
+2025,1700400,Almas,2
+2025,1700707,Alvorada,4
+2025,1701051,Angico,2
+2025,1701101,Aparecida do Rio Negro,3
+2025,1701309,Aragominas,1
+2025,1701903,Araguacema,1
+2025,1702158,Araguanã,2
+2025,1702208,Araguatins,8
+2025,1702000,Araguaçu,5
+2025,1702109,Araguaína,307
+2025,1702307,Arapoema,1
+2025,1702406,Arraias,3
+2025,1702554,Augustinópolis,12
+2025,1702703,Aurora do Tocantins,1
+2025,1702901,Axixá do Tocantins,7
+2025,1703073,Barra do Ouro,1
+2025,1703107,Barrolândia,2
+2025,1703305,Bom Jesus do Tocantins,1
+2025,1703701,Brejinho de Nazaré,5
+2025,1703800,Buriti do Tocantins,3
+2025,1703842,Campos Lindos,2
+2025,1703867,Cariri do Tocantins,2
+2025,1703891,Carrasco Bonito,1
+2025,1703909,Caseara,1
+2025,1704600,Chapada de Areia,2
+2025,1705508,Colinas do Tocantins,48
+2025,1716703,Colméia,4
+2025,1705607,Conceição do Tocantins,1
+2025,1706001,Couto Magalhães,1
+2025,1706100,Cristalândia,3
+2025,1706258,Crixás do Tocantins,1
+2025,1706506,Darcinópolis,2
+2025,1707009,Dianópolis,9
+2025,1707108,Divinópolis do Tocantins,3
+2025,1707652,Figueirópolis,2
+2025,1707702,Filadélfia,3
+2025,1708205,Formoso do Araguaia,5
+2025,1707553,Fátima,4
+2025,1708304,Goianorte,1
+2025,1709005,Goiatins,2
+2025,1709302,Guaraí,13
+2025,1709500,Gurupi,58
+2025,1710508,Itacajá,4
+2025,1710706,Itaguatins,2
+2025,1711803,Juarina,1
+2025,1711902,Lagoa da Confusão,4
+2025,1712009,Lajeado,3
+2025,1712454,Luzinópolis,2
+2025,1712504,Marianópolis do Tocantins,1
+2025,1713205,Miracema do Tocantins,5
+2025,1713304,Miranorte,17
+2025,1713700,Monte Santo do Tocantins,1
+2025,1713601,Monte do Carmo,4
+2025,1713957,Muricilândia,2
+2025,1714302,Nazaré,1
+2025,1714880,Nova Olinda,5
+2025,1715002,Nova Rosalândia,2
+2025,1715101,Novo Acordo,2
+2025,1715150,Novo Alegre,2
+2025,1715259,Novo Jardim,2
+2025,1715507,Oliveira de Fátima,2
+2025,1721000,Palmas,577
+2025,1715705,Palmeirante,2
+2025,1713809,Palmeiras do Tocantins,3
+2025,1715754,Palmeirópolis,1
+2025,1716208,Paranã,4
+2025,1716109,Paraíso do Tocantins,33
+2025,1716307,Pau D'Arco,2
+2025,1716505,Pedro Afonso,4
+2025,1716604,Peixe,2
+2025,1716653,Pequizeiro,3
+2025,1717503,Pium,3
+2025,1717909,Ponte Alta do Tocantins,1
+2025,1718204,Porto Nacional,97
+2025,1718303,Praia Norte,1
+2025,1718451,Pugmil,1
+2025,1718758,Rio Sono,2
+2025,1718709,Rio dos Bois,1
+2025,1718808,Sampaio,1
+2025,1718865,Santa Fé do Araguaia,1
+2025,1718881,Santa Maria do Tocantins,1
+2025,1718899,Santa Rita do Tocantins,3
+2025,1718907,Santa Rosa do Tocantins,3
+2025,1719004,Santa Tereza do Tocantins,1
+2025,1720655,Silvanópolis,2
+2025,1720101,São Bento do Tocantins,3
+2025,1720200,São Miguel do Tocantins,9
+2025,1720499,São Valério,2
+2025,1720804,Sítio Novo do Tocantins,3
+2025,1720903,Taguatinga,1
+2025,1720937,Taipas do Tocantins,1
+2025,1720978,Talismã,2
+2025,1721208,Tocantinópolis,13
+2025,1721109,Tocantínia,7
+2025,1722081,Wanderlândia,11
+2025,1722107,Xambioá,5
+2026,1700251,Abreulândia,1
+2026,1700301,Aguiarnópolis,3
+2026,1700350,Aliança do Tocantins,3
+2026,1700400,Almas,1
+2026,1700707,Alvorada,5
+2026,1701002,Ananás,4
+2026,1701051,Angico,1
+2026,1701309,Aragominas,1
+2026,1701903,Araguacema,3
+2026,1702208,Araguatins,2
+2026,1702000,Araguaçu,3
+2026,1702109,Araguaína,204
+2026,1702307,Arapoema,2
+2026,1702554,Augustinópolis,2
+2026,1702901,Axixá do Tocantins,3
+2026,1703008,Babaçulândia,6
+2026,1703107,Barrolândia,1
+2026,1703206,Bernardo Sayão,1
+2026,1703305,Bom Jesus do Tocantins,5
+2026,1703602,Brasilândia do Tocantins,1
+2026,1703701,Brejinho de Nazaré,3
+2026,1703842,Campos Lindos,2
+2026,1703867,Cariri do Tocantins,2
+2026,1705508,Colinas do Tocantins,56
+2026,1716703,Colméia,1
+2026,1705557,Combinado,1
+2026,1705607,Conceição do Tocantins,2
+2026,1706100,Cristalândia,1
+2026,1706258,Crixás do Tocantins,1
+2026,1706506,Darcinópolis,7
+2026,1707009,Dianópolis,1
+2026,1707108,Divinópolis do Tocantins,1
+2026,1707207,Dois Irmãos do Tocantins,2
+2026,1707306,Dueré,4
+2026,1707652,Figueirópolis,3
+2026,1707702,Filadélfia,6
+2026,1708205,Formoso do Araguaia,2
+2026,1707553,Fátima,1
+2026,1708304,Goianorte,1
+2026,1709005,Goiatins,4
+2026,1709302,Guaraí,19
+2026,1709500,Gurupi,53
+2026,1711902,Lagoa da Confusão,8
+2026,1712009,Lajeado,1
+2026,1712405,Lizarda,1
+2026,1712504,Marianópolis do Tocantins,1
+2026,1713205,Miracema do Tocantins,8
+2026,1713304,Miranorte,12
+2026,1713601,Monte do Carmo,1
+2026,1714203,Natividade,1
+2026,1714880,Nova Olinda,5
+2026,1715002,Nova Rosalândia,2
+2026,1715507,Oliveira de Fátima,1
+2026,1721000,Palmas,478
+2026,1715705,Palmeirante,6
+2026,1716208,Paranã,2
+2026,1716109,Paraíso do Tocantins,40
+2026,1716307,Pau D'Arco,4
+2026,1716505,Pedro Afonso,7
+2026,1716604,Peixe,3
+2026,1716653,Pequizeiro,2
+2026,1717206,Piraquê,1
+2026,1717503,Pium,1
+2026,1717800,Ponte Alta do Bom Jesus,1
+2026,1717909,Ponte Alta do Tocantins,2
+2026,1718006,Porto Alegre do Tocantins,1
+2026,1718204,Porto Nacional,61
+2026,1718451,Pugmil,2
+2026,1718550,Riachinho,1
+2026,1718758,Rio Sono,1
+2026,1718709,Rio dos Bois,1
+2026,1718808,Sampaio,1
+2026,1718865,Santa Fé do Araguaia,1
+2026,1720655,Silvanópolis,2
+2026,1720853,Sucupira,1
+2026,1720200,São Miguel do Tocantins,1
+2026,1720309,São Sebastião do Tocantins,1
+2026,1720499,São Valério,1
+2026,1720804,Sítio Novo do Tocantins,1
+2026,1708254,Tabocão,2
+2026,1720903,Taguatinga,3
+2026,1721208,Tocantinópolis,15
+2026,1721109,Tocantínia,5
+2026,1722081,Wanderlândia,9
+2026,1722107,Xambioá,2

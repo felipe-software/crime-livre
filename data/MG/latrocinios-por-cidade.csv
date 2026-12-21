@@ -1,0 +1,447 @@
+ano,codigo,area,total
+2019,3103504,Araguari,1
+2019,3103405,Araçuaí,1
+2019,3105608,Barbacena,1
+2019,3105400,Barão de Cocais,1
+2019,3106200,Belo Horizonte,5
+2019,3106507,Berilo,1
+2019,3106705,Betim,1
+2019,3108503,Botumirim,1
+2019,3111606,Campos Gerais,1
+2019,3112406,Capetinga,1
+2019,3112604,Capinópolis,1
+2019,3113305,Carangola,1
+2019,3113701,Carlos Chagas,1
+2019,3116100,Chapada do Norte,1
+2019,3116803,Coluna,1
+2019,3117306,Conceição das Alagoas,1
+2019,3117504,Conceição do Mato Dentro,1
+2019,3118304,Conselheiro Lafaiete,1
+2019,3118403,Conselheiro Pena,1
+2019,3118601,Contagem,2
+2019,3120904,Curvelo,1
+2019,3123601,Elói Mendes,1
+2019,3124104,Esmeraldas,1
+2019,3124302,Espinosa,1
+2019,3124807,Estrela do Sul,1
+2019,3127701,Governador Valadares,2
+2019,3127800,Grão Mogol,1
+2019,3128006,Guanhães,1
+2019,3130101,Igarapé,1
+2019,3131158,Ipaba,1
+2019,3132404,Itajubá,1
+2019,3132503,Itamarandiba,1
+2019,3133303,Itaobim,1
+2019,3133501,Itapecerica,1
+2019,3134004,Itinga,1
+2019,3134608,Jaboticatubas,1
+2019,3135050,Jaíba,1
+2019,3135803,Jequitinhonha,1
+2019,3136702,Juiz de Fora,1
+2019,3137809,Lambari,1
+2019,3139508,Manhumirim,1
+2019,3140001,Mariana,1
+2019,3141306,Medeiros,1
+2019,3142908,Monte Azul,1
+2019,3143302,Montes Claros,3
+2019,3143906,Muriaé,1
+2019,3144003,Mutum,1
+2019,3145208,Nova Serrana,1
+2019,3148004,Patos de Minas,1
+2019,3149903,Perdões,1
+2019,3150539,Pingo-d'Água,1
+2019,3151206,Pirapora,2
+2019,3151404,Pitangui,1
+2019,3151800,Poços de Caldas,1
+2019,3154606,Ribeirão das Neves,2
+2019,3156007,Rio Vermelho,1
+2019,3157203,Santa Bárbara,1
+2019,3167202,Sete Lagoas,1
+2019,3162922,São Joaquim de Bicas,2
+2019,3164407,São Sebastião da Bela Vista,1
+2019,3169307,Três Corações,1
+2019,3169703,Turmalina,1
+2019,3170107,Uberaba,2
+2019,3170206,Uberlândia,3
+2019,3170701,Varginha,1
+2020,3101607,Alfenas,1
+2020,3101706,Almenara,1
+2020,3103504,Araguari,1
+2020,3103405,Araçuaí,1
+2020,3105103,Bambuí,1
+2020,3105608,Barbacena,3
+2020,3105400,Barão de Cocais,1
+2020,3106002,Bela Vista de Minas,1
+2020,3106200,Belo Horizonte,4
+2020,3106705,Betim,2
+2020,3107109,Boa Esperança,1
+2020,3108503,Botumirim,1
+2020,3109303,Buritis,1
+2020,3109451,Cabeceira Grande,1
+2020,3110202,Cajuri,1
+2020,3111101,Campina Verde,1
+2020,3115300,Cataguases,1
+2020,3116605,Cláudio,2
+2020,3117306,Conceição das Alagoas,1
+2020,3118403,Conselheiro Pena,1
+2020,3118601,Contagem,4
+2020,3120904,Curvelo,1
+2020,3122306,Divinópolis,2
+2020,3123205,Dores do Indaiá,1
+2020,3123700,Engenheiro Caldas,1
+2020,3125952,Fervedouro,1
+2020,3126109,Formiga,2
+2020,3126752,Franciscópolis,1
+2020,3127008,Fronteira,1
+2020,3127701,Governador Valadares,1
+2020,3128204,Guaraciaba,1
+2020,3131208,Ipanema,1
+2020,3136009,Joaíma,2
+2020,3136702,Juiz de Fora,6
+2020,3138203,Lavras,1
+2020,3139508,Manhumirim,1
+2020,3139904,Maria da Fé,1
+2020,3140555,Mata Verde,1
+2020,3141108,Matozinhos,1
+2020,3141801,Minas Novas,1
+2020,3142205,Miraí,1
+2020,3143302,Montes Claros,1
+2020,3144003,Mutum,1
+2020,3140159,Mário Campos,1
+2020,3145000,Nova Ponte,2
+2020,3146750,Palmópolis,1
+2020,3147204,Paraguaçu,1
+2020,3147600,Passa Quatro,1
+2020,3147907,Passos,1
+2020,3148004,Patos de Minas,1
+2020,3148707,Pedra Azul,1
+2020,3149705,Perdigão,1
+2020,3149804,Perdizes,1
+2020,3151107,Pirapetinga,1
+2020,3152006,Pompéu,1
+2020,3152105,Ponte Nova,1
+2020,3152501,Pouso Alegre,1
+2020,3152808,Prata,1
+2020,3155405,Rio Novo,1
+2020,3166808,Serra do Salitre,2
+2020,3167202,Sete Lagoas,2
+2020,3167707,Sobrália,1
+2020,3161007,São Domingos do Prata,2
+2020,3161106,São Francisco,1
+2020,3162203,São João Batista do Glória,1
+2020,3162559,São João do Manhuaçu,1
+2020,3164209,São Romão,1
+2020,3164472,São Sebastião do Anta,1
+2020,3168606,Teófilo Otoni,2
+2020,3169000,Tocantins,1
+2020,3170107,Uberaba,2
+2020,3170206,Uberlândia,5
+2020,3169901,Ubá,1
+2020,3170404,Unaí,2
+2020,3170701,Varginha,1
+2020,3172004,Visconde do Rio Branco,2
+2021,3102605,Andradas,1
+2021,3103504,Araguari,2
+2021,3104007,Araxá,1
+2021,3105103,Bambuí,1
+2021,3106200,Belo Horizonte,4
+2021,3106705,Betim,1
+2021,3107604,Bom Jesus da Penha,1
+2021,3108800,Braúnas,1
+2021,3109303,Buritis,1
+2021,3109808,Cachoeira Dourada,1
+2021,3110202,Cajuri,1
+2021,3110509,Camanducaia,1
+2021,3111200,Campo Belo,2
+2021,3111507,Campos Altos,1
+2021,3112802,Capitólio,1
+2021,3113206,Carandaí,1
+2021,3113404,Caratinga,1
+2021,3113909,Carmo da Cachoeira,1
+2021,3114105,Carmo de Minas,1
+2021,3114402,Carmo do Rio Claro,1
+2021,3114550,Carneirinho,1
+2021,3115300,Cataguases,1
+2021,3115474,Catuti,1
+2021,3118007,Congonhas,1
+2021,3118304,Conselheiro Lafaiete,1
+2021,3118403,Conselheiro Pena,1
+2021,3118601,Contagem,2
+2021,3122108,Divino das Laranjeiras,1
+2021,3124104,Esmeraldas,2
+2021,3126109,Formiga,1
+2021,3127701,Governador Valadares,2
+2021,3129004,Guiricema,1
+2021,3129806,Ibirité,1
+2021,3129905,Ibitiúra de Minas,1
+2021,3130705,Indianópolis,1
+2021,3131307,Ipatinga,1
+2021,3131406,Ipiaçu,1
+2021,3133709,Itatiaiuçu,1
+2021,3134707,Jacinto,1
+2021,3135357,Japonvar,1
+2021,3136306,João Pinheiro,1
+2021,3136702,Juiz de Fora,2
+2021,3137536,Lagoa Grande,1
+2021,3137700,Lajinha,1
+2021,3138401,Leopoldina,1
+2021,3139409,Manhuaçu,2
+2021,3140803,Matias Barbosa,1
+2021,3142809,Monte Alegre de Minas,2
+2021,3143104,Monte Carmelo,1
+2021,3145307,Novo Cruzeiro,1
+2021,3146107,Ouro Preto,3
+2021,3147709,Passa Tempo,1
+2021,3148004,Patos de Minas,1
+2021,3151305,Piraúba,1
+2021,3151503,Piumhi,1
+2021,3152006,Pompéu,1
+2021,3152501,Pouso Alegre,1
+2021,3153103,Presidente Bernardes,1
+2021,3154309,Resplendor,1
+2021,3154606,Ribeirão das Neves,2
+2021,3155504,Rio Paranaíba,1
+2021,3161007,São Domingos do Prata,2
+2021,3162104,São Gotardo,1
+2021,3162922,São Joaquim de Bicas,1
+2021,3162500,São João del Rei,1
+2021,3163706,São Lourenço,1
+2021,3164704,São Sebastião do Paraíso,1
+2021,3168408,Tarumirim,1
+2021,3168606,Teófilo Otoni,1
+2021,3169604,Tupaciguara,1
+2021,3170107,Uberaba,2
+2021,3169901,Ubá,1
+2021,3170701,Varginha,1
+2021,3171204,Vespasiano,2
+2021,3172004,Visconde do Rio Branco,1
+2021,3100906,Águas Formosas,1
+2022,3101805,Alpercata,1
+2022,3103504,Araguari,1
+2022,3103405,Araçuaí,2
+2022,3105608,Barbacena,1
+2022,3106200,Belo Horizonte,2
+2022,3106408,Belo Vale,1
+2022,3107109,Boa Esperança,1
+2022,3110707,Cambuquira,1
+2022,3111606,Campos Gerais,1
+2022,3112604,Capinópolis,1
+2022,3113404,Caratinga,1
+2022,3113909,Carmo da Cachoeira,1
+2022,3115300,Cataguases,2
+2022,3115508,Caxambu,1
+2022,3116159,Chapada Gaúcha,1
+2022,3115904,Chácara,1
+2022,3118007,Congonhas,1
+2022,3118601,Contagem,3
+2022,3119302,Coromandel,1
+2022,3120706,Cruzeiro da Fortaleza,1
+2022,3122306,Divinópolis,2
+2022,3127305,Galiléia,1
+2022,3127701,Governador Valadares,2
+2022,3131307,Ipatinga,1
+2022,3131703,Itabira,3
+2022,3131901,Itabirito,1
+2022,3132701,Itambacuri,1
+2022,3134400,Iturama,1
+2022,3135050,Jaíba,1
+2022,3135803,Jequitinhonha,1
+2022,3136207,João Monlevade,2
+2022,3136702,Juiz de Fora,3
+2022,3137536,Lagoa Grande,1
+2022,3138203,Lavras,1
+2022,3140001,Mariana,1
+2022,3140704,Mateus Leme,1
+2022,3143302,Montes Claros,1
+2022,3143500,Morada Nova de Minas,1
+2022,3143807,Munhoz,1
+2022,3140159,Mário Campos,1
+2022,3144300,Nanuque,1
+2022,3146107,Ouro Preto,1
+2022,3147402,Paraopeba,1
+2022,3147105,Pará de Minas,1
+2022,3147907,Passos,1
+2022,3148103,Patrocínio,1
+2022,3152105,Ponte Nova,1
+2022,3151800,Poços de Caldas,1
+2022,3154606,Ribeirão das Neves,3
+2022,3155207,Rio Espera,1
+2022,3157203,Santa Bárbara,1
+2022,3159209,Santa Rita de Caldas,1
+2022,3162005,São Gonçalo do Sapucaí,1
+2022,3162559,São João do Manhuaçu,1
+2022,3164704,São Sebastião do Paraíso,1
+2022,3167905,Tabuleiro,2
+2022,3168507,Teixeiras,1
+2022,3170107,Uberaba,2
+2022,3170206,Uberlândia,2
+2022,3169901,Ubá,1
+2023,3101805,Alpercata,1
+2023,3103504,Araguari,1
+2023,3104502,Arinos,1
+2023,3104908,Baependi,1
+2023,3105400,Barão de Cocais,1
+2023,3106200,Belo Horizonte,3
+2023,3106408,Belo Vale,1
+2023,3106705,Betim,1
+2023,3113305,Carangola,1
+2023,3114006,Carmo da Mata,1
+2023,3114303,Carmo do Paranaíba,1
+2023,3114550,Carneirinho,1
+2023,3115300,Cataguases,1
+2023,3115474,Catuti,1
+2023,3115805,Centralina,1
+2023,3117876,Confins,1
+2023,3118601,Contagem,3
+2023,3120904,Curvelo,1
+2023,3122306,Divinópolis,2
+2023,3123700,Engenheiro Caldas,1
+2023,3124104,Esmeraldas,2
+2023,3127107,Frutal,1
+2023,3127305,Galiléia,2
+2023,3127701,Governador Valadares,4
+2023,3130408,Ijaci,1
+2023,3131307,Ipatinga,1
+2023,3132909,Itamogi,1
+2023,3133006,Itamonte,1
+2023,3133808,Itaúna,1
+2023,3134202,Ituiutaba,2
+2023,3140530,Martins Soares,1
+2023,3144300,Nanuque,3
+2023,3147006,Paracatu,1
+2023,3147709,Passa Tempo,1
+2023,3147907,Passos,1
+2023,3148509,Pavão,1
+2023,3148707,Pedra Azul,1
+2023,3151602,Planura,1
+2023,3152006,Pompéu,1
+2023,3152808,Prata,1
+2023,3153400,Presidente Olegário,1
+2023,3154606,Ribeirão das Neves,2
+2023,3155405,Rio Novo,1
+2023,3158953,Santana do Paraíso,1
+2023,3160405,Santo Antônio do Monte,1
+2023,3165537,Sarzedo,1
+2023,3166709,Serra dos Aimorés,1
+2023,3161106,São Francisco,1
+2023,3161502,São Geraldo,1
+2023,3162104,São Gotardo,1
+2023,3168705,Timóteo,1
+2023,3169000,Tocantins,1
+2023,3169307,Três Corações,1
+2023,3169604,Tupaciguara,1
+2023,3170107,Uberaba,2
+2023,3170206,Uberlândia,2
+2023,3169901,Ubá,1
+2023,3171105,Veríssimo,1
+2023,3171709,Virgínia,1
+2024,3102902,Antônio Carlos,1
+2024,3103504,Araguari,1
+2024,3104205,Arcos,1
+2024,3104908,Baependi,1
+2024,3106200,Belo Horizonte,4
+2024,3106705,Betim,1
+2024,3107307,Bocaiúva,1
+2024,3109303,Buritis,1
+2024,3111309,Campo do Meio,1
+2024,3113404,Caratinga,1
+2024,3115003,Cascalho Rico,2
+2024,3117306,Conceição das Alagoas,1
+2024,3118007,Congonhas,2
+2024,3118304,Conselheiro Lafaiete,1
+2024,3119500,Coronel Murta,1
+2024,3120904,Curvelo,1
+2024,3126406,Fortuna de Minas,1
+2024,3127701,Governador Valadares,1
+2024,3129202,Heliodora,1
+2024,3129806,Ibirité,1
+2024,3131208,Ipanema,1
+2024,3131901,Itabirito,1
+2024,3132404,Itajubá,2
+2024,3134400,Iturama,1
+2024,3137205,Lagoa da Prata,1
+2024,3140555,Mata Verde,1
+2024,3140902,Matipó,1
+2024,3141405,Medina,1
+2024,3144706,Nova Era,1
+2024,3145109,Nova Resende,1
+2024,3145208,Nova Serrana,1
+2024,3136603,Nova União,2
+2024,3145802,Onça de Pitangui,1
+2024,3146008,Ouro Fino,1
+2024,3147006,Paracatu,1
+2024,3148103,Patrocínio,1
+2024,3150570,Pintópolis,1
+2024,3152105,Ponte Nova,1
+2024,3153400,Presidente Olegário,2
+2024,3154606,Ribeirão das Neves,1
+2024,3159357,Santa Rita de Minas,1
+2024,3158805,Santana do Jacaré,1
+2024,3160405,Santo Antônio do Monte,1
+2024,3167202,Sete Lagoas,1
+2024,3162922,São Joaquim de Bicas,1
+2024,3170107,Uberaba,1
+2024,3170305,Umburatiba,1
+2024,3170701,Varginha,1
+2025,3101607,Alfenas,1
+2025,3103751,Araporã,2
+2025,3105608,Barbacena,1
+2025,3106200,Belo Horizonte,5
+2025,3109006,Brumadinho,1
+2025,3109402,Buritizeiro,1
+2025,3110004,Caeté,1
+2025,3112604,Capinópolis,1
+2025,3113404,Caratinga,1
+2025,3114303,Carmo do Paranaíba,1
+2025,3118601,Contagem,1
+2025,3120904,Curvelo,3
+2025,3125101,Extrema,1
+2025,3125903,Ferros,1
+2025,3126109,Formiga,1
+2025,3127701,Governador Valadares,1
+2025,3129202,Heliodora,1
+2025,3132404,Itajubá,1
+2025,3132503,Itamarandiba,1
+2025,3134202,Ituiutaba,2
+2025,3141801,Minas Novas,1
+2025,3145109,Nova Resende,1
+2025,3147907,Passos,1
+2025,3148004,Patos de Minas,1
+2025,3148103,Patrocínio,2
+2025,3152501,Pouso Alegre,1
+2025,3152808,Prata,1
+2025,3155603,Rio Pardo de Minas,1
+2025,3165404,Sapucaí-Mirim,1
+2025,3162922,São Joaquim de Bicas,1
+2025,3164704,São Sebastião do Paraíso,1
+2025,3168408,Tarumirim,1
+2025,3170107,Uberaba,1
+2025,3170206,Uberlândia,2
+2026,3103009,Antônio Dias,1
+2026,3103504,Araguari,1
+2026,3106200,Belo Horizonte,2
+2026,3106408,Belo Vale,1
+2026,3106705,Betim,2
+2026,3109006,Brumadinho,1
+2026,3115300,Cataguases,1
+2026,3120904,Curvelo,1
+2026,3132404,Itajubá,1
+2026,3134202,Ituiutaba,1
+2026,3135100,Janaúba,1
+2026,3137601,Lagoa Santa,1
+2026,3139003,Machado,1
+2026,3140803,Matias Barbosa,1
+2026,3143302,Montes Claros,1
+2026,3146008,Ouro Fino,1
+2026,3146107,Ouro Preto,1
+2026,3147006,Paracatu,1
+2026,3148004,Patos de Minas,1
+2026,3149101,Pedralva,1
+2026,3152105,Ponte Nova,1
+2026,3151800,Poços de Caldas,1
+2026,3152808,Prata,1
+2026,3165537,Sarzedo,1
+2026,3167202,Sete Lagoas,2
+2026,3162203,São João Batista do Glória,1
+2026,3170206,Uberlândia,1
+2026,3169901,Ubá,1

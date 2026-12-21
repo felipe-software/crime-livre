@@ -1,0 +1,8 @@
+data,hora,cidade,bairro,rua,local,tipo,latitude,longitude,precisao
+2025-01-10,20:34,Campo Grande,Zona Rural,,,Roubo seguido de morte,,,cidade
+2025-02-18,17:41,Rio Largo,Tabuleiro do Pinto,,,Roubo seguido de morte,-9.51318,-35.80907,bairro
+2025-03-11,01:44,Coruripe,Zona Rural,,,Roubo seguido de morte,,,cidade
+2025-05-09,05:09,Maceió,Tabuleiro do Martins,,,Roubo seguido de morte,-9.57031,-35.75781,bairro
+2025-05-11,10:03,Mata Grande,Zona Rural,,,Roubo seguido de morte,,,cidade
+2025-07-06,11:04,Marechal Deodoro,Centro,,,Roubo seguido de morte,-9.71819,-35.89547,bairro
+2025-07-26,01:30,Maceió,Cidade Universitária,,,Roubo seguido de morte,-9.53969,-35.76844,bairro

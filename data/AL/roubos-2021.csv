@@ -1,0 +1,25 @@
+data,hora,cidade,bairro,rua,local,tipo,latitude,longitude,precisao
+2021-03-08,20:50,Maragogi,Zona Rural,,,Roubo seguido de morte,,,cidade
+2021-03-24,19:14,Arapiraca,Sítio Fernandes,,,Roubo seguido de morte,-9.74455,-36.70716,bairro
+2021-04-23,19:29,Arapiraca,Sítio Flexeiras,,,Roubo seguido de morte,-9.79175,-36.60328,bairro
+2021-05-04,10:40,Delmiro Gouveia,Centro,,,Roubo seguido de morte,-9.38426,-37.99894,bairro
+2021-06-05,19:40,Piaçabuçu,Zona Rural,,,Roubo seguido de morte,,,cidade
+2021-07-10,11:00,Porto Calvo,Centro,,,Roubo seguido de morte,-9.05146,-35.40139,bairro
+2021-07-16,09:00,Piranhas,Centro,,,Roubo seguido de morte,,,cidade
+2021-07-17,18:55,Arapiraca,Vila Bananeira,,,Roubo seguido de morte,,,cidade
+2021-07-28,00:00,São Miguel dos Campos,Zona Rural,,,Roubo seguido de morte,,,cidade
+2021-08-01,05:00,Maceió,Santos Dumont,,,Roubo seguido de morte,-9.55297,-35.78890,bairro
+2021-08-11,19:40,Maribondo,Centro,,,Roubo seguido de morte,-9.57699,-36.30530,bairro
+2021-08-14,21:31,Igreja Nova,Zona Rural,,,Roubo seguido de morte,,,cidade
+2021-08-21,23:00,Palmeira dos Índios,Zona Rural,,,Roubo seguido de morte,,,cidade
+2021-09-14,06:40,Joaquim Gomes,Zona Rural,,,Roubo seguido de morte,,,cidade
+2021-09-16,19:05,Maceió,Poço,,,Roubo seguido de morte,-9.66108,-35.72024,bairro
+2021-09-17,16:00,Rio Largo,Mata do Rolo,,,Roubo seguido de morte,-9.48304,-35.82451,bairro
+2021-09-22,04:18,Maceió,Centro,,,Roubo seguido de morte,-9.66478,-35.73816,bairro
+2021-09-27,16:35,São Sebastião,Zona Rural,,,Roubo seguido de morte,,,cidade
+2021-10-21,14:34,Penedo,Santa Izabel,,,Roubo seguido de morte,-10.26685,-36.55504,bairro
+2021-10-23,05:30,Feira Grande,Zona Rural,,,Roubo seguido de morte,,,cidade
+2021-11-04,08:46,Arapiraca,Senador Nilo Coelho,,,Roubo seguido de morte,-9.73550,-36.68972,bairro
+2021-11-19,16:40,Colônia Leopoldina,Centro,,,Roubo seguido de morte,-8.91268,-35.72092,bairro
+2021-11-26,06:53,Barra de São Miguel,Centro,,,Roubo seguido de morte,-9.84180,-35.90116,bairro
+2021-11-30,01:58,Girau do Ponciano,Zona Rural,,,Roubo seguido de morte,,,cidade

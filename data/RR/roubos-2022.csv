@@ -1,0 +1,1667 @@
+data,hora,cidade,bairro,rua,local,tipo,latitude,longitude,precisao
+2022-01-01,Madrugada,Boa Vista,Jardim Caranã,,Via Pública,Roubo de celular,2.85332,-60.72406,bairro
+2022-01-01,Noturno,Boa Vista,Raiar do Sol,,Estabelecimento comercial,Roubo de celular,2.77798,-60.72355,bairro
+2022-01-02,Matutino,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),,Residência,Roubo de celular,2.75935,-60.74479,bairro
+2022-01-02,Matutino,Boa Vista,Jardim Tropical,,Via Pública,Roubo de celular,2.79532,-60.73513,bairro
+2022-01-02,Noturno,Boa Vista,São Vicente,,Outro,Roubo de celular,2.80918,-60.68169,bairro
+2022-01-03,Noturno,Boa Vista,Pricumã,,Via Pública,Roubo de celular,2.80978,-60.69748,bairro
+2022-01-03,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-01-03,Noturno,Rorainópolis,,,Via Pública,Roubo de celular,,,cidade
+2022-01-03,Vespertino,Boa Vista,Caranã,,Rio,Roubo de celular,2.84229,-60.72033,bairro
+2022-01-03,Vespertino,Boa Vista,Caranã,,Rio,Roubo de veículo (motocicleta),2.84229,-60.72033,bairro
+2022-01-03,Vespertino,Boa Vista,Dr. Silvio Leite,,Estabelecimento comercial,Roubo de celular,2.82365,-60.74130,bairro
+2022-01-03,Vespertino,Boa Vista,Dr. Silvio Leite,,Estabelecimento comercial,Roubo de veículo (motocicleta),2.82365,-60.74130,bairro
+2022-01-03,Vespertino,Boa Vista,Zona Rural,,Residência,Roubo de celular,,,cidade
+2022-01-04,Matutino,Pacaraima,,,Outro,Roubo de celular,,,cidade
+2022-01-04,Noturno,Boa Vista,Equatorial,,Residência,Roubo de celular,2.81685,-60.76644,bairro
+2022-01-04,Noturno,Boa Vista,Equatorial,,Residência,Roubo de celular,2.81685,-60.76644,bairro
+2022-01-04,Noturno,Mucajaí,,,Estabelecimento comercial,Roubo de celular,,,cidade
+2022-01-04,Vespertino,Pacaraima,,,Área Rural,Roubo de celular,,,cidade
+2022-01-05,Matutino,Boa Vista,Caranã,,Residência,Roubo de celular,2.84229,-60.72033,bairro
+2022-01-05,Matutino,Boa Vista,Caranã,,Residência,Roubo de veículo (automóvel),2.84229,-60.72033,bairro
+2022-01-05,Noturno,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),,Residência,Roubo de celular,2.75935,-60.74479,bairro
+2022-01-06,Madrugada,Boa Vista,São Vicente,,Estabelecimento comercial,Roubo de celular,2.80918,-60.68169,bairro
+2022-01-06,Madrugada,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-01-06,Matutino,Boa Vista,Cambará,,Via Pública,Roubo de celular,2.81240,-60.73158,bairro
+2022-01-06,Matutino,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-01-06,Vespertino,Boa Vista,Professora Araceli Souto Maior,,Via Pública,Roubo de veículo (motocicleta),2.78677,-60.72340,bairro
+2022-01-07,Matutino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-01-07,Noturno,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-01-07,Noturno,Caracaraí,,,Estabelecimento comercial,Roubo de celular,,,cidade
+2022-01-07,Vespertino,Boa Vista,Santa Luzia,,Estabelecimentos de saúde,Roubo de celular,2.80879,-60.75527,bairro
+2022-01-09,Matutino,Boa Vista,Professora Araceli Souto Maior,,Via Pública,Roubo de celular,2.78677,-60.72340,bairro
+2022-01-09,Noturno,Rorainópolis,,,Residência,Roubo de celular,,,cidade
+2022-01-10,Madrugada,Boa Vista,São Bento,,Residência,Roubo de celular,2.78294,-60.71192,bairro
+2022-01-10,Matutino,Boa Vista,Conjunto Cidadão,,Outro,Roubo de celular,,,cidade
+2022-01-10,Noturno,Boa Vista,Pricumã,,Em veículo,Roubo de celular,2.80978,-60.69748,bairro
+2022-01-10,Vespertino,Boa Vista,Cidade Satélite,,Rio,Roubo de celular,2.84632,-60.74836,bairro
+2022-01-10,Vespertino,Boa Vista,Cidade Satélite,,Rio,Roubo de celular,2.84632,-60.74836,bairro
+2022-01-10,Vespertino,Boa Vista,Cidade Satélite,,Rio,Roubo de veículo (automóvel),2.84632,-60.74836,bairro
+2022-01-10,Vespertino,Boa Vista,Jóquei Clube,,Via Pública,Roubo de celular,2.80385,-60.72297,bairro
+2022-01-10,Vespertino,Boa Vista,São Vicente,,Estabelecimento comercial,Roubo de celular,2.80918,-60.68169,bairro
+2022-01-11,Noturno,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-01-11,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-01-11,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-01-11,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-01-11,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-01-11,Noturno,Caracaraí,,,Residência,Roubo de veículo (motocicleta),,,cidade
+2022-01-12,Matutino,Boa Vista,Cinturão Verde,,Via Pública,Roubo de celular,2.80266,-60.70640,bairro
+2022-01-12,Matutino,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-01-12,Vespertino,Boa Vista,Jardim Floresta,,Via Pública,Roubo de celular,2.83052,-60.70650,bairro
+2022-01-13,Matutino,Boa Vista,Senador Hélio Campos,,Estabelecimento comercial,Roubo de celular,2.79933,-60.75713,bairro
+2022-01-13,Vespertino,Boa Vista,Dr. Silvio Leite,,Estabelecimento comercial,Roubo de celular,2.82365,-60.74130,bairro
+2022-01-13,Vespertino,Boa Vista,Dr. Silvio Leite,,Estabelecimento comercial,Roubo de celular,2.82365,-60.74130,bairro
+2022-01-14,Madrugada,Boa Vista,Buritis,,Via Pública,Roubo de veículo (motocicleta),2.81662,-60.70835,bairro
+2022-01-14,Madrugada,Boa Vista,Cauamé,,Via Pública,Roubo de celular,2.85054,-60.71401,bairro
+2022-01-15,Madrugada,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-01-15,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-01-15,Madrugada,Boa Vista,São Vicente,,Estabelecimento comercial,Roubo de celular,2.80918,-60.68169,bairro
+2022-01-15,Madrugada,Caracaraí,,,Via Pública,Roubo de celular,,,cidade
+2022-01-15,Madrugada,Caracaraí,,,Via Pública,Roubo de veículo (motocicleta),,,cidade
+2022-01-15,Madrugada,Rorainópolis,,,Zona Urbana,Roubo de celular,,,cidade
+2022-01-15,Noturno,Boa Vista,Cambará,,Via Pública,Roubo de veículo (automóvel),2.81240,-60.73158,bairro
+2022-01-15,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-01-15,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-01-16,Madrugada,Boa Vista,Caçari,,Via Pública,Roubo de celular,2.84894,-60.65241,bairro
+2022-01-16,Noturno,Boa Vista,Dr. Silvio Leite,,Residência,Roubo de celular,2.82365,-60.74130,bairro
+2022-01-16,Vespertino,Uiramutã,,,Área Rural,Roubo de celular,,,cidade
+2022-01-17,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-01-17,Madrugada,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-01-17,Matutino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-01-17,Vespertino,Boa Vista,Treze de Setembro,,Estabelecimento comercial,Roubo de celular,2.79845,-60.68375,bairro
+2022-01-18,Matutino,Boa Vista,Pintolândia,,,Roubo de celular,2.80800,-60.74617,bairro
+2022-01-18,Noturno,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-01-18,Noturno,Boa Vista,Bela Vista,,Via Pública,Roubo de celular,2.76995,-60.72557,bairro
+2022-01-18,Noturno,Boa Vista,Calunga,,Via Pública,Roubo de celular,2.80587,-60.67531,bairro
+2022-01-18,Noturno,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-01-18,Noturno,Boa Vista,Raiar do Sol,,Via Pública,Roubo de veículo (motocicleta),2.77798,-60.72355,bairro
+2022-01-18,Vespertino,Boa Vista,Cauamé,,Zona Periurbana,Roubo de celular,2.85054,-60.71401,bairro
+2022-01-18,Vespertino,Boa Vista,Pricumã,,Via Pública,Roubo de celular,2.80978,-60.69748,bairro
+2022-01-19,Matutino,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-01-19,Matutino,Boa Vista,Cinturão Verde,,Via Pública,Roubo de celular,2.80266,-60.70640,bairro
+2022-01-19,Vespertino,Boa Vista,Mecejana,,Via Pública,Roubo de celular,2.82377,-60.68955,bairro
+2022-01-20,Matutino,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-01-20,Matutino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-01-20,Noturno,Boa Vista,Jardim Tropical,,Residência,Roubo de veículo (motocicleta),2.79532,-60.73513,bairro
+2022-01-20,Noturno,Boa Vista,Said Salomão,,Residência,Roubo de celular,2.88743,-60.68913,bairro
+2022-01-20,Noturno,Boa Vista,Said Salomão,,Residência,Roubo de veículo (motocicleta),2.88743,-60.68913,bairro
+2022-01-20,Noturno,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-01-20,Noturno,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-01-20,Vespertino,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-01-21,Vespertino,Boa Vista,São Vicente,,Outro,Roubo de celular,2.80918,-60.68169,bairro
+2022-01-21,Vespertino,Boa Vista,São Vicente,,Outro,Roubo de celular,2.80918,-60.68169,bairro
+2022-01-22,Noturno,Boa Vista,Caranã,,Residência,Roubo de celular,2.84229,-60.72033,bairro
+2022-01-23,Madrugada,Boa Vista,Jardim Tropical,,Estabelecimento comercial,Roubo de celular,2.79532,-60.73513,bairro
+2022-01-23,Madrugada,Caracaraí,,,Via Pública,Roubo de veículo (motocicleta),,,cidade
+2022-01-23,Matutino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-01-23,Matutino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-01-23,Vespertino,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-01-23,Vespertino,Boa Vista,Mecejana,,Via Pública,Roubo de celular,2.82377,-60.68955,bairro
+2022-01-24,Noturno,Iracema,,,Estabelecimento comercial,Roubo de celular,,,cidade
+2022-01-24,Noturno,Mucajaí,,,Via Pública,Roubo de veículo (motocicleta),,,cidade
+2022-01-24,Vespertino,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-01-25,Noturno,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-01-25,Noturno,Boa Vista,Alvorada,,Via Pública,Roubo de veículo (automóvel),2.81943,-60.75088,bairro
+2022-01-25,Noturno,Boa Vista,Buritis,,Residência,Roubo de celular,2.81662,-60.70835,bairro
+2022-01-25,Noturno,Boa Vista,Equatorial,,Residência,Roubo de celular,2.81685,-60.76644,bairro
+2022-01-25,Noturno,Boa Vista,Santa Luzia,,Via Pública,Roubo de celular,2.80879,-60.75527,bairro
+2022-01-25,Noturno,Rorainópolis,,,Via Pública,Roubo de celular,,,cidade
+2022-01-25,Vespertino,Boa Vista,Nova Canaã,,Via Pública,Roubo de celular,2.81453,-60.74018,bairro
+2022-01-26,Noturno,Boa Vista,Jardim Tropical,,Residência,Roubo de celular,2.79532,-60.73513,bairro
+2022-01-26,Noturno,Boa Vista,Jardim Tropical,,Residência,Roubo de veículo (motocicleta),2.79532,-60.73513,bairro
+2022-01-26,Noturno,Boa Vista,Jardim Tropical,,Residência,Roubo de veículo (motocicleta),2.79532,-60.73513,bairro
+2022-01-26,Noturno,Boa Vista,Nova Canaã,,Via Pública,Roubo de celular,2.81453,-60.74018,bairro
+2022-01-26,Noturno,Boa Vista,Nova Canaã,,Via Pública,Roubo de veículo (automóvel),2.81453,-60.74018,bairro
+2022-01-26,Noturno,Boa Vista,Pricumã,,Outro,Roubo de celular,2.80978,-60.69748,bairro
+2022-01-26,Vespertino,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-01-26,Vespertino,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-01-27,Madrugada,Boa Vista,Santa Tereza,,Via Pública,Roubo de celular,2.82816,-60.73133,bairro
+2022-01-28,Madrugada,Boa Vista,Aeroporto,,Via Pública,Roubo de celular,2.83986,-60.70639,bairro
+2022-01-28,Madrugada,Boa Vista,Operário,,Via Pública,Roubo de celular,2.78505,-60.74960,bairro
+2022-01-28,Madrugada,Boa Vista,Operário,,Via Pública,Roubo de veículo (motocicleta),2.78505,-60.74960,bairro
+2022-01-28,Noturno,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-01-28,Noturno,Boa Vista,Cauamé,,Via Pública,Roubo de celular,2.85054,-60.71401,bairro
+2022-01-28,Vespertino,Rorainópolis,,,Área Rural,Roubo de veículo (motocicleta),,,cidade
+2022-01-29,Madrugada,Boa Vista,Caçari,,Outro,Roubo de celular,2.84894,-60.65241,bairro
+2022-01-29,Madrugada,Boa Vista,Nova Canaã,,Em veículo,Roubo de celular,2.81453,-60.74018,bairro
+2022-01-29,Noturno,Boa Vista,Caimbé,,Via Pública,Roubo de celular,2.82483,-60.71741,bairro
+2022-01-29,Vespertino,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-01-30,Madrugada,Boa Vista,Nova Cidade,,Residência,Roubo de celular,2.76600,-60.73494,bairro
+2022-01-30,Madrugada,Boa Vista,Nova Cidade,,Residência,Roubo de celular,2.76600,-60.73494,bairro
+2022-01-30,Noturno,Boa Vista,Treze de Setembro,,Outro,Roubo de celular,2.79845,-60.68375,bairro
+2022-01-30,Noturno,Caracaraí,,,Via Pública,Roubo de celular,,,cidade
+2022-01-30,Noturno,Mucajaí,,,Zona Urbana,Roubo de celular,,,cidade
+2022-01-31,Madrugada,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-01-31,Madrugada,Rorainópolis,,,Estabelecimento comercial,Roubo de celular,,,cidade
+2022-02-01,Vespertino,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-02-02,Matutino,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-02-02,Matutino,Boa Vista,São Vicente,,Outro,Roubo de celular,2.80918,-60.68169,bairro
+2022-02-02,Noturno,Boa Vista,Cinturão Verde,,Residência,Roubo de celular,2.80266,-60.70640,bairro
+2022-02-02,Noturno,Boa Vista,Tancredo Neves,,Residência,Roubo de celular,2.82526,-60.72453,bairro
+2022-02-03,Madrugada,Boa Vista,Bela Vista,,Outro,Roubo de celular,2.76995,-60.72557,bairro
+2022-02-03,Madrugada,Boa Vista,Bela Vista,,Outro,Roubo de celular,2.76995,-60.72557,bairro
+2022-02-03,Madrugada,Boa Vista,Bela Vista,,Outro,Roubo de veículo (automóvel),2.76995,-60.72557,bairro
+2022-02-03,Matutino,Boa Vista,Equatorial,,,Roubo de celular,2.81685,-60.76644,bairro
+2022-02-03,Noturno,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-02-03,Noturno,Boa Vista,Dos Estados,,Via Pública,Roubo de veículo (motocicleta),2.84554,-60.66979,bairro
+2022-02-03,Noturno,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),,Zona Urbana,Roubo de celular,2.75935,-60.74479,bairro
+2022-02-03,Noturno,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),,Zona Urbana,Roubo de celular,2.75935,-60.74479,bairro
+2022-02-03,Noturno,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),,Zona Urbana,Roubo de veículo (motocicleta),2.75935,-60.74479,bairro
+2022-02-03,Noturno,Boa Vista,Santa Tereza,,Via Pública,Roubo de celular,2.82816,-60.73133,bairro
+2022-02-03,Noturno,Boa Vista,Santa Tereza,,Via Pública,Roubo de veículo (motocicleta),2.82816,-60.73133,bairro
+2022-02-03,Vespertino,Boa Vista,Raiar do Sol,,Residência,Roubo de celular,2.77798,-60.72355,bairro
+2022-02-04,Noturno,Boa Vista,Cambará,,Estabelecimento comercial,Roubo de celular,2.81240,-60.73158,bairro
+2022-02-04,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-02-04,Noturno,Caracaraí,,,Estabelecimento comercial,Roubo de celular,,,cidade
+2022-02-04,Noturno,Caracaraí,,,Zona Urbana,Roubo de celular,,,cidade
+2022-02-05,Madrugada,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-02-05,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-02-05,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-02-05,Madrugada,Caracaraí,,,Estabelecimento comercial,Roubo de celular,,,cidade
+2022-02-06,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-02-06,Madrugada,Bonfim,CENTRO,,Zona Periurbana,Roubo de celular,3.35895,-59.83378,bairro
+2022-02-06,Matutino,Boa Vista,Caçari,,Via Pública,Roubo de veículo (automóvel),2.84894,-60.65241,bairro
+2022-02-06,Noturno,Boa Vista,Jardim Primavera,,Via Pública,Roubo de celular,2.82711,-60.73572,bairro
+2022-02-06,Noturno,Boa Vista,Santa Tereza,,Via Pública,Roubo de celular,2.82816,-60.73133,bairro
+2022-02-06,Noturno,Caracaraí,,,Via Pública,Roubo de celular,,,cidade
+2022-02-06,Vespertino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-02-07,Noturno,Boa Vista,Aeroporto,,Via Pública,Roubo de celular,2.83986,-60.70639,bairro
+2022-02-07,Noturno,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-02-07,Noturno,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-02-07,Noturno,Boa Vista,Raiar do Sol,,Via Pública,Roubo de veículo (motocicleta),2.77798,-60.72355,bairro
+2022-02-09,Madrugada,Boa Vista,Cidade Satélite,,Via Pública,Roubo de veículo (motocicleta),2.84632,-60.74836,bairro
+2022-02-09,Madrugada,Boa Vista,Dos Estados,,Via Pública,Roubo de celular,2.84554,-60.66979,bairro
+2022-02-09,Matutino,Boa Vista,Buritis,,Via Pública,Roubo de celular,2.81662,-60.70835,bairro
+2022-02-09,Noturno,Boa Vista,Nova Cidade,,Residência,Roubo de celular,2.76600,-60.73494,bairro
+2022-02-09,Noturno,Boa Vista,Operário,,Via Pública,Roubo de celular,2.78505,-60.74960,bairro
+2022-02-09,Noturno,Boa Vista,Operário,,Via Pública,Roubo de veículo (motocicleta),2.78505,-60.74960,bairro
+2022-02-09,Noturno,Boa Vista,Operário,,Área Rural,Roubo de celular,2.78505,-60.74960,bairro
+2022-02-09,Vespertino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-02-10,Noturno,Boa Vista,Buritis,,Via Pública,Roubo de veículo (motocicleta),2.81662,-60.70835,bairro
+2022-02-10,Noturno,Rorainópolis,,,Residência,Roubo de celular,,,cidade
+2022-02-11,Madrugada,Rorainópolis,,,Via Pública,Roubo de celular,,,cidade
+2022-02-11,Noturno,Rorainópolis,,,Residência,Roubo de celular,,,cidade
+2022-02-11,Noturno,Rorainópolis,,,Residência,Roubo de veículo (motocicleta),,,cidade
+2022-02-12,Madrugada,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-02-12,Matutino,Boa Vista,Nova Cidade,,Via Pública,Roubo de celular,2.76600,-60.73494,bairro
+2022-02-12,Noturno,Boa Vista,Cauamé,,Via Pública,Roubo de celular,2.85054,-60.71401,bairro
+2022-02-12,Vespertino,Boa Vista,Olímpico,,Via Pública,Roubo de celular,2.80471,-60.73479,bairro
+2022-02-12,Vespertino,Boa Vista,Olímpico,,Via Pública,Roubo de veículo (motocicleta),2.80471,-60.73479,bairro
+2022-02-13,Madrugada,Boa Vista,Caçari,,Outro,Roubo de celular,2.84894,-60.65241,bairro
+2022-02-13,Noturno,Boa Vista,Asa Branca,,Estabelecimento comercial,Roubo de celular,2.81329,-60.72065,bairro
+2022-02-13,Noturno,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-02-14,Noturno,Boa Vista,Said Salomão,,Via Pública,Roubo de celular,2.88743,-60.68913,bairro
+2022-02-14,Noturno,Boa Vista,Said Salomão,,Via Pública,Roubo de veículo (motocicleta),2.88743,-60.68913,bairro
+2022-02-14,Noturno,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-02-14,Noturno,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-02-14,Noturno,Caracaraí,,,Via Pública,Roubo de veículo (motocicleta),,,cidade
+2022-02-15,Matutino,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-02-15,Matutino,Boa Vista,Treze de Setembro,,Residência,Roubo de celular,2.79845,-60.68375,bairro
+2022-02-15,Matutino,Boa Vista,Zona Rural,,Zona Periurbana,Roubo de celular,,,cidade
+2022-02-15,Noturno,Boa Vista,Jardim Primavera,,Via Pública,Roubo de celular,2.82711,-60.73572,bairro
+2022-02-15,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-02-15,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-02-15,Vespertino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-02-16,Noturno,Boa Vista,Caçari,,Via Pública,Roubo de celular,2.84894,-60.65241,bairro
+2022-02-16,Noturno,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-02-17,Vespertino,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de celular,2.82365,-60.74130,bairro
+2022-02-18,Matutino,Boa Vista,Conjunto Cidadão,,Via Pública,Roubo de celular,,,cidade
+2022-02-18,Noturno,Boa Vista,Cambará,,Via Pública,Roubo de celular,2.81240,-60.73158,bairro
+2022-02-18,Noturno,Boa Vista,Jóquei Clube,,Via Pública,Roubo de celular,2.80385,-60.72297,bairro
+2022-02-18,Vespertino,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-02-19,Madrugada,Boa Vista,Jardim Tropical,,Via Pública,Roubo de celular,2.79532,-60.73513,bairro
+2022-02-19,Madrugada,Boa Vista,Jardim Tropical,,Via Pública,Roubo de celular,2.79532,-60.73513,bairro
+2022-02-19,Madrugada,Boa Vista,Jardim Tropical,,Via Pública,Roubo de veículo (motocicleta),2.79532,-60.73513,bairro
+2022-02-19,Madrugada,Boa Vista,Jardim Tropical,,Via Pública,Roubo de veículo (motocicleta),2.79532,-60.73513,bairro
+2022-02-19,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-02-19,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-02-19,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-02-19,Noturno,Boa Vista,Cambará,,Residência,Roubo de celular,2.81240,-60.73158,bairro
+2022-02-19,Noturno,Boa Vista,Operário,,Residência,Roubo de celular,2.78505,-60.74960,bairro
+2022-02-19,Noturno,Boa Vista,Operário,,Residência,Roubo de celular,2.78505,-60.74960,bairro
+2022-02-19,Noturno,Boa Vista,Operário,,Residência,Roubo de veículo (automóvel),2.78505,-60.74960,bairro
+2022-02-19,Noturno,Boa Vista,Operário,,Residência,Roubo de veículo (automóvel),2.78505,-60.74960,bairro
+2022-02-19,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-02-19,Noturno,Rorainópolis,,,Via Pública,Roubo de celular,,,cidade
+2022-02-20,Matutino,Boa Vista,Cambará,,Via Pública,Roubo de celular,2.81240,-60.73158,bairro
+2022-02-20,Matutino,Boa Vista,Cambará,,Via Pública,Roubo de celular,2.81240,-60.73158,bairro
+2022-02-20,Matutino,Boa Vista,Cambará,,Via Pública,Roubo de veículo (automóvel),2.81240,-60.73158,bairro
+2022-02-20,Noturno,Boa Vista,Santa Tereza,,Estabelecimento comercial,Roubo de celular,2.82816,-60.73133,bairro
+2022-02-20,Noturno,Boa Vista,São Pedro,,Outro,Roubo de celular,2.82591,-60.66356,bairro
+2022-02-21,Madrugada,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-02-21,Matutino,Boa Vista,Senador Hélio Campos,,Estabelecimento comercial,Roubo de celular,2.79933,-60.75713,bairro
+2022-02-21,Noturno,Boa Vista,Bela Vista,,Via Pública,Roubo de celular,2.76995,-60.72557,bairro
+2022-02-21,Noturno,Rorainópolis,,,Via Pública,Roubo de celular,,,cidade
+2022-02-22,Matutino,Boa Vista,Buritis,,Via Pública,Roubo de celular,2.81662,-60.70835,bairro
+2022-02-22,Matutino,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-02-22,Noturno,Boa Vista,Buritis,,Residência,Roubo de celular,2.81662,-60.70835,bairro
+2022-02-22,Noturno,Mucajaí,,,Via Pública,Roubo de celular,,,cidade
+2022-02-22,Vespertino,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-02-22,Vespertino,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-02-22,Vespertino,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-02-22,Vespertino,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-02-22,Vespertino,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-02-23,Madrugada,Caracaraí,,,Residência,Roubo de celular,,,cidade
+2022-02-23,Matutino,Iracema,,,Estabelecimento comercial,Roubo de veículo (caminhão),,,cidade
+2022-02-25,Madrugada,Boa Vista,Cidade Satélite,,Residência,Roubo de celular,2.84632,-60.74836,bairro
+2022-02-25,Matutino,Boa Vista,Professora Araceli Souto Maior,,Via Pública,Roubo de celular,2.78677,-60.72340,bairro
+2022-02-25,Matutino,Boa Vista,Professora Araceli Souto Maior,,Zona Periurbana,Roubo de celular,2.78677,-60.72340,bairro
+2022-02-25,Noturno,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de celular,2.82365,-60.74130,bairro
+2022-02-25,Noturno,Bonfim,,,Residência,Roubo de celular,,,cidade
+2022-02-25,Vespertino,Boa Vista,Zona Rural,,Área Rural,Roubo de veículo (motocicleta),,,cidade
+2022-02-25,Vespertino,Mucajaí,,,Área Rural,Roubo de veículo (motocicleta),,,cidade
+2022-02-26,Madrugada,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-02-27,Madrugada,Boa Vista,Cidade Satélite,,Residência,Roubo de celular,2.84632,-60.74836,bairro
+2022-02-27,Madrugada,Boa Vista,Operário,,Via Pública,Roubo de celular,2.78505,-60.74960,bairro
+2022-02-27,Madrugada,Boa Vista,Operário,,Via Pública,Roubo de veículo (motocicleta),2.78505,-60.74960,bairro
+2022-02-27,Madrugada,Boa Vista,Pricumã,,Residência,Roubo de celular,2.80978,-60.69748,bairro
+2022-02-27,Madrugada,Boa Vista,Pricumã,,Residência,Roubo de veículo (automóvel),2.80978,-60.69748,bairro
+2022-02-27,Madrugada,Boa Vista,Santa Tereza,,Via Pública,Roubo de celular,2.82816,-60.73133,bairro
+2022-02-27,Madrugada,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-02-28,Madrugada,Boa Vista,São Vicente,,Outro,Roubo de celular,2.80918,-60.68169,bairro
+2022-02-28,Madrugada,Boa Vista,São Vicente,,Outro,Roubo de veículo (automóvel),2.80918,-60.68169,bairro
+2022-02-28,Matutino,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-02-28,Matutino,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-02-28,Noturno,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-02-28,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-02-28,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-02-28,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-03-01,Madrugada,Boa Vista,Caimbé,,Via Pública,Roubo de veículo (motocicleta),2.82483,-60.71741,bairro
+2022-03-01,Madrugada,Boa Vista,Treze de Setembro,,Estabelecimento comercial,Roubo de celular,2.79845,-60.68375,bairro
+2022-03-01,Noturno,Boa Vista,Dr. Silvio Botelho,,Residência,Roubo de celular,2.80071,-60.74238,bairro
+2022-03-01,Vespertino,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-03-01,Vespertino,Boa Vista,Centenário,,Residência,Roubo de celular,2.79563,-60.71096,bairro
+2022-03-01,Vespertino,Boa Vista,Centenário,,Residência,Roubo de celular,2.79563,-60.71096,bairro
+2022-03-02,Madrugada,Boa Vista,Nova Canaã,,Via Pública,Roubo de celular,2.81453,-60.74018,bairro
+2022-03-02,Madrugada,Boa Vista,Tancredo Neves,,Residência,Roubo de celular,2.82526,-60.72453,bairro
+2022-03-02,Madrugada,Boa Vista,Tancredo Neves,,Residência,Roubo de celular,2.82526,-60.72453,bairro
+2022-03-02,Noturno,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-03-03,Madrugada,Boa Vista,Conjunto Cidadão,,Residência,Roubo de celular,,,cidade
+2022-03-03,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-03-03,Madrugada,Pacaraima,,,Zona Urbana,Roubo de celular,,,cidade
+2022-03-03,Matutino,Boa Vista,Centenário,,Estabelecimento comercial,Roubo de celular,2.79563,-60.71096,bairro
+2022-03-03,Matutino,Boa Vista,Jardim Primavera,,Via Pública,Roubo de celular,2.82711,-60.73572,bairro
+2022-03-03,Noturno,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-03-03,Noturno,Boa Vista,Treze de Setembro,,Residência,Roubo de celular,2.79845,-60.68375,bairro
+2022-03-03,Vespertino,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-03-04,Madrugada,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),,Residência,Roubo de celular,2.75935,-60.74479,bairro
+2022-03-04,Madrugada,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),,Residência,Roubo de veículo (motocicleta),2.75935,-60.74479,bairro
+2022-03-04,Madrugada,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-03-04,Madrugada,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-03-04,Matutino,Boa Vista,Bela Vista,,Via Pública,Roubo de celular,2.76995,-60.72557,bairro
+2022-03-04,Matutino,Boa Vista,Operário,,Via Pública,Roubo de veículo (motocicleta),2.78505,-60.74960,bairro
+2022-03-04,Matutino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-03-04,Vespertino,Boa Vista,Jóquei Clube,,Estabelecimento comercial,Roubo de celular,2.80385,-60.72297,bairro
+2022-03-04,Vespertino,Boa Vista,Jóquei Clube,,Via Pública,Roubo de celular,2.80385,-60.72297,bairro
+2022-03-04,Vespertino,Boa Vista,São Vicente,,Residência,Roubo de celular,2.80918,-60.68169,bairro
+2022-03-05,Madrugada,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-03-05,Matutino,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-03-05,Matutino,Boa Vista,Operário,,Residência,Roubo de celular,2.78505,-60.74960,bairro
+2022-03-05,Matutino,Boa Vista,Operário,,Residência,Roubo de veículo (motocicleta),2.78505,-60.74960,bairro
+2022-03-05,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-03-05,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-03-05,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-03-05,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-03-05,Noturno,Pacaraima,,,Zona Urbana,Roubo de celular,,,cidade
+2022-03-06,Noturno,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-03-06,Noturno,Boa Vista,Centro,,Instituição Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-03-07,Madrugada,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-03-07,Noturno,Boa Vista,Trinta e um de Março,,Residência,Roubo de celular,2.83948,-60.67126,bairro
+2022-03-10,Noturno,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-03-10,Vespertino,Boa Vista,São Francisco,,Outro,Roubo de celular,2.83265,-60.67485,bairro
+2022-03-11,Matutino,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-03-13,Madrugada,Boa Vista,Cinturão Verde,,Residência,Roubo de celular,2.80266,-60.70640,bairro
+2022-03-13,Madrugada,Boa Vista,Operário,,Residência,Roubo de celular,2.78505,-60.74960,bairro
+2022-03-13,Madrugada,Boa Vista,Operário,,Residência,Roubo de celular,2.78505,-60.74960,bairro
+2022-03-13,Madrugada,Boa Vista,Operário,,Residência,Roubo de veículo (automóvel),2.78505,-60.74960,bairro
+2022-03-13,Madrugada,Boa Vista,Operário,,Residência,Roubo de veículo (automóvel),2.78505,-60.74960,bairro
+2022-03-13,Matutino,Boa Vista,Liberdade,,Estabelecimento comercial,Roubo de celular,2.82066,-60.70045,bairro
+2022-03-13,Noturno,Boa Vista,Caimbé,,Via Pública,Roubo de celular,2.82483,-60.71741,bairro
+2022-03-13,Noturno,Boa Vista,Nossa Senhora Aparecida (Aparecida),,Via Pública,Roubo de celular,2.83736,-60.66453,bairro
+2022-03-13,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-03-13,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-03-13,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-03-13,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-03-13,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-03-13,Noturno,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-03-13,Noturno,Boa Vista,Zona Rural,,Via Pública,Roubo de celular,,,cidade
+2022-03-13,Vespertino,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-03-14,Noturno,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-03-14,Noturno,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-03-15,Matutino,Boa Vista,Dr. Silvio Botelho,,Via Pública,Roubo de celular,2.80071,-60.74238,bairro
+2022-03-15,Matutino,Boa Vista,Dr. Silvio Botelho,,Via Pública,Roubo de veículo (automóvel),2.80071,-60.74238,bairro
+2022-03-15,Noturno,Boa Vista,Nossa Senhora Aparecida (Aparecida),,Via Pública,Roubo de celular,2.83736,-60.66453,bairro
+2022-03-15,Noturno,Boa Vista,Pricumã,,Via Pública,Roubo de celular,2.80978,-60.69748,bairro
+2022-03-15,Vespertino,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-03-16,Madrugada,Boa Vista,Dos Estados,,Via Pública,Roubo de celular,2.84554,-60.66979,bairro
+2022-03-16,Madrugada,Boa Vista,Dos Estados,,Via Pública,Roubo de veículo (motocicleta),2.84554,-60.66979,bairro
+2022-03-16,Noturno,Boa Vista,Dos Estados,,Via Pública,Roubo de celular,2.84554,-60.66979,bairro
+2022-03-16,Noturno,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-03-16,Noturno,Boa Vista,Professora Araceli Souto Maior,,Via Pública,Roubo de celular,2.78677,-60.72340,bairro
+2022-03-16,Noturno,Bonfim,,,Via Pública,Roubo de celular,,,cidade
+2022-03-16,Vespertino,Boa Vista,Centenário,,Residência,Roubo de celular,2.79563,-60.71096,bairro
+2022-03-16,Vespertino,Boa Vista,Centenário,,Residência,Roubo de celular,2.79563,-60.71096,bairro
+2022-03-16,Vespertino,Boa Vista,Centenário,,Residência,Roubo de veículo (motocicleta),2.79563,-60.71096,bairro
+2022-03-16,Vespertino,Boa Vista,Centenário,,Residência,Roubo de veículo (motocicleta),2.79563,-60.71096,bairro
+2022-03-16,Vespertino,Boa Vista,Jardim Tropical,,Residência,Roubo de celular,2.79532,-60.73513,bairro
+2022-03-16,Vespertino,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-03-16,Vespertino,Boa Vista,União,,Via Pública,Roubo de celular,2.84391,-60.72980,bairro
+2022-03-16,Vespertino,Boa Vista,União,,Via Pública,Roubo de veículo (motocicleta),2.84391,-60.72980,bairro
+2022-03-17,Madrugada,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-03-17,Madrugada,Boa Vista,Santa Luzia,,Residência,Roubo de celular,2.80879,-60.75527,bairro
+2022-03-18,Noturno,Boa Vista,Buritis,,Via Pública,Roubo de celular,2.81662,-60.70835,bairro
+2022-03-18,Noturno,Boa Vista,Laura Moreira (Cruviana),,Residência,Roubo de celular,2.79997,-60.77695,bairro
+2022-03-18,Noturno,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-03-19,Madrugada,Boa Vista,Equatorial,,Residência,Roubo de celular,2.81685,-60.76644,bairro
+2022-03-19,Madrugada,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-03-19,Madrugada,Caracaraí,,,Residência,Roubo de celular,,,cidade
+2022-03-19,Madrugada,Caracaraí,,,Residência,Roubo de celular,,,cidade
+2022-03-19,Madrugada,Caracaraí,,,Via Pública,Roubo de celular,,,cidade
+2022-03-19,Noturno,Boa Vista,Cauamé,,Via Pública,Roubo de celular,2.85054,-60.71401,bairro
+2022-03-19,Noturno,Boa Vista,Santa Luzia,,Via Pública,Roubo de celular,2.80879,-60.75527,bairro
+2022-03-20,Madrugada,Boa Vista,Mecejana,,Via Pública,Roubo de celular,2.82377,-60.68955,bairro
+2022-03-20,Matutino,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-03-20,Matutino,Boa Vista,Jardim Floresta,,Via Pública,Roubo de celular,2.83052,-60.70650,bairro
+2022-03-20,Matutino,Boa Vista,Pricumã,,Via Pública,Roubo de celular,2.80978,-60.69748,bairro
+2022-03-20,Noturno,Boa Vista,Equatorial,,Residência,Roubo de celular,2.81685,-60.76644,bairro
+2022-03-20,Noturno,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-03-21,Madrugada,Boa Vista,Santa Luzia,,Via Pública,Roubo de celular,2.80879,-60.75527,bairro
+2022-03-21,Noturno,Boa Vista,Cambará,,Estabelecimento comercial,Roubo de celular,2.81240,-60.73158,bairro
+2022-03-21,Noturno,Boa Vista,Cambará,,Estabelecimento comercial,Roubo de veículo (motocicleta),2.81240,-60.73158,bairro
+2022-03-21,Noturno,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-03-21,Vespertino,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-03-22,Noturno,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-03-22,Noturno,Boa Vista,Tancredo Neves,,Outro,Roubo de celular,2.82526,-60.72453,bairro
+2022-03-22,Vespertino,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-03-23,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-03-23,Matutino,Boa Vista,Caimbé,,Via Pública,Roubo de celular,2.82483,-60.71741,bairro
+2022-03-23,Noturno,Boa Vista,Cauamé,,Via Pública,Roubo de celular,2.85054,-60.71401,bairro
+2022-03-23,Vespertino,Boa Vista,Nova Canaã,,Via Pública,Roubo de celular,2.81453,-60.74018,bairro
+2022-03-24,Madrugada,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-03-24,Madrugada,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-03-24,Madrugada,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-03-24,Madrugada,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-03-24,Madrugada,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-03-24,Matutino,Boa Vista,Buritis,,Via Pública,Roubo de celular,2.81662,-60.70835,bairro
+2022-03-25,Noturno,Boa Vista,Cambará,,Via Pública,Roubo de celular,2.81240,-60.73158,bairro
+2022-03-25,Noturno,Boa Vista,Cambará,,Via Pública,Roubo de veículo (motocicleta),2.81240,-60.73158,bairro
+2022-03-25,Noturno,Boa Vista,Cinturão Verde,,Via Pública,Roubo de celular,2.80266,-60.70640,bairro
+2022-03-25,Vespertino,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-03-26,Madrugada,Boa Vista,Buritis,,Via Pública,Roubo de veículo (automóvel),2.81662,-60.70835,bairro
+2022-03-26,Noturno,Boa Vista,Centro,,Em veículo,Roubo de celular,2.82047,-60.67173,bairro
+2022-03-27,Madrugada,Boa Vista,Jardim Primavera,,Zona Urbana,Roubo de veículo (motocicleta),2.82711,-60.73572,bairro
+2022-03-27,Matutino,Boa Vista,Caranã,,Outro,Roubo de celular,2.84229,-60.72033,bairro
+2022-03-27,Noturno,Boa Vista,,,Via Pública,Roubo de celular,,,cidade
+2022-03-27,Noturno,Boa Vista,Centro,,Residência,Roubo de celular,2.82047,-60.67173,bairro
+2022-03-27,Noturno,Boa Vista,Jóquei Clube,,Via Pública,Roubo de celular,2.80385,-60.72297,bairro
+2022-03-27,Vespertino,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-03-28,Matutino,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-03-29,Matutino,Boa Vista,Cambará,,Via Pública,Roubo de celular,2.81240,-60.73158,bairro
+2022-03-30,Noturno,Boa Vista,União,,Residência,Roubo de celular,2.84391,-60.72980,bairro
+2022-03-30,Vespertino,Pacaraima,,,Via Pública,Roubo de celular,,,cidade
+2022-03-31,Madrugada,Caracaraí,,,Via Pública,Roubo de celular,,,cidade
+2022-03-31,Noturno,Boa Vista,Zona Rural,,Via Pública,Roubo de celular,,,cidade
+2022-04-01,Matutino,Boa Vista,Cidade Satélite,,Via Pública,Roubo de celular,2.84632,-60.74836,bairro
+2022-04-01,Vespertino,Boa Vista,Centenário,,Terminal de ônibus,Roubo de celular,2.79563,-60.71096,bairro
+2022-04-01,Vespertino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-04-02,Noturno,Boa Vista,Caimbé,,Via Pública,Roubo de celular,2.82483,-60.71741,bairro
+2022-04-02,Noturno,Boa Vista,Nova Cidade,,Via Pública,Roubo de celular,2.76600,-60.73494,bairro
+2022-04-02,Noturno,Boa Vista,Nova Cidade,,Via Pública,Roubo de veículo (motocicleta),2.76600,-60.73494,bairro
+2022-04-02,Noturno,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-04-02,Vespertino,Pacaraima,,,"Limites, Divisas e Fronteiras",Roubo de celular,,,cidade
+2022-04-03,Noturno,Boa Vista,Equatorial,,Residência,Roubo de celular,2.81685,-60.76644,bairro
+2022-04-04,Madrugada,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de celular,2.82365,-60.74130,bairro
+2022-04-04,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-04-04,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-04-04,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-04-04,Madrugada,Pacaraima,,,Residência,Roubo de celular,,,cidade
+2022-04-04,Vespertino,Boa Vista,Nova Canaã,,Via Pública,Roubo de celular,2.81453,-60.74018,bairro
+2022-04-05,Vespertino,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-04-06,Noturno,Boa Vista,Asa Branca,,Via Pública,Roubo de veículo (motocicleta),2.81329,-60.72065,bairro
+2022-04-06,Noturno,Boa Vista,Jardim Floresta,,Via Pública,Roubo de celular,2.83052,-60.70650,bairro
+2022-04-06,Vespertino,Boa Vista,Dr. Silvio Leite,,Residência,Roubo de celular,2.82365,-60.74130,bairro
+2022-04-07,Matutino,Boa Vista,Cauamé,,Via Pública,Roubo de celular,2.85054,-60.71401,bairro
+2022-04-07,Matutino,Boa Vista,Centenário,,Estabelecimentos de saúde,Roubo de celular,2.79563,-60.71096,bairro
+2022-04-07,Matutino,Boa Vista,Centro,,Residência,Roubo de celular,2.82047,-60.67173,bairro
+2022-04-07,Noturno,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-04-07,Noturno,Caracaraí,,,Via Pública,Roubo de celular,,,cidade
+2022-04-07,Noturno,Caracaraí,,,Via Pública,Roubo de veículo (motocicleta),,,cidade
+2022-04-07,Vespertino,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-04-08,Vespertino,Boa Vista,Nova Cidade,,Residência,Roubo de celular,2.76600,-60.73494,bairro
+2022-04-08,Vespertino,Boa Vista,Olímpico,,Via Pública,Roubo de celular,2.80471,-60.73479,bairro
+2022-04-08,Vespertino,Boa Vista,São Bento,,Residência,Roubo de celular,2.78294,-60.71192,bairro
+2022-04-09,Madrugada,Boa Vista,Caçari,,Estabelecimento comercial,Roubo de celular,2.84894,-60.65241,bairro
+2022-04-09,Madrugada,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-04-09,Madrugada,Rorainópolis,,,Via Pública,Roubo de celular,,,cidade
+2022-04-09,Matutino,Boa Vista,Nova Canaã,,Via Pública,Roubo de celular,2.81453,-60.74018,bairro
+2022-04-09,Matutino,Boa Vista,Nova Canaã,,Via Pública,Roubo de veículo (motocicleta),2.81453,-60.74018,bairro
+2022-04-09,Noturno,Boa Vista,Jardim Caranã,,Estabelecimento comercial,Roubo de celular,2.85332,-60.72406,bairro
+2022-04-09,Noturno,Boa Vista,Jardim Primavera,,Estabelecimento comercial,Roubo de celular,2.82711,-60.73572,bairro
+2022-04-09,Noturno,Boa Vista,Jóquei Clube,,Via Pública,Roubo de celular,2.80385,-60.72297,bairro
+2022-04-09,Noturno,Boa Vista,Nova Cidade,,Residência,Roubo de celular,2.76600,-60.73494,bairro
+2022-04-09,Noturno,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-04-09,Noturno,Boa Vista,Raiar do Sol,,Via Pública,Roubo de veículo (automóvel),2.77798,-60.72355,bairro
+2022-04-09,Noturno,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-04-10,Madrugada,Boa Vista,Caçari,,Via Pública,Roubo de celular,2.84894,-60.65241,bairro
+2022-04-10,Madrugada,Boa Vista,Caçari,,Via Pública,Roubo de celular,2.84894,-60.65241,bairro
+2022-04-10,Madrugada,Boa Vista,Caçari,,Via Pública,Roubo de veículo (motocicleta),2.84894,-60.65241,bairro
+2022-04-10,Noturno,Boa Vista,Cauamé,,Via Pública,Roubo de celular,2.85054,-60.71401,bairro
+2022-04-10,Noturno,Boa Vista,Jardim Tropical,,Via Pública,Roubo de celular,2.79532,-60.73513,bairro
+2022-04-10,Noturno,Boa Vista,Jardim Tropical,,Via Pública,Roubo de celular,2.79532,-60.73513,bairro
+2022-04-10,Noturno,Boa Vista,Jardim Tropical,,Via Pública,Roubo de veículo (motocicleta),2.79532,-60.73513,bairro
+2022-04-10,Noturno,Boa Vista,Jardim Tropical,,Via Pública,Roubo de veículo (motocicleta),2.79532,-60.73513,bairro
+2022-04-11,Madrugada,Boa Vista,Asa Branca,,Estabelecimento comercial,Roubo de celular,2.81329,-60.72065,bairro
+2022-04-11,Noturno,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),,Residência,Roubo de celular,2.75935,-60.74479,bairro
+2022-04-11,Noturno,Boa Vista,Mecejana,,Estabelecimento de diversão coletiva,Roubo de celular,2.82377,-60.68955,bairro
+2022-04-11,Noturno,Boa Vista,Nova Cidade,,Via Pública,Roubo de celular,2.76600,-60.73494,bairro
+2022-04-11,Noturno,Boa Vista,União,,Via Pública,Roubo de celular,2.84391,-60.72980,bairro
+2022-04-12,Matutino,Boa Vista,Nova Canaã,,Via Pública,Roubo de celular,2.81453,-60.74018,bairro
+2022-04-12,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-04-12,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-04-12,Noturno,Boa Vista,Tancredo Neves,,Residência,Roubo de celular,2.82526,-60.72453,bairro
+2022-04-14,Madrugada,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),,Via Pública,Roubo de celular,2.75935,-60.74479,bairro
+2022-04-14,Madrugada,Boa Vista,Nova Cidade,,Residência,Roubo de celular,2.76600,-60.73494,bairro
+2022-04-14,Madrugada,Boa Vista,Nova Cidade,,Residência,Roubo de veículo (motocicleta),2.76600,-60.73494,bairro
+2022-04-14,Matutino,Boa Vista,Nova Cidade,,Residência,Roubo de veículo (automóvel),2.76600,-60.73494,bairro
+2022-04-15,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-04-15,Noturno,Boa Vista,Conjunto Cidadão,,Via Pública,Roubo de celular,,,cidade
+2022-04-15,Vespertino,Boa Vista,Centro,,Estabelecimentos de saúde,Roubo de celular,2.82047,-60.67173,bairro
+2022-04-15,Vespertino,Boa Vista,Cidade Satélite,,Igarapé,Roubo de celular,2.84632,-60.74836,bairro
+2022-04-15,Vespertino,Boa Vista,Professora Araceli Souto Maior,,Via Pública,Roubo de celular,2.78677,-60.72340,bairro
+2022-04-16,Matutino,Boa Vista,Zona Rural,,Estabelecimentos de saúde,Roubo de celular,,,cidade
+2022-04-16,Noturno,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-04-16,Noturno,Pacaraima,,,Via Pública,Roubo de celular,,,cidade
+2022-04-16,Vespertino,Boa Vista,Aeroporto,,Via Pública,Roubo de celular,2.83986,-60.70639,bairro
+2022-04-17,Noturno,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-04-17,Noturno,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),,Residência,Roubo de celular,2.75935,-60.74479,bairro
+2022-04-17,Noturno,Boa Vista,Professora Araceli Souto Maior,,Via Pública,Roubo de celular,2.78677,-60.72340,bairro
+2022-04-17,Vespertino,Boa Vista,Jóquei Clube,,Residência,Roubo de celular,2.80385,-60.72297,bairro
+2022-04-18,Madrugada,Boa Vista,Pricumã,,Estabelecimento comercial,Roubo de celular,2.80978,-60.69748,bairro
+2022-04-18,Noturno,Boa Vista,Treze de Setembro,,Estabelecimento comercial,Roubo de celular,2.79845,-60.68375,bairro
+2022-04-19,Noturno,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-04-19,Noturno,Boa Vista,Asa Branca,,Via Pública,Roubo de veículo (motocicleta),2.81329,-60.72065,bairro
+2022-04-20,Madrugada,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de celular,2.82365,-60.74130,bairro
+2022-04-20,Madrugada,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de veículo (motocicleta),2.82365,-60.74130,bairro
+2022-04-20,Madrugada,Boa Vista,Pricumã,,Via Pública,Roubo de celular,2.80978,-60.69748,bairro
+2022-04-20,Madrugada,Boa Vista,Pricumã,,Via Pública,Roubo de celular,2.80978,-60.69748,bairro
+2022-04-20,Matutino,Boa Vista,Asa Branca,,Via Pública,Roubo de veículo (motocicleta),2.81329,-60.72065,bairro
+2022-04-20,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-04-20,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-04-20,Vespertino,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-04-21,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-04-21,Madrugada,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-04-21,Matutino,Boa Vista,Alvorada,,Residência,Roubo de celular,2.81943,-60.75088,bairro
+2022-04-21,Noturno,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-04-21,Vespertino,Boa Vista,Caimbé,,Via Pública,Roubo de celular,2.82483,-60.71741,bairro
+2022-04-22,Matutino,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-04-22,Noturno,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-04-22,Noturno,Boa Vista,Caranã,,Via Pública,Roubo de veículo (motocicleta),2.84229,-60.72033,bairro
+2022-04-23,Madrugada,Boa Vista,Jóquei Clube,,Residência,Roubo de celular,2.80385,-60.72297,bairro
+2022-04-23,Noturno,Mucajaí,,,Via Pública,Roubo de celular,,,cidade
+2022-04-23,Noturno,Mucajaí,,,Zona Urbana,Roubo de celular,,,cidade
+2022-04-23,Vespertino,Boa Vista,São Bento,,Residência,Roubo de celular,2.78294,-60.71192,bairro
+2022-04-23,Vespertino,Boa Vista,União,,Via Pública,Roubo de celular,2.84391,-60.72980,bairro
+2022-04-24,Matutino,Boa Vista,Santa Tereza,,Outro,Roubo de veículo (automóvel),2.82816,-60.73133,bairro
+2022-04-24,Matutino,Caracaraí,,,Estabelecimento comercial,Roubo de celular,,,cidade
+2022-04-24,Noturno,Boa Vista,Jóquei Clube,,Residência,Roubo de celular,2.80385,-60.72297,bairro
+2022-04-25,Madrugada,Boa Vista,Liberdade,,Residência,Roubo de celular,2.82066,-60.70045,bairro
+2022-04-25,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-04-25,Matutino,Boa Vista,Dr. Silvio Botelho,,Residência,Roubo de celular,2.80071,-60.74238,bairro
+2022-04-25,Matutino,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-04-25,Matutino,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-04-25,Noturno,Boa Vista,Nova Cidade,,Residência,Roubo de celular,2.76600,-60.73494,bairro
+2022-04-25,Noturno,Boa Vista,Treze de Setembro,,Terminal de ônibus,Roubo de celular,2.79845,-60.68375,bairro
+2022-04-25,Vespertino,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-04-26,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-04-26,Noturno,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-04-27,Madrugada,Boa Vista,Jardim Primavera,,Via Pública,Roubo de celular,2.82711,-60.73572,bairro
+2022-04-27,Matutino,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-04-27,Vespertino,Cantá,,,Via Pública,Roubo de celular,,,cidade
+2022-04-28,Madrugada,Boa Vista,Operário,,Residência,Roubo de celular,2.78505,-60.74960,bairro
+2022-04-28,Matutino,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de celular,2.82365,-60.74130,bairro
+2022-04-28,Noturno,Caracaraí,,,Via Pública,Roubo de celular,,,cidade
+2022-04-28,Vespertino,Boa Vista,Alvorada,,Via Pública,Roubo de veículo (motocicleta),2.81943,-60.75088,bairro
+2022-04-28,Vespertino,Boa Vista,Olímpico,,Via Pública,Roubo de veículo (motocicleta),2.80471,-60.73479,bairro
+2022-04-28,Vespertino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-04-28,Vespertino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-04-29,Matutino,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-04-29,Noturno,Boa Vista,Calunga,,Via Pública,Roubo de celular,2.80587,-60.67531,bairro
+2022-04-29,Vespertino,Boa Vista,São Francisco,,Via Pública,Roubo de celular,2.83265,-60.67485,bairro
+2022-04-30,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-04-30,Matutino,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-04-30,Noturno,Boa Vista,Cidade Satélite,,Via Pública,Roubo de celular,2.84632,-60.74836,bairro
+2022-04-30,Noturno,Boa Vista,Treze de Setembro,,Via Pública,Roubo de veículo (motocicleta),2.79845,-60.68375,bairro
+2022-04-30,Noturno,Boa Vista,Treze de Setembro,,Via Pública,Roubo de veículo (motocicleta),2.79845,-60.68375,bairro
+2022-05-01,Matutino,Boa Vista,Nova Cidade,,Outro,Roubo de celular,2.76600,-60.73494,bairro
+2022-05-01,Noturno,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-05-01,Noturno,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-05-01,Noturno,Rorainópolis,,,Via Pública,Roubo de celular,,,cidade
+2022-05-02,Matutino,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-05-02,Noturno,Boa Vista,Cinturão Verde,,Via Pública,Roubo de celular,2.80266,-60.70640,bairro
+2022-05-02,Noturno,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-05-02,Noturno,Rorainópolis,,,Via Pública,Roubo de celular,,,cidade
+2022-05-02,Vespertino,Boa Vista,Santa Tereza,,Via Pública,Roubo de celular,2.82816,-60.73133,bairro
+2022-05-03,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-05-03,Matutino,Boa Vista,Dr. Silvio Botelho,,Via Pública,Roubo de celular,2.80071,-60.74238,bairro
+2022-05-03,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-05-04,Noturno,Boa Vista,Liberdade,,Residência,Roubo de celular,2.82066,-60.70045,bairro
+2022-05-04,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-05-04,Vespertino,Boa Vista,Pintolândia,,Outro,Roubo de celular,2.80800,-60.74617,bairro
+2022-05-05,Noturno,Boa Vista,Cauamé,,Via Pública,Roubo de celular,2.85054,-60.71401,bairro
+2022-05-05,Noturno,Mucajaí,,,Via Pública,Roubo de celular,,,cidade
+2022-05-05,Noturno,Mucajaí,,,Via Pública,Roubo de veículo (motocicleta),,,cidade
+2022-05-05,Vespertino,Boa Vista,Calunga,,Obra/Construção civil,Roubo de celular,2.80587,-60.67531,bairro
+2022-05-06,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-05-06,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de veículo (automóvel),2.77798,-60.72355,bairro
+2022-05-07,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-05-07,Madrugada,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-05-07,Madrugada,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-05-07,Madrugada,Boa Vista,São Vicente,,Estabelecimento comercial,Roubo de celular,2.80918,-60.68169,bairro
+2022-05-07,Matutino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-05-07,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-05-07,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-05-07,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-05-07,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-05-07,Vespertino,Boa Vista,Cidade Satélite,,Via Pública,Roubo de celular,2.84632,-60.74836,bairro
+2022-05-08,Madrugada,Boa Vista,Caçari,,Estabelecimento de diversão coletiva,Roubo de celular,2.84894,-60.65241,bairro
+2022-05-08,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-05-08,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de veículo (motocicleta),2.77798,-60.72355,bairro
+2022-05-08,Matutino,Boa Vista,Centro,,Terminal de ônibus,Roubo de celular,2.82047,-60.67173,bairro
+2022-05-08,Matutino,Boa Vista,Treze de Setembro,,Via Pública,Roubo de veículo (motocicleta),2.79845,-60.68375,bairro
+2022-05-08,Vespertino,Boa Vista,Mecejana,,Via Pública,Roubo de celular,2.82377,-60.68955,bairro
+2022-05-09,Matutino,Boa Vista,Senador Hélio Campos,,Estabelecimento comercial,Roubo de celular,2.79933,-60.75713,bairro
+2022-05-09,Matutino,Boa Vista,União,,Via Pública,Roubo de veículo (motocicleta),2.84391,-60.72980,bairro
+2022-05-11,Noturno,Boa Vista,Centenário,,Zona Urbana,Roubo de celular,2.79563,-60.71096,bairro
+2022-05-11,Vespertino,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-05-12,Noturno,Boa Vista,Santa Tereza,,Outro,Roubo de celular,2.82816,-60.73133,bairro
+2022-05-13,Madrugada,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-05-13,Madrugada,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-05-13,Madrugada,Boa Vista,Centenário,,Via Pública,Roubo de veículo (automóvel),2.79563,-60.71096,bairro
+2022-05-13,Noturno,Boa Vista,Bela Vista,,Via Pública,Roubo de celular,2.76995,-60.72557,bairro
+2022-05-13,Noturno,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-05-13,Vespertino,Boa Vista,Nova Cidade,,Via Pública,Roubo de celular,2.76600,-60.73494,bairro
+2022-05-13,Vespertino,Boa Vista,Paraviana,,Via Pública,Roubo de celular,2.85913,-60.66283,bairro
+2022-05-14,Madrugada,Boa Vista,Caçari,,Via Pública,Roubo de celular,2.84894,-60.65241,bairro
+2022-05-14,Madrugada,Boa Vista,Laura Moreira (Cruviana),,Residência,Roubo de celular,2.79997,-60.77695,bairro
+2022-05-14,Madrugada,Boa Vista,Laura Moreira (Cruviana),,Residência,Roubo de veículo (automóvel),2.79997,-60.77695,bairro
+2022-05-14,Madrugada,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-05-14,Madrugada,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-05-14,Vespertino,Boa Vista,Jóquei Clube,,Residência,Roubo de celular,2.80385,-60.72297,bairro
+2022-05-14,Vespertino,Caracaraí,,,Via Pública,Roubo de celular,,,cidade
+2022-05-15,Matutino,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-05-15,Noturno,Boa Vista,Buritis,,Residência,Roubo de celular,2.81662,-60.70835,bairro
+2022-05-15,Noturno,Boa Vista,Buritis,,Residência,Roubo de celular,2.81662,-60.70835,bairro
+2022-05-16,Matutino,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-05-16,Vespertino,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-05-17,Noturno,Boa Vista,Centenário,,Residência,Roubo de celular,2.79563,-60.71096,bairro
+2022-05-18,Vespertino,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-05-18,Vespertino,Boa Vista,Pintolândia,,Outro,Roubo de celular,2.80800,-60.74617,bairro
+2022-05-19,Madrugada,Boa Vista,Pricumã,,Residência,Roubo de celular,2.80978,-60.69748,bairro
+2022-05-19,Madrugada,Boa Vista,Pricumã,,Residência,Roubo de veículo (automóvel),2.80978,-60.69748,bairro
+2022-05-19,Madrugada,Boa Vista,Pricumã,,Residência,Roubo de veículo (automóvel),2.80978,-60.69748,bairro
+2022-05-19,Noturno,Boa Vista,São Bento,,Residência,Roubo de celular,2.78294,-60.71192,bairro
+2022-05-19,Noturno,Boa Vista,São Bento,,Residência,Roubo de veículo (motocicleta),2.78294,-60.71192,bairro
+2022-05-19,Vespertino,Boa Vista,Jóquei Clube,,Via Pública,Roubo de celular,2.80385,-60.72297,bairro
+2022-05-20,Madrugada,Boa Vista,Caranã,,Via Pública,Roubo de veículo (motocicleta),2.84229,-60.72033,bairro
+2022-05-20,Matutino,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de celular,2.82365,-60.74130,bairro
+2022-05-20,Noturno,Boa Vista,Senador Hélio Campos,,Zona Urbana,Roubo de celular,2.79933,-60.75713,bairro
+2022-05-20,Noturno,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-05-20,Vespertino,Boa Vista,Professora Araceli Souto Maior,,Via Pública,Roubo de celular,2.78677,-60.72340,bairro
+2022-05-21,Matutino,Pacaraima,,,Zona Urbana,Roubo de celular,,,cidade
+2022-05-21,Noturno,Boa Vista,Caçari,,Outro,Roubo de celular,2.84894,-60.65241,bairro
+2022-05-22,Madrugada,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-05-22,Noturno,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-05-23,Madrugada,Boa Vista,Alvorada,,Residência,Roubo de celular,2.81943,-60.75088,bairro
+2022-05-23,Noturno,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-05-24,Madrugada,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-05-24,Matutino,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-05-24,Noturno,Boa Vista,Jóquei Clube,,Via Pública,Roubo de celular,2.80385,-60.72297,bairro
+2022-05-24,Vespertino,Boa Vista,Olímpico,,Residência,Roubo de celular,2.80471,-60.73479,bairro
+2022-05-24,Vespertino,Boa Vista,Olímpico,,Residência,Roubo de veículo (motocicleta),2.80471,-60.73479,bairro
+2022-05-25,Matutino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-05-25,Noturno,Boa Vista,Cidade Satélite,,Outro,Roubo de celular,2.84632,-60.74836,bairro
+2022-05-26,Madrugada,Boa Vista,Cinturão Verde,,Outro,Roubo de celular,2.80266,-60.70640,bairro
+2022-05-26,Madrugada,Boa Vista,Cinturão Verde,,Outro,Roubo de veículo (automóvel),2.80266,-60.70640,bairro
+2022-05-26,Matutino,Boa Vista,Pintolândia,,Residência,Roubo de celular,2.80800,-60.74617,bairro
+2022-05-26,Matutino,Boa Vista,Pintolândia,,Residência,Roubo de veículo (motocicleta),2.80800,-60.74617,bairro
+2022-05-26,Matutino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-05-26,Noturno,Mucajaí,,,Zona Urbana,Roubo de celular,,,cidade
+2022-05-27,Madrugada,Boa Vista,Centro,,Estabelecimento comercial,Roubo de celular,2.82047,-60.67173,bairro
+2022-05-27,Madrugada,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-05-27,Matutino,Boa Vista,Santa Luzia,,Via Pública,Roubo de celular,2.80879,-60.75527,bairro
+2022-05-27,Matutino,Boa Vista,Santa Luzia,,Via Pública,Roubo de veículo (motocicleta),2.80879,-60.75527,bairro
+2022-05-27,Noturno,Boa Vista,Nova Cidade,,Via Pública,Roubo de celular,2.76600,-60.73494,bairro
+2022-05-28,Madrugada,Boa Vista,São Vicente,,Zona Urbana,Roubo de celular,2.80918,-60.68169,bairro
+2022-05-28,Noturno,Pacaraima,,,Residência,Roubo de celular,,,cidade
+2022-05-28,Vespertino,Boa Vista,Cinturão Verde,,Estabelecimento comercial,Roubo de celular,2.80266,-60.70640,bairro
+2022-05-28,Vespertino,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-05-29,Madrugada,Boa Vista,Buritis,,Residência,Roubo de celular,2.81662,-60.70835,bairro
+2022-05-29,Madrugada,Boa Vista,Buritis,,Residência,Roubo de veículo (automóvel),2.81662,-60.70835,bairro
+2022-05-29,Madrugada,Boa Vista,Santa Tereza,,Via Pública,Roubo de celular,2.82816,-60.73133,bairro
+2022-05-29,Madrugada,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-05-29,Matutino,Boa Vista,Alvorada,,Residência,Roubo de celular,2.81943,-60.75088,bairro
+2022-05-29,Matutino,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-05-29,Matutino,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-05-29,Noturno,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-05-29,Noturno,Boa Vista,Raiar do Sol,,Outro,Roubo de celular,2.77798,-60.72355,bairro
+2022-05-30,Madrugada,Boa Vista,Centro,,Outro,Roubo de celular,2.82047,-60.67173,bairro
+2022-05-30,Madrugada,Boa Vista,Nova Canaã,,Estabelecimento de ensino,Roubo de celular,2.81453,-60.74018,bairro
+2022-05-30,Vespertino,Boa Vista,Equatorial,,Residência,Roubo de celular,2.81685,-60.76644,bairro
+2022-05-31,Madrugada,Boa Vista,Centro,,Outro,Roubo de celular,2.82047,-60.67173,bairro
+2022-05-31,Noturno,Rorainópolis,,,Zona Urbana,Roubo de celular,,,cidade
+2022-05-31,Vespertino,Boa Vista,Dr. Silvio Leite,,Residência,Roubo de celular,2.82365,-60.74130,bairro
+2022-05-31,Vespertino,Boa Vista,Dr. Silvio Leite,,Residência,Roubo de celular,2.82365,-60.74130,bairro
+2022-05-31,Vespertino,Boa Vista,Dr. Silvio Leite,,Residência,Roubo de veículo (automóvel),2.82365,-60.74130,bairro
+2022-05-31,Vespertino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-06-01,Matutino,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-06-01,Noturno,Boa Vista,Santa Tereza,,Residência,Roubo de celular,2.82816,-60.73133,bairro
+2022-06-01,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-06-01,Vespertino,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-06-02,Madrugada,Boa Vista,Cidade Satélite,,Residência,Roubo de celular,2.84632,-60.74836,bairro
+2022-06-02,Matutino,Boa Vista,Jóquei Clube,,Via Pública,Roubo de celular,2.80385,-60.72297,bairro
+2022-06-02,Matutino,Rorainópolis,,,Outro,Roubo de celular,,,cidade
+2022-06-02,Noturno,Boa Vista,Centro,,Outro,Roubo de celular,2.82047,-60.67173,bairro
+2022-06-02,Vespertino,Mucajaí,,,Via Pública,Roubo de celular,,,cidade
+2022-06-03,Madrugada,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-06-03,Noturno,Boa Vista,Laura Moreira (Cruviana),,Residência,Roubo de veículo (motocicleta),2.79997,-60.77695,bairro
+2022-06-04,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-06-04,Vespertino,Boa Vista,Nova Cidade,,Via Pública,Roubo de celular,2.76600,-60.73494,bairro
+2022-06-05,Madrugada,Boa Vista,Piscicultura,,Zona Urbana,Roubo de celular,2.83530,-60.73360,bairro
+2022-06-05,Madrugada,Boa Vista,Piscicultura,,Zona Urbana,Roubo de veículo (automóvel),2.83530,-60.73360,bairro
+2022-06-05,Madrugada,Boa Vista,Pricumã,,Residência,Roubo de celular,2.80978,-60.69748,bairro
+2022-06-05,Matutino,Boa Vista,Santa Tereza,,Via Pública,Roubo de celular,2.82816,-60.73133,bairro
+2022-06-05,Matutino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-06-05,Noturno,Boa Vista,São Bento,,Residência,Roubo de celular,2.78294,-60.71192,bairro
+2022-06-06,Matutino,Boa Vista,Caranã,,Estabelecimento comercial,Roubo de celular,2.84229,-60.72033,bairro
+2022-06-06,Matutino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-06-06,Matutino,Boa Vista,São Pedro,,Via Pública,Roubo de celular,2.82591,-60.66356,bairro
+2022-06-06,Matutino,Boa Vista,São Pedro,,Via Pública,Roubo de veículo (motocicleta),2.82591,-60.66356,bairro
+2022-06-06,Noturno,Boa Vista,Nova Cidade,,Via Pública,Roubo de celular,2.76600,-60.73494,bairro
+2022-06-06,Noturno,Boa Vista,Raiar do Sol,,Estabelecimento comercial,Roubo de celular,2.77798,-60.72355,bairro
+2022-06-06,Noturno,Boa Vista,Raiar do Sol,,Estabelecimento comercial,Roubo de veículo (motocicleta),2.77798,-60.72355,bairro
+2022-06-07,Madrugada,Boa Vista,Cambará,,Via Pública,Roubo de celular,2.81240,-60.73158,bairro
+2022-06-07,Matutino,Boa Vista,Aeroporto,,Via Pública,Roubo de celular,2.83986,-60.70639,bairro
+2022-06-07,Noturno,Boa Vista,São Vicente,,Residência,Roubo de celular,2.80918,-60.68169,bairro
+2022-06-07,Vespertino,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de celular,2.82365,-60.74130,bairro
+2022-06-08,Madrugada,Boa Vista,Jardim Floresta,,Via Pública,Roubo de celular,2.83052,-60.70650,bairro
+2022-06-08,Matutino,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),,Via Pública,Roubo de celular,2.75935,-60.74479,bairro
+2022-06-08,Matutino,Boa Vista,São Vicente,,Instituição Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-06-08,Matutino,Boa Vista,São Vicente,,Instituição Pública,Roubo de veículo (motocicleta),2.80918,-60.68169,bairro
+2022-06-08,Matutino,Boa Vista,São Vicente,,Outro,Roubo de celular,2.80918,-60.68169,bairro
+2022-06-08,Noturno,Boa Vista,Professora Araceli Souto Maior,,Residência,Roubo de celular,2.78677,-60.72340,bairro
+2022-06-08,Noturno,Boa Vista,Santa Luzia,,Via Pública,Roubo de celular,2.80879,-60.75527,bairro
+2022-06-09,Madrugada,Boa Vista,Caimbé,,Via Pública,Roubo de celular,2.82483,-60.71741,bairro
+2022-06-09,Matutino,Boa Vista,Centro,,Estabelecimento comercial,Roubo de celular,2.82047,-60.67173,bairro
+2022-06-10,Madrugada,Boa Vista,Dr. Silvio Botelho,,Via Pública,Roubo de celular,2.80071,-60.74238,bairro
+2022-06-10,Vespertino,Boa Vista,Raiar do Sol,,Estabelecimento comercial,Roubo de celular,2.77798,-60.72355,bairro
+2022-06-10,Vespertino,Boa Vista,Senador Hélio Campos,,Estabelecimento de ensino,Roubo de celular,2.79933,-60.75713,bairro
+2022-06-10,Vespertino,Boa Vista,União,,Via Pública,Roubo de celular,2.84391,-60.72980,bairro
+2022-06-10,Vespertino,Boa Vista,União,,Via Pública,Roubo de veículo (motocicleta),2.84391,-60.72980,bairro
+2022-06-11,Madrugada,Boa Vista,Caimbé,,Estabelecimento comercial,Roubo de celular,2.82483,-60.71741,bairro
+2022-06-11,Matutino,Boa Vista,Pricumã,,Via Pública,Roubo de celular,2.80978,-60.69748,bairro
+2022-06-11,Vespertino,Boa Vista,Caimbé,,Estabelecimento comercial,Roubo de celular,2.82483,-60.71741,bairro
+2022-06-12,Matutino,Boa Vista,Jardim Primavera,,,Roubo de celular,2.82711,-60.73572,bairro
+2022-06-12,Matutino,Boa Vista,Pintolândia,,Estabelecimento comercial,Roubo de celular,2.80800,-60.74617,bairro
+2022-06-12,Matutino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-06-12,Noturno,Boa Vista,,,Área Rural,Roubo de celular,,,cidade
+2022-06-12,Noturno,Boa Vista,,,Área Rural,Roubo de veículo (motocicleta),,,cidade
+2022-06-12,Noturno,Boa Vista,Centro,,Outro,Roubo de celular,2.82047,-60.67173,bairro
+2022-06-12,Noturno,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-06-13,Noturno,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-06-13,Vespertino,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-06-14,Noturno,Boa Vista,Dos Estados,,Via Pública,Roubo de celular,2.84554,-60.66979,bairro
+2022-06-14,Vespertino,Boa Vista,Caimbé,,Via Pública,Roubo de celular,2.82483,-60.71741,bairro
+2022-06-14,Vespertino,Boa Vista,Caimbé,,Via Pública,Roubo de veículo (motocicleta),2.82483,-60.71741,bairro
+2022-06-16,Madrugada,Boa Vista,Jardim Floresta,,Via Pública,Roubo de celular,2.83052,-60.70650,bairro
+2022-06-17,Matutino,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-06-17,Noturno,Boa Vista,Caimbé,,Outro,Roubo de celular,2.82483,-60.71741,bairro
+2022-06-17,Noturno,Boa Vista,São Francisco,,Estabelecimento de diversão coletiva,Roubo de celular,2.83265,-60.67485,bairro
+2022-06-17,Noturno,Pacaraima,,,Via Pública,Roubo de celular,,,cidade
+2022-06-17,Vespertino,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-06-18,Madrugada,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-06-18,Madrugada,Boa Vista,Professora Araceli Souto Maior,,Via Pública,Roubo de veículo (motocicleta),2.78677,-60.72340,bairro
+2022-06-18,Matutino,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-06-18,Noturno,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-06-18,Noturno,Boa Vista,Tancredo Neves,,Residência,Roubo de celular,2.82526,-60.72453,bairro
+2022-06-19,Madrugada,Boa Vista,Cinturão Verde,,Via Pública,Roubo de celular,2.80266,-60.70640,bairro
+2022-06-19,Matutino,Boa Vista,Cambará,,Residência,Roubo de celular,2.81240,-60.73158,bairro
+2022-06-19,Matutino,Boa Vista,Jardim Tropical,,Via Pública,Roubo de celular,2.79532,-60.73513,bairro
+2022-06-19,Matutino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-06-19,Noturno,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-06-19,Noturno,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-06-19,Noturno,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-06-19,Vespertino,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),,Via Pública,Roubo de celular,2.75935,-60.74479,bairro
+2022-06-20,Noturno,Boa Vista,Nova Cidade,,Via Pública,Roubo de celular,2.76600,-60.73494,bairro
+2022-06-22,Madrugada,Boa Vista,Aeroporto,,Via Pública,Roubo de celular,2.83986,-60.70639,bairro
+2022-06-23,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-06-23,Noturno,Boa Vista,Asa Branca,,Via Pública,Roubo de veículo (motocicleta),2.81329,-60.72065,bairro
+2022-06-23,Noturno,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),,Via Pública,Roubo de celular,2.75935,-60.74479,bairro
+2022-06-23,Noturno,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-06-24,Matutino,Boa Vista,Santa Tereza,,Outro,Roubo de celular,2.82816,-60.73133,bairro
+2022-06-24,Matutino,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-06-24,Noturno,Boa Vista,Governador Aquilino Mota Duarte (Distrito Industrial),,Via Pública,Roubo de veículo (motocicleta),2.76092,-60.71537,bairro
+2022-06-24,Vespertino,Boa Vista,Operário,,Via Pública,Roubo de veículo (motocicleta),2.78505,-60.74960,bairro
+2022-06-25,Madrugada,Boa Vista,Aeroporto,,Outro,Roubo de celular,2.83986,-60.70639,bairro
+2022-06-25,Madrugada,Boa Vista,Aeroporto,,Outro,Roubo de veículo (motocicleta),2.83986,-60.70639,bairro
+2022-06-25,Madrugada,Boa Vista,Asa Branca,,Via Pública,Roubo de veículo (motocicleta),2.81329,-60.72065,bairro
+2022-06-25,Madrugada,Boa Vista,Asa Branca,,Via Pública,Roubo de veículo (motocicleta),2.81329,-60.72065,bairro
+2022-06-25,Madrugada,Boa Vista,Asa Branca,,Via Pública,Roubo de veículo (motocicleta),2.81329,-60.72065,bairro
+2022-06-25,Noturno,Boa Vista,São Vicente,,Estabelecimento de diversão coletiva,Roubo de celular,2.80918,-60.68169,bairro
+2022-06-26,Matutino,Boa Vista,Conjunto Cidadão,,Estabelecimento comercial,Roubo de celular,,,cidade
+2022-06-26,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-06-26,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-06-26,Noturno,Boa Vista,União,,Residência,Roubo de celular,2.84391,-60.72980,bairro
+2022-06-26,Noturno,Boa Vista,União,,Residência,Roubo de veículo (motocicleta),2.84391,-60.72980,bairro
+2022-06-27,Noturno,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-06-28,Madrugada,Boa Vista,Dr. Silvio Botelho,,Via Pública,Roubo de celular,2.80071,-60.74238,bairro
+2022-06-28,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-06-28,Matutino,Boa Vista,Cauamé,,Via Pública,Roubo de celular,2.85054,-60.71401,bairro
+2022-06-28,Matutino,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de celular,2.82365,-60.74130,bairro
+2022-06-28,Matutino,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de veículo (motocicleta),2.82365,-60.74130,bairro
+2022-06-28,Vespertino,Boa Vista,Caimbé,,Residência,Roubo de celular,2.82483,-60.71741,bairro
+2022-06-28,Vespertino,Boa Vista,Caimbé,,Residência,Roubo de celular,2.82483,-60.71741,bairro
+2022-06-28,Vespertino,Boa Vista,Dos Estados,,Residência,Roubo de celular,2.84554,-60.66979,bairro
+2022-06-29,Madrugada,Boa Vista,Caimbé,,Estabelecimento comercial,Roubo de celular,2.82483,-60.71741,bairro
+2022-06-29,Noturno,Boa Vista,Nova Cidade,,Residência,Roubo de celular,2.76600,-60.73494,bairro
+2022-06-30,Madrugada,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-06-30,Madrugada,Boa Vista,Nossa Senhora Aparecida (Aparecida),,Via Pública,Roubo de celular,2.83736,-60.66453,bairro
+2022-06-30,Vespertino,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-06-30,Vespertino,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de veículo (motocicleta),2.82365,-60.74130,bairro
+2022-07-01,Noturno,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-07-02,Matutino,Boa Vista,Treze de Setembro,,Outro,Roubo de celular,2.79845,-60.68375,bairro
+2022-07-02,Vespertino,Boa Vista,Operário,,Outro,Roubo de celular,2.78505,-60.74960,bairro
+2022-07-03,Madrugada,Boa Vista,Caçari,,Via Pública,Roubo de celular,2.84894,-60.65241,bairro
+2022-07-03,Matutino,Boa Vista,Cinturão Verde,,Via Pública,Roubo de celular,2.80266,-60.70640,bairro
+2022-07-03,Noturno,Boa Vista,Nova Cidade,,Outro,Roubo de celular,2.76600,-60.73494,bairro
+2022-07-03,Noturno,Boa Vista,Pricumã,,Residência,Roubo de celular,2.80978,-60.69748,bairro
+2022-07-03,Noturno,Boa Vista,Pricumã,,Residência,Roubo de veículo (motocicleta),2.80978,-60.69748,bairro
+2022-07-03,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-07-04,Matutino,Boa Vista,Santa Tereza,,Via Pública,Roubo de celular,2.82816,-60.73133,bairro
+2022-07-04,Noturno,Boa Vista,Caimbé,,Via Pública,Roubo de celular,2.82483,-60.71741,bairro
+2022-07-05,Matutino,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-07-05,Matutino,Boa Vista,Nova Cidade,,Via Pública,Roubo de celular,2.76600,-60.73494,bairro
+2022-07-05,Vespertino,Boa Vista,Buritis,,Via Pública,Roubo de celular,2.81662,-60.70835,bairro
+2022-07-06,Madrugada,Boa Vista,Zona Rural,,Residência,Roubo de celular,,,cidade
+2022-07-06,Madrugada,Boa Vista,Zona Rural,,Residência,Roubo de veículo (automóvel),,,cidade
+2022-07-06,Matutino,Boa Vista,Nova Cidade,,Via Pública,Roubo de celular,2.76600,-60.73494,bairro
+2022-07-06,Vespertino,Boa Vista,Liberdade,,Outro,Roubo de celular,2.82066,-60.70045,bairro
+2022-07-06,Vespertino,Boa Vista,Liberdade,,Outro,Roubo de celular,2.82066,-60.70045,bairro
+2022-07-06,Vespertino,Boa Vista,Liberdade,,Outro,Roubo de veículo (automóvel),2.82066,-60.70045,bairro
+2022-07-06,Vespertino,Boa Vista,Liberdade,,Outro,Roubo de veículo (automóvel),2.82066,-60.70045,bairro
+2022-07-06,Vespertino,Boa Vista,Nova Canaã,,Via Pública,Roubo de celular,2.81453,-60.74018,bairro
+2022-07-06,Vespertino,Boa Vista,Nova Canaã,,Via Pública,Roubo de veículo (motocicleta),2.81453,-60.74018,bairro
+2022-07-08,Matutino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-07-08,Vespertino,Boa Vista,Bela Vista,,Via Pública,Roubo de celular,2.76995,-60.72557,bairro
+2022-07-09,Madrugada,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),,Via Pública,Roubo de celular,2.75935,-60.74479,bairro
+2022-07-09,Vespertino,Boa Vista,Cambará,,Via Pública,Roubo de celular,2.81240,-60.73158,bairro
+2022-07-09,Vespertino,Boa Vista,Treze de Setembro,,Zona Urbana,Roubo de veículo (motocicleta),2.79845,-60.68375,bairro
+2022-07-10,Noturno,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de celular,2.82365,-60.74130,bairro
+2022-07-10,Noturno,Rorainópolis,,,Via Pública,Roubo de celular,,,cidade
+2022-07-11,Madrugada,Boa Vista,Jardim Primavera,,Via Pública,Roubo de celular,2.82711,-60.73572,bairro
+2022-07-12,Matutino,Boa Vista,União,,Via Pública,Roubo de celular,2.84391,-60.72980,bairro
+2022-07-12,Noturno,Boa Vista,Laura Moreira (Cruviana),,Via Pública,Roubo de celular,2.79997,-60.77695,bairro
+2022-07-12,Noturno,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-07-12,Vespertino,Boa Vista,Jóquei Clube,,Via Pública,Roubo de celular,2.80385,-60.72297,bairro
+2022-07-12,Vespertino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-07-13,Matutino,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de celular,2.82365,-60.74130,bairro
+2022-07-13,Matutino,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de celular,2.82365,-60.74130,bairro
+2022-07-13,Noturno,Boa Vista,Jóquei Clube,,Residência,Roubo de celular,2.80385,-60.72297,bairro
+2022-07-13,Noturno,Boa Vista,Santa Luzia,,Via Pública,Roubo de celular,2.80879,-60.75527,bairro
+2022-07-14,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-07-14,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-07-14,Matutino,Boa Vista,Cinturão Verde,,Via Pública,Roubo de celular,2.80266,-60.70640,bairro
+2022-07-14,Matutino,Boa Vista,União,,Residência,Roubo de celular,2.84391,-60.72980,bairro
+2022-07-14,Noturno,Alto Alegre,,,Via Pública,Roubo de veículo (automóvel),,,cidade
+2022-07-14,Noturno,Alto Alegre,,,Via Pública,Roubo de veículo (automóvel),,,cidade
+2022-07-14,Noturno,Alto Alegre,,,Via Pública,Roubo de veículo (automóvel),,,cidade
+2022-07-14,Vespertino,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-07-14,Vespertino,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-07-14,Vespertino,Boa Vista,Tancredo Neves,,Via Pública,Roubo de veículo (motocicleta),2.82526,-60.72453,bairro
+2022-07-15,Madrugada,Boa Vista,Caçari,,Via Pública,Roubo de celular,2.84894,-60.65241,bairro
+2022-07-15,Madrugada,Boa Vista,Caçari,,Via Pública,Roubo de veículo (automóvel),2.84894,-60.65241,bairro
+2022-07-15,Madrugada,Boa Vista,Equatorial,,Estabelecimento comercial,Roubo de celular,2.81685,-60.76644,bairro
+2022-07-15,Madrugada,Boa Vista,Equatorial,,Estabelecimento comercial,Roubo de celular,2.81685,-60.76644,bairro
+2022-07-15,Vespertino,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-07-16,Madrugada,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),,Zona Periurbana,Roubo de celular,2.75935,-60.74479,bairro
+2022-07-16,Madrugada,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),,Zona Periurbana,Roubo de veículo (automóvel),2.75935,-60.74479,bairro
+2022-07-16,Madrugada,Boa Vista,Pérola,,Residência,Roubo de veículo (automóvel),,,cidade
+2022-07-16,Noturno,Boa Vista,Caimbé,,Via Pública,Roubo de celular,2.82483,-60.71741,bairro
+2022-07-16,Noturno,Boa Vista,Nova Canaã,,Zona Urbana,Roubo de celular,2.81453,-60.74018,bairro
+2022-07-16,Noturno,Mucajaí,,,Área Rural,Roubo de celular,,,cidade
+2022-07-16,Vespertino,Boa Vista,Cidade Satélite,,Residência,Roubo de veículo (automóvel),2.84632,-60.74836,bairro
+2022-07-17,Madrugada,Boa Vista,Dr. Silvio Botelho,,Residência,Roubo de celular,2.80071,-60.74238,bairro
+2022-07-17,Madrugada,Boa Vista,Pintolândia,,Via Pública,Roubo de veículo (motocicleta),2.80800,-60.74617,bairro
+2022-07-17,Matutino,Boa Vista,Caçari,,Via Pública,Roubo de veículo (motocicleta),2.84894,-60.65241,bairro
+2022-07-17,Matutino,Boa Vista,Raiar do Sol,,Via Pública,Roubo de veículo (motocicleta),2.77798,-60.72355,bairro
+2022-07-17,Matutino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-07-18,Matutino,Boa Vista,Professora Araceli Souto Maior,,Via Pública,Roubo de celular,2.78677,-60.72340,bairro
+2022-07-18,Noturno,Boa Vista,Professora Araceli Souto Maior,,Via Pública,Roubo de veículo (motocicleta),2.78677,-60.72340,bairro
+2022-07-18,Noturno,Boa Vista,União,,Via Pública,Roubo de celular,2.84391,-60.72980,bairro
+2022-07-18,Vespertino,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-07-18,Vespertino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-07-19,Matutino,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-07-19,Matutino,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-07-20,Noturno,Boa Vista,Caranã,,Via Pública,Roubo de veículo (automóvel),2.84229,-60.72033,bairro
+2022-07-20,Vespertino,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-07-20,Vespertino,Boa Vista,Caranã,,Via Pública,Roubo de veículo (automóvel),2.84229,-60.72033,bairro
+2022-07-21,Madrugada,Boa Vista,Jóquei Clube,,Via Pública,Roubo de celular,2.80385,-60.72297,bairro
+2022-07-21,Madrugada,Boa Vista,Jóquei Clube,,Via Pública,Roubo de veículo (automóvel),2.80385,-60.72297,bairro
+2022-07-21,Noturno,Boa Vista,Caranã,,Residência,Roubo de celular,2.84229,-60.72033,bairro
+2022-07-21,Noturno,Boa Vista,Laura Moreira (Cruviana),,Via Pública,Roubo de celular,2.79997,-60.77695,bairro
+2022-07-21,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-07-22,Madrugada,Boa Vista,Raiar do Sol,,Estabelecimento comercial,Roubo de celular,2.77798,-60.72355,bairro
+2022-07-22,Matutino,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-07-22,Matutino,Boa Vista,Jóquei Clube,,Via Pública,Roubo de celular,2.80385,-60.72297,bairro
+2022-07-22,Noturno,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-07-22,Noturno,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-07-23,Madrugada,Boa Vista,Caimbé,,Via Pública,Roubo de celular,2.82483,-60.71741,bairro
+2022-07-23,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-07-23,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de veículo (motocicleta),2.77798,-60.72355,bairro
+2022-07-23,Vespertino,Boa Vista,Nova Cidade,,Via Pública,Roubo de celular,2.76600,-60.73494,bairro
+2022-07-24,Madrugada,Boa Vista,Professora Araceli Souto Maior,,Via Pública,Roubo de veículo (motocicleta),2.78677,-60.72340,bairro
+2022-07-24,Noturno,Boa Vista,Cambará,,Via Pública,Roubo de celular,2.81240,-60.73158,bairro
+2022-07-25,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-07-25,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de veículo (motocicleta),2.77798,-60.72355,bairro
+2022-07-25,Matutino,Boa Vista,Buritis,,Via Pública,Roubo de celular,2.81662,-60.70835,bairro
+2022-07-25,Vespertino,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-07-26,Madrugada,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),,Residência,Roubo de veículo (motocicleta),2.75935,-60.74479,bairro
+2022-07-26,Noturno,Boa Vista,Conjunto Cidadão,,Via Pública,Roubo de celular,,,cidade
+2022-07-26,Vespertino,Boa Vista,Governador Aquilino Mota Duarte (Distrito Industrial),,Via Pública,Roubo de celular,2.76092,-60.71537,bairro
+2022-07-27,Madrugada,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-07-27,Noturno,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-07-27,Noturno,Boa Vista,Professora Araceli Souto Maior,,Residência,Roubo de veículo (motocicleta),2.78677,-60.72340,bairro
+2022-07-27,Vespertino,Boa Vista,Jóquei Clube,,Via Pública,Roubo de celular,2.80385,-60.72297,bairro
+2022-07-28,Madrugada,Boa Vista,Operário,,Residência,Roubo de celular,2.78505,-60.74960,bairro
+2022-07-28,Madrugada,Boa Vista,Operário,,Residência,Roubo de veículo (automóvel),2.78505,-60.74960,bairro
+2022-07-28,Madrugada,Boa Vista,Operário,,Zona Urbana,Roubo de veículo (automóvel),2.78505,-60.74960,bairro
+2022-07-28,Matutino,Boa Vista,Cidade Satélite,,Residência,Roubo de celular,2.84632,-60.74836,bairro
+2022-07-28,Noturno,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-07-28,Noturno,Boa Vista,Raiar do Sol,,Residência,Roubo de celular,2.77798,-60.72355,bairro
+2022-07-29,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-07-29,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de veículo (motocicleta),2.77798,-60.72355,bairro
+2022-07-29,Matutino,Boa Vista,Jardim Primavera,,Via Pública,Roubo de celular,2.82711,-60.73572,bairro
+2022-07-29,Noturno,Boa Vista,Centenário,,Via Pública,Roubo de veículo (motocicleta),2.79563,-60.71096,bairro
+2022-07-30,Madrugada,Rorainópolis,,,Via Pública,Roubo de celular,,,cidade
+2022-07-30,Matutino,Boa Vista,Bela Vista,,Via Pública,Roubo de celular,2.76995,-60.72557,bairro
+2022-07-30,Matutino,Boa Vista,Bela Vista,,Via Pública,Roubo de veículo (automóvel),2.76995,-60.72557,bairro
+2022-07-30,Matutino,Boa Vista,Jardim Tropical,,Casa de Abrigo e Assistência,Roubo de celular,2.79532,-60.73513,bairro
+2022-07-30,Matutino,Boa Vista,Professora Araceli Souto Maior,,Via Pública,Roubo de celular,2.78677,-60.72340,bairro
+2022-07-30,Noturno,Caracaraí,,,Via Pública,Roubo de celular,,,cidade
+2022-07-30,Noturno,Caracaraí,,,Via Pública,Roubo de celular,,,cidade
+2022-07-31,Madrugada,Boa Vista,Caçari,,Estabelecimento comercial,Roubo de celular,2.84894,-60.65241,bairro
+2022-07-31,Madrugada,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-07-31,Madrugada,Boa Vista,Centro,,Via Pública,Roubo de veículo (motocicleta),2.82047,-60.67173,bairro
+2022-07-31,Noturno,Iracema,,,Residência,Roubo de celular,,,cidade
+2022-07-31,Vespertino,Boa Vista,Alvorada,,Residência,Roubo de celular,2.81943,-60.75088,bairro
+2022-08-01,Matutino,Boa Vista,Olímpico,,Via Pública,Roubo de celular,2.80471,-60.73479,bairro
+2022-08-01,Noturno,Boa Vista,Caimbé,,Via Pública,Roubo de celular,2.82483,-60.71741,bairro
+2022-08-01,Vespertino,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-08-02,Madrugada,Boa Vista,Jardim Primavera,,Via Pública,Roubo de celular,2.82711,-60.73572,bairro
+2022-08-03,Madrugada,Boa Vista,Centro,,Estabelecimento de diversão coletiva,Roubo de celular,2.82047,-60.67173,bairro
+2022-08-03,Matutino,Pacaraima,,,Via Pública,Roubo de celular,,,cidade
+2022-08-03,Noturno,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-08-03,Vespertino,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-08-03,Vespertino,Boa Vista,São Bento,,Via Pública,Roubo de veículo (motocicleta),2.78294,-60.71192,bairro
+2022-08-04,Madrugada,Boa Vista,Cidade Satélite,,Residência,Roubo de celular,2.84632,-60.74836,bairro
+2022-08-04,Madrugada,Boa Vista,Cidade Satélite,,Residência,Roubo de celular,2.84632,-60.74836,bairro
+2022-08-04,Noturno,Boa Vista,Liberdade,,Via Pública,Roubo de celular,2.82066,-60.70045,bairro
+2022-08-05,Noturno,Boa Vista,Calunga,,Via Pública,Roubo de celular,2.80587,-60.67531,bairro
+2022-08-05,Noturno,Boa Vista,Nova Cidade,,Estabelecimento comercial,Roubo de celular,2.76600,-60.73494,bairro
+2022-08-05,Noturno,Boa Vista,Santa Tereza,,Via Pública,Roubo de celular,2.82816,-60.73133,bairro
+2022-08-05,Noturno,Boa Vista,Treze de Setembro,,Outro,Roubo de celular,2.79845,-60.68375,bairro
+2022-08-06,Noturno,Boa Vista,Alvorada,,Outro,Roubo de celular,2.81943,-60.75088,bairro
+2022-08-06,Vespertino,Boa Vista,São Bento,,,Roubo de celular,2.78294,-60.71192,bairro
+2022-08-07,Madrugada,Boa Vista,Centro,,Via Pública,Roubo de veículo (motocicleta),2.82047,-60.67173,bairro
+2022-08-07,Madrugada,Boa Vista,Liberdade,,Via Pública,Roubo de celular,2.82066,-60.70045,bairro
+2022-08-07,Noturno,Caracaraí,,,Via Pública,Roubo de celular,,,cidade
+2022-08-08,Matutino,Boa Vista,Buritis,,Via Pública,Roubo de celular,2.81662,-60.70835,bairro
+2022-08-08,Noturno,Boa Vista,Operário,,Via Pública,Roubo de veículo (motocicleta),2.78505,-60.74960,bairro
+2022-08-08,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-08-08,Vespertino,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-08-08,Vespertino,Rorainópolis,,,Outro,Roubo de celular,,,cidade
+2022-08-09,Matutino,Boa Vista,Bela Vista,,Via Pública,Roubo de celular,2.76995,-60.72557,bairro
+2022-08-09,Matutino,Boa Vista,Pintolândia,,Via Pública,Roubo de veículo (ciclomotor),2.80800,-60.74617,bairro
+2022-08-09,Matutino,Boa Vista,Santa Tereza,,Outro,Roubo de celular,2.82816,-60.73133,bairro
+2022-08-09,Matutino,Boa Vista,Santa Tereza,,Via Pública,Roubo de celular,2.82816,-60.73133,bairro
+2022-08-09,Noturno,Boa Vista,Conjunto Cidadão,,Residência,Roubo de veículo (automóvel),,,cidade
+2022-08-09,Noturno,Boa Vista,Laura Moreira (Cruviana),,Residência,Roubo de veículo (automóvel),2.79997,-60.77695,bairro
+2022-08-09,Noturno,Boa Vista,Raiar do Sol,,Residência,Roubo de celular,2.77798,-60.72355,bairro
+2022-08-09,Vespertino,Boa Vista,Professora Araceli Souto Maior,,Via Pública,Roubo de celular,2.78677,-60.72340,bairro
+2022-08-10,Matutino,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-08-10,Matutino,Boa Vista,Raiar do Sol,,Zona Urbana,Roubo de celular,2.77798,-60.72355,bairro
+2022-08-10,Matutino,Boa Vista,Raiar do Sol,,Zona Urbana,Roubo de veículo (automóvel),2.77798,-60.72355,bairro
+2022-08-10,Noturno,Boa Vista,Centenário,,Via Pública,Roubo de veículo (motocicleta),2.79563,-60.71096,bairro
+2022-08-10,Noturno,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-08-11,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-08-11,Madrugada,Boa Vista,Tancredo Neves,,Via Pública,Roubo de veículo (motocicleta),2.82526,-60.72453,bairro
+2022-08-11,Matutino,Rorainópolis,,,Via Pública,Roubo de celular,,,cidade
+2022-08-11,Noturno,Alto Alegre,,,Área Rural,Roubo de celular,,,cidade
+2022-08-11,Vespertino,Boa Vista,Dr. Silvio Leite,,Estabelecimento de ensino,Roubo de celular,2.82365,-60.74130,bairro
+2022-08-12,Noturno,Boa Vista,Canarinho,,Outro,Roubo de celular,2.83574,-60.65721,bairro
+2022-08-12,Noturno,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-08-12,Noturno,Boa Vista,Cidade Satélite,,Residência,Roubo de celular,2.84632,-60.74836,bairro
+2022-08-12,Vespertino,Boa Vista,Cambará,,Via Pública,Roubo de celular,2.81240,-60.73158,bairro
+2022-08-13,Madrugada,Boa Vista,Caçari,,Via Pública,Roubo de celular,2.84894,-60.65241,bairro
+2022-08-13,Matutino,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-08-13,Noturno,Boa Vista,Jóquei Clube,,Via Pública,Roubo de celular,2.80385,-60.72297,bairro
+2022-08-13,Vespertino,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-08-14,Madrugada,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-08-14,Madrugada,Boa Vista,Raiar do Sol,,Residência,Roubo de celular,2.77798,-60.72355,bairro
+2022-08-14,Matutino,Boa Vista,Alvorada,,Residência,Roubo de celular,2.81943,-60.75088,bairro
+2022-08-15,Noturno,Boa Vista,Bela Vista,,Via Pública,Roubo de celular,2.76995,-60.72557,bairro
+2022-08-15,Noturno,Boa Vista,Bela Vista,,Via Pública,Roubo de veículo (motocicleta),2.76995,-60.72557,bairro
+2022-08-15,Noturno,Boa Vista,Nova Cidade,,Residência,Roubo de veículo (motocicleta),2.76600,-60.73494,bairro
+2022-08-16,Matutino,Boa Vista,Centro,,Outro,Roubo de celular,2.82047,-60.67173,bairro
+2022-08-17,Matutino,Boa Vista,Cidade Satélite,,Residência,Roubo de celular,2.84632,-60.74836,bairro
+2022-08-17,Noturno,Boa Vista,Jóquei Clube,,Outro,Roubo de veículo (motocicleta),2.80385,-60.72297,bairro
+2022-08-17,Noturno,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-08-17,Vespertino,Boa Vista,Cidade Satélite,,Outro,Roubo de veículo (motocicleta),2.84632,-60.74836,bairro
+2022-08-17,Vespertino,Boa Vista,Nossa Senhora Aparecida (Aparecida),,Residência,Roubo de celular,2.83736,-60.66453,bairro
+2022-08-18,Matutino,Boa Vista,Nova Cidade,,Via Pública,Roubo de celular,2.76600,-60.73494,bairro
+2022-08-18,Noturno,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-08-18,Noturno,Boa Vista,Cambará,,Via Pública,Roubo de veículo (motocicleta),2.81240,-60.73158,bairro
+2022-08-19,Madrugada,Rorainópolis,,,Via Pública,Roubo de celular,,,cidade
+2022-08-19,Matutino,Caracaraí,,,Via Pública,Roubo de celular,,,cidade
+2022-08-19,Noturno,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-08-19,Vespertino,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-08-19,Vespertino,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-08-20,Matutino,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-08-20,Noturno,Boa Vista,,,Via Pública,Roubo de celular,,,cidade
+2022-08-20,Vespertino,Boa Vista,Pricumã,,Via Pública,Roubo de celular,2.80978,-60.69748,bairro
+2022-08-21,Madrugada,Boa Vista,Cambará,,Via Pública,Roubo de celular,2.81240,-60.73158,bairro
+2022-08-21,Madrugada,Boa Vista,Cambará,,Via Pública,Roubo de celular,2.81240,-60.73158,bairro
+2022-08-21,Madrugada,Boa Vista,Professora Araceli Souto Maior,,Residência,Roubo de celular,2.78677,-60.72340,bairro
+2022-08-21,Matutino,Boa Vista,Professora Araceli Souto Maior,,Via Pública,Roubo de veículo (motocicleta),2.78677,-60.72340,bairro
+2022-08-21,Noturno,Boa Vista,Dr. Silvio Botelho,,Outro,Roubo de celular,2.80071,-60.74238,bairro
+2022-08-21,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-08-21,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-08-21,Noturno,Boa Vista,Zona Rural,,Área Rural,Roubo de celular,,,cidade
+2022-08-21,Vespertino,Boa Vista,Pérola,,Via Pública,Roubo de celular,,,cidade
+2022-08-21,Vespertino,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-08-22,Madrugada,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-08-22,Matutino,Boa Vista,União,,Via Pública,Roubo de celular,2.84391,-60.72980,bairro
+2022-08-22,Vespertino,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de celular,2.82365,-60.74130,bairro
+2022-08-23,Noturno,Boa Vista,Cidade Satélite,,Residência,Roubo de celular,2.84632,-60.74836,bairro
+2022-08-24,Madrugada,Boa Vista,Buritis,,Via Pública,Roubo de celular,2.81662,-60.70835,bairro
+2022-08-24,Matutino,Boa Vista,Operário,,Via Pública,Roubo de celular,2.78505,-60.74960,bairro
+2022-08-24,Noturno,Boa Vista,Centenário,,Residência,Roubo de celular,2.79563,-60.71096,bairro
+2022-08-24,Noturno,Boa Vista,Dr. Silvio Botelho,,Outro,Roubo de celular,2.80071,-60.74238,bairro
+2022-08-24,Noturno,Boa Vista,Liberdade,,Via Pública,Roubo de celular,2.82066,-60.70045,bairro
+2022-08-24,Noturno,Boa Vista,Pérola,,Via Pública,Roubo de celular,,,cidade
+2022-08-24,Noturno,Boa Vista,Pérola,,Via Pública,Roubo de veículo (motocicleta),,,cidade
+2022-08-24,Noturno,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-08-24,Vespertino,Boa Vista,Alvorada,,Residência,Roubo de celular,2.81943,-60.75088,bairro
+2022-08-24,Vespertino,Boa Vista,Alvorada,,Residência,Roubo de celular,2.81943,-60.75088,bairro
+2022-08-25,Noturno,Boa Vista,Cidade Satélite,,Via Pública,Roubo de celular,2.84632,-60.74836,bairro
+2022-08-25,Noturno,Rorainópolis,,,Zona Urbana,Roubo de celular,,,cidade
+2022-08-25,Vespertino,Boa Vista,Asa Branca,,Residência,Roubo de veículo (automóvel),2.81329,-60.72065,bairro
+2022-08-26,Madrugada,Boa Vista,Pintolândia,,Outro,Roubo de celular,2.80800,-60.74617,bairro
+2022-08-26,Madrugada,Boa Vista,Pintolândia,,Outro,Roubo de celular,2.80800,-60.74617,bairro
+2022-08-26,Madrugada,Boa Vista,Pintolândia,,Residência,Roubo de celular,2.80800,-60.74617,bairro
+2022-08-26,Matutino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-08-26,Vespertino,Boa Vista,Aeroporto,,Via Pública,Roubo de celular,2.83986,-60.70639,bairro
+2022-08-26,Vespertino,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-08-27,Madrugada,Boa Vista,Centenário,,Zona Urbana,Roubo de celular,2.79563,-60.71096,bairro
+2022-08-27,Madrugada,Boa Vista,Cinturão Verde,,Residência,Roubo de celular,2.80266,-60.70640,bairro
+2022-08-27,Matutino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-08-27,Noturno,Boa Vista,Caçari,,Estabelecimento comercial,Roubo de veículo (automóvel),2.84894,-60.65241,bairro
+2022-08-27,Vespertino,Boa Vista,Nova Cidade,,Via Pública,Roubo de celular,2.76600,-60.73494,bairro
+2022-08-28,Madrugada,Boa Vista,Bela Vista,,Via Pública,Roubo de celular,2.76995,-60.72557,bairro
+2022-08-28,Madrugada,Boa Vista,Buritis,,Via Pública,Roubo de celular,2.81662,-60.70835,bairro
+2022-08-28,Madrugada,Boa Vista,Centro,,Outro,Roubo de celular,2.82047,-60.67173,bairro
+2022-08-28,Madrugada,Boa Vista,Centro,,Outro,Roubo de veículo (motocicleta),2.82047,-60.67173,bairro
+2022-08-28,Madrugada,Boa Vista,São Bento,,Residência,Roubo de celular,2.78294,-60.71192,bairro
+2022-08-28,Matutino,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-08-28,Matutino,Boa Vista,Asa Branca,,Residência,Roubo de celular,2.81329,-60.72065,bairro
+2022-08-28,Matutino,Boa Vista,Cidade Satélite,,Estabelecimento de diversão coletiva,Roubo de celular,2.84632,-60.74836,bairro
+2022-08-28,Noturno,Boa Vista,Cambará,,Via Pública,Roubo de celular,2.81240,-60.73158,bairro
+2022-08-28,Noturno,Boa Vista,Cauamé,,Via Pública,Roubo de celular,2.85054,-60.71401,bairro
+2022-08-28,Noturno,Boa Vista,Nova Cidade,,Via Pública,Roubo de celular,2.76600,-60.73494,bairro
+2022-08-28,Noturno,Boa Vista,Senador Hélio Campos,,Outro,Roubo de celular,2.79933,-60.75713,bairro
+2022-08-29,Madrugada,Boa Vista,Centro,,Outro,Roubo de celular,2.82047,-60.67173,bairro
+2022-08-29,Madrugada,Boa Vista,Centro,,Outro,Roubo de veículo (motocicleta),2.82047,-60.67173,bairro
+2022-08-29,Madrugada,Boa Vista,Paraviana,,Residência,Roubo de celular,2.85913,-60.66283,bairro
+2022-08-29,Madrugada,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-08-29,Noturno,Boa Vista,Nova Cidade,,Estabelecimento comercial,Roubo de celular,2.76600,-60.73494,bairro
+2022-08-29,Noturno,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-08-29,Noturno,Boa Vista,Treze de Setembro,,Estabelecimentos de saúde,Roubo de celular,2.79845,-60.68375,bairro
+2022-08-29,Vespertino,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-08-29,Vespertino,Boa Vista,Jardim Caranã,,Via Pública,Roubo de celular,2.85332,-60.72406,bairro
+2022-08-29,Vespertino,Boa Vista,Jardim Caranã,,Via Pública,Roubo de veículo (motocicleta),2.85332,-60.72406,bairro
+2022-08-29,Vespertino,Boa Vista,Santa Tereza,,Via Pública,Roubo de celular,2.82816,-60.73133,bairro
+2022-08-29,Vespertino,Boa Vista,Santa Tereza,,Via Pública,Roubo de celular,2.82816,-60.73133,bairro
+2022-08-29,Vespertino,Boa Vista,Santa Tereza,,Via Pública,Roubo de celular,2.82816,-60.73133,bairro
+2022-08-29,Vespertino,Boa Vista,Santa Tereza,,Via Pública,Roubo de veículo (motocicleta),2.82816,-60.73133,bairro
+2022-08-29,Vespertino,Boa Vista,Santa Tereza,,Via Pública,Roubo de veículo (motocicleta),2.82816,-60.73133,bairro
+2022-08-30,Madrugada,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-08-30,Matutino,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-08-30,Noturno,Boa Vista,Centro,,Outro,Roubo de celular,2.82047,-60.67173,bairro
+2022-08-30,Noturno,Boa Vista,Centro,,Outro,Roubo de veículo (motocicleta),2.82047,-60.67173,bairro
+2022-08-30,Noturno,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-08-30,Vespertino,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-08-31,Matutino,Boa Vista,Cinturão Verde,,Via Pública,Roubo de celular,2.80266,-60.70640,bairro
+2022-08-31,Matutino,Boa Vista,Cinturão Verde,,Via Pública,Roubo de veículo (motocicleta),2.80266,-60.70640,bairro
+2022-08-31,Noturno,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),,Residência,Roubo de celular,2.75935,-60.74479,bairro
+2022-08-31,Noturno,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),,Residência,Roubo de celular,2.75935,-60.74479,bairro
+2022-09-01,Madrugada,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-09-01,Madrugada,Boa Vista,Cidade Satélite,,Via Pública,Roubo de veículo (motocicleta),2.84632,-60.74836,bairro
+2022-09-01,Matutino,Boa Vista,Centro,,Outro,Roubo de celular,2.82047,-60.67173,bairro
+2022-09-01,Noturno,Boa Vista,Bela Vista,,Residência,Roubo de celular,2.76995,-60.72557,bairro
+2022-09-01,Noturno,Boa Vista,Bela Vista,,Residência,Roubo de veículo (automóvel),2.76995,-60.72557,bairro
+2022-09-01,Noturno,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-09-01,Noturno,Boa Vista,Centro,,Via Pública,Roubo de veículo (motocicleta),2.82047,-60.67173,bairro
+2022-09-01,Vespertino,Boa Vista,Cinturão Verde,,Estabelecimento comercial,Roubo de celular,2.80266,-60.70640,bairro
+2022-09-02,Matutino,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-09-02,Matutino,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-09-02,Noturno,Boa Vista,Pintolândia,,Estabelecimento comercial,Roubo de celular,2.80800,-60.74617,bairro
+2022-09-02,Noturno,Boa Vista,Pintolândia,,Estabelecimento comercial,Roubo de celular,2.80800,-60.74617,bairro
+2022-09-02,Noturno,Boa Vista,Santa Luzia,,Via Pública,Roubo de celular,2.80879,-60.75527,bairro
+2022-09-03,Matutino,Boa Vista,Cidade Satélite,,Via Pública,Roubo de celular,2.84632,-60.74836,bairro
+2022-09-03,Vespertino,Boa Vista,Jóquei Clube,,Via Pública,Roubo de celular,2.80385,-60.72297,bairro
+2022-09-03,Vespertino,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-09-04,Madrugada,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-09-04,Matutino,Boa Vista,Jardim Floresta,,Estabelecimento comercial,Roubo de celular,2.83052,-60.70650,bairro
+2022-09-04,Noturno,Boa Vista,Alvorada,,,Roubo de celular,2.81943,-60.75088,bairro
+2022-09-04,Noturno,Boa Vista,Cambará,,Via Pública,Roubo de celular,2.81240,-60.73158,bairro
+2022-09-04,Noturno,Boa Vista,Nova Canaã,,Via Pública,Roubo de celular,2.81453,-60.74018,bairro
+2022-09-04,Noturno,Boa Vista,Nova Canaã,,Via Pública,Roubo de veículo (motocicleta),2.81453,-60.74018,bairro
+2022-09-04,Vespertino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-09-05,Madrugada,Boa Vista,Asa Branca,,Residência,Roubo de celular,2.81329,-60.72065,bairro
+2022-09-05,Madrugada,Boa Vista,Dr. Silvio Botelho,,Via Pública,Roubo de celular,2.80071,-60.74238,bairro
+2022-09-05,Noturno,Boa Vista,Paraviana,,Residência,Roubo de celular,2.85913,-60.66283,bairro
+2022-09-05,Noturno,Boa Vista,Paraviana,,Residência,Roubo de celular,2.85913,-60.66283,bairro
+2022-09-05,Vespertino,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-09-06,Noturno,Boa Vista,Pintolândia,,Estabelecimento comercial,Roubo de celular,2.80800,-60.74617,bairro
+2022-09-07,Madrugada,Boa Vista,Alvorada,,Residência,Roubo de celular,2.81943,-60.75088,bairro
+2022-09-07,Madrugada,Boa Vista,Alvorada,,Residência,Roubo de veículo (automóvel),2.81943,-60.75088,bairro
+2022-09-07,Madrugada,Boa Vista,São Bento,,Residência,Roubo de celular,2.78294,-60.71192,bairro
+2022-09-07,Madrugada,Boa Vista,São Bento,,Residência,Roubo de veículo (automóvel),2.78294,-60.71192,bairro
+2022-09-07,Madrugada,Boa Vista,São Bento,,Residência,Roubo de veículo (automóvel),2.78294,-60.71192,bairro
+2022-09-07,Matutino,Boa Vista,Mecejana,,Estabelecimento comercial,Roubo de celular,2.82377,-60.68955,bairro
+2022-09-08,Noturno,Boa Vista,Cinturão Verde,,Residência,Roubo de celular,2.80266,-60.70640,bairro
+2022-09-08,Noturno,Boa Vista,Cinturão Verde,,Residência,Roubo de veículo (motocicleta),2.80266,-60.70640,bairro
+2022-09-08,Noturno,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-09-08,Noturno,Boa Vista,Equatorial,,Via Pública,Roubo de veículo (motocicleta),2.81685,-60.76644,bairro
+2022-09-08,Noturno,Boa Vista,Tancredo Neves,,Residência,Roubo de celular,2.82526,-60.72453,bairro
+2022-09-08,Vespertino,Boa Vista,Cidade Satélite,,Via Pública,Roubo de celular,2.84632,-60.74836,bairro
+2022-09-08,Vespertino,Boa Vista,Professora Araceli Souto Maior,,Sindicato e Associação de Classe,Roubo de celular,2.78677,-60.72340,bairro
+2022-09-09,Madrugada,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-09-09,Noturno,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-09-09,Noturno,Boa Vista,Piscicultura,,Via Pública,Roubo de celular,2.83530,-60.73360,bairro
+2022-09-09,Noturno,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-09-10,Madrugada,Boa Vista,Liberdade,,Via Pública,Roubo de celular,2.82066,-60.70045,bairro
+2022-09-10,Madrugada,Boa Vista,Operário,,Residência,Roubo de celular,2.78505,-60.74960,bairro
+2022-09-10,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-09-10,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-09-10,Matutino,Boa Vista,Dr. Silvio Botelho,,Via Pública,Roubo de celular,2.80071,-60.74238,bairro
+2022-09-10,Matutino,Boa Vista,Dr. Silvio Botelho,,Via Pública,Roubo de veículo (automóvel),2.80071,-60.74238,bairro
+2022-09-10,Matutino,Boa Vista,Senador Hélio Campos,,Estabelecimento comercial,Roubo de celular,2.79933,-60.75713,bairro
+2022-09-10,Noturno,Boa Vista,Centro,,Estabelecimento de diversão coletiva,Roubo de celular,2.82047,-60.67173,bairro
+2022-09-10,Noturno,Boa Vista,Treze de Setembro,,Terminal de ônibus,Roubo de celular,2.79845,-60.68375,bairro
+2022-09-11,Madrugada,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-09-11,Madrugada,Boa Vista,Caçari,,Outro,Roubo de celular,2.84894,-60.65241,bairro
+2022-09-11,Noturno,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-09-11,Noturno,Boa Vista,Alvorada,,Via Pública,Roubo de veículo (motocicleta),2.81943,-60.75088,bairro
+2022-09-12,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-09-12,Matutino,Boa Vista,Nossa Senhora Aparecida (Aparecida),,Residência,Roubo de celular,2.83736,-60.66453,bairro
+2022-09-12,Noturno,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-09-12,Vespertino,Mucajaí,,,Via Pública,Roubo de veículo (motocicleta),,,cidade
+2022-09-13,Madrugada,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-09-13,Matutino,Boa Vista,Alvorada,,Outro,Roubo de celular,2.81943,-60.75088,bairro
+2022-09-13,Matutino,Boa Vista,Caranã,,Estabelecimento de ensino,Roubo de celular,2.84229,-60.72033,bairro
+2022-09-13,Noturno,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-09-14,Madrugada,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-09-14,Madrugada,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-09-14,Madrugada,Boa Vista,São Bento,,Residência,Roubo de veículo (automóvel),2.78294,-60.71192,bairro
+2022-09-14,Noturno,Boa Vista,Nova Canaã,,Via Pública,Roubo de celular,2.81453,-60.74018,bairro
+2022-09-14,Vespertino,Boa Vista,São Bento,,Via Pública,Roubo de veículo (automóvel),2.78294,-60.71192,bairro
+2022-09-14,Vespertino,Boa Vista,Treze de Setembro,,Zona Urbana,Roubo de celular,2.79845,-60.68375,bairro
+2022-09-15,Madrugada,Boa Vista,Alvorada,,Via Pública,Roubo de veículo (automóvel),2.81943,-60.75088,bairro
+2022-09-15,Madrugada,Boa Vista,Equatorial,,Via Pública,Roubo de veículo (automóvel),2.81685,-60.76644,bairro
+2022-09-15,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-09-15,Matutino,Boa Vista,União,,Via Pública,Roubo de celular,2.84391,-60.72980,bairro
+2022-09-15,Noturno,Boa Vista,Tancredo Neves,,Residência,Roubo de celular,2.82526,-60.72453,bairro
+2022-09-15,Vespertino,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-09-15,Vespertino,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-09-16,Madrugada,Boa Vista,Bela Vista,,Via Pública,Roubo de veículo (motocicleta),2.76995,-60.72557,bairro
+2022-09-16,Matutino,Boa Vista,Cauamé,,Residência,Roubo de veículo (motocicleta),2.85054,-60.71401,bairro
+2022-09-16,Noturno,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-09-16,Noturno,Boa Vista,Nova Canaã,,Estabelecimento comercial,Roubo de celular,2.81453,-60.74018,bairro
+2022-09-17,Madrugada,Boa Vista,Tancredo Neves,,Em veículo,Roubo de celular,2.82526,-60.72453,bairro
+2022-09-17,Madrugada,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-09-17,Matutino,Boa Vista,Senador Hélio Campos,,Zona Urbana,Roubo de celular,2.79933,-60.75713,bairro
+2022-09-17,Noturno,Boa Vista,Jardim Primavera,,Estabelecimento comercial,Roubo de celular,2.82711,-60.73572,bairro
+2022-09-17,Vespertino,Boa Vista,Cidade Satélite,,Via Pública,Roubo de celular,2.84632,-60.74836,bairro
+2022-09-18,Matutino,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-09-18,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-09-19,Matutino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-09-19,Noturno,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-09-19,Vespertino,Boa Vista,Aeroporto,,Via Pública,Roubo de celular,2.83986,-60.70639,bairro
+2022-09-19,Vespertino,Boa Vista,Pricumã,,Via Pública,Roubo de veículo (automóvel),2.80978,-60.69748,bairro
+2022-09-19,Vespertino,Boa Vista,Raiar do Sol,,Zona Urbana,Roubo de celular,2.77798,-60.72355,bairro
+2022-09-19,Vespertino,Boa Vista,São Bento,,Estabelecimento comercial,Roubo de veículo (automóvel),2.78294,-60.71192,bairro
+2022-09-20,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-09-20,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-09-20,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-09-20,Matutino,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-09-20,Noturno,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-09-20,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-09-20,Noturno,Normandia,,,Aldeia indígena,Roubo de celular,,,cidade
+2022-09-21,Madrugada,Boa Vista,Buritis,,Via Pública,Roubo de celular,2.81662,-60.70835,bairro
+2022-09-21,Madrugada,Boa Vista,Buritis,,Via Pública,Roubo de veículo (motocicleta),2.81662,-60.70835,bairro
+2022-09-21,Madrugada,Boa Vista,Santa Luzia,,Via Pública,Roubo de celular,2.80879,-60.75527,bairro
+2022-09-21,Madrugada,Boa Vista,Santa Luzia,,Via Pública,Roubo de veículo (motocicleta),2.80879,-60.75527,bairro
+2022-09-21,Matutino,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-09-21,Matutino,Boa Vista,Cidade Satélite,,Residência,Roubo de celular,2.84632,-60.74836,bairro
+2022-09-21,Matutino,Boa Vista,Cidade Satélite,,Residência,Roubo de veículo (motocicleta),2.84632,-60.74836,bairro
+2022-09-21,Matutino,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-09-21,Matutino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-09-21,Matutino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-09-21,Matutino,Boa Vista,Tancredo Neves,,Via Pública,Roubo de veículo (automóvel),2.82526,-60.72453,bairro
+2022-09-21,Vespertino,Boa Vista,Dr. Silvio Botelho,,Via Pública,Roubo de celular,2.80071,-60.74238,bairro
+2022-09-21,Vespertino,Boa Vista,Jóquei Clube,,Via Pública,Roubo de celular,2.80385,-60.72297,bairro
+2022-09-21,Vespertino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-09-22,Matutino,Boa Vista,Jóquei Clube,,Via Pública,Roubo de celular,2.80385,-60.72297,bairro
+2022-09-22,Matutino,Boa Vista,Jóquei Clube,,Via Pública,Roubo de veículo (motocicleta),2.80385,-60.72297,bairro
+2022-09-22,Matutino,Boa Vista,Jóquei Clube,,Via Pública,Roubo de veículo (motocicleta),2.80385,-60.72297,bairro
+2022-09-22,Matutino,Boa Vista,Liberdade,,Via Pública,Roubo de celular,2.82066,-60.70045,bairro
+2022-09-22,Noturno,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-09-23,Madrugada,Boa Vista,Caçari,,Igarapé,Roubo de celular,2.84894,-60.65241,bairro
+2022-09-23,Madrugada,Boa Vista,Caçari,,Igarapé,Roubo de veículo (automóvel),2.84894,-60.65241,bairro
+2022-09-23,Vespertino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-09-23,Vespertino,Boa Vista,Tancredo Neves,,Via Pública,Roubo de veículo (automóvel),2.82526,-60.72453,bairro
+2022-09-24,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-09-24,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-09-24,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-09-24,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-09-24,Matutino,Boa Vista,Caranã,,Residência,Roubo de celular,2.84229,-60.72033,bairro
+2022-09-24,Matutino,Boa Vista,Caranã,,Residência,Roubo de celular,2.84229,-60.72033,bairro
+2022-09-24,Matutino,Boa Vista,Caranã,,Residência,Roubo de veículo (automóvel),2.84229,-60.72033,bairro
+2022-09-24,Matutino,Boa Vista,Caranã,,Residência,Roubo de veículo (automóvel),2.84229,-60.72033,bairro
+2022-09-24,Matutino,Boa Vista,Caranã,,Residência,Roubo de veículo (automóvel),2.84229,-60.72033,bairro
+2022-09-24,Noturno,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-09-24,Noturno,Boa Vista,Cauamé,,Via Pública,Roubo de celular,2.85054,-60.71401,bairro
+2022-09-24,Noturno,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-09-24,Noturno,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-09-25,Madrugada,Boa Vista,Pintolândia,,Via Pública,Roubo de veículo (motocicleta),2.80800,-60.74617,bairro
+2022-09-25,Matutino,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de celular,2.82365,-60.74130,bairro
+2022-09-25,Matutino,Boa Vista,Nova Cidade,,Via Pública,Roubo de celular,2.76600,-60.73494,bairro
+2022-09-25,Matutino,Boa Vista,Nova Cidade,,Via Pública,Roubo de veículo (ciclomotor),2.76600,-60.73494,bairro
+2022-09-25,Noturno,Boa Vista,Aeroporto,,Via Pública,Roubo de celular,2.83986,-60.70639,bairro
+2022-09-25,Noturno,Boa Vista,Jóquei Clube,,Via Pública,Roubo de celular,2.80385,-60.72297,bairro
+2022-09-25,Vespertino,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-09-26,Noturno,Boa Vista,Santa Tereza,,Outro,Roubo de celular,2.82816,-60.73133,bairro
+2022-09-26,Vespertino,Boa Vista,Buritis,,Via Pública,Roubo de celular,2.81662,-60.70835,bairro
+2022-09-27,Noturno,Boa Vista,Cauamé,,Via Pública,Roubo de veículo (motocicleta),2.85054,-60.71401,bairro
+2022-09-28,Madrugada,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-09-28,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-09-28,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-09-28,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-09-28,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-09-28,Matutino,Boa Vista,União,,Via Pública,Roubo de celular,2.84391,-60.72980,bairro
+2022-09-28,Noturno,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-09-28,Noturno,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-09-28,Noturno,Boa Vista,Santa Tereza,,Via Pública,Roubo de veículo (motocicleta),2.82816,-60.73133,bairro
+2022-09-28,Noturno,Boa Vista,São Francisco,,Outro,Roubo de celular,2.83265,-60.67485,bairro
+2022-09-29,Madrugada,Boa Vista,Mecejana,,Outro,Roubo de celular,2.82377,-60.68955,bairro
+2022-09-29,Madrugada,Boa Vista,Mecejana,,Outro,Roubo de veículo (motocicleta),2.82377,-60.68955,bairro
+2022-09-29,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de veículo (motocicleta),2.77798,-60.72355,bairro
+2022-09-29,Matutino,Boa Vista,São Francisco,,Via Pública,Roubo de celular,2.83265,-60.67485,bairro
+2022-09-29,Noturno,Boa Vista,Cambará,,Residência,Roubo de veículo (motocicleta),2.81240,-60.73158,bairro
+2022-09-29,Noturno,Boa Vista,Jardim Caranã,,Via Pública,Roubo de celular,2.85332,-60.72406,bairro
+2022-09-29,Vespertino,Boa Vista,São Bento,,Estabelecimento comercial,Roubo de celular,2.78294,-60.71192,bairro
+2022-09-30,Madrugada,Boa Vista,Buritis,,Via Pública,Roubo de celular,2.81662,-60.70835,bairro
+2022-09-30,Madrugada,Boa Vista,Caimbé,,Via Pública,Roubo de celular,2.82483,-60.71741,bairro
+2022-10-01,Madrugada,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-10-01,Noturno,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-10-01,Noturno,Boa Vista,Raiar do Sol,,Via Pública,Roubo de veículo (automóvel),2.77798,-60.72355,bairro
+2022-10-01,Noturno,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-10-01,Vespertino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-10-01,Vespertino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-10-02,Madrugada,Boa Vista,Cambará,,Via Pública,Roubo de celular,2.81240,-60.73158,bairro
+2022-10-02,Madrugada,Boa Vista,Professora Araceli Souto Maior,,Via Pública,Roubo de celular,2.78677,-60.72340,bairro
+2022-10-02,Noturno,Boa Vista,Centro,,Outro,Roubo de celular,2.82047,-60.67173,bairro
+2022-10-02,Noturno,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-10-02,Noturno,Mucajaí,,,Residência,Roubo de celular,,,cidade
+2022-10-02,Vespertino,Boa Vista,Dr. Silvio Botelho,,,Roubo de celular,2.80071,-60.74238,bairro
+2022-10-03,Madrugada,Boa Vista,Nossa Senhora Aparecida (Aparecida),,Outro,Roubo de veículo (motocicleta),2.83736,-60.66453,bairro
+2022-10-03,Matutino,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-10-03,Noturno,Boa Vista,Calunga,,Via Pública,Roubo de veículo (motocicleta),2.80587,-60.67531,bairro
+2022-10-03,Noturno,Boa Vista,Pricumã,,Via Pública,Roubo de celular,2.80978,-60.69748,bairro
+2022-10-03,Noturno,Boa Vista,Professora Araceli Souto Maior,,Via Pública,Roubo de celular,2.78677,-60.72340,bairro
+2022-10-03,Noturno,Boa Vista,Professora Araceli Souto Maior,,Via Pública,Roubo de veículo (motocicleta),2.78677,-60.72340,bairro
+2022-10-03,Noturno,Rorainópolis,,,Área Rural,Roubo de celular,,,cidade
+2022-10-04,Noturno,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-10-05,Matutino,Boa Vista,Cinturão Verde,,,Roubo de veículo (motocicleta),2.80266,-60.70640,bairro
+2022-10-05,Noturno,Boa Vista,Paraviana,,Via Pública,Roubo de veículo (automóvel),2.85913,-60.66283,bairro
+2022-10-05,Noturno,Boa Vista,Pérola,,,Roubo de veículo (automóvel),,,cidade
+2022-10-06,Madrugada,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-10-06,Madrugada,Boa Vista,Nova Cidade,,Via Pública,Roubo de celular,2.76600,-60.73494,bairro
+2022-10-07,Madrugada,Boa Vista,Cidade Satélite,,Via Pública,Roubo de veículo (motocicleta),2.84632,-60.74836,bairro
+2022-10-07,Noturno,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-10-07,Vespertino,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-10-07,Vespertino,Boa Vista,Treze de Setembro,,Residência,Roubo de celular,2.79845,-60.68375,bairro
+2022-10-08,Madrugada,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-10-08,Madrugada,Boa Vista,São Vicente,,Residência,Roubo de celular,2.80918,-60.68169,bairro
+2022-10-08,Matutino,Boa Vista,Pricumã,,Via Pública,Roubo de celular,2.80978,-60.69748,bairro
+2022-10-08,Noturno,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-10-08,Noturno,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-10-09,Madrugada,Boa Vista,Cidade Satélite,,Via Pública,Roubo de veículo (motocicleta),2.84632,-60.74836,bairro
+2022-10-09,Noturno,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),,Via Pública,Roubo de celular,2.75935,-60.74479,bairro
+2022-10-10,Matutino,Boa Vista,Jóquei Clube,,Via Pública,Roubo de celular,2.80385,-60.72297,bairro
+2022-10-10,Vespertino,Alto Alegre,,,Via Pública,Roubo de celular,,,cidade
+2022-10-10,Vespertino,Boa Vista,Cambará,,Residência,Roubo de celular,2.81240,-60.73158,bairro
+2022-10-10,Vespertino,Boa Vista,Cambará,,Residência,Roubo de celular,2.81240,-60.73158,bairro
+2022-10-10,Vespertino,Boa Vista,Cambará,,Residência,Roubo de veículo (automóvel),2.81240,-60.73158,bairro
+2022-10-10,Vespertino,Boa Vista,Cambará,,Residência,Roubo de veículo (automóvel),2.81240,-60.73158,bairro
+2022-10-11,Matutino,Boa Vista,Caçari,,Residência,Roubo de celular,2.84894,-60.65241,bairro
+2022-10-11,Matutino,Boa Vista,Cidade Satélite,,Via Pública,Roubo de celular,2.84632,-60.74836,bairro
+2022-10-11,Vespertino,Boa Vista,Alvorada,,Residência,Roubo de veículo (automóvel),2.81943,-60.75088,bairro
+2022-10-11,Vespertino,Boa Vista,Alvorada,,Residência,Roubo de veículo (automóvel),2.81943,-60.75088,bairro
+2022-10-11,Vespertino,Boa Vista,Cidade Satélite,,Residência,Roubo de celular,2.84632,-60.74836,bairro
+2022-10-12,Madrugada,Boa Vista,Cambará,,Via Pública,Roubo de celular,2.81240,-60.73158,bairro
+2022-10-12,Madrugada,Boa Vista,Caranã,,Estabelecimento comercial,Roubo de celular,2.84229,-60.72033,bairro
+2022-10-12,Matutino,Boa Vista,Aeroporto,,Estabelecimentos de saúde,Roubo de celular,2.83986,-60.70639,bairro
+2022-10-12,Matutino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-10-12,Noturno,Boa Vista,Senador Hélio Campos,,Estabelecimento comercial,Roubo de celular,2.79933,-60.75713,bairro
+2022-10-13,Madrugada,Boa Vista,Professora Araceli Souto Maior,,Via Pública,Roubo de celular,2.78677,-60.72340,bairro
+2022-10-13,Madrugada,Boa Vista,Treze de Setembro,,Outro,Roubo de celular,2.79845,-60.68375,bairro
+2022-10-13,Matutino,Boa Vista,Asa Branca,,Via Pública,Roubo de veículo (automóvel),2.81329,-60.72065,bairro
+2022-10-13,Matutino,Boa Vista,Asa Branca,,Via Pública,Roubo de veículo (automóvel),2.81329,-60.72065,bairro
+2022-10-13,Matutino,Boa Vista,Asa Branca,,Via Pública,Roubo de veículo (motocicleta),2.81329,-60.72065,bairro
+2022-10-13,Matutino,Boa Vista,Caranã,,Zona Urbana,Roubo de celular,2.84229,-60.72033,bairro
+2022-10-13,Vespertino,Boa Vista,Pintolândia,,Outro,Roubo de celular,2.80800,-60.74617,bairro
+2022-10-13,Vespertino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-10-13,Vespertino,Boa Vista,Pintolândia,,Via Pública,Roubo de veículo (motocicleta),2.80800,-60.74617,bairro
+2022-10-14,Noturno,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-10-14,Vespertino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-10-15,Madrugada,Boa Vista,Caçari,,Estabelecimento de diversão coletiva,Roubo de celular,2.84894,-60.65241,bairro
+2022-10-15,Noturno,Boa Vista,Aeroporto,,Via Pública,Roubo de celular,2.83986,-60.70639,bairro
+2022-10-16,Madrugada,Boa Vista,Alvorada,,Residência,Roubo de celular,2.81943,-60.75088,bairro
+2022-10-16,Madrugada,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-10-16,Madrugada,Boa Vista,Bela Vista,,Residência,Roubo de celular,2.76995,-60.72557,bairro
+2022-10-16,Madrugada,Boa Vista,Buritis,,Residência,Roubo de celular,2.81662,-60.70835,bairro
+2022-10-16,Madrugada,Boa Vista,Caçari,,Estabelecimento de diversão coletiva,Roubo de celular,2.84894,-60.65241,bairro
+2022-10-16,Madrugada,Boa Vista,Dr. Silvio Botelho,,Residência,Roubo de celular,2.80071,-60.74238,bairro
+2022-10-16,Madrugada,Boa Vista,Raiar do Sol,,Estabelecimento comercial,Roubo de celular,2.77798,-60.72355,bairro
+2022-10-16,Matutino,Boa Vista,Pintolândia,,Casa de Abrigo e Assistência,Roubo de celular,2.80800,-60.74617,bairro
+2022-10-16,Matutino,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-10-16,Noturno,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-10-16,Noturno,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de celular,2.82365,-60.74130,bairro
+2022-10-17,Madrugada,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-10-17,Madrugada,Boa Vista,Cidade Satélite,,Residência,Roubo de celular,2.84632,-60.74836,bairro
+2022-10-17,Madrugada,Boa Vista,Cidade Satélite,,Residência,Roubo de veículo (automóvel),2.84632,-60.74836,bairro
+2022-10-17,Madrugada,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-10-17,Noturno,Boa Vista,Cidade Satélite,,Via Pública,Roubo de celular,2.84632,-60.74836,bairro
+2022-10-17,Noturno,Boa Vista,Cidade Satélite,,Via Pública,Roubo de veículo (automóvel),2.84632,-60.74836,bairro
+2022-10-17,Noturno,Boa Vista,Dr. Silvio Botelho,,Via Pública,Roubo de celular,2.80071,-60.74238,bairro
+2022-10-17,Vespertino,Boa Vista,Buritis,,Via Pública,Roubo de celular,2.81662,-60.70835,bairro
+2022-10-17,Vespertino,Boa Vista,Mecejana,,Residência,Roubo de celular,2.82377,-60.68955,bairro
+2022-10-18,Noturno,Boa Vista,Centro,,Zona Urbana,Roubo de celular,2.82047,-60.67173,bairro
+2022-10-19,Noturno,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de veículo (motocicleta),2.82365,-60.74130,bairro
+2022-10-20,Madrugada,Boa Vista,Laura Moreira (Cruviana),,Residência,Roubo de celular,2.79997,-60.77695,bairro
+2022-10-20,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (ciclomotor),2.79933,-60.75713,bairro
+2022-10-20,Madrugada,Pacaraima,,,Via Pública,Roubo de celular,,,cidade
+2022-10-20,Noturno,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-10-20,Noturno,Boa Vista,Equatorial,,Outro,Roubo de celular,2.81685,-60.76644,bairro
+2022-10-20,Noturno,Boa Vista,Equatorial,,Residência,Roubo de veículo (automóvel),2.81685,-60.76644,bairro
+2022-10-21,Madrugada,Boa Vista,Jardim Floresta,,Residência,Roubo de celular,2.83052,-60.70650,bairro
+2022-10-21,Noturno,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-10-21,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-10-22,Matutino,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-10-22,Vespertino,Boa Vista,Dr. Silvio Botelho,,Via Pública,Roubo de celular,2.80071,-60.74238,bairro
+2022-10-22,Vespertino,Boa Vista,Jardim Tropical,,Via Pública,Roubo de celular,2.79532,-60.73513,bairro
+2022-10-22,Vespertino,Boa Vista,Jardim Tropical,,Via Pública,Roubo de veículo (motocicleta),2.79532,-60.73513,bairro
+2022-10-23,Madrugada,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-10-23,Noturno,Boa Vista,Cauamé,,Via Pública,Roubo de celular,2.85054,-60.71401,bairro
+2022-10-23,Noturno,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-10-24,Noturno,Boa Vista,Cidade Satélite,,Via Pública,Roubo de veículo (motocicleta),2.84632,-60.74836,bairro
+2022-10-25,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-10-25,Matutino,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-10-25,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-10-25,Noturno,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-10-25,Vespertino,Boa Vista,São Francisco,,Residência,Roubo de celular,2.83265,-60.67485,bairro
+2022-10-26,Madrugada,Boa Vista,Cauamé,,Outro,Roubo de celular,2.85054,-60.71401,bairro
+2022-10-26,Madrugada,Boa Vista,Liberdade,,Residência,Roubo de celular,2.82066,-60.70045,bairro
+2022-10-26,Noturno,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-10-27,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-10-27,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-10-27,Madrugada,Boa Vista,Senador Hélio Campos,,Residência,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-10-27,Noturno,Boa Vista,Zona Rural,,Residência,Roubo de celular,,,cidade
+2022-10-28,Matutino,Boa Vista,Dr. Silvio Leite,,Residência,Roubo de celular,2.82365,-60.74130,bairro
+2022-10-28,Matutino,Boa Vista,Tancredo Neves,,Estabelecimento comercial,Roubo de celular,2.82526,-60.72453,bairro
+2022-10-28,Noturno,Alto Alegre,,,Via Pública,Roubo de veículo (automóvel),,,cidade
+2022-10-28,Noturno,Boa Vista,Alvorada,,Estabelecimento comercial,Roubo de celular,2.81943,-60.75088,bairro
+2022-10-28,Noturno,Boa Vista,São Francisco,,Via Pública,Roubo de celular,2.83265,-60.67485,bairro
+2022-10-29,Madrugada,Boa Vista,Cauamé,,Via Pública,Roubo de celular,2.85054,-60.71401,bairro
+2022-10-29,Madrugada,Boa Vista,São Vicente,,Residência,Roubo de celular,2.80918,-60.68169,bairro
+2022-10-29,Matutino,Boa Vista,Cinturão Verde,,Outro,Roubo de celular,2.80266,-60.70640,bairro
+2022-10-29,Matutino,Boa Vista,Conjunto Cidadão,,Via Pública,Roubo de celular,,,cidade
+2022-10-29,Noturno,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-10-29,Noturno,Boa Vista,Jardim Floresta,,Via Pública,Roubo de celular,2.83052,-60.70650,bairro
+2022-10-29,Vespertino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-10-29,Vespertino,Boa Vista,Santa Tereza,,Residência,Roubo de celular,2.82816,-60.73133,bairro
+2022-10-30,Matutino,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-10-30,Noturno,Boa Vista,Tancredo Neves,,Templos Religiosos,Roubo de celular,2.82526,-60.72453,bairro
+2022-10-31,Madrugada,Boa Vista,Laura Moreira (Cruviana),,Estabelecimento comercial,Roubo de celular,2.79997,-60.77695,bairro
+2022-10-31,Matutino,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-10-31,Noturno,Boa Vista,Cauamé,,Via Pública,Roubo de celular,2.85054,-60.71401,bairro
+2022-10-31,Noturno,Boa Vista,Centro,,Terminal de ônibus,Roubo de celular,2.82047,-60.67173,bairro
+2022-11-01,Matutino,Boa Vista,Cambará,,Via Pública,Roubo de celular,2.81240,-60.73158,bairro
+2022-11-01,Noturno,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-11-01,Noturno,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-11-01,Vespertino,Boa Vista,Alvorada,,Residência,Roubo de celular,2.81943,-60.75088,bairro
+2022-11-01,Vespertino,Boa Vista,Murilo Teixeira Cidade (Satélite City),,Via Pública,Roubo de celular,2.82922,-60.76687,bairro
+2022-11-02,Madrugada,Boa Vista,Caranã,,Outro,Roubo de celular,2.84229,-60.72033,bairro
+2022-11-02,Madrugada,Boa Vista,Caranã,,Outro,Roubo de veículo (motocicleta),2.84229,-60.72033,bairro
+2022-11-02,Madrugada,Boa Vista,Operário,,Outro,Roubo de celular,2.78505,-60.74960,bairro
+2022-11-02,Noturno,Boa Vista,Operário,,Via Pública,Roubo de veículo (motocicleta),2.78505,-60.74960,bairro
+2022-11-03,Madrugada,Boa Vista,Caimbé,,Via Pública,Roubo de celular,2.82483,-60.71741,bairro
+2022-11-03,Noturno,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-11-03,Noturno,Boa Vista,Pricumã,,Via Pública,Roubo de celular,2.80978,-60.69748,bairro
+2022-11-04,Madrugada,Boa Vista,Mecejana,,Residência,Roubo de celular,2.82377,-60.68955,bairro
+2022-11-04,Madrugada,Boa Vista,Nossa Senhora Aparecida (Aparecida),,Outro,Roubo de celular,2.83736,-60.66453,bairro
+2022-11-04,Madrugada,Bonfim,,,Via Pública,Roubo de celular,,,cidade
+2022-11-04,Madrugada,Bonfim,,,Via Pública,Roubo de veículo (motocicleta),,,cidade
+2022-11-04,Noturno,Boa Vista,Mecejana,,Via Pública,Roubo de celular,2.82377,-60.68955,bairro
+2022-11-04,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-11-04,Vespertino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-11-05,Madrugada,Boa Vista,Equatorial,,Residência,Roubo de celular,2.81685,-60.76644,bairro
+2022-11-05,Madrugada,Boa Vista,Equatorial,,Residência,Roubo de veículo (automóvel),2.81685,-60.76644,bairro
+2022-11-05,Madrugada,Boa Vista,Liberdade,,Via Pública,Roubo de celular,2.82066,-60.70045,bairro
+2022-11-05,Madrugada,Boa Vista,Raiar do Sol,,Residência,Roubo de veículo (automóvel),2.77798,-60.72355,bairro
+2022-11-05,Madrugada,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-11-05,Matutino,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-11-05,Noturno,Caracaraí,,,Via Pública,Roubo de celular,,,cidade
+2022-11-05,Vespertino,Boa Vista,São Francisco,,Estabelecimento comercial,Roubo de celular,2.83265,-60.67485,bairro
+2022-11-06,Noturno,Mucajaí,,,Via Pública,Roubo de veículo (motocicleta),,,cidade
+2022-11-06,Vespertino,Boa Vista,Cambará,,Via Pública,Roubo de celular,2.81240,-60.73158,bairro
+2022-11-07,Matutino,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-11-07,Noturno,Boa Vista,Cauamé,,Outro,Roubo de celular,2.85054,-60.71401,bairro
+2022-11-07,Noturno,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-11-07,Noturno,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-11-07,Noturno,Boa Vista,Equatorial,,Via Pública,Roubo de veículo (automóvel),2.81685,-60.76644,bairro
+2022-11-07,Noturno,Boa Vista,Mecejana,,Outro,Roubo de veículo (motocicleta),2.82377,-60.68955,bairro
+2022-11-07,Vespertino,Boa Vista,Centro,,Estabelecimento de diversão coletiva,Roubo de celular,2.82047,-60.67173,bairro
+2022-11-07,Vespertino,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-11-08,Madrugada,Boa Vista,Dr. Silvio Botelho,,Via Pública,Roubo de celular,2.80071,-60.74238,bairro
+2022-11-08,Noturno,Boa Vista,Cauamé,,Via Pública,Roubo de celular,2.85054,-60.71401,bairro
+2022-11-08,Noturno,Boa Vista,Jardim Tropical,,Zona Urbana,Roubo de celular,2.79532,-60.73513,bairro
+2022-11-08,Noturno,Boa Vista,Jardim Tropical,,Zona Urbana,Roubo de veículo (automóvel),2.79532,-60.73513,bairro
+2022-11-08,Noturno,Boa Vista,Santa Tereza,,Via Pública,Roubo de celular,2.82816,-60.73133,bairro
+2022-11-08,Noturno,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-11-09,Matutino,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-11-09,Vespertino,Boa Vista,Santa Tereza,,Residência,Roubo de celular,2.82816,-60.73133,bairro
+2022-11-10,Matutino,Boa Vista,Alvorada,,Residência,Roubo de celular,2.81943,-60.75088,bairro
+2022-11-10,Matutino,Boa Vista,Buritis,,Via Pública,Roubo de celular,2.81662,-60.70835,bairro
+2022-11-10,Matutino,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-11-10,Noturno,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-11-10,Noturno,Boa Vista,Pérola,,Via Pública,Roubo de celular,,,cidade
+2022-11-11,Madrugada,Boa Vista,Equatorial,,Residência,Roubo de veículo (automóvel),2.81685,-60.76644,bairro
+2022-11-11,Madrugada,Boa Vista,Jardim Primavera,,Residência,Roubo de celular,2.82711,-60.73572,bairro
+2022-11-11,Madrugada,Boa Vista,Jardim Primavera,,Residência,Roubo de veículo (automóvel),2.82711,-60.73572,bairro
+2022-11-11,Matutino,Boa Vista,Dr. Silvio Leite,,Estabelecimento comercial,Roubo de celular,2.82365,-60.74130,bairro
+2022-11-11,Vespertino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-11-11,Vespertino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-11-11,Vespertino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-11-12,Matutino,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-11-12,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-11-12,Noturno,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-11-12,Vespertino,Boa Vista,Mecejana,,Via Pública,Roubo de celular,2.82377,-60.68955,bairro
+2022-11-12,Vespertino,Boa Vista,São Francisco,,Via Pública,Roubo de celular,2.83265,-60.67485,bairro
+2022-11-13,Madrugada,Boa Vista,Alvorada,,Residência,Roubo de celular,2.81943,-60.75088,bairro
+2022-11-13,Madrugada,Boa Vista,Alvorada,,Residência,Roubo de veículo (automóvel),2.81943,-60.75088,bairro
+2022-11-13,Madrugada,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-11-13,Madrugada,Boa Vista,São Bento,,Via Pública,Roubo de veículo (automóvel),2.78294,-60.71192,bairro
+2022-11-13,Madrugada,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-11-13,Vespertino,Boa Vista,Caimbé,,Via Pública,Roubo de celular,2.82483,-60.71741,bairro
+2022-11-13,Vespertino,Boa Vista,Jardim Floresta,,Via Pública,Roubo de celular,2.83052,-60.70650,bairro
+2022-11-13,Vespertino,Boa Vista,Santa Tereza,,Via Pública,Roubo de celular,2.82816,-60.73133,bairro
+2022-11-14,Madrugada,Boa Vista,Nova Cidade,,Instituição Pública,Roubo de celular,2.76600,-60.73494,bairro
+2022-11-14,Matutino,Boa Vista,Cinturão Verde,,Via Pública,Roubo de celular,2.80266,-60.70640,bairro
+2022-11-14,Noturno,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-11-14,Noturno,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-11-14,Noturno,Boa Vista,Tancredo Neves,,Via Pública,Roubo de veículo (motocicleta),2.82526,-60.72453,bairro
+2022-11-15,Matutino,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-11-15,Noturno,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-11-15,Vespertino,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-11-16,Madrugada,Boa Vista,,,Via Pública,Roubo de veículo (motocicleta),,,cidade
+2022-11-16,Madrugada,Boa Vista,,,Via Pública,Roubo de veículo (motocicleta),,,cidade
+2022-11-16,Madrugada,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-11-16,Matutino,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-11-16,Matutino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-11-16,Noturno,Boa Vista,Operário,,Residência,Roubo de celular,2.78505,-60.74960,bairro
+2022-11-16,Noturno,Boa Vista,Treze de Setembro,,Residência,Roubo de celular,2.79845,-60.68375,bairro
+2022-11-16,Vespertino,Boa Vista,Bela Vista,,Residência,Roubo de celular,2.76995,-60.72557,bairro
+2022-11-16,Vespertino,Boa Vista,Bela Vista,,Residência,Roubo de veículo (motocicleta),2.76995,-60.72557,bairro
+2022-11-16,Vespertino,Boa Vista,Nova Cidade,,Via Pública,Roubo de celular,2.76600,-60.73494,bairro
+2022-11-16,Vespertino,Boa Vista,Nova Cidade,,Via Pública,Roubo de celular,2.76600,-60.73494,bairro
+2022-11-16,Vespertino,Boa Vista,Pintolândia,,Outro,Roubo de celular,2.80800,-60.74617,bairro
+2022-11-17,Madrugada,Boa Vista,Bela Vista,,Zona Urbana,Roubo de celular,2.76995,-60.72557,bairro
+2022-11-17,Madrugada,Boa Vista,Bela Vista,,Zona Urbana,Roubo de veículo (automóvel),2.76995,-60.72557,bairro
+2022-11-17,Madrugada,Boa Vista,Bela Vista,,Zona Urbana,Roubo de veículo (motocicleta),2.76995,-60.72557,bairro
+2022-11-18,Madrugada,Boa Vista,Caranã,,Residência,Roubo de celular,2.84229,-60.72033,bairro
+2022-11-18,Madrugada,Boa Vista,Jóquei Clube,,Via Pública,Roubo de veículo (motocicleta),2.80385,-60.72297,bairro
+2022-11-18,Madrugada,Boa Vista,Jóquei Clube,,Via Pública,Roubo de veículo (motocicleta),2.80385,-60.72297,bairro
+2022-11-18,Noturno,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-11-19,Madrugada,Boa Vista,Raiar do Sol,,Zona Urbana,Roubo de celular,2.77798,-60.72355,bairro
+2022-11-19,Madrugada,Boa Vista,Raiar do Sol,,Zona Urbana,Roubo de veículo (motocicleta),2.77798,-60.72355,bairro
+2022-11-19,Matutino,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-11-19,Matutino,Boa Vista,São Pedro,,Via Pública,Roubo de celular,2.82591,-60.66356,bairro
+2022-11-19,Matutino,Boa Vista,São Pedro,,Via Pública,Roubo de veículo (motocicleta),2.82591,-60.66356,bairro
+2022-11-19,Noturno,Boa Vista,Conjunto Cidadão,,Via Pública,Roubo de celular,,,cidade
+2022-11-19,Noturno,Boa Vista,Liberdade,,Via Pública,Roubo de celular,2.82066,-60.70045,bairro
+2022-11-19,Noturno,Boa Vista,Liberdade,,Via Pública,Roubo de veículo (motocicleta),2.82066,-60.70045,bairro
+2022-11-20,Madrugada,Mucajaí,,,Zona Urbana,Roubo de celular,,,cidade
+2022-11-20,Matutino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-11-20,Noturno,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-11-20,Noturno,Boa Vista,Mecejana,,Via Pública,Roubo de celular,2.82377,-60.68955,bairro
+2022-11-21,Noturno,Boa Vista,Pintolândia,,Zona Urbana,Roubo de celular,2.80800,-60.74617,bairro
+2022-11-22,Matutino,Boa Vista,Centro,,Estabelecimentos de saúde,Roubo de celular,2.82047,-60.67173,bairro
+2022-11-22,Matutino,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-11-22,Vespertino,Boa Vista,Caimbé,,Estabelecimento comercial,Roubo de celular,2.82483,-60.71741,bairro
+2022-11-23,Madrugada,Boa Vista,Pricumã,,Via Pública,Roubo de celular,2.80978,-60.69748,bairro
+2022-11-23,Madrugada,Boa Vista,Pricumã,,Via Pública,Roubo de veículo (motocicleta),2.80978,-60.69748,bairro
+2022-11-23,Matutino,Boa Vista,Dr. Silvio Botelho,,Outro,Roubo de celular,2.80071,-60.74238,bairro
+2022-11-23,Noturno,Boa Vista,Cauamé,,Via Pública,Roubo de celular,2.85054,-60.71401,bairro
+2022-11-23,Noturno,Boa Vista,Cidade Satélite,,Residência,Roubo de celular,2.84632,-60.74836,bairro
+2022-11-23,Noturno,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-11-23,Vespertino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-11-23,Vespertino,Boa Vista,Pintolândia,,Via Pública,Roubo de veículo (motocicleta),2.80800,-60.74617,bairro
+2022-11-24,Madrugada,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-11-24,Noturno,Boa Vista,Equatorial,,Estabelecimento comercial,Roubo de celular,2.81685,-60.76644,bairro
+2022-11-24,Noturno,Boa Vista,Santa Tereza,,Via Pública,Roubo de celular,2.82816,-60.73133,bairro
+2022-11-25,Matutino,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-11-25,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-11-25,Noturno,Boa Vista,São Francisco,,Via Pública,Roubo de celular,2.83265,-60.67485,bairro
+2022-11-26,Madrugada,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-11-27,Madrugada,Boa Vista,Jardim Primavera,,Residência,Roubo de celular,2.82711,-60.73572,bairro
+2022-11-27,Matutino,Mucajaí,CENTRO,,Via Pública,Roubo de veículo (motocicleta),2.44441,-60.91883,bairro
+2022-11-28,Noturno,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-11-28,Noturno,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-11-28,Noturno,Boa Vista,Zona Rural,,Residência,Roubo de celular,,,cidade
+2022-11-29,Madrugada,Boa Vista,Nova Canaã,,Via Pública,Roubo de celular,2.81453,-60.74018,bairro
+2022-11-29,Vespertino,Boa Vista,Dr. Silvio Botelho,,Residência,Roubo de celular,2.80071,-60.74238,bairro
+2022-11-29,Vespertino,Boa Vista,Dr. Silvio Botelho,,Residência,Roubo de veículo (automóvel),2.80071,-60.74238,bairro
+2022-11-30,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-12-01,Madrugada,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-12-01,Matutino,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-12-01,Matutino,Boa Vista,União,,Via Pública,Roubo de celular,2.84391,-60.72980,bairro
+2022-12-01,Matutino,Boa Vista,União,,Via Pública,Roubo de veículo (automóvel),2.84391,-60.72980,bairro
+2022-12-01,Noturno,Boa Vista,Bela Vista,,Outro,Roubo de celular,2.76995,-60.72557,bairro
+2022-12-01,Noturno,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-12-01,Noturno,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-12-01,Vespertino,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-12-02,Madrugada,Boa Vista,Dr. Silvio Leite,,Residência,Roubo de celular,2.82365,-60.74130,bairro
+2022-12-02,Matutino,Boa Vista,Dr. Silvio Botelho,,Via Pública,Roubo de celular,2.80071,-60.74238,bairro
+2022-12-02,Matutino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-12-02,Noturno,Boa Vista,Alvorada,,Via Pública,Roubo de celular,2.81943,-60.75088,bairro
+2022-12-03,Madrugada,Boa Vista,Buritis,,Outro,Roubo de celular,2.81662,-60.70835,bairro
+2022-12-03,Madrugada,Boa Vista,Centro,,Em veículo,Roubo de celular,2.82047,-60.67173,bairro
+2022-12-03,Madrugada,Boa Vista,Equatorial,,Residência,Roubo de celular,2.81685,-60.76644,bairro
+2022-12-03,Madrugada,Boa Vista,Raiar do Sol,,Residência,Roubo de veículo (automóvel),2.77798,-60.72355,bairro
+2022-12-03,Matutino,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-12-04,Madrugada,Boa Vista,São Vicente,,Residência,Roubo de celular,2.80918,-60.68169,bairro
+2022-12-04,Matutino,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-12-05,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-12-05,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (automóvel),2.79933,-60.75713,bairro
+2022-12-05,Vespertino,Boa Vista,Cauamé,,Estabelecimento comercial,Roubo de veículo (automóvel),2.85054,-60.71401,bairro
+2022-12-05,Vespertino,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-12-06,Matutino,Boa Vista,Asa Branca,,Outro,Roubo de celular,2.81329,-60.72065,bairro
+2022-12-06,Noturno,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de celular,2.82365,-60.74130,bairro
+2022-12-06,Vespertino,Boa Vista,Caçari,,Via Pública,Roubo de celular,2.84894,-60.65241,bairro
+2022-12-07,Noturno,Boa Vista,Calunga,,Residência,Roubo de celular,2.80587,-60.67531,bairro
+2022-12-07,Noturno,Boa Vista,Calunga,,Residência,Roubo de veículo (automóvel),2.80587,-60.67531,bairro
+2022-12-07,Noturno,Boa Vista,Cidade Satélite,,Via Pública,Roubo de veículo (motocicleta),2.84632,-60.74836,bairro
+2022-12-07,Vespertino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-12-07,Vespertino,Boa Vista,União,,Zona Urbana,Roubo de celular,2.84391,-60.72980,bairro
+2022-12-08,Madrugada,Boa Vista,Santa Luzia,,Residência,Roubo de celular,2.80879,-60.75527,bairro
+2022-12-08,Matutino,Boa Vista,Liberdade,,Residência,Roubo de celular,2.82066,-60.70045,bairro
+2022-12-08,Noturno,Boa Vista,Caranã,,Residência,Roubo de celular,2.84229,-60.72033,bairro
+2022-12-08,Noturno,Boa Vista,Caranã,,Residência,Roubo de celular,2.84229,-60.72033,bairro
+2022-12-08,Noturno,Boa Vista,Centenário,,Residência,Roubo de veículo (motocicleta),2.79563,-60.71096,bairro
+2022-12-08,Noturno,Boa Vista,Cidade Satélite,,Via Pública,Roubo de celular,2.84632,-60.74836,bairro
+2022-12-08,Noturno,Boa Vista,Pricumã,,Estabelecimento de ensino,Roubo de celular,2.80978,-60.69748,bairro
+2022-12-08,Noturno,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-12-08,Noturno,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-12-09,Matutino,Pacaraima,CENTRO,,Zona Urbana,Roubo de celular,4.47853,-61.14635,bairro
+2022-12-09,Vespertino,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-12-10,Madrugada,Boa Vista,Caçari,,Via Pública,Roubo de celular,2.84894,-60.65241,bairro
+2022-12-10,Matutino,Boa Vista,Aeroporto,,Via Pública,Roubo de celular,2.83986,-60.70639,bairro
+2022-12-10,Noturno,Boa Vista,Alvorada,,Estabelecimento comercial,Roubo de celular,2.81943,-60.75088,bairro
+2022-12-10,Noturno,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-12-10,Noturno,Boa Vista,União,,Via Pública,Roubo de celular,2.84391,-60.72980,bairro
+2022-12-10,Noturno,Pacaraima,,,Estabelecimento comercial,Roubo de celular,,,cidade
+2022-12-10,Noturno,Pacaraima,,,Estabelecimento comercial,Roubo de celular,,,cidade
+2022-12-11,Matutino,Boa Vista,Buritis,,Via Pública,Roubo de celular,2.81662,-60.70835,bairro
+2022-12-11,Matutino,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-12-11,Vespertino,Boa Vista,Caranã,,Residência,Roubo de celular,2.84229,-60.72033,bairro
+2022-12-11,Vespertino,Boa Vista,Caranã,,Residência,Roubo de veículo (motocicleta),2.84229,-60.72033,bairro
+2022-12-11,Vespertino,Boa Vista,Jardim Primavera,,Via Pública,Roubo de celular,2.82711,-60.73572,bairro
+2022-12-12,Madrugada,Boa Vista,Dr. Silvio Leite,,Outro,Roubo de veículo (motocicleta),2.82365,-60.74130,bairro
+2022-12-12,Noturno,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de veículo (automóvel),2.82365,-60.74130,bairro
+2022-12-12,Vespertino,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de veículo (automóvel),2.82365,-60.74130,bairro
+2022-12-13,Madrugada,Boa Vista,Cidade Satélite,,Em veículo,Roubo de celular,2.84632,-60.74836,bairro
+2022-12-13,Matutino,Boa Vista,Nova Canaã,,Residência,Roubo de celular,2.81453,-60.74018,bairro
+2022-12-13,Matutino,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-12-14,Madrugada,Boa Vista,São Vicente,,Via Pública,Roubo de celular,2.80918,-60.68169,bairro
+2022-12-14,Matutino,Boa Vista,Conjunto Cidadão,,Estabelecimento comercial,Roubo de veículo (motocicleta),,,cidade
+2022-12-14,Matutino,Pacaraima,,,Via Pública,Roubo de celular,,,cidade
+2022-12-14,Matutino,Pacaraima,,,Zona Urbana,Roubo de celular,,,cidade
+2022-12-14,Noturno,Boa Vista,Conjunto Cidadão,,Residência,Roubo de celular,,,cidade
+2022-12-14,Noturno,Boa Vista,Conjunto Cidadão,,Residência,Roubo de veículo (motocicleta),,,cidade
+2022-12-14,Noturno,Boa Vista,Equatorial,,Via Pública,Roubo de celular,2.81685,-60.76644,bairro
+2022-12-14,Noturno,Boa Vista,Laura Moreira (Cruviana),,Residência,Roubo de celular,2.79997,-60.77695,bairro
+2022-12-14,Noturno,Boa Vista,Laura Moreira (Cruviana),,Residência,Roubo de veículo (motocicleta),2.79997,-60.77695,bairro
+2022-12-14,Noturno,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-12-14,Noturno,Boa Vista,Pintolândia,,Via Pública,Roubo de veículo (motocicleta),2.80800,-60.74617,bairro
+2022-12-15,Noturno,Boa Vista,Said Salomão,,Outro,Roubo de celular,2.88743,-60.68913,bairro
+2022-12-15,Noturno,Boa Vista,Said Salomão,,Outro,Roubo de veículo (motocicleta),2.88743,-60.68913,bairro
+2022-12-15,Vespertino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-12-15,Vespertino,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-12-16,Noturno,Boa Vista,Tancredo Neves,,Outro,Roubo de celular,2.82526,-60.72453,bairro
+2022-12-16,Vespertino,Boa Vista,Cauamé,,Outro,Roubo de veículo (motocicleta),2.85054,-60.71401,bairro
+2022-12-17,Madrugada,Boa Vista,Jóquei Clube,,Zona Urbana,Roubo de celular,2.80385,-60.72297,bairro
+2022-12-17,Madrugada,Boa Vista,Senador Hélio Campos,,Estabelecimento de diversão coletiva,Roubo de celular,2.79933,-60.75713,bairro
+2022-12-17,Matutino,Boa Vista,Nova Canaã,,Residência,Roubo de celular,2.81453,-60.74018,bairro
+2022-12-17,Matutino,Boa Vista,Nova Canaã,,Residência,Roubo de celular,2.81453,-60.74018,bairro
+2022-12-17,Matutino,Boa Vista,Nova Canaã,,Residência,Roubo de veículo (automóvel),2.81453,-60.74018,bairro
+2022-12-17,Matutino,Boa Vista,Nova Canaã,,Residência,Roubo de veículo (automóvel),2.81453,-60.74018,bairro
+2022-12-17,Noturno,Boa Vista,Centenário,,Via Pública,Roubo de veículo (motocicleta),2.79563,-60.71096,bairro
+2022-12-17,Noturno,Boa Vista,Cidade Satélite,,Via Pública,Roubo de celular,2.84632,-60.74836,bairro
+2022-12-18,Madrugada,Boa Vista,Bela Vista,,Via Pública,Roubo de celular,2.76995,-60.72557,bairro
+2022-12-18,Madrugada,Boa Vista,Buritis,,Via Pública,Roubo de celular,2.81662,-60.70835,bairro
+2022-12-18,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-12-18,Madrugada,Boa Vista,Tancredo Neves,,Zona Urbana,Roubo de celular,2.82526,-60.72453,bairro
+2022-12-18,Matutino,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-12-18,Matutino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-12-18,Noturno,Boa Vista,Centro,,Estabelecimento comercial,Roubo de celular,2.82047,-60.67173,bairro
+2022-12-18,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-12-18,Noturno,Boa Vista,São Bento,,Via Pública,Roubo de celular,2.78294,-60.71192,bairro
+2022-12-18,Noturno,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-12-19,Madrugada,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-12-19,Madrugada,Boa Vista,Pintolândia,,Via Pública,Roubo de celular,2.80800,-60.74617,bairro
+2022-12-19,Madrugada,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-12-19,Madrugada,Boa Vista,Santa Tereza,,Via Pública,Roubo de celular,2.82816,-60.73133,bairro
+2022-12-19,Matutino,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-12-19,Noturno,Boa Vista,Centenário,,Via Pública,Roubo de celular,2.79563,-60.71096,bairro
+2022-12-19,Noturno,Boa Vista,Pintolândia,,Outro,Roubo de celular,2.80800,-60.74617,bairro
+2022-12-19,Noturno,Pacaraima,,,Aldeia indígena,Roubo de veículo (motocicleta),,,cidade
+2022-12-20,Madrugada,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de celular,2.82365,-60.74130,bairro
+2022-12-20,Madrugada,Boa Vista,Equatorial,,Residência,Roubo de celular,2.81685,-60.76644,bairro
+2022-12-20,Matutino,Boa Vista,Caimbé,,Via Pública,Roubo de celular,2.82483,-60.71741,bairro
+2022-12-20,Matutino,Boa Vista,Dr. Silvio Leite,,Via Pública,Roubo de veículo (automóvel),2.82365,-60.74130,bairro
+2022-12-20,Noturno,Boa Vista,Alvorada,,Estabelecimento comercial,Roubo de celular,2.81943,-60.75088,bairro
+2022-12-20,Noturno,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-12-20,Vespertino,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-12-22,Madrugada,Boa Vista,Cauamé,,Via Pública,Roubo de celular,2.85054,-60.71401,bairro
+2022-12-22,Noturno,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-12-23,Madrugada,Boa Vista,Caimbé,,Via Pública,Roubo de celular,2.82483,-60.71741,bairro
+2022-12-23,Madrugada,Boa Vista,Equatorial,,Residência,Roubo de celular,2.81685,-60.76644,bairro
+2022-12-23,Madrugada,Boa Vista,Equatorial,,Residência,Roubo de veículo (motocicleta),2.81685,-60.76644,bairro
+2022-12-23,Madrugada,Boa Vista,Equatorial,,Residência,Roubo de veículo (motocicleta),2.81685,-60.76644,bairro
+2022-12-23,Madrugada,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-12-23,Noturno,Boa Vista,Jardim Primavera,,Via Pública,Roubo de celular,2.82711,-60.73572,bairro
+2022-12-23,Noturno,Boa Vista,Treze de Setembro,,Outro,Roubo de celular,2.79845,-60.68375,bairro
+2022-12-23,Vespertino,Boa Vista,Jóquei Clube,,Via Pública,Roubo de celular,2.80385,-60.72297,bairro
+2022-12-23,Vespertino,Boa Vista,Santa Luzia,,Residência,Roubo de celular,2.80879,-60.75527,bairro
+2022-12-23,Vespertino,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-12-24,Madrugada,Boa Vista,Equatorial,,Residência,Roubo de celular,2.81685,-60.76644,bairro
+2022-12-24,Madrugada,Boa Vista,Equatorial,,Residência,Roubo de veículo (motocicleta),2.81685,-60.76644,bairro
+2022-12-24,Madrugada,Boa Vista,Equatorial,,Residência,Roubo de veículo (motocicleta),2.81685,-60.76644,bairro
+2022-12-24,Matutino,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-12-24,Matutino,Boa Vista,Nova Cidade,,Via Pública,Roubo de celular,2.76600,-60.73494,bairro
+2022-12-24,Noturno,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-12-24,Noturno,Boa Vista,Senador Hélio Campos,,Residência,Roubo de celular,2.79933,-60.75713,bairro
+2022-12-24,Noturno,Boa Vista,São Vicente,,Estabelecimento comercial,Roubo de celular,2.80918,-60.68169,bairro
+2022-12-25,Madrugada,Boa Vista,Cidade Satélite,,Via Pública,Roubo de celular,2.84632,-60.74836,bairro
+2022-12-25,Madrugada,Boa Vista,Tancredo Neves,,Via Pública,Roubo de celular,2.82526,-60.72453,bairro
+2022-12-25,Matutino,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-12-25,Noturno,Boa Vista,Raiar do Sol,,Via Pública,Roubo de celular,2.77798,-60.72355,bairro
+2022-12-26,Madrugada,Boa Vista,Operário,,Residência,Roubo de celular,2.78505,-60.74960,bairro
+2022-12-26,Madrugada,Boa Vista,Operário,,Residência,Roubo de celular,2.78505,-60.74960,bairro
+2022-12-26,Noturno,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-12-26,Noturno,Boa Vista,Asa Branca,,Via Pública,Roubo de veículo (motocicleta),2.81329,-60.72065,bairro
+2022-12-26,Noturno,Boa Vista,Centro,,Via Pública,Roubo de celular,2.82047,-60.67173,bairro
+2022-12-26,Noturno,Boa Vista,Conjunto Cidadão,,Via Pública,Roubo de celular,,,cidade
+2022-12-26,Noturno,Boa Vista,Treze de Setembro,,Outro,Roubo de celular,2.79845,-60.68375,bairro
+2022-12-27,Matutino,Boa Vista,São Vicente,,Estabelecimento comercial,Roubo de celular,2.80918,-60.68169,bairro
+2022-12-27,Noturno,Boa Vista,Centro,,Estabelecimentos de saúde,Roubo de celular,2.82047,-60.67173,bairro
+2022-12-27,Noturno,Boa Vista,Olímpico,,Via Pública,Roubo de celular,2.80471,-60.73479,bairro
+2022-12-27,Vespertino,Boa Vista,Alvorada,,Estabelecimento comercial,Roubo de celular,2.81943,-60.75088,bairro
+2022-12-27,Vespertino,Boa Vista,Operário,,Residência,Roubo de celular,2.78505,-60.74960,bairro
+2022-12-28,Matutino,Boa Vista,Bela Vista,,Residência,Roubo de celular,2.76995,-60.72557,bairro
+2022-12-28,Matutino,Boa Vista,Bela Vista,,Residência,Roubo de veículo (motocicleta),2.76995,-60.72557,bairro
+2022-12-28,Noturno,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-12-28,Noturno,Boa Vista,Bela Vista,,Residência,Roubo de celular,2.76995,-60.72557,bairro
+2022-12-28,Noturno,Boa Vista,Bela Vista,,Via Pública,Roubo de celular,2.76995,-60.72557,bairro
+2022-12-28,Noturno,Boa Vista,Bela Vista,,Via Pública,Roubo de veículo (motocicleta),2.76995,-60.72557,bairro
+2022-12-28,Noturno,Boa Vista,Cidade Satélite,,Residência,Roubo de celular,2.84632,-60.74836,bairro
+2022-12-28,Vespertino,Boa Vista,Centro,,Estabelecimento de diversão coletiva,Roubo de celular,2.82047,-60.67173,bairro
+2022-12-28,Vespertino,Boa Vista,Nova Canaã,,Outro,Roubo de celular,2.81453,-60.74018,bairro
+2022-12-28,Vespertino,Pacaraima,,,Zona Urbana,Roubo de celular,,,cidade
+2022-12-28,Vespertino,Pacaraima,,,Zona Urbana,Roubo de veículo (motocicleta),,,cidade
+2022-12-29,Madrugada,Boa Vista,Raiar do Sol,,Zona Urbana,Roubo de celular,2.77798,-60.72355,bairro
+2022-12-29,Madrugada,Boa Vista,Senador Hélio Campos,,Outro,Roubo de celular,2.79933,-60.75713,bairro
+2022-12-29,Madrugada,Boa Vista,Senador Hélio Campos,,Outro,Roubo de celular,2.79933,-60.75713,bairro
+2022-12-29,Matutino,Boa Vista,Centro,,Outro,Roubo de celular,2.82047,-60.67173,bairro
+2022-12-29,Noturno,Boa Vista,Asa Branca,,Via Pública,Roubo de celular,2.81329,-60.72065,bairro
+2022-12-29,Noturno,Boa Vista,Caranã,,Via Pública,Roubo de celular,2.84229,-60.72033,bairro
+2022-12-29,Noturno,Boa Vista,Caranã,,Via Pública,Roubo de veículo (motocicleta),2.84229,-60.72033,bairro
+2022-12-29,Noturno,Mucajaí,,,Área Rural,Roubo de veículo (automóvel),,,cidade
+2022-12-29,Noturno,Mucajaí,,,Área Rural,Roubo de veículo (automóvel),,,cidade
+2022-12-29,Vespertino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de celular,2.79933,-60.75713,bairro
+2022-12-29,Vespertino,Boa Vista,Senador Hélio Campos,,Via Pública,Roubo de veículo (motocicleta),2.79933,-60.75713,bairro
+2022-12-30,Madrugada,Boa Vista,Equatorial,,Residência,Roubo de celular,2.81685,-60.76644,bairro
+2022-12-30,Madrugada,Boa Vista,Equatorial,,Residência,Roubo de veículo (automóvel),2.81685,-60.76644,bairro
+2022-12-30,Madrugada,Boa Vista,Jardim Primavera,,Residência,Roubo de celular,2.82711,-60.73572,bairro
+2022-12-30,Noturno,Boa Vista,Buritis,,Via Pública,Roubo de celular,2.81662,-60.70835,bairro
+2022-12-30,Noturno,Boa Vista,Treze de Setembro,,Via Pública,Roubo de celular,2.79845,-60.68375,bairro
+2022-12-30,Noturno,Rorainópolis,,,Clubes e Agremiações,Roubo de celular,,,cidade
+2022-12-31,Noturno,Boa Vista,Jardim Floresta,,Estabelecimento de ensino,Roubo de celular,2.83052,-60.70650,bairro
+2022-12-31,Noturno,Boa Vista,Jardim Floresta,,Estabelecimento de ensino,Roubo de veículo (automóvel),2.83052,-60.70650,bairro
+2022-12-31,Noturno,Boa Vista,Jardim Floresta,,Instituição Pública,Roubo de celular,2.83052,-60.70650,bairro
+2022-12-31,Noturno,Boa Vista,Jardim Floresta,,Instituição Pública,Roubo de veículo (automóvel),2.83052,-60.70650,bairro
+2022-12-31,Noturno,Boa Vista,Professora Araceli Souto Maior,,Via Pública,Roubo de celular,2.78677,-60.72340,bairro
+2022-12-31,Vespertino,Boa Vista,Caimbé,,Via Pública,Roubo de celular,2.82483,-60.71741,bairro
+2022-12-31,Vespertino,Boa Vista,Caimbé,,Via Pública,Roubo de veículo (motocicleta),2.82483,-60.71741,bairro

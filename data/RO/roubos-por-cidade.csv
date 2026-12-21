@@ -1,0 +1,386 @@
+ano,codigo,area,total
+2019,1100015,Alta Floresta D'Oeste,33
+2019,1100379,Alto Alegre dos Parecis,10
+2019,1100403,Alto Paraíso,36
+2019,1100346,Alvorada D'Oeste,13
+2019,1100023,Ariquemes,856
+2019,1100452,Buritis,79
+2019,1100031,Cabixi,1
+2019,1100601,Cacaulândia,6
+2019,1100049,Cacoal,505
+2019,1100700,Campo Novo de Rondônia,6
+2019,1100809,Candeias do Jamari,319
+2019,1100908,Castanheiras,6
+2019,1100056,Cerejeiras,10
+2019,1100924,Chupinguaia,6
+2019,1100064,Colorado do Oeste,13
+2019,1100072,Corumbiara,2
+2019,1100080,Costa Marques,13
+2019,1100940,Cujubim,67
+2019,1100098,Espigão D'Oeste,50
+2019,1100106,Guajará-Mirim,431
+2019,1101104,Itapuã do Oeste,27
+2019,1100114,Jaru,140
+2019,1100122,Ji-Paraná,787
+2019,1100130,Machadinho D'Oeste,52
+2019,1101203,Ministro Andreazza,5
+2019,1101302,Mirante da Serra,4
+2019,1101401,Monte Negro,31
+2019,1100148,Nova Brasilândia D'Oeste,34
+2019,1100338,Nova Mamoré,68
+2019,1100502,Novo Horizonte do Oeste,2
+2019,1100155,Ouro Preto do Oeste,124
+2019,1101450,Parecis,2
+2019,1100189,Pimenta Bueno,78
+2019,1100205,Porto Velho,19360
+2019,1100254,Presidente Médici,28
+2019,1100262,Rio Crespo,4
+2019,1100288,Rolim de Moura,361
+2019,1100296,Santa Luzia D'Oeste,11
+2019,1101500,Seringueiras,14
+2019,1101484,São Felipe D'Oeste,1
+2019,1101492,São Francisco do Guaporé,7
+2019,1100320,São Miguel do Guaporé,18
+2019,1101559,Teixeirópolis,3
+2019,1101609,Theobroma,4
+2019,1101708,Urupá,8
+2019,1101757,Vale do Anari,6
+2019,1101807,Vale do Paraíso,3
+2019,1100304,Vilhena,553
+2020,1100015,Alta Floresta D'Oeste,38
+2020,1100379,Alto Alegre dos Parecis,5
+2020,1100403,Alto Paraíso,41
+2020,1100346,Alvorada D'Oeste,2
+2020,1100023,Ariquemes,585
+2020,1100452,Buritis,65
+2020,1100031,Cabixi,6
+2020,1100601,Cacaulândia,3
+2020,1100049,Cacoal,332
+2020,1100700,Campo Novo de Rondônia,2
+2020,1100809,Candeias do Jamari,252
+2020,1100908,Castanheiras,4
+2020,1100056,Cerejeiras,19
+2020,1100924,Chupinguaia,7
+2020,1100064,Colorado do Oeste,10
+2020,1100072,Corumbiara,1
+2020,1100080,Costa Marques,20
+2020,1100940,Cujubim,50
+2020,1100098,Espigão D'Oeste,37
+2020,1101005,Governador Jorge Teixeira,3
+2020,1100106,Guajará-Mirim,382
+2020,1101104,Itapuã do Oeste,31
+2020,1100114,Jaru,116
+2020,1100122,Ji-Paraná,640
+2020,1100130,Machadinho D'Oeste,38
+2020,1101203,Ministro Andreazza,1
+2020,1101302,Mirante da Serra,5
+2020,1101401,Monte Negro,30
+2020,1100148,Nova Brasilândia D'Oeste,24
+2020,1100338,Nova Mamoré,58
+2020,1101435,Nova União,9
+2020,1100502,Novo Horizonte do Oeste,2
+2020,1100155,Ouro Preto do Oeste,87
+2020,1101450,Parecis,1
+2020,1100189,Pimenta Bueno,85
+2020,1100205,Porto Velho,15164
+2020,1100254,Presidente Médici,29
+2020,1101476,Primavera de Rondônia,3
+2020,1100262,Rio Crespo,17
+2020,1100288,Rolim de Moura,292
+2020,1100296,Santa Luzia D'Oeste,13
+2020,1101500,Seringueiras,8
+2020,1101484,São Felipe D'Oeste,3
+2020,1101492,São Francisco do Guaporé,8
+2020,1100320,São Miguel do Guaporé,21
+2020,1101559,Teixeirópolis,3
+2020,1101609,Theobroma,4
+2020,1101708,Urupá,7
+2020,1101757,Vale do Anari,5
+2020,1101807,Vale do Paraíso,4
+2020,1100304,Vilhena,408
+2021,1100015,Alta Floresta D'Oeste,38
+2021,1100379,Alto Alegre dos Parecis,3
+2021,1100403,Alto Paraíso,30
+2021,1100346,Alvorada D'Oeste,11
+2021,1100023,Ariquemes,537
+2021,1100452,Buritis,91
+2021,1100031,Cabixi,4
+2021,1100601,Cacaulândia,5
+2021,1100049,Cacoal,212
+2021,1100700,Campo Novo de Rondônia,5
+2021,1100809,Candeias do Jamari,254
+2021,1100908,Castanheiras,8
+2021,1100056,Cerejeiras,19
+2021,1100924,Chupinguaia,2
+2021,1100064,Colorado do Oeste,13
+2021,1100080,Costa Marques,13
+2021,1100940,Cujubim,29
+2021,1100098,Espigão D'Oeste,45
+2021,1101005,Governador Jorge Teixeira,2
+2021,1100106,Guajará-Mirim,399
+2021,1101104,Itapuã do Oeste,18
+2021,1100114,Jaru,113
+2021,1100122,Ji-Paraná,398
+2021,1100130,Machadinho D'Oeste,38
+2021,1101203,Ministro Andreazza,1
+2021,1101302,Mirante da Serra,12
+2021,1101401,Monte Negro,15
+2021,1100148,Nova Brasilândia D'Oeste,18
+2021,1100338,Nova Mamoré,32
+2021,1101435,Nova União,3
+2021,1100502,Novo Horizonte do Oeste,2
+2021,1100155,Ouro Preto do Oeste,133
+2021,1101450,Parecis,1
+2021,1100189,Pimenta Bueno,55
+2021,1100205,Porto Velho,15567
+2021,1100254,Presidente Médici,29
+2021,1101476,Primavera de Rondônia,1
+2021,1100262,Rio Crespo,5
+2021,1100288,Rolim de Moura,314
+2021,1100296,Santa Luzia D'Oeste,5
+2021,1101500,Seringueiras,6
+2021,1101492,São Francisco do Guaporé,4
+2021,1100320,São Miguel do Guaporé,11
+2021,1101559,Teixeirópolis,4
+2021,1101609,Theobroma,3
+2021,1101708,Urupá,14
+2021,1101757,Vale do Anari,1
+2021,1101807,Vale do Paraíso,5
+2021,1100304,Vilhena,358
+2022,1100015,Alta Floresta D'Oeste,21
+2022,1100379,Alto Alegre dos Parecis,4
+2022,1100403,Alto Paraíso,30
+2022,1100346,Alvorada D'Oeste,7
+2022,1100023,Ariquemes,594
+2022,1100452,Buritis,56
+2022,1100031,Cabixi,2
+2022,1100601,Cacaulândia,2
+2022,1100049,Cacoal,180
+2022,1100700,Campo Novo de Rondônia,5
+2022,1100809,Candeias do Jamari,207
+2022,1100908,Castanheiras,5
+2022,1100056,Cerejeiras,6
+2022,1100924,Chupinguaia,5
+2022,1100064,Colorado do Oeste,7
+2022,1100072,Corumbiara,2
+2022,1100080,Costa Marques,25
+2022,1100940,Cujubim,44
+2022,1100098,Espigão D'Oeste,43
+2022,1101005,Governador Jorge Teixeira,3
+2022,1100106,Guajará-Mirim,292
+2022,1101104,Itapuã do Oeste,23
+2022,1100114,Jaru,61
+2022,1100122,Ji-Paraná,447
+2022,1100130,Machadinho D'Oeste,27
+2022,1101203,Ministro Andreazza,3
+2022,1101302,Mirante da Serra,2
+2022,1101401,Monte Negro,26
+2022,1100148,Nova Brasilândia D'Oeste,9
+2022,1100338,Nova Mamoré,37
+2022,1101435,Nova União,3
+2022,1100502,Novo Horizonte do Oeste,1
+2022,1100155,Ouro Preto do Oeste,118
+2022,1101450,Parecis,1
+2022,1100189,Pimenta Bueno,86
+2022,1100205,Porto Velho,16368
+2022,1100254,Presidente Médici,29
+2022,1101476,Primavera de Rondônia,1
+2022,1100262,Rio Crespo,2
+2022,1100288,Rolim de Moura,230
+2022,1100296,Santa Luzia D'Oeste,6
+2022,1101500,Seringueiras,4
+2022,1101484,São Felipe D'Oeste,3
+2022,1101492,São Francisco do Guaporé,13
+2022,1100320,São Miguel do Guaporé,13
+2022,1101609,Theobroma,3
+2022,1101708,Urupá,10
+2022,1101757,Vale do Anari,4
+2022,1101807,Vale do Paraíso,1
+2022,1100304,Vilhena,346
+2023,1100015,Alta Floresta D'Oeste,29
+2023,1100379,Alto Alegre dos Parecis,6
+2023,1100403,Alto Paraíso,24
+2023,1100346,Alvorada D'Oeste,12
+2023,1100023,Ariquemes,640
+2023,1100452,Buritis,92
+2023,1100601,Cacaulândia,4
+2023,1100049,Cacoal,171
+2023,1100700,Campo Novo de Rondônia,4
+2023,1100809,Candeias do Jamari,165
+2023,1100056,Cerejeiras,11
+2023,1100924,Chupinguaia,1
+2023,1100064,Colorado do Oeste,6
+2023,1100072,Corumbiara,1
+2023,1100080,Costa Marques,9
+2023,1100940,Cujubim,27
+2023,1100098,Espigão D'Oeste,50
+2023,1101005,Governador Jorge Teixeira,3
+2023,1100106,Guajará-Mirim,262
+2023,1101104,Itapuã do Oeste,27
+2023,1100114,Jaru,53
+2023,1100122,Ji-Paraná,372
+2023,1100130,Machadinho D'Oeste,31
+2023,1101203,Ministro Andreazza,2
+2023,1101302,Mirante da Serra,5
+2023,1101401,Monte Negro,27
+2023,1100148,Nova Brasilândia D'Oeste,20
+2023,1100338,Nova Mamoré,39
+2023,1101435,Nova União,1
+2023,1100502,Novo Horizonte do Oeste,1
+2023,1100155,Ouro Preto do Oeste,58
+2023,1101450,Parecis,1
+2023,1100189,Pimenta Bueno,75
+2023,1101468,Pimenteiras do Oeste,1
+2023,1100205,Porto Velho,13842
+2023,1100254,Presidente Médici,22
+2023,1100262,Rio Crespo,4
+2023,1100288,Rolim de Moura,217
+2023,1100296,Santa Luzia D'Oeste,6
+2023,1101500,Seringueiras,2
+2023,1101484,São Felipe D'Oeste,2
+2023,1101492,São Francisco do Guaporé,11
+2023,1100320,São Miguel do Guaporé,26
+2023,1101559,Teixeirópolis,1
+2023,1101609,Theobroma,3
+2023,1101708,Urupá,6
+2023,1101757,Vale do Anari,3
+2023,1101807,Vale do Paraíso,3
+2023,1100304,Vilhena,245
+2024,1100015,Alta Floresta D'Oeste,32
+2024,1100379,Alto Alegre dos Parecis,3
+2024,1100403,Alto Paraíso,15
+2024,1100346,Alvorada D'Oeste,20
+2024,1100023,Ariquemes,427
+2024,1100452,Buritis,46
+2024,1100049,Cacoal,140
+2024,1100700,Campo Novo de Rondônia,4
+2024,1100809,Candeias do Jamari,115
+2024,1100908,Castanheiras,1
+2024,1100056,Cerejeiras,21
+2024,1100924,Chupinguaia,7
+2024,1100064,Colorado do Oeste,10
+2024,1100072,Corumbiara,5
+2024,1100080,Costa Marques,11
+2024,1100940,Cujubim,24
+2024,1100098,Espigão D'Oeste,25
+2024,1101005,Governador Jorge Teixeira,4
+2024,1100106,Guajará-Mirim,279
+2024,1101104,Itapuã do Oeste,15
+2024,1100114,Jaru,60
+2024,1100122,Ji-Paraná,286
+2024,1100130,Machadinho D'Oeste,38
+2024,1101203,Ministro Andreazza,3
+2024,1101302,Mirante da Serra,6
+2024,1101401,Monte Negro,21
+2024,1100148,Nova Brasilândia D'Oeste,17
+2024,1100338,Nova Mamoré,30
+2024,1100502,Novo Horizonte do Oeste,2
+2024,1100155,Ouro Preto do Oeste,35
+2024,1101450,Parecis,1
+2024,1100189,Pimenta Bueno,74
+2024,1100205,Porto Velho,8633
+2024,1100254,Presidente Médici,24
+2024,1101476,Primavera de Rondônia,1
+2024,1100288,Rolim de Moura,143
+2024,1100296,Santa Luzia D'Oeste,6
+2024,1101500,Seringueiras,3
+2024,1101492,São Francisco do Guaporé,1
+2024,1100320,São Miguel do Guaporé,20
+2024,1101559,Teixeirópolis,3
+2024,1101609,Theobroma,5
+2024,1101708,Urupá,5
+2024,1101807,Vale do Paraíso,2
+2024,1100304,Vilhena,215
+2025,1100015,Alta Floresta D'Oeste,15
+2025,1100379,Alto Alegre dos Parecis,3
+2025,1100403,Alto Paraíso,5
+2025,1100346,Alvorada D'Oeste,10
+2025,1100023,Ariquemes,296
+2025,1100452,Buritis,45
+2025,1100031,Cabixi,1
+2025,1100601,Cacaulândia,2
+2025,1100049,Cacoal,100
+2025,1100700,Campo Novo de Rondônia,2
+2025,1100809,Candeias do Jamari,68
+2025,1100908,Castanheiras,4
+2025,1100056,Cerejeiras,7
+2025,1100924,Chupinguaia,10
+2025,1100064,Colorado do Oeste,7
+2025,1100080,Costa Marques,8
+2025,1100940,Cujubim,14
+2025,1100098,Espigão D'Oeste,20
+2025,1101005,Governador Jorge Teixeira,2
+2025,1100106,Guajará-Mirim,145
+2025,1101104,Itapuã do Oeste,8
+2025,1100114,Jaru,45
+2025,1100122,Ji-Paraná,216
+2025,1100130,Machadinho D'Oeste,21
+2025,1101302,Mirante da Serra,2
+2025,1101401,Monte Negro,22
+2025,1100148,Nova Brasilândia D'Oeste,19
+2025,1100338,Nova Mamoré,18
+2025,1100502,Novo Horizonte do Oeste,5
+2025,1100155,Ouro Preto do Oeste,29
+2025,1101450,Parecis,5
+2025,1100189,Pimenta Bueno,63
+2025,1101468,Pimenteiras do Oeste,2
+2025,1100205,Porto Velho,5490
+2025,1100254,Presidente Médici,23
+2025,1101476,Primavera de Rondônia,3
+2025,1100262,Rio Crespo,1
+2025,1100288,Rolim de Moura,105
+2025,1100296,Santa Luzia D'Oeste,2
+2025,1101500,Seringueiras,7
+2025,1101484,São Felipe D'Oeste,1
+2025,1101492,São Francisco do Guaporé,8
+2025,1100320,São Miguel do Guaporé,15
+2025,1101559,Teixeirópolis,1
+2025,1101609,Theobroma,3
+2025,1101708,Urupá,3
+2025,1101757,Vale do Anari,4
+2025,1101807,Vale do Paraíso,1
+2025,1100304,Vilhena,158
+2026,1100015,Alta Floresta D'Oeste,11
+2026,1100379,Alto Alegre dos Parecis,4
+2026,1100403,Alto Paraíso,6
+2026,1100346,Alvorada D'Oeste,2
+2026,1100023,Ariquemes,195
+2026,1100452,Buritis,21
+2026,1100031,Cabixi,1
+2026,1100601,Cacaulândia,1
+2026,1100049,Cacoal,108
+2026,1100700,Campo Novo de Rondônia,2
+2026,1100809,Candeias do Jamari,45
+2026,1100056,Cerejeiras,11
+2026,1100924,Chupinguaia,5
+2026,1100064,Colorado do Oeste,7
+2026,1100080,Costa Marques,4
+2026,1100940,Cujubim,9
+2026,1100098,Espigão D'Oeste,10
+2026,1101005,Governador Jorge Teixeira,3
+2026,1100106,Guajará-Mirim,84
+2026,1101104,Itapuã do Oeste,3
+2026,1100114,Jaru,29
+2026,1100122,Ji-Paraná,138
+2026,1100130,Machadinho D'Oeste,28
+2026,1101203,Ministro Andreazza,1
+2026,1101302,Mirante da Serra,1
+2026,1100148,Nova Brasilândia D'Oeste,15
+2026,1100338,Nova Mamoré,9
+2026,1100155,Ouro Preto do Oeste,17
+2026,1100189,Pimenta Bueno,17
+2026,1100205,Porto Velho,4688
+2026,1100254,Presidente Médici,3
+2026,1101476,Primavera de Rondônia,1
+2026,1100262,Rio Crespo,8
+2026,1100288,Rolim de Moura,56
+2026,1100296,Santa Luzia D'Oeste,6
+2026,1101500,Seringueiras,8
+2026,1101484,São Felipe D'Oeste,3
+2026,1101492,São Francisco do Guaporé,3
+2026,1100320,São Miguel do Guaporé,7
+2026,1101559,Teixeirópolis,1
+2026,1101609,Theobroma,5
+2026,1101708,Urupá,2
+2026,1101807,Vale do Paraíso,1
+2026,1100304,Vilhena,165

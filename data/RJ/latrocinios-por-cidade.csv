@@ -1,0 +1,187 @@
+ano,codigo,area,total
+2019,3300100,Angra dos Reis,2
+2019,3300209,Araruama,1
+2019,3300456,Belford Roxo,3
+2019,3300506,Bom Jardim,1
+2019,3300704,Cabo Frio,3
+2019,3301009,Campos dos Goytacazes,2
+2019,3301157,Cardoso Moreira,1
+2019,3301504,Cordeiro,1
+2019,3301702,Duque de Caxias,7
+2019,3301900,Itaboraí,4
+2019,3302270,Japeri,1
+2019,3302403,Macaé,3
+2019,3302502,Magé,1
+2019,3302601,Mangaratiba,2
+2019,3302700,Maricá,2
+2019,3302858,Mesquita,1
+2019,3303203,Nilópolis,3
+2019,3303302,Niterói,3
+2019,3303500,Nova Iguaçu,11
+2019,3303906,Petrópolis,1
+2019,3304144,Queimados,1
+2019,3304201,Resende,4
+2019,3304524,Rio das Ostras,2
+2019,3304557,Rio de Janeiro,34
+2019,3304706,Santo Antônio de Pádua,1
+2019,3304904,São Gonçalo,16
+2019,3305109,São João de Meriti,5
+2019,3305901,Trajano de Moraes,1
+2020,3300100,Angra dos Reis,1
+2020,3300456,Belford Roxo,3
+2020,3300704,Cabo Frio,2
+2020,3300902,Cambuci,1
+2020,3301009,Campos dos Goytacazes,2
+2020,3301157,Cardoso Moreira,1
+2020,3301504,Cordeiro,1
+2020,3301702,Duque de Caxias,12
+2020,3301900,Itaboraí,2
+2020,3302254,Itatiaia,1
+2020,3302403,Macaé,4
+2020,3302502,Magé,1
+2020,3302700,Maricá,1
+2020,3303302,Niterói,2
+2020,3303500,Nova Iguaçu,5
+2020,3303708,Paraíba do Sul,1
+2020,3304144,Queimados,1
+2020,3304557,Rio de Janeiro,33
+2020,3305554,Seropédica,1
+2020,3304904,São Gonçalo,9
+2020,3305109,São João de Meriti,2
+2020,3306305,Volta Redonda,1
+2021,3300100,Angra dos Reis,2
+2021,3300233,Armação dos Búzios,1
+2021,3300456,Belford Roxo,1
+2021,3300506,Bom Jardim,1
+2021,3300704,Cabo Frio,1
+2021,3300803,Cachoeiras de Macacu,2
+2021,3301009,Campos dos Goytacazes,2
+2021,3300936,Carapebus,1
+2021,3301405,Conceição de Macabu,1
+2021,3301702,Duque de Caxias,7
+2021,3301900,Itaboraí,2
+2021,3302106,Itaocara,1
+2021,3302270,Japeri,1
+2021,3302403,Macaé,1
+2021,3302452,Macuco,1
+2021,3302502,Magé,1
+2021,3302908,Miguel Pereira,1
+2021,3303302,Niterói,2
+2021,3303401,Nova Friburgo,2
+2021,3303500,Nova Iguaçu,8
+2021,3303807,Paraty,2
+2021,3303906,Petrópolis,2
+2021,3304128,Quatis,1
+2021,3304144,Queimados,2
+2021,3304524,Rio das Ostras,2
+2021,3304557,Rio de Janeiro,38
+2021,3304706,Santo Antônio de Pádua,1
+2021,3305406,Sapucaia,1
+2021,3305554,Seropédica,1
+2021,3305604,Silva Jardim,1
+2021,3304755,São Francisco de Itabapoana,1
+2021,3304904,São Gonçalo,12
+2021,3305109,São João de Meriti,4
+2021,3305802,Teresópolis,1
+2021,3306305,Volta Redonda,2
+2022,3300456,Belford Roxo,1
+2022,3300704,Cabo Frio,2
+2022,3301702,Duque de Caxias,3
+2022,3301850,Guapimirim,1
+2022,3301900,Itaboraí,1
+2022,3302403,Macaé,1
+2022,3302700,Maricá,1
+2022,3302858,Mesquita,1
+2022,3303203,Nilópolis,1
+2022,3303302,Niterói,1
+2022,3303500,Nova Iguaçu,4
+2022,3303906,Petrópolis,1
+2022,3304144,Queimados,1
+2022,3304557,Rio de Janeiro,38
+2022,3305505,Saquarema,1
+2022,3304904,São Gonçalo,3
+2022,3305109,São João de Meriti,2
+2022,3305208,São Pedro da Aldeia,1
+2023,3300100,Angra dos Reis,1
+2023,3300258,Arraial do Cabo,2
+2023,3300456,Belford Roxo,1
+2023,3300704,Cabo Frio,2
+2023,3300803,Cachoeiras de Macacu,1
+2023,3301009,Campos dos Goytacazes,3
+2023,3301702,Duque de Caxias,4
+2023,3301900,Itaboraí,1
+2023,3302007,Itaguaí,1
+2023,3302205,Itaperuna,1
+2023,3302403,Macaé,1
+2023,3302502,Magé,2
+2023,3302700,Maricá,1
+2023,3302809,Mendes,1
+2023,3303500,Nova Iguaçu,3
+2023,3304300,Rio Bonito,1
+2023,3304557,Rio de Janeiro,26
+2023,3305406,Sapucaia,1
+2023,3305505,Saquarema,3
+2023,3304904,São Gonçalo,2
+2023,3305000,São João da Barra,1
+2023,3305109,São João de Meriti,2
+2023,3305802,Teresópolis,1
+2023,3306008,Três Rios,1
+2023,3306107,Valença,1
+2023,3306305,Volta Redonda,1
+2024,3300100,Angra dos Reis,1
+2024,3300209,Araruama,1
+2024,3300456,Belford Roxo,7
+2024,3300506,Bom Jardim,1
+2024,3301108,Cantagalo,1
+2024,3301702,Duque de Caxias,6
+2024,3302007,Itaguaí,2
+2024,3302270,Japeri,1
+2024,3302601,Mangaratiba,1
+2024,3302700,Maricá,1
+2024,3302858,Mesquita,1
+2024,3303203,Nilópolis,1
+2024,3303302,Niterói,2
+2024,3303500,Nova Iguaçu,8
+2024,3304144,Queimados,3
+2024,3304201,Resende,5
+2024,3304524,Rio das Ostras,1
+2024,3304557,Rio de Janeiro,44
+2024,3305505,Saquarema,2
+2024,3304904,São Gonçalo,4
+2024,3305109,São João de Meriti,2
+2024,3305208,São Pedro da Aldeia,1
+2024,3305752,Tanguá,1
+2024,3306305,Volta Redonda,2
+2025,3300456,Belford Roxo,4
+2025,3301009,Campos dos Goytacazes,6
+2025,3301504,Cordeiro,1
+2025,3301702,Duque de Caxias,2
+2025,3302007,Itaguaí,2
+2025,3302858,Mesquita,1
+2025,3303500,Nova Iguaçu,2
+2025,3303906,Petrópolis,1
+2025,3304102,Porciúncula,1
+2025,3304144,Queimados,1
+2025,3304201,Resende,1
+2025,3304300,Rio Bonito,1
+2025,3304557,Rio de Janeiro,40
+2025,3304706,Santo Antônio de Pádua,2
+2025,3304904,São Gonçalo,6
+2025,3305109,São João de Meriti,5
+2025,3306008,Três Rios,1
+2026,3300704,Cabo Frio,1
+2026,3300803,Cachoeiras de Macacu,1
+2026,3301009,Campos dos Goytacazes,2
+2026,3300936,Carapebus,1
+2026,3301702,Duque de Caxias,5
+2026,3301900,Itaboraí,1
+2026,3303302,Niterói,1
+2026,3303500,Nova Iguaçu,2
+2026,3304151,Quissamã,1
+2026,3304201,Resende,1
+2026,3304557,Rio de Janeiro,35
+2026,3304607,Santa Maria Madalena,1
+2026,3305505,Saquarema,1
+2026,3304904,São Gonçalo,4
+2026,3305133,São José de Ubá,1
+2026,3305109,São João de Meriti,5
