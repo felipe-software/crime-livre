@@ -4,7 +4,9 @@ Uma pasta por estado e a pasta `brasil`, tudo em CSV (UTF-8, separado por vírgu
 
 ## Um roubo por linha: `<UF>/roubos-<ano>.csv`
 
-Existe em 14 estados: AC, AL, AM, BA, ES, MG, MS, PA, PE, PR, RR, RS, SE e SP.
+Existe em 15 estados: AC, AL, AM, BA, ES, MG, MS, MT, PA, PE, PR, RR, RS, SE e SP.
+
+No Paraná, `roubos-estado-<ano>.csv` é do estado inteiro e `roubos-<ano>.csv` é só da Guarda Municipal de Curitiba.
 
 - `data`: dia do roubo. Só mês ou só ano quando a fonte não dá o dia.
 - `hora`: hora ou período do dia, como veio da fonte.
@@ -31,6 +33,8 @@ Campo vazio quer dizer que a fonte não informou.
 - `brasil/roubos-de-veiculo.csv`: total por estado e ano.
 - `brasil/populacao.csv`: população estimada pelo IBGE.
 - `brasil/fontes.csv`: de onde veio cada dado.
+
+Os arquivos de `brasil` ainda não incluem os roubos de AP, MT, PB e PI nem os do Paraná inteiro.
 
 ## O que foi mudado
 
