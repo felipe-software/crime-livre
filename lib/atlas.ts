@@ -5,7 +5,7 @@ import { loadCatalog, loadPlaces, loadStates } from "@lib/files"
 import { boundsOf, isVisibleIn, overlaps } from "@lib/geo"
 import { numberSources } from "@lib/sources"
 
-interface StateArea {
+export interface StateArea {
     state: string
     area: Area
     bounds: Bounds

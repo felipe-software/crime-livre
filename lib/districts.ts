@@ -63,15 +63,19 @@ export async function loadDistricts(
     }
 }
 
-const withNumericId = ({ properties, ...outline }: Outline): Feature => {
-    const id = Number(properties.id)
-    return { ...outline, properties: { ...properties, id: Number.isNaN(id) ? properties.id : id } }
+const createDistrict = ({ properties, ...outline }: Outline, state: string): Feature => {
+    const number = Number(properties.id)
+    const id = Number.isNaN(number) ? properties.id : number
+    return { ...outline, properties: { ...properties, state, id } }
 }
 
 export function paintDistricts(view: MapView, { atlas, breaks }: Selection, districts: Districts) {
     const { state, rates, outlines } = districts
     const valueOf = (id: string) => (id in rates ? rates[id] : undefined)
-    view.setFeatures("districts", outlines.map(withNumericId))
+    view.setFeatures(
+        "districts",
+        outlines.map((outline) => createDistrict(outline, state))
+    )
     for (const { properties } of outlines) {
         const value = valueOf(properties.id)
         view.setState("districts", properties.id, {

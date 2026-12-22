@@ -3,6 +3,7 @@ import type { Selection } from "@lib/selection"
 import type { Dataset, Legend, Level, SourceNote } from "@lib/types"
 
 import { statesIn } from "@lib/atlas"
+import { attempt } from "@lib/attempt"
 import { Choropleth } from "@lib/choropleth"
 import { Closeup } from "@lib/closeup"
 import { COLORS, ZOOM } from "@lib/config"
@@ -17,7 +18,7 @@ const POINT_LEVELS: Level[] = ["neighborhood", "street"]
 
 export class Scene {
     readonly choropleth: Choropleth
-    readonly closeup: Closeup
+    closeup: Closeup
     districts?: Districts
     private isRetired = false
 
@@ -34,6 +35,27 @@ export class Scene {
         return statesIn(this.selection.atlas, this.view.bounds())
     }
 
+    open(state: string) {
+        if (state === this.view.opened) return
+        this.closeup.retire()
+        this.districts = undefined
+        this.view.open(this.selection.atlas.stateAreas.find((area) => area.state === state))
+        this.choropleth.paintCities()
+        this.closeup = new Closeup(this.view, this.selection, this.onChange)
+        this.onChange()
+        attempt(() => this.loadNearby())
+    }
+
+    openMiddle() {
+        const { zoom, opened, camera } = this.view
+        const [lon, lat] = camera.middle()
+        const [middle] = statesIn(this.selection.atlas, [lon, lat, lon, lat])
+        if (zoom < ZOOM.city) return this.open(middle === opened ? opened : "")
+        const visible = this.statesInView()
+        const nearest = visible.includes(opened) ? opened : (visible[0] ?? "")
+        this.open(middle ?? nearest)
+    }
+
     retire() {
         this.isRetired = true
         this.closeup.retire()
@@ -48,7 +70,7 @@ export class Scene {
     async loadNearby() {
         const { zoom } = this.view
         if (zoom < ZOOM.city) return
-        if (zoom >= ZOOM.neighborhood - 0.4) await this.loadDistrictsInView()
+        if (zoom >= ZOOM.neighborhood - 0.4) await this.loadDistricts()
         if (!this.isRetired) await this.closeup.load()
     }
 
@@ -57,8 +79,7 @@ export class Scene {
         if (zoom < ZOOM.city) return "state"
         if (zoom >= ZOOM.street && this.closeup.hasExactPlacesInView()) return "street"
         if (this.closeup.hasNeighborhoodsInView()) return "neighborhood"
-        const hasDistricts = this.statesInView().some((state) => state === this.districts?.state)
-        return hasDistricts && zoom >= DISTRICT_ZOOM ? "district" : "city"
+        return this.districts && zoom >= DISTRICT_ZOOM ? "district" : "city"
     }
 
     legend(level: Level): Legend {
@@ -88,10 +109,12 @@ export class Scene {
     }
 
     sources(level: Level): SourceNote[] {
-        const points = POINT_LEVELS.includes(level) ? this.closeup.pointsInView() : []
-        const uses = this.statesInView().flatMap((state) => this.usesOf(state, level))
+        const points = POINT_LEVELS.includes(level) ? this.closeup.pointsInView() : undefined
+        const uses = this.statesInView().flatMap((state) =>
+            this.usesOf(state, state === this.view.opened ? level : "state")
+        )
         const support = supportUses({
-            level: points.length || level === "district" ? level : "city",
+            level: points || level === "district" ? level : "city",
             hasDfRegions: level === "district" && this.districts?.state === "DF"
         })
         return listSources([...uses, ...support], this.selection.atlas.sourceNumbers)
@@ -101,9 +124,7 @@ export class Scene {
         const { crime, national, series } = this.selection
         const describe = (datasets: Dataset[], years: string[]) =>
             datasets.map((dataset) => useOf(dataset, crime, years))
-        const points = POINT_LEVELS.includes(level)
-            ? this.closeup.pointsInView().find((other) => other.state === state)
-            : undefined
+        const points = POINT_LEVELS.includes(level) ? this.closeup.pointsInView() : undefined
         const pointUses = points ? describe([points.dataset], points.years) : []
         if (points && !points.dataset.onlyCity) return pointUses
         if (level === "district" && this.districts?.state === state)
@@ -123,11 +144,12 @@ export class Scene {
         return own ? [...pointUses, ...describe(own.datasets, own.years)] : pointUses
     }
 
-    private async loadDistrictsInView() {
-        const state = this.statesInView().find((other) => this.selection.districtsOf(other))
-        if (!state || this.districts?.state === state) return
-        const districts = await loadDistricts(this.selection, state)
-        if (!districts || this.isRetired) return
+    private async loadDistricts() {
+        const { opened } = this.view
+        if (!opened || this.districts) return
+        const districts = await loadDistricts(this.selection, opened)
+        const isStale = this.isRetired || opened !== this.view.opened
+        if (!districts || isStale) return
         this.districts = districts
         paintDistricts(this.view, this.selection, districts)
         this.onChange()

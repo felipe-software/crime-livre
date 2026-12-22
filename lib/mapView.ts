@@ -1,3 +1,4 @@
+import type { StateArea } from "@lib/atlas"
 import type { Bounds, Level, Position } from "@lib/types"
 import type { Feature } from "geojson"
 
@@ -6,7 +7,8 @@ import { Camera } from "@lib/camera"
 import { CLOSE_LEVELS, MAPBOX_TOKEN } from "@lib/config"
 import { FeatureFeed } from "@lib/featureFeed"
 import { circleAround } from "@lib/geo"
-import { undividedCities } from "@lib/layers/areas"
+import { NEIGHBORS } from "@lib/layers/areas"
+import { mountDetail, paintDetail, type DetailPaint } from "@lib/layers/detail"
 import { EXTRUSION_SUFFIX } from "@lib/layers/extrusions"
 import {
     AREA_SOURCES,
@@ -14,7 +16,6 @@ import {
     type OTHER_SOURCES,
     type OUTLINE_SOURCES
 } from "@lib/layers/mount"
-import { createRevealedLayer, revealedId, revealedOpacity } from "@lib/layers/revealed"
 import { isTiled, TILED } from "@lib/layers/tiled"
 import { LABELS, readTarget, type Target } from "@lib/target"
 import { Tracts, type TractState } from "@lib/tracts"
@@ -28,8 +29,8 @@ const PHONE_WIDTH = 640
 const STREET_NAMES = "road-label"
 const DISTRICT_NAMES = "settlement-subdivision-label"
 
-const ABOVE_REVEALED = "districts"
 const NEIGHBORHOODS = "neighborhoods"
+const CLOSEUP_SOURCES = ["districts", "district-names", "neighborhood-names", "places"] as const
 
 const targetOf = (source: AreaSource) => ({
     source,
@@ -50,8 +51,9 @@ export class MapView {
     private isTilted = false
     private streetNames: string[] = []
     private extrusions: string[] = []
-    private painted: string[] = []
-    private revealed = ""
+    private hasNeighborhoods = false
+    private area?: StateArea
+    private unmountDetail?: () => void
 
     constructor(
         container: HTMLElement,
@@ -75,10 +77,18 @@ export class MapView {
         this.map.touchZoomRotate.disableRotation()
         this.camera = new Camera(this.map)
         this.feed = new FeatureFeed(this.map)
+        this.map.on("sourcedata", ({ sourceId, tile }) => {
+            if (!tile || sourceId !== "cities" || !this.map.isSourceLoaded(sourceId)) return
+            this.setState("states", this.opened, { isOpen: true })
+        })
     }
 
     get zoom() {
         return this.map.getZoom()
+    }
+
+    get opened() {
+        return this.area?.state ?? ""
     }
 
     mount() {
@@ -90,7 +100,9 @@ export class MapView {
         const layers = this.map.getStyle().layers.map(({ id }) => id)
         this.streetNames = layers.filter((id) => id.startsWith(STREET_NAMES))
         this.extrusions = layers.filter((id) => id.endsWith(EXTRUSION_SUFFIX))
+        this.hasNeighborhoods = false
         this.isMounted = true
+        this.mountDetail()
         this.raise()
     }
 
@@ -103,6 +115,7 @@ export class MapView {
         if (basemap === this.basemap) return
         this.basemap = basemap
         this.isMounted = false
+        this.unmountDetail = undefined
         this.feed.clear()
         this.map.setStyle(styleOf(basemap), {
             diff: false,
@@ -126,38 +139,40 @@ export class MapView {
     }
 
     setState(source: AreaSource, id: string, state: AreaState) {
-        if (this.isMounted) this.map.setFeatureState({ ...targetOf(source), id }, state)
+        if (this.isMounted && this.map.getSource(source))
+            this.map.setFeatureState({ ...targetOf(source), id }, state)
     }
 
-    addRevealed(states: string[]) {
-        this.revealed = ""
-        if (!this.isMounted) return
-        for (const state of states)
-            if (!this.map.getLayer(revealedId(state)))
-                this.map.addLayer(createRevealedLayer(state), ABOVE_REVEALED)
+    open(area?: StateArea) {
+        this.blur()
+        this.clearCloseup()
+        this.setState("states", this.opened, { isOpen: false })
+        this.unmountDetail?.()
+        this.area = area
+        this.mountDetail()
     }
 
-    revealState(state: string) {
-        if (!this.isMounted || state === this.revealed) return
-        const show = (id: string, opacity: number) =>
-            this.map.setPaintProperty(revealedId(id), "fill-opacity", opacity)
-        if (this.revealed) show(this.revealed, 0)
-        if (state) show(state, revealedOpacity(this.basemap.isPhoto))
-        this.revealed = state
+    private mountDetail() {
+        this.unmountDetail =
+            this.isMounted && this.area ? mountDetail(this.map, this.basemap, this.area) : undefined
     }
 
-    setPainted(states: string[]) {
-        this.painted = states
+    showNeighborhoods() {
+        this.hasNeighborhoods = true
         if (this.isTilted) this.raise()
     }
 
-    clearNeighborhoods() {
-        this.painted = []
-        if (this.isMounted) this.map.removeFeatureState(targetOf(NEIGHBORHOODS))
+    clearCloseup() {
+        this.hasNeighborhoods = false
+        for (const source of CLOSEUP_SOURCES) this.setFeatures(source, [])
+        this.setTracts([], [])
+        if (!this.isMounted) return
+        this.map.removeFeatureState(targetOf("districts"))
+        if (this.area) this.map.removeFeatureState(targetOf(NEIGHBORHOODS))
     }
 
-    setDivided(states: string[]) {
-        if (this.isMounted) this.map.setFilter("city-borders", undividedCities(states))
+    paintDetail(paint: DetailPaint) {
+        if (this.isMounted && this.area) paintDetail(this.map, this.area.state, paint)
     }
 
     setTracts(states: TractState[], breaks: number[]) {
@@ -182,15 +197,11 @@ export class MapView {
         const { isTilted, level } = this
         const show = (id: string, isShown: boolean) =>
             this.map.setLayoutProperty(id, "visibility", isShown ? "visible" : "none")
-        if (isTilted)
-            this.map.setFilter(`${NEIGHBORHOODS}${EXTRUSION_SUFFIX}`, [
-                "in",
-                ["get", "state"],
-                ["literal", this.painted]
-            ])
+        const neighborhoods = this.hasNeighborhoods ? [`${NEIGHBORHOODS}${EXTRUSION_SUFFIX}`] : []
+        const tracts = this.tracts?.extrusions() ?? []
         for (const id of this.streetNames) show(id, !isTilted)
-        for (const id of [...this.extrusions, ...(this.tracts?.extrusions() ?? [])]) {
-            const isReplaced = level === "street" && id.startsWith("neighborhoods")
+        for (const id of [...this.extrusions, ...neighborhoods, ...tracts]) {
+            const isReplaced = level === "street" && id.startsWith(NEIGHBORHOODS)
             show(id, isTilted && !isReplaced)
             this.map.setPaintProperty(id, "fill-extrusion-vertical-scale", isTilted ? 1 : 0)
         }
@@ -217,8 +228,8 @@ export class MapView {
         if (!this.isMounted) return []
         const raised = layers.map((id) => `${id}${EXTRUSION_SUFFIX}`)
         const labels = layers.flatMap((id) => LABELS.get(id) ?? [])
-        const shown = [...labels, ...(this.isTilted ? raised : []), ...layers].filter((id) =>
-            this.map.getLayer(id)
+        const shown = [...labels, ...(this.isTilted ? raised : []), ...layers, NEIGHBORS].filter(
+            (id) => this.map.getLayer(id)
         )
         return this.map.queryRenderedFeatures(point, { layers: shown }).map(readTarget)
     }

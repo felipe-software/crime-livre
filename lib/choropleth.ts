@@ -28,8 +28,10 @@ export class Choropleth {
     }
 
     paint() {
-        this.paintCities()
+        this.withNeighborhoods = this.selection.citiesWithPoints()
+        if (this.tallies) this.computeRates(this.tallies)
         this.paintStates()
+        this.paintCities()
     }
 
     hasCities(state: string) {
@@ -37,13 +39,21 @@ export class Choropleth {
         return isLoaded && this.selection.series.has(state)
     }
 
+    private stateBands() {
+        const { atlas, breaks } = this.selection
+        return new Map(
+            atlas.states.map((state) => {
+                const { value } = this.selection.stateRate(state)
+                return [state, bandOf(value, breaks)] as const
+            })
+        )
+    }
+
     private paintStates() {
         const { states, catalog, places } = this.selection.atlas
         const rates = states.map((state) => ({ state, ...this.selection.stateRate(state) }))
-        for (const { state, value } of rates) {
-            const band = bandOf(value, this.selection.breaks)
+        for (const [state, band] of this.stateBands())
             this.view.setState("states", state, { band, hasCities: this.hasCities(state) })
-        }
         const labels = rates.map(({ state, value, partial = "" }) => {
             const [rank, lon, lat] = places.states[state]
             const text = value === undefined ? partial : formatRate(value)
@@ -59,14 +69,15 @@ export class Choropleth {
         this.view.setFeatures("state-names", labels)
     }
 
-    private paintCities() {
+    paintCities() {
+        const { opened } = this.view
+        const isDivided = opened !== "" && this.selection.districtsOf(opened) !== undefined
+        this.view.paintDetail({ bands: this.stateBands(), isDivided })
         if (!this.tallies) return
-        this.computeRates(this.tallies)
-        this.markCities()
-        const { states, places } = this.selection.atlas
-        this.withNeighborhoods = this.selection.citiesWithPoints()
-        const divided = states.filter((state) => this.selection.districtsOf(state))
-        const labels = this.cities.map(({ id, name, state }) => {
+        const { places } = this.selection.atlas
+        const cities = this.cities.filter(({ state }) => state === opened)
+        this.markCities(cities)
+        const labels = cities.map(({ id, name, state }) => {
             const [rank, lon, lat, seatLon, seatLat] = places.cities[id]
             const rate = this.cityRates.get(id)
             const label = {
@@ -75,7 +86,7 @@ export class Choropleth {
                 name,
                 value: rate === undefined ? "" : formatRate(rate),
                 rank,
-                hasMore: this.withNeighborhoods.has(id) || divided.includes(state)
+                hasMore: this.withNeighborhoods.has(id) || isDivided
             }
             return {
                 middle: createPoint([lon, lat], label),
@@ -107,13 +118,12 @@ export class Choropleth {
         return (count / series.duration / population) * 1e5
     }
 
-    private markCities() {
-        const { atlas, series, breaks } = this.selection
-        this.view.setDivided(atlas.states.filter((state) => this.selection.districtsOf(state)))
-        for (const { id, state } of this.cities) {
+    private markCities(cities: City[]) {
+        const { series, breaks } = this.selection
+        for (const { id, state } of cities) {
             this.view.setState("cities", id, {
                 band: bandOf(this.cityRates.get(id), breaks),
-                isOutside: !series.has(state)
+                isInside: series.has(state)
             })
         }
     }

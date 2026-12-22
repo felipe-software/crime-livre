@@ -3,13 +3,17 @@ import type { ExpressionSpecification, LayerSpecification } from "mapbox-gl"
 import { ZOOM } from "@lib/config"
 import { byZoom, heightOf, INK, stateBandColor, stateFlag } from "@lib/layers/expressions"
 import { createExtrusion } from "@lib/layers/extrusions"
-import { layerOf } from "@lib/layers/tiled"
+import { layerOf, type TiledSource } from "@lib/layers/tiled"
+
+export const NEIGHBORS = "neighbors"
 
 const WHITE = "#ffffff"
 const CLEAR = "rgba(0,0,0,0)"
+const FAINT = "rgba(255,255,255,0.35)"
 const ZOOM_STEP = 0.25
 const LATEST_ZOOM = 10
 const DISTRICT_ZOOM = ZOOM.neighborhood + 0.5
+const BORDER_ZOOM = ZOOM.city - 0.25
 
 export interface Look {
     isDark: boolean
@@ -18,11 +22,18 @@ export interface Look {
 
 const fillOf = ({ isPhoto }: Look) => (isPhoto ? 0.6 : 1)
 
+const farFillOf = ({ isPhoto }: Look) => (isPhoto ? 0.72 : 1)
+
 const lineOf = ({ isDark }: Look) => (isDark ? WHITE : INK)
 
 export function createAreaLayers(look: Look): LayerSpecification[] {
     const full = fillOf(look)
-    const withoutCities: ExpressionSpecification = ["case", stateFlag("hasCities"), 0, full]
+    const withoutCities: ExpressionSpecification = [
+        "case",
+        ["all", stateFlag("isOpen"), stateFlag("hasCities")],
+        0,
+        full
+    ]
     return [
         {
             id: "states",
@@ -31,26 +42,6 @@ export function createAreaLayers(look: Look): LayerSpecification[] {
             paint: {
                 "fill-color": stateBandColor,
                 "fill-opacity": ["step", ["zoom"], full, ZOOM.city, withoutCities]
-            }
-        },
-        {
-            id: "cities",
-            type: "fill",
-            source: "cities",
-            ...layerOf("cities"),
-            minzoom: ZOOM.city - 0.25,
-            paint: {
-                "fill-color": ["case", stateFlag("isOutside"), CLEAR, stateBandColor],
-                "fill-opacity": byZoom(
-                    ZOOM.city - 0.25,
-                    0,
-                    ZOOM.city,
-                    full,
-                    14,
-                    full,
-                    17,
-                    full * 0.8
-                )
             }
         },
         {
@@ -73,6 +64,41 @@ export function createAreaLayers(look: Look): LayerSpecification[] {
             }
         }
     ]
+}
+
+export const createNeighborLayer = ({ isPhoto }: Look): LayerSpecification => ({
+    id: NEIGHBORS,
+    type: "fill",
+    source: "cities",
+    ...layerOf("cities"),
+    minzoom: ZOOM.city,
+    paint: { "fill-color": CLEAR, "fill-opacity": isPhoto ? 0 : 1 }
+})
+
+export function createCityLayer(look: Look): LayerSpecification {
+    const full = fillOf(look)
+    const color: ExpressionSpecification = ["case", stateFlag("isInside"), stateBandColor, CLEAR]
+    const outline: ExpressionSpecification = ["case", stateFlag("isInside"), FAINT, CLEAR]
+    return {
+        id: "cities",
+        type: "fill",
+        source: "cities",
+        ...layerOf("cities"),
+        paint: {
+            "fill-color": color,
+            "fill-outline-color": ["step", ["zoom"], outline, BORDER_ZOOM, color],
+            "fill-opacity": byZoom(
+                BORDER_ZOOM,
+                farFillOf(look),
+                ZOOM.city,
+                full,
+                14,
+                full,
+                17,
+                full * 0.8
+            )
+        }
+    }
 }
 
 const zoomSteps = Array.from(
@@ -141,55 +167,44 @@ export const createAreaExtrusion = (id: "districts" | "neighborhoods") =>
         height: heightOf(["number", ["feature-state", "rise"], 0])
     })
 
-export const undividedCities = (divided: string[]): ExpressionSpecification => [
-    "any",
-    ["<", ["zoom"], ZOOM.near],
-    ["!", ["in", ["get", "state"], ["literal", divided]]]
-]
+const FOCUS_ZOOMS = {
+    states: { minzoom: 0, maxzoom: ZOOM.neighborhood },
+    cities: { minzoom: BORDER_ZOOM, maxzoom: ZOOM.street },
+    districts: { minzoom: DISTRICT_ZOOM, maxzoom: 24 },
+    neighborhoods: { minzoom: ZOOM.neighborhood, maxzoom: 24 }
+}
 
-const FOCUSED = [
-    { source: "states", minzoom: 0, maxzoom: ZOOM.neighborhood },
-    { source: "cities", minzoom: ZOOM.city - 0.25, maxzoom: ZOOM.street },
-    { source: "districts", minzoom: DISTRICT_ZOOM, maxzoom: 24 },
-    { source: "neighborhoods", minzoom: ZOOM.neighborhood, maxzoom: 24 }
-]
+export const createFocusLayer = (
+    source: "states" | "districts" | TiledSource,
+    look: Look
+): LayerSpecification => ({
+    id: `focus-${source}`,
+    type: "line",
+    source,
+    ...layerOf(source),
+    ...FOCUS_ZOOMS[source],
+    paint: {
+        "line-color": lineOf(look),
+        "line-width": ["case", stateFlag("isFocused"), 2.2, 0]
+    }
+})
+
+export const createCityBorders = (look: Look): LayerSpecification => ({
+    id: "city-borders",
+    type: "line",
+    source: "cities",
+    ...layerOf("cities"),
+    minzoom: BORDER_ZOOM,
+    paint: {
+        "line-color": byZoom(8, WHITE, 9.5, lineOf(look)),
+        "line-width": byZoom(5, 0.2, 8, 0.8, 12, 1.2),
+        "line-opacity": byZoom(BORDER_ZOOM, 0, ZOOM.city + 0.5, 0.8, 9.5, 0.8, 11, 0.55)
+    }
+})
 
 export function createBorderLayers(look: Look): LayerSpecification[] {
     const line = lineOf(look)
-    const focus = FOCUSED.map(({ source, minzoom, maxzoom }): LayerSpecification => ({
-        id: `focus-${source}`,
-        type: "line",
-        source,
-        ...layerOf(source),
-        minzoom,
-        maxzoom,
-        paint: {
-            "line-color": line,
-            "line-width": ["case", stateFlag("isFocused"), 2.2, 0]
-        }
-    }))
     return [
-        {
-            id: "city-borders",
-            type: "line",
-            source: "cities",
-            ...layerOf("cities"),
-            minzoom: ZOOM.city - 0.25,
-            paint: {
-                "line-color": byZoom(8, WHITE, 9.5, line),
-                "line-width": byZoom(5, 0.2, 8, 0.8, 12, 1.2),
-                "line-opacity": byZoom(
-                    ZOOM.city - 0.25,
-                    0,
-                    ZOOM.city + 0.5,
-                    0.8,
-                    9.5,
-                    0.8,
-                    11,
-                    0.55
-                )
-            }
-        },
         {
             id: "district-borders",
             type: "line",
@@ -211,6 +226,7 @@ export function createBorderLayers(look: Look): LayerSpecification[] {
                 "line-opacity": byZoom(7.5, 0.9, 8.8, 0)
             }
         },
-        ...focus
+        createFocusLayer("states", look),
+        createFocusLayer("districts", look)
     ]
 }

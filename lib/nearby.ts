@@ -52,16 +52,10 @@ export async function createNearbyCard(
     const { meters, label } = zoom < CLOSE_ZOOM ? WIDE_RADIUS : CLOSE_RADIUS
     const isNear = (record: CrimeRecord) =>
         !isNeighborhoodOnly(record) && metersBetween(position, positionOf(record)) <= meters
-    const exact = [...closeup.loaded.values()].filter(({ hasExactPlaces }) => hasExactPlaces)
-    const found = await Promise.all(
-        exact.map(async (loaded) => ({
-            loaded,
-            records: await findRecords(loaded, boundsAround(position, meters), isNear)
-        }))
-    )
-    const nearest = found.find(({ records }) => records.length > 0)
-    if (!nearest) return
-    const { loaded, records } = nearest
+    const { loaded } = closeup
+    if (!loaded?.hasExactPlaces) return
+    const records = await findRecords(loaded, boundsAround(position, meters), isNear)
+    if (!records.length) return
     const { dataset, years = [] } = selection.pointsOf(loaded.state) ?? {}
     const lastMonth = dataset?.years[years[years.length - 1]].lastMonth
     return {

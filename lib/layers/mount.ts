@@ -3,18 +3,13 @@ import type { Map as MapboxMap } from "mapbox-gl"
 
 import { ZOOM } from "@lib/config"
 import { collect } from "@lib/geo"
-import {
-    createAreaExtrusion,
-    createAreaLayers,
-    createBorderLayers,
-    createNeighborhoodLayers
-} from "@lib/layers/areas"
+import { createAreaExtrusion, createAreaLayers, createBorderLayers } from "@lib/layers/areas"
 import { byZoom, INK } from "@lib/layers/expressions"
 import { createLabelLayers } from "@lib/layers/labels"
 import { createPlaceLayer, MARKED_AREA, PLACE_CLUSTERS } from "@lib/layers/places"
 import { softenRoads } from "@lib/layers/roads"
 import { addTag } from "@lib/layers/tag"
-import { createTiledSource, TILED_SOURCES } from "@lib/layers/tiled"
+import { TILED_SOURCES } from "@lib/layers/tiled"
 import { trimBasemap } from "@lib/layers/trim"
 
 export const OUTLINE_SOURCES = ["states", "districts"] as const
@@ -74,10 +69,10 @@ function hideBrazilianNames(map: MapboxMap) {
     }
 }
 
-const findFirstLabel = (map: MapboxMap) =>
+export const findFirstLabel = (map: MapboxMap) =>
     map.getStyle().layers.find(({ type }) => type === "symbol")?.id
 
-const findGround = (map: MapboxMap) =>
+export const findGround = (map: MapboxMap) =>
     map.getStyle().layers.find(({ type, id }) => {
         const isRoad = type === "line" && /^(tunnel|road|bridge)/.test(id)
         return isRoad || id === BUILDINGS || id.startsWith("water")
@@ -88,19 +83,16 @@ export function mountLayers(map: MapboxMap, basemap: Basemap) {
     const firstLabel = findFirstLabel(map)
     tuneBasemap(map, basemap)
     addTag(map)
-    for (const name of TILED_SOURCES) map.addSource(name, createTiledSource(name))
     for (const name of OUTLINE_SOURCES)
         map.addSource(name, { type: "geojson", data: collect([]), promoteId: "id" })
     for (const name of OTHER_SOURCES) map.addSource(name, { type: "geojson", data: collect([]) })
     map.addSource("places", { type: "geojson", data: collect([]), ...PLACE_CLUSTERS })
     const ground = findGround(map)
-    for (const layer of [...createAreaLayers(basemap), ...createNeighborhoodLayers(basemap)])
-        map.addLayer(layer, ground)
+    for (const layer of createAreaLayers(basemap)) map.addLayer(layer, ground)
     for (const layer of [
         ...createBorderLayers(basemap),
         MARKED_AREA,
-        createAreaExtrusion("districts"),
-        createAreaExtrusion("neighborhoods")
+        createAreaExtrusion("districts")
     ])
         map.addLayer(layer, firstLabel)
     map.setLight({ anchor: "viewport", color: "#ffffff", intensity: 0.22 })

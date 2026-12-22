@@ -23,6 +23,7 @@ import {
 import { memoize } from "@lib/memoize"
 
 const MAX_BLOCKS = 80
+const MAX_STATES = 3
 
 async function download<Raw>(name: string): Promise<Raw> {
     const response = await fetch(`/map/${name}`)
@@ -53,12 +54,16 @@ export const loadPlaces = loadOnce("brasil/lugares.json.gz", (raw: RawPlaceFile)
     decodePlaceFile(raw)
 )
 
-export const loadPoints = memoize(async (state: string) =>
-    decodePointFile(await download<RawPointFile>(`${state}/pontos.json.gz`))
+export const loadPoints = memoize(
+    async (state: string) =>
+        decodePointFile(await download<RawPointFile>(`${state}/pontos.json.gz`)),
+    MAX_STATES
 )
 
-export const loadNeighborhoods = memoize(async (state: string) =>
-    decodeNeighborhoodFile(await download<RawNeighborhoodFile>(`${state}/bairros.json.gz`))
+export const loadNeighborhoods = memoize(
+    async (state: string) =>
+        decodeNeighborhoodFile(await download<RawNeighborhoodFile>(`${state}/bairros.json.gz`)),
+    MAX_STATES
 )
 
 const loadAreaFile = memoize(async (name: string) =>

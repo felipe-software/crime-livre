@@ -38,8 +38,6 @@ export class MapPointer {
     private latest?: MapMouseEvent
     private waiting?: ReturnType<typeof setTimeout>
     private followedAt = 0
-    private hide?: () => void
-    private revealed = ""
 
     constructor(
         private readonly view: MapView,
@@ -63,56 +61,45 @@ export class MapPointer {
         )
     }
 
+    settle() {
+        if (this.latest && HOVERS.matches) return this.follow(this.latest)
+        this.look()?.scene.openMiddle()
+    }
+
     private follow({ point }: MapMouseEvent) {
         const { map } = this.view
         const seen = this.look()
         if (!seen || !HOVERS.matches || map.isMoving()) return
-        const target = this.targetAt(seen.scene, point, LAYERS[seen.level])
+        const { scene, level } = seen
+        const target = this.targetAt(scene, point, LAYERS[level])
         map.getCanvas().style.cursor = target ? "pointer" : ""
-        if (!target || target.layer === "places") return this.release()
+        if (!target || target.layer === "places") return this.quiet()
+        const { layer, id, state } = target
+        scene.open(state)
         this.view.focus(target)
-        this.reveal(seen.scene, target)
-        const blockRate = seen.level === "street" ? this.view.rateAt(point) : undefined
-        const { title, text } = summarize(seen.scene, target)
+        const isDivided = layer === "cities" && scene.choropleth.hasNeighborhoods(id)
+        attempt(() => scene.closeup.reveal(isDivided ? id : ""))
+        const blockRate = level === "street" ? this.view.rateAt(point) : undefined
+        const { title, text } = summarize(scene, target)
         this.listeners.onTip({
             title,
             text: blockRate === undefined ? text : describeRate(blockRate)
         })
     }
 
-    private reveal({ closeup, choropleth }: Scene, { layer, id, state }: Target) {
-        if (id === this.revealed) return
-        this.conceal()
-        this.revealed = id
-        if (layer === "states") {
-            if (choropleth.hasCities(id)) this.view.revealState(id)
-            return
-        }
-        if (layer !== "cities" || !choropleth.hasNeighborhoods(id)) return
-        this.hide = () => closeup.reveal(state, id, false)
-        attempt(async () => {
-            await closeup.loadState(state)
-            if (id === this.revealed) closeup.reveal(state, id, true)
-        })
-    }
-
-    private conceal() {
-        this.view.revealState("")
-        this.hide?.()
-        this.hide = undefined
-        this.revealed = ""
-    }
-
-    release() {
-        this.latest = undefined
-        this.conceal()
+    private quiet() {
         this.view.blur()
         this.listeners.onTip(null)
     }
 
+    leave() {
+        this.latest = undefined
+        this.quiet()
+    }
+
     async open({ point, lngLat: { lng, lat } }: MapMouseEvent) {
         const click = ++this.click
-        this.release()
+        this.quiet()
         this.listeners.onCard(null)
         const seen = this.look()
         if (!seen) return
@@ -160,7 +147,10 @@ export class MapPointer {
     private openState(scene: Scene, state: string) {
         const { outlines } = scene.selection.atlas
         const outline = outlines.find(({ properties }) => properties.id === state)
-        if (outline) this.view.fit(boundsOf(outline.geometry))
+        if (!outline) return
+        this.leave()
+        scene.open(state)
+        this.view.fit(boundsOf(outline.geometry))
     }
 
     private targetAt(scene: Scene, point: Point, layers: string[]): Target | undefined {
@@ -169,7 +159,7 @@ export class MapPointer {
             .targetsAt(point, layers)
             .filter(({ from }) => from <= this.view.zoom)
             .filter(({ layer, state }) => layer !== "cities" || scene.choropleth.hasCities(state))
-            .filter(({ layer, state }) => layer !== "neighborhoods" || closeup.loaded.has(state))
+            .filter(({ layer }) => layer !== "neighborhoods" || closeup.loaded)
         return layers.flatMap((id) => found.find(({ layer }) => layer === id) ?? [])[0]
     }
 }
