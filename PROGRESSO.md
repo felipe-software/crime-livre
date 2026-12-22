@@ -19,8 +19,8 @@ Dos 194 painéis Power BI, 178 abriram. Os outros 16 foram removidos ou pedem lo
 | --- | --- | --- | --- |
 | MG | Furto (3.972.933), lesão corporal (991.997), furto de veículo (301.628), roubo de veículo (122.438), furto por lugar e homicídio (47.643 vítimas), por bairro | 2012 a 2026; veículo e lugar desde 2015 | entrou |
 | SP | Celulares e veículos, por bairro | 2017 a 2026 | em andamento |
-| ES | Furtos e roubos, por bairro | 2018 a 2026 | em andamento |
-| RO | Ocorrências e violência doméstica, por bairro | 2015 a 2026 | em andamento |
+| ES | Furtos e estelionato (282.531), roubos por lugar (145.054), violência doméstica (154.142) e crimes contra a mulher (179.754), por bairro | 2018 a 2026 | entrou |
+| RO | Furto, roubo, ameaça, lesão e outros (632.832, com roubo) e violência doméstica da PM (36.068), por bairro | 2015 a 2026 | entrou |
 | SE | Crimes com vítima mulher (301.906) e feminicídio, por bairro | 2021 a 2026; feminicídio desde 2017 | entrou |
 | AC | Violência doméstica contra a mulher (46.457) e mortes violentas (1.805), por bairro | 2018 a 2026 | entrou |
 | MS | Feminicídio (363) e tentativa (669); bairro só em Campo Grande | 2015 a 2026 | entrou |
@@ -35,6 +35,12 @@ Dos 194 painéis Power BI, 178 abriram. Os outros 16 foram removidos ou pedem lo
 ## Páginas que bloqueiam robô
 
 Em andamento, com o Scrape.do: 992 créditos no início, em 22/12/2026.
+
+## O que foi corrigido
+
+- **ES, violência doméstica:** 2022 e 2026 contavam toda violência contra a mulher, e 2023 a 2025 só a Lei Maria da Penha. A queda de 31 mil para 20 mil entre 2022 e 2023 não existiu. A série de 2019 a 2026 agora usa uma regra só.
+- **MG, furto de 2026 por cidade:** ia até julho, agora vai até novembro.
+- **MT, violência contra a mulher de 2026:** ia até março, agora vai até outubro.
 
 ## O que foi descartado
 
