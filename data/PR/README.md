@@ -32,12 +32,12 @@
 | [roubos-2026.csv](roubos-2026.csv) | 269 |
 | [latrocinios-por-cidade.csv](latrocinios-por-cidade.csv) | 420 |
 | [crimes-por-cidade.csv](crimes-por-cidade.csv) | 4.313.645 |
-| [crimes-por-bairro-2020.csv](crimes-por-bairro-2020.csv) | 381.811 |
-| [crimes-por-bairro-2021.csv](crimes-por-bairro-2021.csv) | 447.864 |
-| [crimes-por-bairro-2022.csv](crimes-por-bairro-2022.csv) | 494.282 |
-| [crimes-por-bairro-2023.csv](crimes-por-bairro-2023.csv) | 513.909 |
-| [crimes-por-bairro-2024.csv](crimes-por-bairro-2024.csv) | 515.582 |
-| [crimes-por-bairro-2025.csv](crimes-por-bairro-2025.csv) | 481.601 |
-| [crimes-por-bairro-2026.csv](crimes-por-bairro-2026.csv) | 413.012 |
+| [crimes-por-bairro-2020.csv](crimes-por-bairro-2020.csv) | 381.784 |
+| [crimes-por-bairro-2021.csv](crimes-por-bairro-2021.csv) | 447.829 |
+| [crimes-por-bairro-2022.csv](crimes-por-bairro-2022.csv) | 494.253 |
+| [crimes-por-bairro-2023.csv](crimes-por-bairro-2023.csv) | 513.885 |
+| [crimes-por-bairro-2024.csv](crimes-por-bairro-2024.csv) | 515.559 |
+| [crimes-por-bairro-2025.csv](crimes-por-bairro-2025.csv) | 481.589 |
+| [crimes-por-bairro-2026.csv](crimes-por-bairro-2026.csv) | 413.004 |
 
 Mais detalhes no [relatório do estado](../../relatorios/PR.md). As colunas estão explicadas em [data](../README.md).

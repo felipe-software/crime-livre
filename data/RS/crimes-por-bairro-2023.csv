@@ -144,7 +144,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4300406,Alegrete,4 º subdistrito,Furto,1,SSP-RS
 2023,4300406,Alegrete,5 Sub Distrito,Furto,1,SSP-RS
 2023,4300406,Alegrete,"6 distristo, Bom Ret",Furto,1,SSP-RS
-2023,4300406,Alegrete,AP 302 - José Rubens,Ameaça,1,SSP-RS
 2023,4300406,Alegrete,Agropec. Fernandes,Furto,1,SSP-RS
 2023,4300406,Alegrete,Airton Sena,Ameaça,2,SSP-RS
 2023,4300406,Alegrete,Airton Sena,Estupro,1,SSP-RS
@@ -794,7 +793,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4300570,Alto Feliz,São Pedro,Ameaça,1,SSP-RS
 2023,4300570,Alto Feliz,industrial,Furto,1,SSP-RS
 2023,4300604,Alvorada,5351,Furto,1,SSP-RS
-2023,4300604,Alvorada,"Alameda 06, Acesso 4",Ameaça,1,SSP-RS
 2023,4300604,Alvorada,Algarve,Furto,1,SSP-RS
 2023,4300604,Alvorada,Algarve,Lesão corporal,1,SSP-RS
 2023,4300604,Alvorada,Alvorada,Ameaça,1,SSP-RS
@@ -1265,7 +1263,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4300703,Anta Gorda,Parque Aldi João,Furto,1,SSP-RS
 2023,4300703,Anta Gorda,Próximo ao Parque,Ameaça,1,SSP-RS
 2023,4300802,Antônio Prado,200,Furto,1,SSP-RS
-2023,4300802,Antônio Prado,Ap 102,Estelionato,1,SSP-RS
 2023,4300802,Antônio Prado,Aparecida,Ameaça,7,SSP-RS
 2023,4300802,Antônio Prado,Aparecida,Estelionato,6,SSP-RS
 2023,4300802,Antônio Prado,Aparecida,Extorsão,2,SSP-RS
@@ -1337,7 +1334,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4300802,Antônio Prado,Terra Magra,Furto,1,SSP-RS
 2023,4300802,Antônio Prado,Vila Damiani,Furto,1,SSP-RS
 2023,4300802,Antônio Prado,Vista Alegre,Estelionato,1,SSP-RS
-2023,4300802,Antônio Prado,ap 01 e ap 04,Furto,1,SSP-RS
 2023,4300802,Antônio Prado,cap sto antonio,Ameaça,1,SSP-RS
 2023,4300802,Antônio Prado,capela santa libera,Ameaça,1,SSP-RS
 2023,4300802,Antônio Prado,capela são paulo,Ameaça,1,SSP-RS
@@ -1581,8 +1577,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4301305,Arroio Grande,carlos vasquez,Perseguição,1,SSP-RS
 2023,4301305,Arroio Grande,coabh lest,Lesão corporal,1,SSP-RS
 2023,4301305,Arroio Grande,motirão,Tráfico de drogas,1,SSP-RS
-2023,4301305,Arroio Grande,prox. ao Nº 1218,Lesão corporal,1,SSP-RS
-2023,4301305,Arroio Grande,rua do baile 24,Furto,1,SSP-RS
 2023,4301008,Arroio do Meio,Aimoré,Ameaça,26,SSP-RS
 2023,4301008,Arroio do Meio,Aimoré,Descumprimento de medida protetiva,1,SSP-RS
 2023,4301008,Arroio do Meio,Aimoré,Estelionato,12,SSP-RS
@@ -2006,7 +2000,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4301206,Arroio do Tigre,Limberger,Lesão corporal,2,SSP-RS
 2023,4301206,Arroio do Tigre,Limberger,Perseguição,1,SSP-RS
 2023,4301206,Arroio do Tigre,Linha Ocidental,Estelionato,1,SSP-RS
-2023,4301206,Arroio do Tigre,"Lote 1, Casa 3,",Ameaça,1,SSP-RS
 2023,4301206,Arroio do Tigre,Mohor,Lesão corporal,1,SSP-RS
 2023,4301206,Arroio do Tigre,Mohr,Ameaça,3,SSP-RS
 2023,4301206,Arroio do Tigre,Mohr,Lesão corporal,1,SSP-RS
@@ -2211,8 +2204,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4301602,Bagé,Alcides Almeida,Ameaça,1,SSP-RS
 2023,4301602,Bagé,Alcides Almeida,Tráfico de drogas,1,SSP-RS
 2023,4301602,Bagé,Antga Bage/Acegua,Furto,1,SSP-RS
-2023,4301602,Bagé,Ap. 104,Ameaça,1,SSP-RS
-2023,4301602,Bagé,Apto 108,Furto,1,SSP-RS
 2023,4301602,Bagé,"Arvoresinha,",Estelionato,1,SSP-RS
 2023,4301602,Bagé,Arvorezinha,Ameaça,11,SSP-RS
 2023,4301602,Bagé,Arvorezinha,Descumprimento de medida protetiva,3,SSP-RS
@@ -2329,7 +2320,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4301602,Bagé,Floresta,Lesão corporal,23,SSP-RS
 2023,4301602,Bagé,Floresta,Tráfico de drogas,6,SSP-RS
 2023,4301602,Bagé,Floresta,Violência psicológica contra a mulher,2,SSP-RS
-2023,4301602,Bagé,Fundos Casa 1,Estelionato,1,SSP-RS
 2023,4301602,Bagé,Fundos- São Judas,Furto,1,SSP-RS
 2023,4301602,Bagé,G Vargas,Estelionato,1,SSP-RS
 2023,4301602,Bagé,Gaucha,Estelionato,1,SSP-RS
@@ -3698,7 +3688,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4302105,Bento Gonçalves,Zatt,Tráfico de drogas,1,SSP-RS
 2023,4302105,Bento Gonçalves,Zatt,Violência psicológica contra a mulher,1,SSP-RS
 2023,4302105,Bento Gonçalves,anuncio facebook,Estelionato,1,SSP-RS
-2023,4302105,Bento Gonçalves,ap. 702 - B. S. João,Descumprimento de medida protetiva,1,SSP-RS
 2023,4302105,Bento Gonçalves,bl2-Lot Bertolini-S,Lesão corporal,1,SSP-RS
 2023,4302105,Bento Gonçalves,cidade nova,Furto,1,SSP-RS
 2023,4302105,Bento Gonçalves,facebook,Estelionato,1,SSP-RS
@@ -5904,7 +5893,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4303509,Camaquã,Santa Marta,Lesão corporal,6,SSP-RS
 2023,4303509,Camaquã,Santa Marta,Perseguição,1,SSP-RS
 2023,4303509,Camaquã,Santa Marta,Tráfico de drogas,1,SSP-RS
-2023,4303509,Camaquã,Santa Marta Casa 04,Ameaça,1,SSP-RS
 2023,4303509,Camaquã,SantaAlta/vistaalegr,Furto,1,SSP-RS
 2023,4303509,Camaquã,Sinha Juliana,Estelionato,1,SSP-RS
 2023,4303509,Camaquã,Sinha Juliana,Furto,1,SSP-RS
@@ -13673,7 +13661,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4307005,Erechim,Amizade,Descumprimento de medida protetiva,1,SSP-RS
 2023,4307005,Erechim,Amizade,Estelionato,4,SSP-RS
 2023,4307005,Erechim,Amizade,Furto,1,SSP-RS
-2023,4307005,Erechim,Ap 01,Estelionato,1,SSP-RS
 2023,4307005,Erechim,Aparecida,Lesão corporal,1,SSP-RS
 2023,4307005,Erechim,Arvoredo,Furto,1,SSP-RS
 2023,4307005,Erechim,Atlântico,Ameaça,69,SSP-RS
@@ -22385,7 +22372,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4311809,Marau,Antonio C. Oltramari,Furto,2,SSP-RS
 2023,4311809,Marau,Antonio C. Oltramari,Furto de veículo,1,SSP-RS
 2023,4311809,Marau,Antônio Carlos Oltra,Estelionato,1,SSP-RS
-2023,4311809,Marau,Ap101,Furto,1,SSP-RS
 2023,4311809,Marau,Bairro Borges,Ameaça,1,SSP-RS
 2023,4311809,Marau,Bairro Conforto,Ameaça,1,SSP-RS
 2023,4311809,Marau,Bairro Industrial,Furto,1,SSP-RS
@@ -24646,7 +24632,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4313375,Nova Santa Rita,Velopark,Ameaça,1,SSP-RS
 2023,4313375,Nova Santa Rita,Vl California,Estelionato,6,SSP-RS
 2023,4313375,Nova Santa Rita,Zona Rural,Furto,1,SSP-RS
-2023,4313375,Nova Santa Rita,atrás da casa 170,Estupro,1,SSP-RS
 2023,4313375,Nova Santa Rita,lot. Maria josé,Ameaça,1,SSP-RS
 2023,4313375,Nova Santa Rita,picadão,Estelionato,1,SSP-RS
 2023,4313375,Nova Santa Rita,picadão,Furto,1,SSP-RS
@@ -25772,7 +25757,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4313706,Palmeira das Missões,Beco da Pedreira,Ameaça,1,SSP-RS
 2023,4313706,Palmeira das Missões,Beco da Pedreira,Homicídio doloso,1,SSP-RS
 2023,4313706,Palmeira das Missões,Bela Vista,Estelionato,1,SSP-RS
-2023,4313706,Palmeira das Missões,"CENTRO, AP 3.º ANDAR",Ameaça,1,SSP-RS
 2023,4313706,Palmeira das Missões,Centenário,Extorsão,1,SSP-RS
 2023,4313706,Palmeira das Missões,Centeo,Estelionato,1,SSP-RS
 2023,4313706,Palmeira das Missões,Centro,Ameaça,137,SSP-RS
@@ -28050,8 +28034,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4314407,Pelotas,Altos do Laranjal,Ameaça,1,SSP-RS
 2023,4314407,Pelotas,Altos do Laranjal,Lesão corporal,2,SSP-RS
 2023,4314407,Pelotas,Amarylis,Furto,1,SSP-RS
-2023,4314407,Pelotas,"Ap 19, Aragano-Dunas",Tráfico de drogas,1,SSP-RS
-2023,4314407,Pelotas,Ap 402,Lesão corporal,1,SSP-RS
 2023,4314407,Pelotas,Arco Baleno,Ameaça,1,SSP-RS
 2023,4314407,Pelotas,Arco Íris,Ameaça,24,SSP-RS
 2023,4314407,Pelotas,Arco Íris,Descumprimento de medida protetiva,2,SSP-RS
@@ -28694,7 +28676,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4314407,Pelotas,Z3,Lesão corporal,2,SSP-RS
 2023,4314407,Pelotas,Zona Rural,Furto,3,SSP-RS
 2023,4314407,Pelotas,Zona Rural,Violência psicológica contra a mulher,1,SSP-RS
-2023,4314407,Pelotas,ap338,Ameaça,1,SSP-RS
 2023,4314407,Pelotas,balneario prazeres,Furto,1,SSP-RS
 2023,4314407,Pelotas,barragem Sta. Barbar,Homicídio doloso,1,SSP-RS
 2023,4314407,Pelotas,blo 6,Ameaça,1,SSP-RS
@@ -31634,7 +31615,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4315602,Rio Grande,América,Lesão corporal,10,SSP-RS
 2023,4315602,Rio Grande,América,Perseguição,1,SSP-RS
 2023,4315602,Rio Grande,América,Violência psicológica contra a mulher,2,SSP-RS
-2023,4315602,Rio Grande,Ap 502,Violência psicológica contra a mulher,1,SSP-RS
 2023,4315602,Rio Grande,Arquipélago,Tráfico de drogas,1,SSP-RS
 2023,4315602,Rio Grande,Arraeal,Furto,1,SSP-RS
 2023,4315602,Rio Grande,Arraeal,Furto de celular,1,SSP-RS
@@ -36820,8 +36800,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4317400,Santiago,Zamperetti,Descumprimento de medida protetiva,1,SSP-RS
 2023,4317400,Santiago,Zamperetti,Estelionato,10,SSP-RS
 2023,4317400,Santiago,Zamperetti,Furto,3,SSP-RS
-2023,4317400,Santiago,ap4,Lesão corporal,1,SSP-RS
-2023,4317400,Santiago,ap4,Perseguição,1,SSP-RS
 2023,4317608,Santo Antônio da Patrulha,Agasa,Ameaça,1,SSP-RS
 2023,4317608,Santo Antônio da Patrulha,Aldeia Velha,Ameaça,1,SSP-RS
 2023,4317608,Santo Antônio da Patrulha,Aldeia Velha,Estelionato,1,SSP-RS
@@ -37477,7 +37455,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4317954,Santo Expedito do Sul,Interior,Furto,2,SSP-RS
 2023,4317954,Santo Expedito do Sul,Santo Expedito do Su,Ameaça,1,SSP-RS
 2023,4317954,Santo Expedito do Sul,nterior,Lesão corporal,1,SSP-RS
-2023,4317509,Santo Ângelo,"AP 102, Bairro Pilau",Furto,1,SSP-RS
 2023,4317509,Santo Ângelo,Aguiar,Ameaça,5,SSP-RS
 2023,4317509,Santo Ângelo,Aguiar,Estelionato,5,SSP-RS
 2023,4317509,Santo Ângelo,Aguiar,Furto,8,SSP-RS
@@ -37505,8 +37482,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4317509,Santo Ângelo,Alvorada,Estelionato,1,SSP-RS
 2023,4317509,Santo Ângelo,Alvorada,Furto,3,SSP-RS
 2023,4317509,Santo Ângelo,Alvorada,Lesão corporal,1,SSP-RS
-2023,4317509,Santo Ângelo,"Ap 702,res Pinheiros",Furto,1,SSP-RS
-2023,4317509,Santo Ângelo,Ap403,Estelionato,1,SSP-RS
 2023,4317509,Santo Ângelo,Arroio São João,Furto,2,SSP-RS
 2023,4317509,Santo Ângelo,Assistencial Braga,Ameaça,6,SSP-RS
 2023,4317509,Santo Ângelo,Assistencial Braga,Descumprimento de medida protetiva,2,SSP-RS
@@ -37548,7 +37523,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4317509,Santo Ângelo,Braga,Furto,2,SSP-RS
 2023,4317509,Santo Ângelo,Braga,Furto de veículo,1,SSP-RS
 2023,4317509,Santo Ângelo,Braga,Lesão corporal,1,SSP-RS
-2023,4317509,Santo Ângelo,CENTRO apto 103,Ameaça,1,SSP-RS
 2023,4317509,Santo Ângelo,Casaroto,Furto,3,SSP-RS
 2023,4317509,Santo Ângelo,Castelarim,Ameaça,11,SSP-RS
 2023,4317509,Santo Ângelo,Castelarim,Descumprimento de medida protetiva,1,SSP-RS
@@ -38142,7 +38116,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4319901,Sapiranga,Amaral Ribeiro,Perseguição,1,SSP-RS
 2023,4319901,Sapiranga,Amaral Ribeiro,Tráfico de drogas,3,SSP-RS
 2023,4319901,Sapiranga,Amaral Ribeiro,Violência psicológica contra a mulher,4,SSP-RS
-2023,4319901,Sapiranga,Apto 402,Perseguição,1,SSP-RS
 2023,4319901,Sapiranga,Bairro Oeste,Tráfico de drogas,1,SSP-RS
 2023,4319901,Sapiranga,Bairro São Luiz,Furto,1,SSP-RS
 2023,4319901,Sapiranga,Boa Vista,Lesão corporal,1,SSP-RS
@@ -38319,7 +38292,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4319901,Sapiranga,interior,Furto,1,SSP-RS
 2023,4319901,Sapiranga,interior de invasão,Tráfico de drogas,1,SSP-RS
 2023,4320008,Sapucaia do Sul,143,Furto,1,SSP-RS
-2023,4320008,Sapucaia do Sul,"Ap.13, L da Palmeira",Ameaça,1,SSP-RS
 2023,4320008,Sapucaia do Sul,Bairro Carioca,Lesão corporal,1,SSP-RS
 2023,4320008,Sapucaia do Sul,Bairro Zoologico,Ameaça,4,SSP-RS
 2023,4320008,Sapucaia do Sul,Bairro Zoologico,Descumprimento de medida protetiva,1,SSP-RS
@@ -38802,7 +38774,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4320008,Sapucaia do Sul,Zoologico,Ameaça,1,SSP-RS
 2023,4320008,Sapucaia do Sul,Zoologico,Estelionato,1,SSP-RS
 2023,4320008,Sapucaia do Sul,Zr,Furto,1,SSP-RS
-2023,4320008,Sapucaia do Sul,ap 31,Estupro de vulnerável,1,SSP-RS
 2023,4320008,Sapucaia do Sul,cantro,Furto,1,SSP-RS
 2023,4320008,Sapucaia do Sul,capão,Estelionato,1,SSP-RS
 2023,4320008,Sapucaia do Sul,colina,Ameaça,1,SSP-RS
@@ -40857,7 +40828,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4318507,São José do Norte,Almirante Tamandare,Homicídio doloso,1,SSP-RS
 2023,4318507,São José do Norte,Almirante Tamandare,Lesão corporal,1,SSP-RS
 2023,4318507,São José do Norte,Almirante Tamandare,Tráfico de drogas,3,SSP-RS
-2023,4318507,São José do Norte,Ap760,Furto,1,SSP-RS
 2023,4318507,São José do Norte,Arroio Do Inhame,Furto,1,SSP-RS
 2023,4318507,São José do Norte,Bairro Canastreiro,Ameaça,1,SSP-RS
 2023,4318507,São José do Norte,Barra,Ameaça,1,SSP-RS
@@ -41048,7 +41018,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4318507,São José do Norte,Veneza,Tráfico de drogas,2,SSP-RS
 2023,4318507,São José do Norte,Vila do Estreito,Furto,1,SSP-RS
 2023,4318507,São José do Norte,Vila dos Pescadores,Ameaça,1,SSP-RS
-2023,4318507,São José do Norte,ap 08,Furto,1,SSP-RS
 2023,4318606,São José do Ouro,Altos da Esperança,Ameaça,4,SSP-RS
 2023,4318606,São José do Ouro,Altos da Esperança,Estelionato,12,SSP-RS
 2023,4318606,São José do Ouro,Altos da Esperança,Extorsão,1,SSP-RS
@@ -41849,7 +41818,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4318903,São Luiz Gonzaga,Boa Esperança,Perseguição,1,SSP-RS
 2023,4318903,São Luiz Gonzaga,Boa Esperança,Tráfico de drogas,1,SSP-RS
 2023,4318903,São Luiz Gonzaga,Br 285,Lesão corporal,1,SSP-RS
-2023,4318903,São Luiz Gonzaga,Casa 01,Ameaça,1,SSP-RS
 2023,4318903,São Luiz Gonzaga,Centenário,Ameaça,1,SSP-RS
 2023,4318903,São Luiz Gonzaga,Centenário,Furto,1,SSP-RS
 2023,4318903,São Luiz Gonzaga,Centenário,Lesão corporal,1,SSP-RS
@@ -47423,7 +47391,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4322608,Venâncio Aires,Bela Vista,Perseguição,6,SSP-RS
 2023,4322608,Venâncio Aires,Bela Vista Bl12,Perseguição,1,SSP-RS
 2023,4322608,Venâncio Aires,Bela Visto,Furto,1,SSP-RS
-2023,4322608,Venâncio Aires,"Bl 06, Ap 104",Estelionato,1,SSP-RS
 2023,4322608,Venâncio Aires,Bl 14,Furto,1,SSP-RS
 2023,4322608,Venâncio Aires,Bloco 14 - Bela Vist,Perseguição,1,SSP-RS
 2023,4322608,Venâncio Aires,Brands,Ameaça,16,SSP-RS
@@ -47703,7 +47670,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4322608,Venâncio Aires,Xangrilá,Perseguição,1,SSP-RS
 2023,4322608,Venâncio Aires,Zona Rural,Estelionato,2,SSP-RS
 2023,4322608,Venâncio Aires,ac. Grão Pará,Lesão corporal,1,SSP-RS
-2023,4322608,Venâncio Aires,ap 401 - Bela Vista,Descumprimento de medida protetiva,1,SSP-RS
 2023,4322608,Venâncio Aires,bom preço - mercado,Descumprimento de medida protetiva,1,SSP-RS
 2023,4322608,Venâncio Aires,cewntr,Furto,1,SSP-RS
 2023,4322608,Venâncio Aires,corredor Freitas,Lesão corporal,1,SSP-RS
@@ -48400,7 +48366,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4323002,Viamão,Querência,Estelionato,3,SSP-RS
 2023,4323002,Viamão,Querência,Perseguição,1,SSP-RS
 2023,4323002,Viamão,Querência,Violência psicológica contra a mulher,1,SSP-RS
-2023,4323002,Viamão,R. do Lazer 210,Ameaça,1,SSP-RS
 2023,4323002,Viamão,Recanto da Lagoa,Ameaça,1,SSP-RS
 2023,4323002,Viamão,Restinga,Ameaça,1,SSP-RS
 2023,4323002,Viamão,Rio Branco,Ameaça,1,SSP-RS

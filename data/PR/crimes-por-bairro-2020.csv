@@ -4873,7 +4873,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,4101804,Araucária,Capivari,Furto,1,SESP-PR
 2020,4101804,Araucária,Capoeira Grande,Estupro de vulnerável,1,SESP-PR
 2020,4101804,Araucária,Capoeira Grande,Furto,2,SESP-PR
-2020,4101804,Araucária,"Casa 50,",Furto,1,SESP-PR
 2020,4101804,Araucária,Ce,Furto,1,SESP-PR
 2020,4101804,Araucária,Cento,Estelionato,1,SESP-PR
 2020,4101804,Araucária,Centro,Ameaça,61,SESP-PR
@@ -8346,7 +8345,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,4103701,Cambé,Bela Suica,Violência doméstica (lesão corporal),1,SESP-PR
 2020,4103701,Cambé,Bela Vista,Estelionato,1,SESP-PR
 2020,4103701,Cambé,Bela Vista,Furto,1,SESP-PR
-2020,4103701,Cambé,Bl 01 Ap 401,Estupro de vulnerável,1,SESP-PR
 2020,4103701,Cambé,Boa Vista,Ameaça,7,SESP-PR
 2020,4103701,Cambé,Boa Vista,Estelionato,7,SESP-PR
 2020,4103701,Cambé,Boa Vista,Estupro de vulnerável,1,SESP-PR
@@ -10393,7 +10391,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,4104204,Campo Largo,Rondinha,Lesão corporal,1,SESP-PR
 2020,4104204,Campo Largo,Rondinha,Violência doméstica (lesão corporal),1,SESP-PR
 2020,4104204,Campo Largo,Rondinhda,Estelionato,1,SESP-PR
-2020,4104204,Campo Largo,"Rua Chile, 65, Casa 9, Bairro Aguas Claras",Furto,1,SESP-PR
 2020,4104204,Campo Largo,Rural,Furto,2,SESP-PR
 2020,4104204,Campo Largo,S. F. De Assis,Violência doméstica (lesão corporal),1,SESP-PR
 2020,4104204,Campo Largo,Saad,Ameaça,1,SESP-PR
@@ -12687,7 +12684,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,4104808,Cascavel,Bela Vista,Violência doméstica (lesão corporal),2,SESP-PR
 2020,4104808,Cascavel,Belmonte,Ameaça,1,SESP-PR
 2020,4104808,Cascavel,Belmonte,Furto,2,SESP-PR
-2020,4104808,Cascavel,Bl 24 Ap 101,Ameaça,1,SESP-PR
 2020,4104808,Cascavel,Br,Ameaça,1,SESP-PR
 2020,4104808,Cascavel,Br,Estelionato,1,SESP-PR
 2020,4104808,Cascavel,Br 277,Lesão corporal,1,SESP-PR
@@ -17325,7 +17321,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,4106407,Cornélio Procópio,Rodovia 369,Furto,1,SESP-PR
 2020,4106407,Cornélio Procópio,Rodovia Estadual,Furto,1,SESP-PR
 2020,4106407,Cornélio Procópio,Rodovia Federal,Furto,1,SESP-PR
-2020,4106407,Cornélio Procópio,Rua Oscar Cassarotti 60 Martha Dequech,Ameaça,1,SESP-PR
 2020,4106407,Cornélio Procópio,Rural,Furto,10,SESP-PR
 2020,4106407,Cornélio Procópio,Rural,Tráfico de drogas,1,SESP-PR
 2020,4106407,Cornélio Procópio,Santa Terezinha,Ameaça,2,SESP-PR
@@ -20275,7 +20270,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,4107603,Faxinal,Zona Rural,Violência doméstica (lesão corporal),1,SESP-PR
 2020,4107652,Fazenda Rio Grande,0,Furto,24,SESP-PR
 2020,4107652,Fazenda Rio Grande,329,Furto,1,SESP-PR
-2020,4107652,Fazenda Rio Grande,Ap 101,Ameaça,1,SESP-PR
 2020,4107652,Fazenda Rio Grande,Areia B,Ameaça,1,SESP-PR
 2020,4107652,Fazenda Rio Grande,Areia Branca Dos Ass,Ameaça,1,SESP-PR
 2020,4107652,Fazenda Rio Grande,Areia Branca Dos Assis,Furto,1,SESP-PR
@@ -20298,7 +20292,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,4107652,Fazenda Rio Grande,Campo Da Cruz,Violência doméstica (lesão corporal),1,SESP-PR
 2020,4107652,Fazenda Rio Grande,Campo Do Rio,Furto,1,SESP-PR
 2020,4107652,Fazenda Rio Grande,Campo Do Santana,Extorsão mediante sequestro,2,SESP-PR
-2020,4107652,Fazenda Rio Grande,Casa 180,Ameaça,1,SESP-PR
 2020,4107652,Fazenda Rio Grande,Centro,Ameaça,1,SESP-PR
 2020,4107652,Fazenda Rio Grande,Centro,Estelionato,9,SESP-PR
 2020,4107652,Fazenda Rio Grande,Centro,Estupro de vulnerável,1,SESP-PR
@@ -25416,7 +25409,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,4108809,Guaíra,Mata,Tráfico de drogas,1,SESP-PR
 2020,4108809,Guaíra,Mirim,Estelionato,1,SESP-PR
 2020,4108809,Guaíra,Nao Sei,Furto,2,SESP-PR
-2020,4108809,Guaíra,"Nº 46, AREA RURAL",Furto,1,SESP-PR
 2020,4108809,Guaíra,Oliveira Castro,Furto,1,SESP-PR
 2020,4108809,Guaíra,Oliveira Castro,Violência doméstica (lesão corporal),1,SESP-PR
 2020,4108809,Guaíra,Ortencia,Ameaça,1,SESP-PR
@@ -31625,12 +31617,8 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,4113700,Londrina,Antares,Furto,37,SESP-PR
 2020,4113700,Londrina,Antares,Lesão corporal,5,SESP-PR
 2020,4113700,Londrina,Antares,Tráfico de drogas,3,SESP-PR
-2020,4113700,Londrina,Ap308,Lesão corporal,1,SESP-PR
-2020,4113700,Londrina,Apartamento 302,Estelionato,1,SESP-PR
 2020,4113700,Londrina,Aplahno,Ameaça,1,SESP-PR
 2020,4113700,Londrina,Aprej,Furto,1,SESP-PR
-2020,4113700,Londrina,Apto 103,Ameaça,1,SESP-PR
-2020,4113700,Londrina,Apto 304 Bloco 9,Ameaça,1,SESP-PR
 2020,4113700,Londrina,Apucaraninha,Estupro de vulnerável,1,SESP-PR
 2020,4113700,Londrina,Aqua Ville,Ameaça,1,SESP-PR
 2020,4113700,Londrina,Aquaville,Ameaça,1,SESP-PR
@@ -38673,8 +38661,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,4115200,Maringá,Angelo Planas,Ameaça,1,SESP-PR
 2020,4115200,Maringá,Antonio Salema,Furto,1,SESP-PR
 2020,4115200,Maringá,Ap Avenida,Estelionato,1,SESP-PR
-2020,4115200,Maringá,Ap304,Estelionato,1,SESP-PR
-2020,4115200,Maringá,Apto 601,Estelionato,2,SESP-PR
 2020,4115200,Maringá,Araucaria,Ameaça,2,SESP-PR
 2020,4115200,Maringá,Araucaria,Lesão corporal,1,SESP-PR
 2020,4115200,Maringá,Ardim Bertioga,Furto,1,SESP-PR
@@ -38778,8 +38764,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,4115200,Maringá,Canada,Estelionato,1,SESP-PR
 2020,4115200,Maringá,Capos Elizios,Estelionato,1,SESP-PR
 2020,4115200,Maringá,Carina,Estelionato,1,SESP-PR
-2020,4115200,Maringá,Casa 1,Ameaça,1,SESP-PR
-2020,4115200,Maringá,Casa 4,Estelionato,1,SESP-PR
 2020,4115200,Maringá,Casas Da Ferrovia (Conjunto Ferroviario),Estelionato,1,SESP-PR
 2020,4115200,Maringá,Catedral,Furto,1,SESP-PR
 2020,4115200,Maringá,Cenrro,Furto,1,SESP-PR
@@ -48339,8 +48323,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,4118501,Pato Branco,Anchieta,Estelionato,4,SESP-PR
 2020,4118501,Pato Branco,Anchieta,Furto,4,SESP-PR
 2020,4118501,Pato Branco,Anchieta,Lesão corporal,2,SESP-PR
-2020,4118501,Pato Branco,Ap801,Ameaça,1,SESP-PR
-2020,4118501,Pato Branco,Ap801,Lesão corporal,1,SESP-PR
 2020,4118501,Pato Branco,Area Industrial,Furto,1,SESP-PR
 2020,4118501,Pato Branco,Area Rural,Furto,2,SESP-PR
 2020,4118501,Pato Branco,Area Rural,Lesão corporal,1,SESP-PR
@@ -49111,7 +49093,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,4119152,Pinhais,Canguiri,Lesão corporal,1,SESP-PR
 2020,4119152,Pinhais,Canguiri,Tráfico de drogas,2,SESP-PR
 2020,4119152,Pinhais,Capoeira Grande,Estelionato,1,SESP-PR
-2020,4119152,Pinhais,Casa 3,Ameaça,1,SESP-PR
 2020,4119152,Pinhais,Centro,Ameaça,77,SESP-PR
 2020,4119152,Pinhais,Centro,Estelionato,177,SESP-PR
 2020,4119152,Pinhais,Centro,Estupro,2,SESP-PR
@@ -49875,7 +49856,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,4119509,Piraquara,Capoeira Dos Dinos,Estelionato,1,SESP-PR
 2020,4119509,Piraquara,Capoeira Dos Dinos,Furto,4,SESP-PR
 2020,4119509,Piraquara,Caraguata,Furto,1,SESP-PR
-2020,4119509,Piraquara,Casa 4,Lesão corporal,1,SESP-PR
 2020,4119509,Piraquara,Casa B,Furto,1,SESP-PR
 2020,4119509,Piraquara,Centro,Ameaça,42,SESP-PR
 2020,4119509,Piraquara,Centro,Estelionato,92,SESP-PR
@@ -50277,7 +50257,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,4119509,Piraquara,Roca Nova,Lesão corporal,2,SESP-PR
 2020,4119509,Piraquara,Rosa,Ameaça,1,SESP-PR
 2020,4119509,Piraquara,Rosa,Furto,1,SESP-PR
-2020,4119509,Piraquara,"Rua Fritz Haase, 6",Furto,1,SESP-PR
 2020,4119509,Piraquara,Rural,Furto,1,SESP-PR
 2020,4119509,Piraquara,San Tiago,Estelionato,1,SESP-PR
 2020,4119509,Piraquara,San Tiago,Lesão corporal,1,SESP-PR
@@ -51228,7 +51207,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,4119905,Ponta Grossa,Andorinhas,Ameaça,1,SESP-PR
 2020,4119905,Ponta Grossa,Antunes,Furto,1,SESP-PR
 2020,4119905,Ponta Grossa,Antunes-Itaiacoca,Furto,1,SESP-PR
-2020,4119905,Ponta Grossa,Ap 14,Furto,1,SESP-PR
 2020,4119905,Ponta Grossa,Area Rural,Furto,1,SESP-PR
 2020,4119905,Ponta Grossa,Assent Ernesto Cheguevara,Lesão corporal,1,SESP-PR
 2020,4119905,Ponta Grossa,Atenas,Estelionato,1,SESP-PR
@@ -51252,7 +51230,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,4119905,Ponta Grossa,Belem,Ameaça,1,SESP-PR
 2020,4119905,Ponta Grossa,Biscaia,Ameaça,1,SESP-PR
 2020,4119905,Ponta Grossa,Bloco 10,Estelionato,1,SESP-PR
-2020,4119905,Ponta Grossa,Bloco 14 Ap 204,Lesão corporal,1,SESP-PR
 2020,4119905,Ponta Grossa,Bo Vistaa,Estelionato,1,SESP-PR
 2020,4119905,Ponta Grossa,Boa Bista,Estelionato,1,SESP-PR
 2020,4119905,Ponta Grossa,Boa Via,Ameaça,1,SESP-PR
@@ -60900,7 +60877,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,4125506,São José dos Pinhais,Alphaville Graciosa,Estelionato,1,SESP-PR
 2020,4125506,São José dos Pinhais,Alvorada,Estelionato,1,SESP-PR
 2020,4125506,São José dos Pinhais,Antares,Furto,1,SESP-PR
-2020,4125506,São José dos Pinhais,Ap7,Estelionato,1,SESP-PR
 2020,4125506,São José dos Pinhais,Apolo,Ameaça,1,SESP-PR
 2020,4125506,São José dos Pinhais,Apolo,Estelionato,1,SESP-PR
 2020,4125506,São José dos Pinhais,Apolo,Extorsão mediante sequestro,1,SESP-PR
@@ -61164,7 +61140,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,4125506,São José dos Pinhais,Barro Preto,Lesão corporal,7,SESP-PR
 2020,4125506,São José dos Pinhais,Barro Preto,Violência doméstica (lesão corporal),2,SESP-PR
 2020,4125506,São José dos Pinhais,Bateias,Lesão corporal,1,SESP-PR
-2020,4125506,São José dos Pinhais,Bl 05 Ap 110,Ameaça,1,SESP-PR
 2020,4125506,São José dos Pinhais,Boa Vista,Estelionato,1,SESP-PR
 2020,4125506,São José dos Pinhais,Bom Gesus,Furto,1,SESP-PR
 2020,4125506,São José dos Pinhais,Bom Jesus,Ameaça,15,SESP-PR
@@ -61946,7 +61921,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,4125506,São José dos Pinhais,Roseiras,Estelionato,1,SESP-PR
 2020,4125506,São José dos Pinhais,Rosera,Ameaça,1,SESP-PR
 2020,4125506,São José dos Pinhais,Roseria,Estelionato,1,SESP-PR
-2020,4125506,São José dos Pinhais,"Rua Alto Piquiri,394, 0",Furto,1,SESP-PR
 2020,4125506,São José dos Pinhais,Rural,Furto,1,SESP-PR
 2020,4125506,São José dos Pinhais,S Dumont,Furto,1,SESP-PR
 2020,4125506,São José dos Pinhais,S Sebastiao,Furto,1,SESP-PR

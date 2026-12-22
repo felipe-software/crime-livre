@@ -22050,8 +22050,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2019,3121605,Diamantina,Romana,Furto,3,SEJUSP-MG
 2019,3121605,Diamantina,Romana,Furto a transeunte,1,SEJUSP-MG
 2019,3121605,Diamantina,Romana,Furto em residência,1,SEJUSP-MG
-2019,3121605,Diamantina,Rua Conceicao Baracho N 97 Senador Mourao,Furto,1,SEJUSP-MG
-2019,3121605,Diamantina,Rua Conceicao Baracho N 97 Senador Mourao,Furto em residência,1,SEJUSP-MG
 2019,3121605,Diamantina,Sagrado Cora O De Jesus,Furto,1,SEJUSP-MG
 2019,3121605,Diamantina,Sagrado Cora O De Jesus,Furto em residência,1,SEJUSP-MG
 2019,3121605,Diamantina,Sagrado Cora O De Jesus,Lesão corporal,1,SEJUSP-MG
@@ -36888,8 +36886,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2019,3136702,Juiz de Fora,Parque Das Aguas,Furto em residência,9,SEJUSP-MG
 2019,3136702,Juiz de Fora,Parque Das Aguas,Furto em transporte coletivo,1,SEJUSP-MG
 2019,3136702,Juiz de Fora,Parque Das Aguas,Lesão corporal,15,SEJUSP-MG
-2019,3136702,Juiz de Fora,Parque Das Aguas Bloco 02 Ap 104,Furto,1,SEJUSP-MG
-2019,3136702,Juiz de Fora,Parque Das Aguas Bloco 02 Ap 104,Furto em residência,1,SEJUSP-MG
 2019,3136702,Juiz de Fora,Parque Das Torres,Furto,2,SEJUSP-MG
 2019,3136702,Juiz de Fora,Parque Das Torres,Furto a transeunte,1,SEJUSP-MG
 2019,3136702,Juiz de Fora,Parque Das Torres,Furto em residência,1,SEJUSP-MG
@@ -48486,7 +48482,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2019,3147105,Pará de Minas,Ch Caras Dom B Sco,Furto,1,SEJUSP-MG
 2019,3147105,Pará de Minas,Chacaras Dom Bosco,Furto,2,SEJUSP-MG
 2019,3147105,Pará de Minas,Chacaras Dom Bosco,Furto em comércio,1,SEJUSP-MG
-2019,3147105,Pará de Minas,Cond 03 Bloco 07 Ap 205 Cecilia Meireles,Lesão corporal,1,SEJUSP-MG
 2019,3147105,Pará de Minas,Conj Habitacional Sao Vicente De Paulo,Furto,5,SEJUSP-MG
 2019,3147105,Pará de Minas,Conj Habitacional Sao Vicente De Paulo,Furto a transeunte,1,SEJUSP-MG
 2019,3147105,Pará de Minas,Conj Habitacional Sao Vicente De Paulo,Furto de veículo,1,SEJUSP-MG
@@ -52985,8 +52980,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2019,3152501,Pouso Alegre,Alto Ibira,Lesão corporal,1,SEJUSP-MG
 2019,3152501,Pouso Alegre,Alto Ibira,Roubo de veículo,2,SEJUSP-MG
 2019,3152501,Pouso Alegre,Anhumas,Estupro,1,SEJUSP-MG
-2019,3152501,Pouso Alegre,Apt 101,Furto,1,SEJUSP-MG
-2019,3152501,Pouso Alegre,Apt 101,Furto em residência,1,SEJUSP-MG
 2019,3152501,Pouso Alegre,Area Rural,Furto,1,SEJUSP-MG
 2019,3152501,Pouso Alegre,Area Rural,Furto a transeunte,1,SEJUSP-MG
 2019,3152501,Pouso Alegre,Arvore Grande,Furto,22,SEJUSP-MG

@@ -24,10 +24,10 @@
 | [roubos-2026.csv](roubos-2026.csv) | 14.548 |
 | [latrocinios-por-cidade.csv](latrocinios-por-cidade.csv) | 406 |
 | [crimes-por-cidade.csv](crimes-por-cidade.csv) | 8.960.692 |
-| [crimes-por-bairro-2022.csv](crimes-por-bairro-2022.csv) | 372.824 |
-| [crimes-por-bairro-2023.csv](crimes-por-bairro-2023.csv) | 384.187 |
-| [crimes-por-bairro-2024.csv](crimes-por-bairro-2024.csv) | 360.905 |
-| [crimes-por-bairro-2025.csv](crimes-por-bairro-2025.csv) | 381.708 |
-| [crimes-por-bairro-2026.csv](crimes-por-bairro-2026.csv) | 345.708 |
+| [crimes-por-bairro-2022.csv](crimes-por-bairro-2022.csv) | 372.783 |
+| [crimes-por-bairro-2023.csv](crimes-por-bairro-2023.csv) | 384.152 |
+| [crimes-por-bairro-2024.csv](crimes-por-bairro-2024.csv) | 360.874 |
+| [crimes-por-bairro-2025.csv](crimes-por-bairro-2025.csv) | 381.677 |
+| [crimes-por-bairro-2026.csv](crimes-por-bairro-2026.csv) | 345.681 |
 
 Mais detalhes no [relatório do estado](../../relatorios/RS.md). As colunas estão explicadas em [data](../README.md).

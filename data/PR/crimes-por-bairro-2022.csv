@@ -4796,7 +4796,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4101804,Araucária,Capinzal,Estelionato,2,SESP-PR
 2022,4101804,Araucária,Capinzal,Furto,1,SESP-PR
 2022,4101804,Araucária,Capoeira Grande,Furto,2,SESP-PR
-2022,4101804,Araucária,Casa 4,Estelionato,1,SESP-PR
 2022,4101804,Araucária,Centro,Ameaça,85,SESP-PR
 2022,4101804,Araucária,Centro,Estelionato,297,SESP-PR
 2022,4101804,Araucária,Centro,Estupro,5,SESP-PR
@@ -7457,7 +7456,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4103107,Bocaiúva do Sul,Torres,Ameaça,1,SESP-PR
 2022,4103107,Bocaiúva do Sul,Torres Ii,Ameaça,1,SESP-PR
 2022,4103107,Bocaiúva do Sul,Via Internet,Estelionato,1,SESP-PR
-2022,4103107,Bocaiúva do Sul,Vial Costa Casa 68 B,Violência doméstica (lesão corporal),1,SESP-PR
 2022,4103107,Bocaiúva do Sul,Vila Angelica,Ameaça,14,SESP-PR
 2022,4103107,Bocaiúva do Sul,Vila Angelica,Estelionato,3,SESP-PR
 2022,4103107,Bocaiúva do Sul,Vila Angelica,Furto,13,SESP-PR
@@ -8401,7 +8399,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4103701,Cambé,Antonio Euthimio Casaroto,Estelionato,1,SESP-PR
 2022,4103701,Cambé,Antonio Euthymio Cas,Ameaça,1,SESP-PR
 2022,4103701,Cambé,Antonio Eutimio Cassaroto,Furto,1,SESP-PR
-2022,4103701,Cambé,Apto 322,Estelionato,1,SESP-PR
 2022,4103701,Cambé,Araucaria,Furto,1,SESP-PR
 2022,4103701,Cambé,Area Rural,Furto,1,SESP-PR
 2022,4103701,Cambé,Atalaia,Ameaça,1,SESP-PR
@@ -10129,7 +10126,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4104204,Campo Largo,Caratuva,Ameaça,1,SESP-PR
 2022,4104204,Campo Largo,Caratuva,Estelionato,1,SESP-PR
 2022,4104204,Campo Largo,Caratuva,Lesão corporal,1,SESP-PR
-2022,4104204,Campo Largo,Casa 100,Lesão corporal,1,SESP-PR
 2022,4104204,Campo Largo,Celestino Ferreira,Estelionato,1,SESP-PR
 2022,4104204,Campo Largo,Centeo,Estelionato,1,SESP-PR
 2022,4104204,Campo Largo,Centro,Ameaça,99,SESP-PR
@@ -12333,7 +12329,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4104659,Carambeí,Afcb Vila Nova,Violência doméstica (lesão corporal),1,SESP-PR
 2022,4104659,Carambeí,Alto Carambei,Estelionato,2,SESP-PR
 2022,4104659,Carambeí,Alto Carambei,Furto,3,SESP-PR
-2022,4104659,Carambeí,Ap 40,Lesão corporal,1,SESP-PR
 2022,4104659,Carambeí,Area Rural,Furto,6,SESP-PR
 2022,4104659,Carambeí,Areirao,Furto,1,SESP-PR
 2022,4104659,Carambeí,Bairro,Estelionato,1,SESP-PR
@@ -12726,7 +12721,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4104808,Cascavel,Alto Alegre,Lesão corporal,43,SESP-PR
 2022,4104808,Cascavel,Alto Alegre,Tráfico de drogas,26,SESP-PR
 2022,4104808,Cascavel,Alto Alegre,Violência doméstica (lesão corporal),9,SESP-PR
-2022,4104808,Cascavel,"Alto Alegre - Av. Tancredo Neves, 2320",Furto,1,SESP-PR
 2022,4104808,Cascavel,Alto Alegrue,Estelionato,1,SESP-PR
 2022,4104808,Cascavel,Alto Bom Retiro,Furto,1,SESP-PR
 2022,4104808,Cascavel,Angra,Furto,1,SESP-PR
@@ -12799,7 +12793,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4104808,Cascavel,Caravelle,Estelionato,1,SESP-PR
 2022,4104808,Cascavel,Caravelle,Furto,1,SESP-PR
 2022,4104808,Cascavel,Caravelli,Furto,1,SESP-PR
-2022,4104808,Cascavel,Casa 06,Furto,1,SESP-PR
 2022,4104808,Cascavel,Cascavel,Estelionato,7,SESP-PR
 2022,4104808,Cascavel,Cascavel,Furto,4,SESP-PR
 2022,4104808,Cascavel,Cascavel Veho,Furto,1,SESP-PR
@@ -13212,7 +13205,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4104808,Cascavel,Riviera,Estelionato,5,SESP-PR
 2022,4104808,Cascavel,Riviera,Furto,5,SESP-PR
 2022,4104808,Cascavel,Rodovia,Furto,4,SESP-PR
-2022,4104808,Cascavel,"Rua Acre, 1034, Country",Estelionato,1,SESP-PR
 2022,4104808,Cascavel,Rua Das Industrias,Estelionato,1,SESP-PR
 2022,4104808,Cascavel,Rua Universitaria,Estelionato,1,SESP-PR
 2022,4104808,Cascavel,Rural,Estelionato,1,SESP-PR
@@ -13867,7 +13859,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4104907,Castro,Rosario,Lesão corporal,4,SESP-PR
 2022,4104907,Castro,Rosario,Violência doméstica (lesão corporal),2,SESP-PR
 2022,4104907,Castro,Rosario Ii,Estelionato,1,SESP-PR
-2022,4104907,Castro,Rua Major Candido Cruz 35,Estelionato,1,SESP-PR
 2022,4104907,Castro,Rural,Ameaça,1,SESP-PR
 2022,4104907,Castro,Rural,Estelionato,2,SESP-PR
 2022,4104907,Castro,Rural,Furto,7,SESP-PR
@@ -15464,7 +15455,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4105805,Colombo,Ana Terra,Furto,3,SESP-PR
 2022,4105805,Colombo,Ana Terra,Violência doméstica (lesão corporal),1,SESP-PR
 2022,4105805,Colombo,Ana Terra Ii,Furto,1,SESP-PR
-2022,4105805,Colombo,Ap 6,Estelionato,2,SESP-PR
 2022,4105805,Colombo,Aphaville Graciosa,Estelionato,1,SESP-PR
 2022,4105805,Colombo,Aplhaville,Furto,1,SESP-PR
 2022,4105805,Colombo,Arruda,Ameaça,48,SESP-PR
@@ -19230,7 +19220,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4107207,Dois Vizinhos,Alvorada,Ameaça,1,SESP-PR
 2022,4107207,Dois Vizinhos,Alvorada,Estelionato,1,SESP-PR
 2022,4107207,Dois Vizinhos,Alvorada,Furto,3,SESP-PR
-2022,4107207,Dois Vizinhos,Apto 02,Ameaça,1,SESP-PR
 2022,4107207,Dois Vizinhos,Araucaria,Estelionato,1,SESP-PR
 2022,4107207,Dois Vizinhos,Araucaria,Furto,1,SESP-PR
 2022,4107207,Dois Vizinhos,Area Urbana,Ameaça,1,SESP-PR
@@ -28999,7 +28988,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4111803,Jacarezinho,Silas Peixoto,Furto,3,SESP-PR
 2022,4111803,Jacarezinho,Sylas Peixoto,Ameaça,3,SESP-PR
 2022,4111803,Jacarezinho,Sylas Peixoto,Violência doméstica (lesão corporal),2,SESP-PR
-2022,4111803,Jacarezinho,Travessa Jatoba 210,Estelionato,2,SESP-PR
 2022,4111803,Jacarezinho,Tres Passagens,Ameaça,2,SESP-PR
 2022,4111803,Jacarezinho,Tres Passagens,Furto,1,SESP-PR
 2022,4111803,Jacarezinho,Usina,Ameaça,1,SESP-PR
@@ -30621,7 +30609,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4112900,Jundiaí do Sul,Monte Verde,Ameaça,1,SESP-PR
 2022,4112900,Jundiaí do Sul,Pau D'Alho,Ameaça,1,SESP-PR
 2022,4112900,Jundiaí do Sul,Recanto Do Sol,Ameaça,1,SESP-PR
-2022,4112900,Jundiaí do Sul,"Rua Luis Mazzarolo, 91 - Vila Clementino Cep: 0402",Estelionato,1,SESP-PR
 2022,4112900,Jundiaí do Sul,Rural,Furto,1,SESP-PR
 2022,4112900,Jundiaí do Sul,Rural,Lesão corporal,1,SESP-PR
 2022,4112900,Jundiaí do Sul,Vila Rural R Do Sol,Furto,1,SESP-PR
@@ -31783,7 +31770,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4113700,Londrina,Antonio Benzoni Vicentini,Estelionato,1,SESP-PR
 2022,4113700,Londrina,Aparecida,Estelionato,1,SESP-PR
 2022,4113700,Londrina,Aparecida,Furto,1,SESP-PR
-2022,4113700,Londrina,Apto 44 Bloco E,Estelionato,1,SESP-PR
 2022,4113700,Londrina,Aquaville,Estelionato,1,SESP-PR
 2022,4113700,Londrina,Aquaville,Furto,1,SESP-PR
 2022,4113700,Londrina,Aquiles,Estelionato,8,SESP-PR
@@ -31874,8 +31860,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4113700,Londrina,Belle Ville,Furto,1,SESP-PR
 2022,4113700,Londrina,Belleville,Furto,1,SESP-PR
 2022,4113700,Londrina,Belo Horizonte,Estelionato,2,SESP-PR
-2022,4113700,Londrina,Bl 10 Ap 33,Estelionato,1,SESP-PR
-2022,4113700,Londrina,Bloco 09 Apt 934,Estelionato,1,SESP-PR
 2022,4113700,Londrina,Boa Vista,Estelionato,6,SESP-PR
 2022,4113700,Londrina,Boa Vista,Furto,18,SESP-PR
 2022,4113700,Londrina,Bom Retiro,Estelionato,3,SESP-PR
@@ -32040,7 +32024,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4113700,Londrina,Cidade Industrial 1,Furto,3,SESP-PR
 2022,4113700,Londrina,Cidade Industrial 2,Estelionato,11,SESP-PR
 2022,4113700,Londrina,Cidade Industrial 2,Furto,4,SESP-PR
-2022,4113700,Londrina,Cidade Industrial 2 Rua Akeo Hasuda 200,Estelionato,1,SESP-PR
 2022,4113700,Londrina,Cidade Industrial I,Ameaça,2,SESP-PR
 2022,4113700,Londrina,Cidade Industrial I,Estelionato,7,SESP-PR
 2022,4113700,Londrina,Cidade Industrial I,Furto,2,SESP-PR
@@ -34064,7 +34047,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4113700,Londrina,Royal Park Residence E Resort,Estelionato,1,SESP-PR
 2022,4113700,Londrina,Rua Brigida Betoni Lot,Estelionato,1,SESP-PR
 2022,4113700,Londrina,Rua Dos Quebra Molas,Furto,1,SESP-PR
-2022,4113700,Londrina,"Rua Jose Maria Aranda ,191",Estelionato,1,SESP-PR
 2022,4113700,Londrina,Rua Parigot De Souza,Furto,1,SESP-PR
 2022,4113700,Londrina,Rua Samuel Moura,Estelionato,1,SESP-PR
 2022,4113700,Londrina,Rui Barbosa,Estelionato,2,SESP-PR
@@ -36294,7 +36276,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4114500,Manoel Ribas,B Dos Galos,Estelionato,1,SESP-PR
 2022,4114500,Manoel Ribas,Bairro Vila Nova,Estelionato,1,SESP-PR
 2022,4114500,Manoel Ribas,Beira Da Br,Ameaça,1,SESP-PR
-2022,4114500,Manoel Ribas,Bela Casa 4,Ameaça,1,SESP-PR
 2022,4114500,Manoel Ribas,Bela Casa Iv,Estelionato,1,SESP-PR
 2022,4114500,Manoel Ribas,Bela Vista,Ameaça,2,SESP-PR
 2022,4114500,Manoel Ribas,Bela Vista,Estelionato,1,SESP-PR
@@ -36423,7 +36404,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4114609,Marechal Cândido Rondon,Ana Paula,Tráfico de drogas,1,SESP-PR
 2022,4114609,Marechal Cândido Rondon,Ana Paula,Violência doméstica (lesão corporal),6,SESP-PR
 2022,4114609,Marechal Cândido Rondon,Andorinhas Ii,Estelionato,1,SESP-PR
-2022,4114609,Marechal Cândido Rondon,Apto 201,Estelionato,1,SESP-PR
 2022,4114609,Marechal Cândido Rondon,Araucaria,Estelionato,1,SESP-PR
 2022,4114609,Marechal Cândido Rondon,Area Rural,Tráfico de drogas,1,SESP-PR
 2022,4114609,Marechal Cândido Rondon,Arroio Fundo,Furto,1,SESP-PR
@@ -47394,7 +47374,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4119152,Pinhais,Amelia,Estelionato,1,SESP-PR
 2022,4119152,Pinhais,Amelia,Furto,3,SESP-PR
 2022,4119152,Pinhais,Amelia,Violência doméstica (lesão corporal),3,SESP-PR
-2022,4119152,Pinhais,Ap 01,Estelionato,1,SESP-PR
 2022,4119152,Pinhais,Aracatuba,Furto,1,SESP-PR
 2022,4119152,Pinhais,Atuba,Ameaça,74,SESP-PR
 2022,4119152,Pinhais,Atuba,Estelionato,149,SESP-PR
@@ -48119,7 +48098,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4119509,Piraquara,Campo Pequeno,Furto,1,SESP-PR
 2022,4119509,Piraquara,Capoeira Dos Dino,Furto,3,SESP-PR
 2022,4119509,Piraquara,Capoeira Dos Dinos,Furto,3,SESP-PR
-2022,4119509,Piraquara,Casa 3,Estelionato,1,SESP-PR
 2022,4119509,Piraquara,Cayuava,Ameaça,1,SESP-PR
 2022,4119509,Piraquara,Centro,Ameaça,71,SESP-PR
 2022,4119509,Piraquara,Centro,Estelionato,115,SESP-PR
@@ -49376,7 +49354,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4119905,Ponta Grossa,Ana Rita,Estelionato,2,SESP-PR
 2022,4119905,Ponta Grossa,Ana Rita,Furto,3,SESP-PR
 2022,4119905,Ponta Grossa,Aneves,Estelionato,1,SESP-PR
-2022,4119905,Ponta Grossa,Ap31,Estelionato,1,SESP-PR
 2022,4119905,Ponta Grossa,Atenas,Estelionato,2,SESP-PR
 2022,4119905,Ponta Grossa,Auto Estrada,Estelionato,1,SESP-PR
 2022,4119905,Ponta Grossa,Avenida Doutor Claudino,Estelionato,1,SESP-PR
@@ -63875,12 +63852,8 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4127502,Tibagi,Bela Casa,Furto,1,SESP-PR
 2022,4127502,Tibagi,Bela Casa,Lesão corporal,1,SESP-PR
 2022,4127502,Tibagi,Bela Casa,Violência doméstica (lesão corporal),1,SESP-PR
-2022,4127502,Tibagi,Bela Casa 2,Estupro de vulnerável,1,SESP-PR
-2022,4127502,Tibagi,Bela Casa 2,Furto,1,SESP-PR
-2022,4127502,Tibagi,Bela Casa 2,Lesão corporal,1,SESP-PR
 2022,4127502,Tibagi,Bela Casa Dois,Estelionato,1,SESP-PR
 2022,4127502,Tibagi,Bela Vista,Estelionato,1,SESP-PR
-2022,4127502,Tibagi,Bella Casa 2,Furto,1,SESP-PR
 2022,4127502,Tibagi,Bella Casa Ii,Furto,1,SESP-PR
 2022,4127502,Tibagi,Bom Pastor,Ameaça,10,SESP-PR
 2022,4127502,Tibagi,Bom Pastor,Estelionato,3,SESP-PR

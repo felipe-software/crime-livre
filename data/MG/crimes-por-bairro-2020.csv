@@ -4209,8 +4209,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,3106200,Belo Horizonte,Apolonia,Furto em transporte coletivo,1,SEJUSP-MG
 2020,3106200,Belo Horizonte,Apolonia,Homicídio doloso,1,SEJUSP-MG
 2020,3106200,Belo Horizonte,Apolonia,Lesão corporal,5,SEJUSP-MG
-2020,3106200,Belo Horizonte,Apt 1202 B,Furto,1,SEJUSP-MG
-2020,3106200,Belo Horizonte,Apt 1202 B,Furto em transporte coletivo,1,SEJUSP-MG
 2020,3106200,Belo Horizonte,Araguaia,Estupro de vulnerável,1,SEJUSP-MG
 2020,3106200,Belo Horizonte,Araguaia,Furto,123,SEJUSP-MG
 2020,3106200,Belo Horizonte,Araguaia,Furto a transeunte,20,SEJUSP-MG
@@ -8080,8 +8078,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,3106705,Betim,Betim Industrial,Furto a transeunte,1,SEJUSP-MG
 2020,3106705,Betim,Betim Industrial,Furto de veículo,3,SEJUSP-MG
 2020,3106705,Betim,Betim Industrial,Furto em residência,1,SEJUSP-MG
-2020,3106705,Betim,Bloco 10 Ap 403,Furto,1,SEJUSP-MG
-2020,3106705,Betim,Bloco 10 Ap 403,Furto a transeunte,1,SEJUSP-MG
 2020,3106705,Betim,Boa Vista,Furto,2,SEJUSP-MG
 2020,3106705,Betim,Boa Vista,Furto em residência,1,SEJUSP-MG
 2020,3106705,Betim,Boa Vista,Lesão corporal,3,SEJUSP-MG

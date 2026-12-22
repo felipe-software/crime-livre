@@ -11469,8 +11469,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2017,3106705,Betim,Acude,Furto em comércio,2,SEJUSP-MG
 2017,3106705,Betim,Acude,Roubo,13,SEJUSP-MG
 2017,3106705,Betim,Acude,Roubo de veículo,8,SEJUSP-MG
-2017,3106705,Betim,Acude Cond Saraiva Rua Saraiva 4201,Furto,1,SEJUSP-MG
-2017,3106705,Betim,Acude Cond Saraiva Rua Saraiva 4201,Furto em residência,1,SEJUSP-MG
 2017,3106705,Betim,Alterosa Betim,Roubo,1,SEJUSP-MG
 2017,3106705,Betim,Alterosas,Furto,3,SEJUSP-MG
 2017,3106705,Betim,Alterosas,Furto em comércio,1,SEJUSP-MG
@@ -24732,7 +24730,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2017,3118601,Contagem,Carajas,Roubo,73,SEJUSP-MG
 2017,3118601,Contagem,Carajas,Roubo de veículo,26,SEJUSP-MG
 2017,3118601,Contagem,Carlos Prates,Roubo,1,SEJUSP-MG
-2017,3118601,Contagem,Casa 03,Lesão corporal,1,SEJUSP-MG
 2017,3118601,Contagem,Ceasa,Furto,182,SEJUSP-MG
 2017,3118601,Contagem,Ceasa,Furto a transeunte,48,SEJUSP-MG
 2017,3118601,Contagem,Ceasa,Furto de carga,1,SEJUSP-MG
@@ -59862,8 +59859,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2017,3145208,Nova Serrana,Antonio Venancio,Furto em residência,4,SEJUSP-MG
 2017,3145208,Nova Serrana,Antonio Venancio,Roubo,1,SEJUSP-MG
 2017,3145208,Nova Serrana,Antonio Venancio,Roubo de veículo,1,SEJUSP-MG
-2017,3145208,Nova Serrana,Apt 404,Furto,1,SEJUSP-MG
-2017,3145208,Nova Serrana,Apt 404,Furto a transeunte,1,SEJUSP-MG
 2017,3145208,Nova Serrana,Araguaia,Furto,3,SEJUSP-MG
 2017,3145208,Nova Serrana,Araguaia,Furto de veículo,1,SEJUSP-MG
 2017,3145208,Nova Serrana,Araguaia,Furto em residência,1,SEJUSP-MG
@@ -63369,9 +63364,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2017,3147105,Pará de Minas,Belvedere,Furto em residência,4,SEJUSP-MG
 2017,3147105,Pará de Minas,Belvedere,Lesão corporal,3,SEJUSP-MG
 2017,3147105,Pará de Minas,Belvedere,Roubo,4,SEJUSP-MG
-2017,3147105,Pará de Minas,Bloco 04 Apto 206,Furto,1,SEJUSP-MG
-2017,3147105,Pará de Minas,Bloco 04 Apto 206,Furto em residência,1,SEJUSP-MG
-2017,3147105,Pará de Minas,Bloco 2 Condominio 01 Apt 101,Lesão corporal,1,SEJUSP-MG
 2017,3147105,Pará de Minas,Bom Jesus,Furto,1,SEJUSP-MG
 2017,3147105,Pará de Minas,Bom Jesus,Furto em residência,1,SEJUSP-MG
 2017,3147105,Pará de Minas,Bom Jesus Do Para,Furto,8,SEJUSP-MG
@@ -63414,8 +63406,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2017,3147105,Pará de Minas,Comunidade De Guardas,Furto de veículo,1,SEJUSP-MG
 2017,3147105,Pará de Minas,Comunidade De Limas Do Para,Furto,1,SEJUSP-MG
 2017,3147105,Pará de Minas,Comunidade De Limas Do Para,Furto em residência,1,SEJUSP-MG
-2017,3147105,Pará de Minas,Cond 03 Bloco 02 Ap 202 Cecilia Meireles,Furto,1,SEJUSP-MG
-2017,3147105,Pará de Minas,Cond 03 Bloco 02 Ap 202 Cecilia Meireles,Furto em residência,1,SEJUSP-MG
 2017,3147105,Pará de Minas,Conj Habitacional Sao Vicente De Paulo,Furto,7,SEJUSP-MG
 2017,3147105,Pará de Minas,Conj Habitacional Sao Vicente De Paulo,Furto a transeunte,1,SEJUSP-MG
 2017,3147105,Pará de Minas,Conj Habitacional Sao Vicente De Paulo,Furto em comércio,3,SEJUSP-MG
@@ -74910,7 +74900,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2017,3156700,Sabará,Barraginha,Homicídio doloso,1,SEJUSP-MG
 2017,3156700,Sabará,Barraginha,Lesão corporal,2,SEJUSP-MG
 2017,3156700,Sabará,Barraginha,Roubo,1,SEJUSP-MG
-2017,3156700,Sabará,Barraginha Beco 01 Casa 60,Lesão corporal,1,SEJUSP-MG
 2017,3156700,Sabará,Belo Horizonte,Furto,1,SEJUSP-MG
 2017,3156700,Sabará,Belo Horizonte,Furto em comércio,1,SEJUSP-MG
 2017,3156700,Sabará,Boa Vista Ravena,Furto,1,SEJUSP-MG

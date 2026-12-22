@@ -3532,7 +3532,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4302105,Bento Gonçalves,Zatt,Furto de celular,1,SSP-RS
 2024,4302105,Bento Gonçalves,Zatt,Lesão corporal,4,SSP-RS
 2024,4302105,Bento Gonçalves,Zatt,Tráfico de drogas,1,SSP-RS
-2024,4302105,Bento Gonçalves,ap 103 B. Aparecida,Ameaça,1,SSP-RS
 2024,4302105,Bento Gonçalves,banco Nubank,Estelionato,1,SSP-RS
 2024,4302105,Bento Gonçalves,caminho para Burati,Ameaça,1,SSP-RS
 2024,4302105,Bento Gonçalves,champagne,Furto,1,SSP-RS
@@ -7217,8 +7216,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4304507,Canguçu,Alto do Vini,Furto de celular,1,SSP-RS
 2024,4304507,Canguçu,Alvorado,Estelionato,1,SSP-RS
 2024,4304507,Canguçu,Apar. Do Mario Hins,Estelionato,1,SSP-RS
-2024,4304507,Canguçu,Apt. 501 Triangulo,Furto,1,SSP-RS
-2024,4304507,Canguçu,Apt. 501 Triangulo,Furto de veículo,1,SSP-RS
 2024,4304507,Canguçu,As margens da BR 392,Furto,1,SSP-RS
 2024,4304507,Canguçu,Bairro Dos Teixeiras,Furto,1,SSP-RS
 2024,4304507,Canguçu,Bairro Dos Teixeiras,Furto de celular,1,SSP-RS
@@ -8769,8 +8766,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4304705,Carazinho,Winckler,Furto,1,SSP-RS
 2024,4304705,Carazinho,Wincler,Ameaça,1,SSP-RS
 2024,4304705,Carazinho,Winkler,Descumprimento de medida protetiva,1,SSP-RS
-2024,4304705,Carazinho,ap 231,Estelionato,1,SSP-RS
-2024,4304705,Carazinho,ap 403,Estelionato,1,SSP-RS
 2024,4304705,Carazinho,beco da princesa,Furto,1,SSP-RS
 2024,4304705,Carazinho,borghet,Ameaça,1,SSP-RS
 2024,4304705,Carazinho,res Laguna Oriental,Lesão corporal,1,SSP-RS
@@ -8976,7 +8971,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4304903,Casca,0,Ameaça,1,SSP-RS
 2024,4304903,Casca,3090,Lesão corporal,1,SSP-RS
 2024,4304903,Casca,Acesso a SDS,Furto,1,SSP-RS
-2024,4304903,Casca,Ap. 303,Perseguição,1,SSP-RS
 2024,4304903,Casca,Aparecida,Estelionato,1,SSP-RS
 2024,4304903,Casca,Aparecida,Furto,1,SSP-RS
 2024,4304903,Casca,Aparecida,Furto de celular,1,SSP-RS
@@ -9050,7 +9044,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4304903,Casca,Vila Ferroviária,Ameaça,1,SSP-RS
 2024,4304903,Casca,Vl Sao Luiz,Extorsão,1,SSP-RS
 2024,4304903,Casca,[no name],Furto,1,SSP-RS
-2024,4304903,Casca,apto 403 - JD Brasil,Ameaça,1,SSP-RS
 2024,4304903,Casca,Área Industrial,Estelionato,1,SSP-RS
 2024,4304952,Caseiros,Capela São Luís,Estelionato,1,SSP-RS
 2024,4304952,Caseiros,Centro,Ameaça,7,SSP-RS
@@ -12683,7 +12676,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4306502,Dom Feliciano,São Francisco,Lesão corporal,1,SSP-RS
 2024,4306502,Dom Feliciano,São Francisco,Tráfico de drogas,1,SSP-RS
 2024,4306502,Dom Feliciano,Zona Rural,Furto,1,SSP-RS
-2024,4306601,Dom Pedrito,Ao Lado Do N° 2244,Tráfico de drogas,1,SSP-RS
 2024,4306601,Dom Pedrito,Assent. Vista Nova,Ameaça,1,SSP-RS
 2024,4306601,Dom Pedrito,Ataliba Coutinho,Furto,1,SSP-RS
 2024,4306601,Dom Pedrito,Ataliba Coutinho,Lesão corporal,1,SSP-RS
@@ -12692,7 +12684,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4306601,Dom Pedrito,Ataliba Coutinho da Rocha,Homicídio doloso,1,SSP-RS
 2024,4306601,Dom Pedrito,Ataliba Coutinho da Rocha,Lesão corporal,1,SSP-RS
 2024,4306601,Dom Pedrito,Banhado Dos Anastáci,Furto,1,SSP-RS
-2024,4306601,Dom Pedrito,Bloco 2125 -Apto 104,Estupro de vulnerável,1,SSP-RS
 2024,4306601,Dom Pedrito,Campo Seco,Estelionato,1,SSP-RS
 2024,4306601,Dom Pedrito,Caveiras,Furto,2,SSP-RS
 2024,4306601,Dom Pedrito,Centro,Ameaça,37,SSP-RS
@@ -22229,7 +22220,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4311809,Marau,Antonio Borella,Ameaça,1,SSP-RS
 2024,4311809,Marau,Antonio fachini,Ameaça,1,SSP-RS
 2024,4311809,Marau,Antônio Carlos Oltra,Tráfico de drogas,1,SSP-RS
-2024,4311809,Marau,Apto 1,Violência psicológica contra a mulher,1,SSP-RS
 2024,4311809,Marau,Argentina,Estelionato,1,SSP-RS
 2024,4311809,Marau,Bairro Vila Rigo,Ameaça,3,SSP-RS
 2024,4311809,Marau,Bairro Vila Rigo,Estelionato,1,SSP-RS
@@ -27865,7 +27855,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4314407,Pelotas,Acácias,Ameaça,1,SSP-RS
 2024,4314407,Pelotas,Altos do Laranjal,Perseguição,1,SSP-RS
 2024,4314407,Pelotas,Antiga rua Um,Ameaça,1,SSP-RS
-2024,4314407,Pelotas,Ap204,Ameaça,1,SSP-RS
 2024,4314407,Pelotas,Arco Íris,Ameaça,18,SSP-RS
 2024,4314407,Pelotas,Arco Íris,Descumprimento de medida protetiva,1,SSP-RS
 2024,4314407,Pelotas,Arco Íris,Estelionato,2,SSP-RS
@@ -27981,7 +27970,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4314407,Pelotas,Capão Do Almoço,Furto,1,SSP-RS
 2024,4314407,Pelotas,Carpena,Furto,1,SSP-RS
 2024,4314407,Pelotas,Carpena,Furto de veículo,1,SSP-RS
-2024,4314407,Pelotas,Casa 37- Aragano,Ameaça,1,SSP-RS
 2024,4314407,Pelotas,Cascata,Ameaça,4,SSP-RS
 2024,4314407,Pelotas,Cascata,Estelionato,6,SSP-RS
 2024,4314407,Pelotas,Cascata,Furto,10,SSP-RS
@@ -28473,8 +28461,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4314407,Pelotas,Z3,Estupro,1,SSP-RS
 2024,4314407,Pelotas,Z3,Feminicídio,1,SSP-RS
 2024,4314407,Pelotas,Z3,Lesão corporal,5,SSP-RS
-2024,4314407,Pelotas,ap 303,Ameaça,1,SSP-RS
-2024,4314407,Pelotas,ap 403-LUCA 1,Lesão corporal,1,SSP-RS
 2024,4314407,Pelotas,bloco A,Descumprimento de medida protetiva,1,SSP-RS
 2024,4314407,Pelotas,br 392,Estelionato,1,SSP-RS
 2024,4314407,Pelotas,"km 72,1",Lesão corporal,1,SSP-RS
@@ -29028,7 +29014,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4314902,Porto Alegre,Arquipélago,Tráfico de drogas,5,SSP-RS
 2024,4314902,Porto Alegre,Arquipélago,Violência psicológica contra a mulher,1,SSP-RS
 2024,4314902,Porto Alegre,Assunção,Violência psicológica contra a mulher,1,SSP-RS
-2024,4314902,Porto Alegre,Atrás Da Casa 564,Tráfico de drogas,1,SSP-RS
 2024,4314902,Porto Alegre,Auxiliadora,Ameaça,55,SSP-RS
 2024,4314902,Porto Alegre,Auxiliadora,Descumprimento de medida protetiva,8,SSP-RS
 2024,4314902,Porto Alegre,Auxiliadora,Estelionato,160,SSP-RS
@@ -29104,7 +29089,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4314902,Porto Alegre,Belém Velho,Tráfico de drogas,10,SSP-RS
 2024,4314902,Porto Alegre,Belém Velho,Violência psicológica contra a mulher,1,SSP-RS
 2024,4314902,Porto Alegre,Benjamin Constant,Furto,1,SSP-RS
-2024,4314902,Porto Alegre,Blc B apto 801,Ameaça,1,SSP-RS
 2024,4314902,Porto Alegre,Bloco M1,Estelionato,1,SSP-RS
 2024,4314902,Porto Alegre,Boa Vista,Ameaça,44,SSP-RS
 2024,4314902,Porto Alegre,Boa Vista,Estelionato,112,SSP-RS
@@ -29524,7 +29508,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4314902,Porto Alegre,Intercap,Estelionato,1,SSP-RS
 2024,4314902,Porto Alegre,Intercap,Furto,7,SSP-RS
 2024,4314902,Porto Alegre,Intercap,Lesão corporal,1,SSP-RS
-2024,4314902,Porto Alegre,Invasao Casa 3,Ameaça,1,SSP-RS
 2024,4314902,Porto Alegre,Ipanema,Ameaça,83,SSP-RS
 2024,4314902,Porto Alegre,Ipanema,Descumprimento de medida protetiva,8,SSP-RS
 2024,4314902,Porto Alegre,Ipanema,Estelionato,199,SSP-RS
@@ -32622,8 +32605,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4316006,Rolante,Alto Rolantinho,Furto de veículo,1,SSP-RS
 2024,4316006,Rolante,Alto Rolantinho,Lesão corporal,3,SSP-RS
 2024,4316006,Rolante,Alto Rolantinho,Violência psicológica contra a mulher,2,SSP-RS
-2024,4316006,Rolante,Ap 309,Ameaça,1,SSP-RS
-2024,4316006,Rolante,Apartamento 301,Ameaça,1,SSP-RS
 2024,4316006,Rolante,Areia,Ameaça,5,SSP-RS
 2024,4316006,Rolante,Areia,Estelionato,3,SSP-RS
 2024,4316006,Rolante,Areia,Estupro de vulnerável,1,SSP-RS
@@ -33901,8 +33882,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4316808,Santa Cruz do Sul,Ana Nery,Furto de veículo,3,SSP-RS
 2024,4316808,Santa Cruz do Sul,Ana Nery,Lesão corporal,8,SSP-RS
 2024,4316808,Santa Cruz do Sul,Ana Nery,Tráfico de drogas,1,SSP-RS
-2024,4316808,Santa Cruz do Sul,Apartamento 304,Ameaça,1,SSP-RS
-2024,4316808,Santa Cruz do Sul,Apto 404,Ameaça,1,SSP-RS
 2024,4316808,Santa Cruz do Sul,Arroio Dos Couto,Furto,1,SSP-RS
 2024,4316808,Santa Cruz do Sul,Arroio Grande,Ameaça,31,SSP-RS
 2024,4316808,Santa Cruz do Sul,Arroio Grande,Descumprimento de medida protetiva,5,SSP-RS
@@ -34315,7 +34294,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4316808,Santa Cruz do Sul,Rotula Posto 2001,Descumprimento de medida protetiva,1,SSP-RS
 2024,4316808,Santa Cruz do Sul,Rs 287,Ameaça,1,SSP-RS
 2024,4316808,Santa Cruz do Sul,"Rsc 287, Km 92",Furto,1,SSP-RS
-2024,4316808,Santa Cruz do Sul,"Rua Milao, 87",Estelionato,1,SSP-RS
 2024,4316808,Santa Cruz do Sul,Rural,Furto,3,SSP-RS
 2024,4316808,Santa Cruz do Sul,Salao Wener,Furto,1,SSP-RS
 2024,4316808,Santa Cruz do Sul,Santa Cruz Do Sul,Furto,1,SSP-RS
@@ -35549,7 +35527,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4316907,Santa Maria,Uglione,Lesão corporal,4,SSP-RS
 2024,4316907,Santa Maria,Uglione,Tráfico de drogas,2,SSP-RS
 2024,4316907,Santa Maria,Uglione,Violência psicológica contra a mulher,1,SSP-RS
-2024,4316907,Santa Maria,Uglione/ Ap 413,Estelionato,1,SSP-RS
 2024,4316907,Santa Maria,Urlândia,Ameaça,114,SSP-RS
 2024,4316907,Santa Maria,Urlândia,Descumprimento de medida protetiva,20,SSP-RS
 2024,4316907,Santa Maria,Urlândia,Estelionato,100,SSP-RS
@@ -36488,7 +36465,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4317608,Santo Antônio da Patrulha,Alto Lajeado,Ameaça,1,SSP-RS
 2024,4317608,Santo Antônio da Patrulha,Alvorada,Ameaça,1,SSP-RS
 2024,4317608,Santo Antônio da Patrulha,Alvorada,Estelionato,1,SSP-RS
-2024,4317608,Santo Antônio da Patrulha,Apto 201,Ameaça,1,SSP-RS
 2024,4317608,Santo Antônio da Patrulha,Arroio Da Madeira,Furto,1,SSP-RS
 2024,4317608,Santo Antônio da Patrulha,Arroio Do Carvalho,Ameaça,1,SSP-RS
 2024,4317608,Santo Antônio da Patrulha,Assis Brasil,Descumprimento de medida protetiva,1,SSP-RS
@@ -37134,7 +37110,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4317509,Santo Ângelo,Aliança Bl B,Ameaça,2,SSP-RS
 2024,4317509,Santo Ângelo,Alvorada,Ameaça,1,SSP-RS
 2024,4317509,Santo Ângelo,Andar,Estelionato,1,SSP-RS
-2024,4317509,Santo Ângelo,Ap 304. Castelarim,Perseguição,1,SSP-RS
 2024,4317509,Santo Ângelo,Assistencial Braga,Ameaça,7,SSP-RS
 2024,4317509,Santo Ângelo,Assistencial Braga,Estelionato,1,SSP-RS
 2024,4317509,Santo Ângelo,Assistencial Braga,Furto,2,SSP-RS
@@ -37951,7 +37926,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4319901,Sapiranga,Z Rural,Estelionato,1,SSP-RS
 2024,4319901,Sapiranga,colina,Ameaça,2,SSP-RS
 2024,4320008,Sapucaia do Sul,Anchieta,Ameaça,1,SSP-RS
-2024,4320008,Sapucaia do Sul,Ap 44,Ameaça,1,SSP-RS
 2024,4320008,Sapucaia do Sul,Bairro Piratini,Violência psicológica contra a mulher,1,SSP-RS
 2024,4320008,Sapucaia do Sul,Bairro Zoologico,Ameaça,3,SSP-RS
 2024,4320008,Sapucaia do Sul,Bairro Zoologico,Estelionato,2,SSP-RS
@@ -41294,7 +41268,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4318804,São Lourenço do Sul,Navegantes,Perseguição,1,SSP-RS
 2024,4318804,São Lourenço do Sul,Navegantes,Tráfico de drogas,10,SSP-RS
 2024,4318804,São Lourenço do Sul,Navegantes,Violência psicológica contra a mulher,4,SSP-RS
-2024,4318804,São Lourenço do Sul,Navegantes casa 2,Estelionato,1,SSP-RS
 2024,4318804,São Lourenço do Sul,Navegantes/Barrinha,Furto,1,SSP-RS
 2024,4318804,São Lourenço do Sul,Nereidas,Tráfico de drogas,1,SSP-RS
 2024,4318804,São Lourenço do Sul,Nova Esperança,Ameaça,9,SSP-RS
@@ -41980,7 +41953,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4319406,São Pedro do Sul,Riveira,Tráfico de drogas,5,SSP-RS
 2024,4319406,São Pedro do Sul,Rivera,Ameaça,1,SSP-RS
 2024,4319406,São Pedro do Sul,Rivera,Furto,2,SSP-RS
-2024,4319406,São Pedro do Sul,Rua do Canto 35,Ameaça,1,SSP-RS
 2024,4319406,São Pedro do Sul,Santo Antonio,Ameaça,3,SSP-RS
 2024,4319406,São Pedro do Sul,Santo Antonio,Descumprimento de medida protetiva,1,SSP-RS
 2024,4319406,São Pedro do Sul,Santo Antonio,Estupro de vulnerável,1,SSP-RS
@@ -42597,7 +42569,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4320909,Tapejara,Treze de Maio,Lesão corporal,3,SSP-RS
 2024,4320909,Tapejara,Treze de Maio,Perseguição,2,SSP-RS
 2024,4320909,Tapejara,Vila Campos,Estelionato,2,SSP-RS
-2024,4320909,Tapejara,ao lado da nº 45,Lesão corporal,1,SSP-RS
 2024,4320909,Tapejara,condominio zoppas,Ameaça,1,SSP-RS
 2024,4320909,Tapejara,farmácia do Denis,Lesão corporal,1,SSP-RS
 2024,4321006,Tapera,8 De Maio,Furto,1,SSP-RS
@@ -43367,7 +43338,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4321352,Tavares,área rural,Tráfico de drogas,1,SSP-RS
 2024,4321402,Tenente Portela,214,Lesão corporal,1,SSP-RS
 2024,4321402,Tenente Portela,Alto Portela,Estelionato,1,SSP-RS
-2024,4321402,Tenente Portela,Apto Do Neguinho,Ameaça,1,SSP-RS
 2024,4321402,Tenente Portela,Bairro Caxambu,Furto,1,SSP-RS
 2024,4321402,Tenente Portela,Bairro Isabel,Ameaça,1,SSP-RS
 2024,4321402,Tenente Portela,Bairro Renascer,Ameaça,1,SSP-RS
@@ -45520,7 +45490,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,4322202,Tupanciretã,São Jorge,Furto,2,SSP-RS
 2024,4322202,Tupanciretã,São Jorge,Furto de celular,1,SSP-RS
 2024,4322202,Tupanciretã,Zonta Rural,Furto,1,SSP-RS
-2024,4322202,Tupanciretã,"apt 530, centro",Estelionato,1,SSP-RS
 2024,4322202,Tupanciretã,ass. NS Fátima,Furto,1,SSP-RS
 2024,4322202,Tupanciretã,da Pedreira,Ameaça,2,SSP-RS
 2024,4322202,Tupanciretã,da Pedreira,Descumprimento de medida protetiva,1,SSP-RS

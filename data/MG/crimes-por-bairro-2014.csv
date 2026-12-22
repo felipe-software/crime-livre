@@ -3817,7 +3817,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2014,3106200,Belo Horizonte,Carmo,Roubo,100,SEJUSP-MG
 2014,3106200,Belo Horizonte,Carmo Sion,Furto,1,SEJUSP-MG
 2014,3106200,Belo Horizonte,Casa,Furto,2,SEJUSP-MG
-2014,3106200,Belo Horizonte,Casa 01,Lesão corporal,1,SEJUSP-MG
 2014,3106200,Belo Horizonte,Casa Branca,Estupro de vulnerável,1,SEJUSP-MG
 2014,3106200,Belo Horizonte,Casa Branca,Furto,38,SEJUSP-MG
 2014,3106200,Belo Horizonte,Casa Branca,Homicídio doloso,1,SEJUSP-MG
@@ -6590,7 +6589,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2014,3106705,Betim,Espirito Santo,Furto,21,SEJUSP-MG
 2014,3106705,Betim,Espirito Santo,Lesão corporal,1,SEJUSP-MG
 2014,3106705,Betim,Espirito Santo,Roubo,54,SEJUSP-MG
-2014,3106705,Betim,Esquina Com Rua Santa Cruz N 551,Furto,1,SEJUSP-MG
 2014,3106705,Betim,Estacias Do Sereno,Furto,1,SEJUSP-MG
 2014,3106705,Betim,Estancia Do Sereno,Furto,7,SEJUSP-MG
 2014,3106705,Betim,Estancia Do Sereno,Roubo,1,SEJUSP-MG
@@ -37332,7 +37330,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2014,3151800,Poços de Caldas,Campos Das Aroeiras,Furto,1,SEJUSP-MG
 2014,3151800,Poços de Caldas,Campos Eliseos,Furto,6,SEJUSP-MG
 2014,3151800,Poços de Caldas,Campos Elizios,Furto,1,SEJUSP-MG
-2014,3151800,Poços de Caldas,Casa 1,Roubo,1,SEJUSP-MG
 2014,3151800,Poços de Caldas,Cascata Das Antas,Furto,1,SEJUSP-MG
 2014,3151800,Poços de Caldas,Cascata Das Antas,Lesão corporal,1,SEJUSP-MG
 2014,3151800,Poços de Caldas,Cascatinha,Furto,41,SEJUSP-MG

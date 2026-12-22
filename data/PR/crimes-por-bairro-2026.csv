@@ -3980,7 +3980,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,4102802,Bela Vista do Paraíso,Alvim Werner,Estelionato,2,SESP-PR
 2026,4102802,Bela Vista do Paraíso,Antonio Pontelo,Estelionato,1,SESP-PR
 2026,4102802,Bela Vista do Paraíso,Area Expansao,Furto,1,SESP-PR
-2026,4102802,Bela Vista do Paraíso,"Av. Dr. Marins A Camargo, 193",Furto,1,SESP-PR
 2026,4102802,Bela Vista do Paraíso,Avenida Independencia Sn,Furto,1,SESP-PR
 2026,4102802,Bela Vista do Paraíso,Bela Vista,Estelionato,2,SESP-PR
 2026,4102802,Bela Vista do Paraíso,Bela Vista,Furto,3,SESP-PR
@@ -15762,7 +15761,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,4109658,Honório Serpa,Lote 03,Lesão corporal,1,SESP-PR
 2026,4109658,Honório Serpa,Pinho Fleck,Ameaça,1,SESP-PR
 2026,4109658,Honório Serpa,Pinho Fleck Distrito,Estelionato,1,SESP-PR
-2026,4109658,Honório Serpa,Rua Dom Pedro 1,Estelionato,1,SESP-PR
 2026,4109658,Honório Serpa,Shalom,Ameaça,1,SESP-PR
 2026,4109658,Honório Serpa,Shalon,Lesão corporal,1,SESP-PR
 2026,4109658,Honório Serpa,Zona Rural,Ameaça,1,SESP-PR
@@ -19725,7 +19723,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,4113106,Kaloré,Jussiara,Furto,1,SESP-PR
 2026,4113106,Kaloré,Kalore,Estelionato,1,SESP-PR
 2026,4113106,Kaloré,Kalore,Furto,2,SESP-PR
-2026,4113106,Kaloré,Loteamento Bela Casa 2,Estelionato,1,SESP-PR
 2026,4113106,Kaloré,Nao Sei O Bairro,Estelionato,1,SESP-PR
 2026,4113106,Kaloré,Otavio Imposseto,Ameaça,1,SESP-PR
 2026,4113205,Lapa,Agua Azul,Estelionato,2,SESP-PR
@@ -20224,7 +20221,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,4113304,Laranjeiras do Sul,Rural,Furto,3,SESP-PR
 2026,4113304,Laranjeiras do Sul,Rural,Lesão corporal,1,SESP-PR
 2026,4113304,Laranjeiras do Sul,Rural,Tráfico de drogas,2,SESP-PR
-2026,4113304,Laranjeiras do Sul,Sala Comercial Ap01,Furto,1,SESP-PR
 2026,4113304,Laranjeiras do Sul,Santo Antonio De Pad,Lesão corporal,1,SESP-PR
 2026,4113304,Laranjeiras do Sul,Sao Francisco,Ameaça,30,SESP-PR
 2026,4113304,Laranjeiras do Sul,Sao Francisco,Estelionato,28,SESP-PR
@@ -26820,7 +26816,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,4117107,Nova Londrina,Santa Maria,Estelionato,3,SESP-PR
 2026,4117107,Nova Londrina,Santa Maria,Furto,1,SESP-PR
 2026,4117107,Nova Londrina,Severino Petroen,Estelionato,1,SESP-PR
-2026,4117107,Nova Londrina,TALHAO Nº 09.,Furto,1,SESP-PR
 2026,4117107,Nova Londrina,Vila Andradina,Ameaça,1,SESP-PR
 2026,4117107,Nova Londrina,Vila Andradina,Estelionato,1,SESP-PR
 2026,4117107,Nova Londrina,Vila Operario,Furto,1,SESP-PR
@@ -36984,7 +36979,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,4126256,Sarandi,Aurora Iv,Ameaça,1,SESP-PR
 2026,4126256,Sarandi,Aurora Iv,Estelionato,3,SESP-PR
 2026,4126256,Sarandi,Aurora Iv,Furto,2,SESP-PR
-2026,4126256,Sarandi,Av Professora Anna Saddi Barros Da Cunha 20,Estelionato,1,SESP-PR
 2026,4126256,Sarandi,Av. Professora Anna Saddi Barros Da Cunha,Estelionato,1,SESP-PR
 2026,4126256,Sarandi,Bairro Bom Pastor,Estelionato,1,SESP-PR
 2026,4126256,Sarandi,Bairro Higienopolis,Furto,1,SESP-PR
@@ -40594,7 +40588,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,4127106,Telêmaco Borba,Rodovia,Furto,3,SESP-PR
 2026,4127106,Telêmaco Borba,Rodovia Do Papel Pr Km 160,Furto,1,SESP-PR
 2026,4127106,Telêmaco Borba,Rosa,Violência doméstica (lesão corporal),2,SESP-PR
-2026,4127106,Telêmaco Borba,"Rua Do Recanto, 131",Ameaça,1,SESP-PR
 2026,4127106,Telêmaco Borba,Rural,Estupro,1,SESP-PR
 2026,4127106,Telêmaco Borba,Rural,Estupro de vulnerável,1,SESP-PR
 2026,4127106,Telêmaco Borba,Rural,Furto,3,SESP-PR
@@ -41015,7 +41008,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,4127502,Tibagi,Beira Rio,Estupro de vulnerável,1,SESP-PR
 2026,4127502,Tibagi,Beira Rio,Furto,2,SESP-PR
 2026,4127502,Tibagi,Bela Casa,Furto,1,SESP-PR
-2026,4127502,Tibagi,Bela Casa 2,Furto,1,SESP-PR
 2026,4127502,Tibagi,Bela Casa Ii,Ameaça,1,SESP-PR
 2026,4127502,Tibagi,Bela Casa Ii,Estelionato,1,SESP-PR
 2026,4127502,Tibagi,Bela Casa Ii,Furto,2,SESP-PR

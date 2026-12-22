@@ -3960,8 +3960,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,3106200,Belo Horizonte,Apolonia,Furto de veículo,1,SEJUSP-MG
 2021,3106200,Belo Horizonte,Apolonia,Furto em residência,5,SEJUSP-MG
 2021,3106200,Belo Horizonte,Apolonia,Lesão corporal,7,SEJUSP-MG
-2021,3106200,Belo Horizonte,Apto 301,Furto,1,SEJUSP-MG
-2021,3106200,Belo Horizonte,Apto 301,Furto a transeunte,1,SEJUSP-MG
 2021,3106200,Belo Horizonte,Araao Reis,Homicídio doloso,1,SEJUSP-MG
 2021,3106200,Belo Horizonte,Araguaia,Estupro,2,SEJUSP-MG
 2021,3106200,Belo Horizonte,Araguaia,Estupro de vulnerável,2,SEJUSP-MG
@@ -41681,7 +41679,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,3147105,Pará de Minas,Chacaras Dom Bosco,Lesão corporal,1,SEJUSP-MG
 2021,3147105,Pará de Minas,Coj Hab Dr Jose Pereira Campos,Furto,1,SEJUSP-MG
 2021,3147105,Pará de Minas,Coj Hab Dr Jose Pereira Campos,Furto em residência,1,SEJUSP-MG
-2021,3147105,Pará de Minas,Cond 2 Bloco 7 Ap 103,Lesão corporal,1,SEJUSP-MG
 2021,3147105,Pará de Minas,Conj Habitacional Sao Vicente De Paulo,Furto,1,SEJUSP-MG
 2021,3147105,Pará de Minas,Conj Habitacional Sao Vicente De Paulo,Furto em residência,1,SEJUSP-MG
 2021,3147105,Pará de Minas,Conj Habitacional Sao Vicente De Paulo,Lesão corporal,1,SEJUSP-MG

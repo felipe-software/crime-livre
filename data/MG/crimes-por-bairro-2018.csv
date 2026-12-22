@@ -2525,7 +2525,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2018,3103504,Araguari,Rosario,Lesão corporal,4,SEJUSP-MG
 2018,3103504,Araguari,Rosario,Roubo,5,SEJUSP-MG
 2018,3103504,Araguari,Rosario,Sequestro e cárcere privado,1,SEJUSP-MG
-2018,3103504,Araguari,Rua Q Lote 11 Residencial Bela Vista,Furto,1,SEJUSP-MG
 2018,3103504,Araguari,Santa Helena,Furto,27,SEJUSP-MG
 2018,3103504,Araguari,Santa Helena,Furto a transeunte,1,SEJUSP-MG
 2018,3103504,Araguari,Santa Helena,Furto de veículo,1,SEJUSP-MG
@@ -38380,8 +38379,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2018,3133105,Itanhandu,Vila Maria,Lesão corporal,1,SEJUSP-MG
 2018,3133204,Itanhomi,Bela Vista,Furto,1,SEJUSP-MG
 2018,3133204,Itanhomi,Bela Vista,Lesão corporal,5,SEJUSP-MG
-2018,3133204,Itanhomi,Bela Vista Casa 01,Furto,1,SEJUSP-MG
-2018,3133204,Itanhomi,Bela Vista Casa 01,Furto a transeunte,1,SEJUSP-MG
 2018,3133204,Itanhomi,Caixa D Agua,Furto,1,SEJUSP-MG
 2018,3133204,Itanhomi,Caixa D Agua,Furto em residência,1,SEJUSP-MG
 2018,3133204,Itanhomi,Caixa D Agua,Lesão corporal,1,SEJUSP-MG
@@ -86048,7 +86045,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2018,3171204,Vespasiano,Nova Pampulha 3 4 Secao,Lesão corporal,7,SEJUSP-MG
 2018,3171204,Vespasiano,Nova Pampulha 3 4 Secao,Roubo,14,SEJUSP-MG
 2018,3171204,Vespasiano,Nova Pampulha 3 4 Secao,Roubo de veículo,3,SEJUSP-MG
-2018,3171204,Vespasiano,Nova Pampulha Alameda Bahia 30,Estupro de vulnerável,1,SEJUSP-MG
 2018,3171204,Vespasiano,Nova York,Furto,17,SEJUSP-MG
 2018,3171204,Vespasiano,Nova York,Furto a transeunte,7,SEJUSP-MG
 2018,3171204,Vespasiano,Nova York,Furto de veículo,1,SEJUSP-MG

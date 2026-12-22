@@ -17958,7 +17958,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4109708,Ibaiti,Rodovia,Furto,2,SESP-PR
 2025,4109708,Ibaiti,Rodovia,Tráfico de drogas,1,SESP-PR
 2025,4109708,Ibaiti,Rodovia Prc,Estelionato,1,SESP-PR
-2025,4109708,Ibaiti,"Rua Senador Arthur Santos, 418, Bl 01",Estelionato,1,SESP-PR
 2025,4109708,Ibaiti,Rua Teofilo Marques,Furto,1,SESP-PR
 2025,4109708,Ibaiti,Rural,Ameaça,1,SESP-PR
 2025,4109708,Ibaiti,Rural,Furto,6,SESP-PR
@@ -19173,7 +19172,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4110607,Iporã,Alto Da Sanbra,Estelionato,1,SESP-PR
 2025,4110607,Iporã,Alto Ipiranga,Ameaça,1,SESP-PR
 2025,4110607,Iporã,Alto Ipiranga,Furto,1,SESP-PR
-2025,4110607,Iporã,Ap 0012 Lotes 93A,Furto,1,SESP-PR
 2025,4110607,Iporã,Area Rural,Furto,1,SESP-PR
 2025,4110607,Iporã,Area Rural,Tráfico de drogas,1,SESP-PR
 2025,4110607,Iporã,Bairro Ipiranga,Ameaça,1,SESP-PR
@@ -20212,7 +20210,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4111506,Ivaiporã,Jardim America,Ameaça,1,SESP-PR
 2025,4111506,Ivaiporã,Jardim America,Estelionato,1,SESP-PR
 2025,4111506,Ivaiporã,Jardim America,Lesão corporal,1,SESP-PR
-2025,4111506,Ivaiporã,Jardim Bela Casa 2,Estelionato,1,SESP-PR
 2025,4111506,Ivaiporã,Jardim Bela Vista,Estelionato,1,SESP-PR
 2025,4111506,Ivaiporã,Jardim Belo Horizonte,Estelionato,1,SESP-PR
 2025,4111506,Ivaiporã,Jardim Belo Horizonte,Furto,1,SESP-PR
@@ -22438,7 +22435,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4113205,Lapa,Primavera,Violência doméstica (lesão corporal),1,SESP-PR
 2025,4113205,Lapa,Principe,Furto,1,SESP-PR
 2025,4113205,Lapa,Prox Ao Quartel,Estelionato,6,SESP-PR
-2025,4113205,Lapa,"R. Cel. Joao Antonio Ramalho, 455",Estelionato,1,SESP-PR
 2025,4113205,Lapa,Restinga,Ameaça,1,SESP-PR
 2025,4113205,Lapa,Restinga,Lesão corporal,1,SESP-PR
 2025,4113205,Lapa,Rio Da Varzea,Estelionato,1,SESP-PR
@@ -24798,7 +24794,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4114302,Mandirituba,Rocinha,Violência doméstica (lesão corporal),1,SESP-PR
 2025,4114302,Mandirituba,Rodovia,Furto,1,SESP-PR
 2025,4114302,Mandirituba,Rodovia 419,Furto,1,SESP-PR
-2025,4114302,Mandirituba,"Rua Da Liberdade 555, Mandirituba",Estelionato,1,SESP-PR
 2025,4114302,Mandirituba,Rural,Estelionato,1,SESP-PR
 2025,4114302,Mandirituba,Rural,Furto,1,SESP-PR
 2025,4114302,Mandirituba,Santo Amaro,Ameaça,3,SESP-PR
@@ -25061,8 +25056,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4114500,Manoel Ribas,Bela Casa,Ameaça,4,SESP-PR
 2025,4114500,Manoel Ribas,Bela Casa,Estelionato,1,SESP-PR
 2025,4114500,Manoel Ribas,Bela Casa,Lesão corporal,3,SESP-PR
-2025,4114500,Manoel Ribas,Bela Casa 4,Ameaça,1,SESP-PR
-2025,4114500,Manoel Ribas,Bela Casa 4,Estelionato,1,SESP-PR
 2025,4114500,Manoel Ribas,Bela Vista,Furto,3,SESP-PR
 2025,4114500,Manoel Ribas,Bnh 62 Casas,Ameaça,1,SESP-PR
 2025,4114500,Manoel Ribas,Centro,Ameaça,56,SESP-PR
@@ -33048,8 +33041,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4118006,Paraíso do Norte,Bortoloto,Furto,1,SESP-PR
 2025,4118006,Paraíso do Norte,Caliman,Ameaça,3,SESP-PR
 2025,4118006,Paraíso do Norte,Caliman,Estelionato,2,SESP-PR
-2025,4118006,Paraíso do Norte,Casa 4,Ameaça,1,SESP-PR
-2025,4118006,Paraíso do Norte,Casa 4,Lesão corporal,1,SESP-PR
 2025,4118006,Paraíso do Norte,Centro,Ameaça,59,SESP-PR
 2025,4118006,Paraíso do Norte,Centro,Estelionato,59,SESP-PR
 2025,4118006,Paraíso do Norte,Centro,Estupro,2,SESP-PR
@@ -41865,7 +41856,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4126256,Sarandi,Aurora Iii,Furto,1,SESP-PR
 2025,4126256,Sarandi,Aurora Iv,Ameaça,1,SESP-PR
 2025,4126256,Sarandi,Aurora Iv,Furto,2,SESP-PR
-2025,4126256,Sarandi,"Av. Belo Horizonte, 362",Furto,1,SESP-PR
 2025,4126256,Sarandi,Bairro Jardim Panorama,Estelionato,1,SESP-PR
 2025,4126256,Sarandi,Bela Vista,Ameaça,6,SESP-PR
 2025,4126256,Sarandi,Bela Vista,Estelionato,2,SESP-PR
@@ -46457,8 +46447,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4127502,Tibagi,Bela Agricola,Furto,1,SESP-PR
 2025,4127502,Tibagi,Bela Casa,Ameaça,1,SESP-PR
 2025,4127502,Tibagi,Bela Casa,Estelionato,2,SESP-PR
-2025,4127502,Tibagi,Bella Casa 1,Estelionato,1,SESP-PR
-2025,4127502,Tibagi,Bella Casa 1,Furto,1,SESP-PR
 2025,4127502,Tibagi,Bella Casa Dois,Ameaça,1,SESP-PR
 2025,4127502,Tibagi,Boa Vista,Estelionato,1,SESP-PR
 2025,4127502,Tibagi,Boa Vistinha,Estelionato,1,SESP-PR

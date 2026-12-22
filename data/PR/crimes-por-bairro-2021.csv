@@ -1004,7 +1004,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4100400,Almirante Tamandaré,Prado,Lesão corporal,1,SESP-PR
 2021,4100400,Almirante Tamandaré,Prq Sao Jorge,Violência doméstica (lesão corporal),1,SESP-PR
 2021,4100400,Almirante Tamandaré,Queimados,Furto,1,SESP-PR
-2021,4100400,Almirante Tamandaré,"R. Antonio Batista De Siqueira, 712 - Jardim Sao D",Furto,1,SESP-PR
 2021,4100400,Almirante Tamandaré,Rachel,Furto,1,SESP-PR
 2021,4100400,Almirante Tamandaré,Rafaela,Furto,1,SESP-PR
 2021,4100400,Almirante Tamandaré,Rd. Minerios,Furto,1,SESP-PR
@@ -3807,7 +3806,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4101507,Arapongas,Aparecida,Tráfico de drogas,3,SESP-PR
 2021,4101507,Arapongas,Aparecida,Violência doméstica (lesão corporal),1,SESP-PR
 2021,4101507,Arapongas,Aparecidas,Ameaça,1,SESP-PR
-2021,4101507,Arapongas,Apto 102,Estelionato,1,SESP-PR
 2021,4101507,Arapongas,Aracuaria,Ameaça,1,SESP-PR
 2021,4101507,Arapongas,Arapongas,Ameaça,2,SESP-PR
 2021,4101507,Arapongas,Arapongas,Estelionato,5,SESP-PR
@@ -3850,7 +3848,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4101507,Arapongas,Assentamento Dorcel,Tráfico de drogas,1,SESP-PR
 2021,4101507,Arapongas,Assentamento Dorceli,Tráfico de drogas,1,SESP-PR
 2021,4101507,Arapongas,Av Gaturamo,Furto,1,SESP-PR
-2021,4101507,Arapongas,Av Maracana 6900,Furto,1,SESP-PR
 2021,4101507,Arapongas,Avenida Arapongas,Estelionato,1,SESP-PR
 2021,4101507,Arapongas,Bandeirantes,Ameaça,16,SESP-PR
 2021,4101507,Arapongas,Bandeirantes,Estelionato,11,SESP-PR
@@ -9773,7 +9770,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4104006,Campina Grande do Sul,Caraguata,Ameaça,2,SESP-PR
 2021,4104006,Campina Grande do Sul,Caraguata,Estelionato,1,SESP-PR
 2021,4104006,Campina Grande do Sul,Caraguata,Lesão corporal,1,SESP-PR
-2021,4104006,Campina Grande do Sul,Casa 1,Furto,2,SESP-PR
 2021,4104006,Campina Grande do Sul,Ceccon,Ameaça,2,SESP-PR
 2021,4104006,Campina Grande do Sul,Ceccon,Lesão corporal,1,SESP-PR
 2021,4104006,Campina Grande do Sul,Ceccon,Violência doméstica (lesão corporal),1,SESP-PR
@@ -11790,7 +11786,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4104253,Campo Magro,Retiro,Lesão corporal,2,SESP-PR
 2021,4104253,Campo Magro,Rio Verde,Estelionato,2,SESP-PR
 2021,4104253,Campo Magro,Rio Verde,Lesão corporal,1,SESP-PR
-2021,4104253,Campo Magro,Rua Vereador Jose Jarek 75 Jd Cecilia,Furto,1,SESP-PR
 2021,4104253,Campo Magro,Rural,Furto,8,SESP-PR
 2021,4104253,Campo Magro,Samambaia,Ameaça,5,SESP-PR
 2021,4104253,Campo Magro,Samambaia,Estelionato,2,SESP-PR
@@ -13737,7 +13732,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4104808,Cascavel,Angra Dos Reis,Estelionato,1,SESP-PR
 2021,4104808,Cascavel,Angra Dos Reis,Furto,3,SESP-PR
 2021,4104808,Cascavel,Antigo 408,Furto,1,SESP-PR
-2021,4104808,Cascavel,Apto 1604,Estelionato,1,SESP-PR
 2021,4104808,Cascavel,Area Rural,Furto,4,SESP-PR
 2021,4104808,Cascavel,Area Rural,Lesão corporal,1,SESP-PR
 2021,4104808,Cascavel,Assentamento Valmir Mota De Oliveira,Furto,1,SESP-PR
@@ -16532,9 +16526,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4105805,Colombo,Capivari,Lesão corporal,3,SESP-PR
 2021,4105805,Colombo,Capivari,Tráfico de drogas,2,SESP-PR
 2021,4105805,Colombo,Casa,Ameaça,1,SESP-PR
-2021,4105805,Colombo,Casa 01,Estelionato,1,SESP-PR
-2021,4105805,Colombo,Casa 03,Ameaça,1,SESP-PR
-2021,4105805,Colombo,Casa 03,Violência doméstica (lesão corporal),1,SESP-PR
 2021,4105805,Colombo,Centro,Ameaça,36,SESP-PR
 2021,4105805,Colombo,Centro,Estelionato,94,SESP-PR
 2021,4105805,Colombo,Centro,Estupro,2,SESP-PR
@@ -20900,10 +20891,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4107603,Faxinal,Barreirinho,Lesão corporal,1,SESP-PR
 2021,4107603,Faxinal,Barrerinho,Estelionato,1,SESP-PR
 2021,4107603,Faxinal,Barro Preto,Estelionato,1,SESP-PR
-2021,4107603,Faxinal,Bela Casa 2,Ameaça,1,SESP-PR
-2021,4107603,Faxinal,Bela Casa 2,Lesão corporal,1,SESP-PR
 2021,4107603,Faxinal,Bela Casa Ii,Lesão corporal,1,SESP-PR
-2021,4107603,Faxinal,Bella Casa 02,Furto,1,SESP-PR
 2021,4107603,Faxinal,Belo Horizonte,Furto,1,SESP-PR
 2021,4107603,Faxinal,Bica Dagua,Ameaça,1,SESP-PR
 2021,4107603,Faxinal,Br,Estupro de vulnerável,1,SESP-PR
@@ -21110,7 +21098,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4107652,Fazenda Rio Grande,Campo Do Rio,Estelionato,1,SESP-PR
 2021,4107652,Fazenda Rio Grande,Campo Do Rio,Tráfico de drogas,1,SESP-PR
 2021,4107652,Fazenda Rio Grande,Casa,Estelionato,1,SESP-PR
-2021,4107652,Fazenda Rio Grande,Casa 301,Estelionato,1,SESP-PR
 2021,4107652,Fazenda Rio Grande,Caximba,Furto,1,SESP-PR
 2021,4107652,Fazenda Rio Grande,Centro,Ameaça,4,SESP-PR
 2021,4107652,Fazenda Rio Grande,Centro,Estelionato,14,SESP-PR
@@ -22074,7 +22061,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4108304,Foz do Iguaçu,America,Lesão corporal,19,SESP-PR
 2021,4108304,Foz do Iguaçu,America,Tráfico de drogas,18,SESP-PR
 2021,4108304,Foz do Iguaçu,America,Violência doméstica (lesão corporal),12,SESP-PR
-2021,4108304,Foz do Iguaçu,"America (Av. Jk, 3287)",Furto,1,SESP-PR
 2021,4108304,Foz do Iguaçu,Andradina,Estelionato,1,SESP-PR
 2021,4108304,Foz do Iguaçu,Apora,Estelionato,2,SESP-PR
 2021,4108304,Foz do Iguaçu,Arroio Dourado,Furto,3,SESP-PR
@@ -22326,7 +22312,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4108304,Foz do Iguaçu,Carima,Lesão corporal,5,SESP-PR
 2021,4108304,Foz do Iguaçu,Carima,Tráfico de drogas,1,SESP-PR
 2021,4108304,Foz do Iguaçu,Carima,Violência doméstica (lesão corporal),6,SESP-PR
-2021,4108304,Foz do Iguaçu,Casa 346,Estelionato,1,SESP-PR
 2021,4108304,Foz do Iguaçu,Cataratas,Ameaça,5,SESP-PR
 2021,4108304,Foz do Iguaçu,Cataratas,Estelionato,5,SESP-PR
 2021,4108304,Foz do Iguaçu,Cataratas,Furto,6,SESP-PR
@@ -24588,7 +24573,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4109401,Guarapuava,Alto Da Xv,Tráfico de drogas,4,SESP-PR
 2021,4109401,Guarapuava,Alto Da Xv,Violência doméstica (lesão corporal),18,SESP-PR
 2021,4109401,Guarapuava,Alto Xv,Furto,1,SESP-PR
-2021,4109401,Guarapuava,Ap 72,Lesão corporal,1,SESP-PR
 2021,4109401,Guarapuava,Araucaria,Furto,2,SESP-PR
 2021,4109401,Guarapuava,Araucarias,Furto,1,SESP-PR
 2021,4109401,Guarapuava,Auto Da Xv,Estelionato,1,SESP-PR
@@ -26485,7 +26469,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4109807,Ibiporã,Progresso,Tráfico de drogas,4,SESP-PR
 2021,4109807,Ibiporã,Progresso,Violência doméstica (lesão corporal),1,SESP-PR
 2021,4109807,Ibiporã,Quebec,Ameaça,1,SESP-PR
-2021,4109807,Ibiporã,"R. Waldomiro Goncalves De Macedo, 0",Furto,1,SESP-PR
 2021,4109807,Ibiporã,Rec Do Engenho,Lesão corporal,1,SESP-PR
 2021,4109807,Ibiporã,Recanto Alvorada,Ameaça,2,SESP-PR
 2021,4109807,Ibiporã,Recanto Boa Vista,Furto,1,SESP-PR
@@ -30913,7 +30896,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4113007,Jussara,Zona Rural,Tráfico de drogas,1,SESP-PR
 2021,4113106,Kaloré,Adhemar Rejani,Furto,1,SESP-PR
 2021,4113106,Kaloré,Bela Casa,Ameaça,1,SESP-PR
-2021,4113106,Kaloré,Bela Casa 2,Furto,1,SESP-PR
 2021,4113106,Kaloré,Centro,Ameaça,22,SESP-PR
 2021,4113106,Kaloré,Centro,Estelionato,13,SESP-PR
 2021,4113106,Kaloré,Centro,Estupro,1,SESP-PR
@@ -32200,7 +32182,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4113700,Londrina,Carnascialli,Furto,2,SESP-PR
 2021,4113700,Londrina,Carnassiali,Furto,1,SESP-PR
 2021,4113700,Londrina,Carnscialli,Estelionato,1,SESP-PR
-2021,4113700,Londrina,Casa 332,Estelionato,1,SESP-PR
 2021,4113700,Londrina,Cascata - Gaviaozinho,Furto,1,SESP-PR
 2021,4113700,Londrina,Casoni,Ameaça,11,SESP-PR
 2021,4113700,Londrina,Casoni,Estelionato,1,SESP-PR
@@ -32382,7 +32363,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4113700,Londrina,Columbia C,Estelionato,1,SESP-PR
 2021,4113700,Londrina,Columbia D,Estelionato,1,SESP-PR
 2021,4113700,Londrina,Columbia D,Furto,1,SESP-PR
-2021,4113700,Londrina,Com Avenida Luis Pasteur Cilo 3,Furto,1,SESP-PR
 2021,4113700,Londrina,Conceicao,Estelionato,2,SESP-PR
 2021,4113700,Londrina,Cond Resd Lindoia,Furto,1,SESP-PR
 2021,4113700,Londrina,Cond Vale Do Arvoredo,Estelionato,1,SESP-PR
@@ -34691,7 +34671,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4113700,Londrina,Rs Jose B De Almeida,Furto,1,SESP-PR
 2021,4113700,Londrina,Rua Alexandre Urbanas,Estelionato,1,SESP-PR
 2021,4113700,Londrina,Rua Amelia Riskallah Abib Tauil,Furto,1,SESP-PR
-2021,4113700,Londrina,Rua Sao Sebastiao 231,Estelionato,1,SESP-PR
 2021,4113700,Londrina,Rui Barbosa,Estelionato,1,SESP-PR
 2021,4113700,Londrina,Rui Virmond,Ameaça,1,SESP-PR
 2021,4113700,Londrina,Rui Virmond,Lesão corporal,1,SESP-PR
@@ -38157,7 +38136,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4115200,Maringá,America,Furto,2,SESP-PR
 2021,4115200,Maringá,Andrade,Lesão corporal,1,SESP-PR
 2021,4115200,Maringá,Antigo Aeroporto,Estelionato,1,SESP-PR
-2021,4115200,Maringá,Apt 81,Estelionato,1,SESP-PR
 2021,4115200,Maringá,Araucaria,Furto,2,SESP-PR
 2021,4115200,Maringá,Area Industrial,Furto,1,SESP-PR
 2021,4115200,Maringá,Atami,Furto,2,SESP-PR
@@ -48688,7 +48666,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4119152,Pinhais,Canguiri,Tráfico de drogas,2,SESP-PR
 2021,4119152,Pinhais,Capao Da Imbuia,Furto,1,SESP-PR
 2021,4119152,Pinhais,Capoeira Grande,Furto,1,SESP-PR
-2021,4119152,Pinhais,Casa 18,Furto,1,SESP-PR
 2021,4119152,Pinhais,Cascatinha,Furto,1,SESP-PR
 2021,4119152,Pinhais,Caximba,Ameaça,1,SESP-PR
 2021,4119152,Pinhais,Caximba,Violência doméstica (lesão corporal),1,SESP-PR
@@ -49252,7 +49229,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4119301,Pinhão,Caldas,Lesão corporal,6,SESP-PR
 2021,4119301,Pinhão,Caldas,Tráfico de drogas,4,SESP-PR
 2021,4119301,Pinhão,Caldas,Violência doméstica (lesão corporal),6,SESP-PR
-2021,4119301,Pinhão,Casa 30,Lesão corporal,1,SESP-PR
 2021,4119301,Pinhão,Centro,Ameaça,28,SESP-PR
 2021,4119301,Pinhão,Centro,Estelionato,24,SESP-PR
 2021,4119301,Pinhão,Centro,Estupro de vulnerável,2,SESP-PR
@@ -49479,7 +49455,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4119509,Piraquara,Capoeira Dos Dinos,Furto,2,SESP-PR
 2021,4119509,Piraquara,Capoeira Dos Dinos,Lesão corporal,1,SESP-PR
 2021,4119509,Piraquara,Capoeira Dos Dinos,Violência doméstica (lesão corporal),1,SESP-PR
-2021,4119509,Piraquara,Casa 1,Ameaça,1,SESP-PR
 2021,4119509,Piraquara,Casa B,Estupro de vulnerável,1,SESP-PR
 2021,4119509,Piraquara,Centenario,Estelionato,1,SESP-PR
 2021,4119509,Piraquara,Centro,Ameaça,47,SESP-PR
@@ -50997,7 +50972,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4119905,Ponta Grossa,Ana Rita,Estelionato,1,SESP-PR
 2021,4119905,Ponta Grossa,Ana Rita,Furto,1,SESP-PR
 2021,4119905,Ponta Grossa,Ana Rita Uvaranas,Furto,1,SESP-PR
-2021,4119905,Ponta Grossa,Ap 32,Estelionato,1,SESP-PR
 2021,4119905,Ponta Grossa,Area Rural,Furto,1,SESP-PR
 2021,4119905,Ponta Grossa,Atenas,Estupro de vulnerável,1,SESP-PR
 2021,4119905,Ponta Grossa,Athenas,Estelionato,1,SESP-PR
@@ -51145,7 +51119,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4119905,Ponta Grossa,Conceicao Itaiacoca,Estelionato,1,SESP-PR
 2021,4119905,Ponta Grossa,Conchas Velhas,Ameaça,1,SESP-PR
 2021,4119905,Ponta Grossa,Conchas Velhas Uvaia,Ameaça,1,SESP-PR
-2021,4119905,Ponta Grossa,Condominio Brisa Casa 63,Ameaça,1,SESP-PR
 2021,4119905,Ponta Grossa,Condominio Le Parc,Furto,1,SESP-PR
 2021,4119905,Ponta Grossa,Congonhas,Estelionato,1,SESP-PR
 2021,4119905,Ponta Grossa,Constancio Mendes,Estelionato,1,SESP-PR
@@ -52502,7 +52475,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4120358,Pranchita,Pranchita,Furto,1,SESP-PR
 2021,4120358,Pranchita,Rodovia Br 163,Ameaça,1,SESP-PR
 2021,4120358,Pranchita,Rodovia Federal,Furto,1,SESP-PR
-2021,4120358,Pranchita,Rua Coapar 2,Ameaça,1,SESP-PR
 2021,4120358,Pranchita,Santa Cruz,Ameaça,1,SESP-PR
 2021,4120358,Pranchita,Santa Cruz,Violência doméstica (lesão corporal),1,SESP-PR
 2021,4120358,Pranchita,Sol Poente,Ameaça,1,SESP-PR
@@ -59128,7 +59100,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4126256,Sarandi,Ana Elise,Tráfico de drogas,1,SESP-PR
 2021,4126256,Sarandi,Ana Eliza,Ameaça,4,SESP-PR
 2021,4126256,Sarandi,Ana Eliza,Estelionato,2,SESP-PR
-2021,4126256,Sarandi,Apto 2,Estelionato,1,SESP-PR
 2021,4126256,Sarandi,Area Rual,Ameaça,1,SESP-PR
 2021,4126256,Sarandi,Areal,Furto,1,SESP-PR
 2021,4126256,Sarandi,Aurora,Ameaça,9,SESP-PR
@@ -61170,8 +61141,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4125506,São José dos Pinhais,Ana L??Cia,Furto,1,SESP-PR
 2021,4125506,São José dos Pinhais,Angarau,Estelionato,1,SESP-PR
 2021,4125506,São José dos Pinhais,Antares,Estelionato,1,SESP-PR
-2021,4125506,São José dos Pinhais,Apt13,Estelionato,1,SESP-PR
-2021,4125506,São José dos Pinhais,Apto 802,Estelionato,1,SESP-PR
 2021,4125506,São José dos Pinhais,Aristocrata,Ameaça,12,SESP-PR
 2021,4125506,São José dos Pinhais,Aristocrata,Estelionato,65,SESP-PR
 2021,4125506,São José dos Pinhais,Aristocrata,Estupro,2,SESP-PR
@@ -62539,7 +62508,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4125605,São Mateus do Sul,Americana,Estelionato,1,SESP-PR
 2021,4125605,São Mateus do Sul,Americana,Furto,2,SESP-PR
 2021,4125605,São Mateus do Sul,Anta Ruiva,Ameaça,1,SESP-PR
-2021,4125605,São Mateus do Sul,Apto 01,Estelionato,1,SESP-PR
 2021,4125605,São Mateus do Sul,Area Industrial,Furto,1,SESP-PR
 2021,4125605,São Mateus do Sul,Area Rural,Furto,1,SESP-PR
 2021,4125605,São Mateus do Sul,Bairro Potinga,Ameaça,1,SESP-PR
@@ -64762,7 +64730,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4127502,Tibagi,Bela Casa,Ameaça,1,SESP-PR
 2021,4127502,Tibagi,Bela Casa,Lesão corporal,1,SESP-PR
 2021,4127502,Tibagi,Bela Casa,Violência doméstica (lesão corporal),1,SESP-PR
-2021,4127502,Tibagi,Bela Casa 02,Lesão corporal,1,SESP-PR
 2021,4127502,Tibagi,Bela Casa Ii,Furto,1,SESP-PR
 2021,4127502,Tibagi,Boa Vista,Furto,1,SESP-PR
 2021,4127502,Tibagi,Bom Pastor,Ameaça,4,SESP-PR
@@ -66181,7 +66148,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2021,4128005,Ubiratã,Rod Pr239 Km 498 200M Sentido Decre,Estelionato,1,SESP-PR
 2021,4128005,Ubiratã,Rodovia,Furto,2,SESP-PR
 2021,4128005,Ubiratã,Rodovia Federal,Furto,1,SESP-PR
-2021,4128005,Ubiratã,Rua Josefina 2,Furto,1,SESP-PR
 2021,4128005,Ubiratã,Rural,Ameaça,4,SESP-PR
 2021,4128005,Ubiratã,Rural,Furto,10,SESP-PR
 2021,4128005,Ubiratã,Rural,Lesão corporal,4,SESP-PR

@@ -27,7 +27,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4300034,Aceguá,area rural,Estupro de vulnerável,1,SSP-RS
 2022,4300034,Aceguá,area rural,Furto,1,SSP-RS
 2022,4300109,Agudo,Agudo,Furto,3,SSP-RS
-2022,4300109,Agudo,"Bloco D, Apto. 203",Lesão corporal,1,SSP-RS
 2022,4300109,Agudo,Bohemia,Ameaça,1,SSP-RS
 2022,4300109,Agudo,Br 287,Ameaça,1,SSP-RS
 2022,4300109,Agudo,Caiçara,Ameaça,29,SSP-RS
@@ -1527,8 +1526,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4300901,Aratiba,interior,Lesão corporal,7,SSP-RS
 2022,4300901,Aratiba,saída para Erechim,Ameaça,1,SSP-RS
 2022,4300901,Aratiba,saída para Erechim,Lesão corporal,1,SSP-RS
-2022,4301305,Arroio Grande,"Ao Lado Do N° 67,",Furto,1,SSP-RS
-2022,4301305,Arroio Grande,Ao Lado Do N°689,Tráfico de drogas,1,SSP-RS
 2022,4301305,Arroio Grande,Areal,Furto,1,SSP-RS
 2022,4301305,Arroio Grande,Arroio Parapó,Furto,1,SSP-RS
 2022,4301305,Arroio Grande,Bgv,Ameaça,1,SSP-RS
@@ -11613,7 +11610,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4306106,Cruz Alta,Benjamin Nott,Estelionato,1,SSP-RS
 2022,4306106,Cruz Alta,Benjamin Nott,Estupro de vulnerável,1,SSP-RS
 2022,4306106,Cruz Alta,Benjamin Nott,Perseguição,1,SSP-RS
-2022,4306106,Cruz Alta,Bl.3 Ap 401,Furto,1,SSP-RS
 2022,4306106,Cruz Alta,Boa Parada,Ameaça,7,SSP-RS
 2022,4306106,Cruz Alta,Boa Parada,Descumprimento de medida protetiva,1,SSP-RS
 2022,4306106,Cruz Alta,Boa Parada,Estelionato,1,SSP-RS
@@ -12713,7 +12709,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4306601,Dom Pedrito,Vista Alegre,Lesão corporal,1,SSP-RS
 2022,4306601,Dom Pedrito,Vl Arrue,Estelionato,1,SSP-RS
 2022,4306601,Dom Pedrito,Zona Rural,Lesão corporal,1,SSP-RS
-2022,4306601,Dom Pedrito,apto 303,Estelionato,1,SSP-RS
 2022,4306551,Dom Pedro de Alcântara,Arroio Dos Mengue,Ameaça,2,SSP-RS
 2022,4306551,Dom Pedro de Alcântara,Arroio Dos Mengue,Descumprimento de medida protetiva,1,SSP-RS
 2022,4306551,Dom Pedro de Alcântara,Arroio Dos Mengues,Ameaça,1,SSP-RS
@@ -18074,7 +18069,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4309308,Guaíba,Alvorada,Lesão corporal,6,SSP-RS
 2022,4309308,Guaíba,Alvorada,Tráfico de drogas,2,SSP-RS
 2022,4309308,Guaíba,Alvorada,Violência psicológica contra a mulher,1,SSP-RS
-2022,4309308,Guaíba,Ap. 111,Ameaça,1,SSP-RS
 2022,4309308,Guaíba,B. Santa Rita,Descumprimento de medida protetiva,1,SSP-RS
 2022,4309308,Guaíba,Bairro 35,Furto,1,SSP-RS
 2022,4309308,Guaíba,Bairro 35,Furto de celular,1,SSP-RS
@@ -20855,7 +20849,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4311239,Lagoa Bonita do Sul,Interior,Lesão corporal,1,SSP-RS
 2022,4311239,Lagoa Bonita do Sul,Sítio,Furto,1,SSP-RS
 2022,4311239,Lagoa Bonita do Sul,Zona Rural,Estelionato,1,SSP-RS
-2022,4311304,Lagoa Vermelha,AP 303 - Edificio,Estelionato,1,SSP-RS
 2022,4311304,Lagoa Vermelha,Alto Pedregal,Ameaça,5,SSP-RS
 2022,4311304,Lagoa Vermelha,Alto Pedregal,Estelionato,6,SSP-RS
 2022,4311304,Lagoa Vermelha,Alto Pedregal,Estupro de vulnerável,1,SSP-RS
@@ -21174,7 +21167,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4311403,Lajeado,Americano,Lesão corporal,4,SSP-RS
 2022,4311403,Lajeado,Americano,Perseguição,4,SSP-RS
 2022,4311403,Lajeado,Americano,Tráfico de drogas,1,SSP-RS
-2022,4311403,Lajeado,"Bloco 18, apto 32",Lesão corporal,1,SSP-RS
 2022,4311403,Lajeado,Boa União,Lesão corporal,1,SSP-RS
 2022,4311403,Lajeado,Bom Pastor,Ameaça,11,SSP-RS
 2022,4311403,Lajeado,Bom Pastor,Estelionato,18,SSP-RS
@@ -22567,7 +22559,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4312401,Montenegro,Aeroclube,Tráfico de drogas,2,SSP-RS
 2022,4312401,Montenegro,Aeroclube,Violência psicológica contra a mulher,2,SSP-RS
 2022,4312401,Montenegro,Alfama,Furto,1,SSP-RS
-2022,4312401,Montenegro,Apt 732,Estelionato,1,SSP-RS
 2022,4312401,Montenegro,Bairro Industrial,Ameaça,1,SSP-RS
 2022,4312401,Montenegro,Bela Vista,Ameaça,11,SSP-RS
 2022,4312401,Montenegro,Bela Vista,Descumprimento de medida protetiva,1,SSP-RS
@@ -24538,7 +24529,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4313409,Novo Hamburgo,Vila Rosa,Perseguição,1,SSP-RS
 2022,4313409,Novo Hamburgo,Vila Rosa,Tráfico de drogas,1,SSP-RS
 2022,4313409,Novo Hamburgo,Vila Rosa,Violência psicológica contra a mulher,3,SSP-RS
-2022,4313409,Novo Hamburgo,"bloco 20, ap 304",Violência psicológica contra a mulher,1,SSP-RS
 2022,4313409,Novo Hamburgo,fenac,Furto,1,SSP-RS
 2022,4313409,Novo Hamburgo,lomba quilombo,Furto,1,SSP-RS
 2022,4313425,Novo Machado,Centro,Ameaça,1,SSP-RS
@@ -25211,7 +25201,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4313706,Palmeira das Missões,Centro,Lesão corporal,53,SSP-RS
 2022,4313706,Palmeira das Missões,Centro,Perseguição,3,SSP-RS
 2022,4313706,Palmeira das Missões,Centro,Tráfico de drogas,8,SSP-RS
-2022,4313706,Palmeira das Missões,Centro - Apto 01,Furto,1,SSP-RS
 2022,4313706,Palmeira das Missões,Centro Histórico,Tráfico de drogas,1,SSP-RS
 2022,4313706,Palmeira das Missões,Centro/Felix/Velha,Estelionato,2,SSP-RS
 2022,4313706,Palmeira das Missões,Centro/Felix/Velha,Furto,1,SSP-RS
@@ -26337,7 +26326,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4314068,Passa Sete,Rural,Lesão corporal,1,SSP-RS
 2022,4314068,Passa Sete,próx.Igreja/posto s,Perseguição,1,SSP-RS
 2022,4314100,Passo Fundo,2 Condominio,Furto,1,SSP-RS
-2022,4314100,Passo Fundo,AO LADO DO Nº 96,Ameaça,1,SSP-RS
 2022,4314100,Passo Fundo,Aeroporto,Ameaça,1,SSP-RS
 2022,4314100,Passo Fundo,Altos Da Boa Vista,Estelionato,1,SSP-RS
 2022,4314100,Passo Fundo,Altos Da Figueira,Furto,1,SSP-RS
@@ -27180,7 +27168,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4314100,Passo Fundo,Zachia,Furto,1,SSP-RS
 2022,4314100,Passo Fundo,Zachia,Furto de veículo,1,SSP-RS
 2022,4314100,Passo Fundo,Zona Rural,Furto,3,SSP-RS
-2022,4314100,Passo Fundo,apartamento510,Ameaça,1,SSP-RS
 2022,4314100,Passo Fundo,km 301,Furto,1,SSP-RS
 2022,4314100,Passo Fundo,lot independente,Estelionato,1,SSP-RS
 2022,4314100,Passo Fundo,lot menino deus,Furto,1,SSP-RS
@@ -27417,9 +27404,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4314407,Pelotas,Alphaville,Furto,1,SSP-RS
 2022,4314407,Pelotas,Alphaville,Furto de celular,1,SSP-RS
 2022,4314407,Pelotas,Ambrosio Perret,Lesão corporal,1,SSP-RS
-2022,4314407,Pelotas,Ap 502,Tráfico de drogas,1,SSP-RS
-2022,4314407,Pelotas,Apt 102,Lesão corporal,1,SSP-RS
-2022,4314407,Pelotas,Apt502,Estelionato,1,SSP-RS
 2022,4314407,Pelotas,Arco Baleno,Lesão corporal,1,SSP-RS
 2022,4314407,Pelotas,Arco Íris,Ameaça,21,SSP-RS
 2022,4314407,Pelotas,Arco Íris,Descumprimento de medida protetiva,1,SSP-RS
@@ -28033,15 +28017,10 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4314407,Pelotas,Z3,Furto,1,SSP-RS
 2022,4314407,Pelotas,Zona Rural,Ameaça,1,SSP-RS
 2022,4314407,Pelotas,Zona Rural,Furto,3,SSP-RS
-2022,4314407,Pelotas,ap 1- Cohab Lindoia,Ameaça,1,SSP-RS
-2022,4314407,Pelotas,ap106-navegantes,Perseguição,1,SSP-RS
-2022,4314407,Pelotas,ap202- fragata,Ameaça,1,SSP-RS
-2022,4314407,Pelotas,ap525-Buenos Ayres,Furto,1,SSP-RS
 2022,4314407,Pelotas,atrás salão Chaparra,Furto,1,SSP-RS
 2022,4314407,Pelotas,belchior marques gou,Ameaça,1,SSP-RS
 2022,4314407,Pelotas,bloco 17,Tráfico de drogas,1,SSP-RS
 2022,4314407,Pelotas,bloco 28B,Perseguição,1,SSP-RS
-2022,4314407,Pelotas,casa 73-Fragata,Estelionato,1,SSP-RS
 2022,4314407,Pelotas,centro ( Praça do Hospital da Santa Casa),Furto,1,SSP-RS
 2022,4314407,Pelotas,colonia santo antoni,Descumprimento de medida protetiva,1,SSP-RS
 2022,4314407,Pelotas,conj 2,Lesão corporal,1,SSP-RS
@@ -28049,7 +28028,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4314407,Pelotas,quinto distrito,Lesão corporal,1,SSP-RS
 2022,4314407,Pelotas,setimo distrito,Estelionato,1,SSP-RS
 2022,4314407,Pelotas,terra nativa,Ameaça,1,SSP-RS
-2022,4314407,Pelotas,vilage 4-AP 302,Estelionato,1,SSP-RS
 2022,4314423,Picada Café,Bela Vista,Estelionato,1,SSP-RS
 2022,4314423,Picada Café,Bela Vista,Furto,1,SSP-RS
 2022,4314423,Picada Café,Br,Furto,1,SSP-RS
@@ -28754,7 +28732,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4314902,Porto Alegre,Campo Novo,Tráfico de drogas,62,SSP-RS
 2022,4314902,Porto Alegre,Campo Novo,Violência psicológica contra a mulher,4,SSP-RS
 2022,4314902,Porto Alegre,Capão da Cruz,Estelionato,1,SSP-RS
-2022,4314902,Porto Alegre,Casa 03,Ameaça,1,SSP-RS
 2022,4314902,Porto Alegre,Cascata,Ameaça,140,SSP-RS
 2022,4314902,Porto Alegre,Cascata,Descumprimento de medida protetiva,12,SSP-RS
 2022,4314902,Porto Alegre,Cascata,Estelionato,145,SSP-RS
@@ -30484,7 +30461,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4315156,Progresso,Colonia Jardim,Ameaça,1,SSP-RS
 2022,4315156,Progresso,Interior,Ameaça,3,SSP-RS
 2022,4315156,Progresso,Interior,Lesão corporal,1,SSP-RS
-2022,4315156,Progresso,Lot Pop Casa 6,Ameaça,1,SSP-RS
 2022,4315156,Progresso,Rod Rs 423 Km 09,Ameaça,1,SSP-RS
 2022,4315156,Progresso,São Cristovão,Lesão corporal,1,SSP-RS
 2022,4315156,Progresso,Vila Moreira,Ameaça,1,SSP-RS
@@ -30936,7 +30912,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4315602,Rio Grande,América,Lesão corporal,7,SSP-RS
 2022,4315602,Rio Grande,América,Perseguição,1,SSP-RS
 2022,4315602,Rio Grande,América,Tráfico de drogas,3,SSP-RS
-2022,4315602,Rio Grande,Ap117,Perseguição,1,SSP-RS
 2022,4315602,Rio Grande,Atlântico Sul,Ameaça,1,SSP-RS
 2022,4315602,Rio Grande,Atlântico Sul,Violência psicológica contra a mulher,1,SSP-RS
 2022,4315602,Rio Grande,Augusta,Furto,1,SSP-RS
@@ -31801,9 +31776,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4315602,Rio Grande,Zona Rural,Ameaça,4,SSP-RS
 2022,4315602,Rio Grande,Zona Rural,Estelionato,3,SSP-RS
 2022,4315602,Rio Grande,Zona Rural,Furto,7,SSP-RS
-2022,4315602,Rio Grande,ap.104,Ameaça,1,SSP-RS
-2022,4315602,Rio Grande,apto 334,Perseguição,1,SSP-RS
-2022,4315602,Rio Grande,apto301-São João,Furto,1,SSP-RS
 2022,4315602,Rio Grande,banhado Maçarico,Furto,1,SSP-RS
 2022,4315602,Rio Grande,bl 06-jockey club,Ameaça,1,SSP-RS
 2022,4315602,Rio Grande,bl c2- vila militar,Ameaça,1,SSP-RS
@@ -33475,8 +33447,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4316808,Santa Cruz do Sul,Ana Nery,Lesão corporal,2,SSP-RS
 2022,4316808,Santa Cruz do Sul,Ana Nery,Perseguição,1,SSP-RS
 2022,4316808,Santa Cruz do Sul,Ana Nery,Violência psicológica contra a mulher,1,SSP-RS
-2022,4316808,Santa Cruz do Sul,Ap104,Estupro,1,SSP-RS
-2022,4316808,Santa Cruz do Sul,Apartamento 402,Estupro de vulnerável,1,SSP-RS
 2022,4316808,Santa Cruz do Sul,Arroio Grande,Ameaça,28,SSP-RS
 2022,4316808,Santa Cruz do Sul,Arroio Grande,Descumprimento de medida protetiva,7,SSP-RS
 2022,4316808,Santa Cruz do Sul,Arroio Grande,Estelionato,28,SSP-RS
@@ -33976,7 +33946,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4316808,Santa Cruz do Sul,Várzea,Lesão corporal,8,SSP-RS
 2022,4316808,Santa Cruz do Sul,Várzea,Perseguição,3,SSP-RS
 2022,4316808,Santa Cruz do Sul,Várzea,Tráfico de drogas,1,SSP-RS
-2022,4316808,Santa Cruz do Sul,"ap 202, universitári",Lesão corporal,1,SSP-RS
 2022,4316808,Santa Cruz do Sul,condo costa verde,Ameaça,1,SSP-RS
 2022,4316808,Santa Cruz do Sul,interior - kipper,Lesão corporal,1,SSP-RS
 2022,4316972,Santa Margarida do Sul,Bolso,Furto,1,SSP-RS
@@ -34990,7 +34959,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4316907,Santa Maria,T Neves,Ameaça,4,SSP-RS
 2022,4316907,Santa Maria,T Neves,Estelionato,4,SSP-RS
 2022,4316907,Santa Maria,T Neves,Lesão corporal,1,SSP-RS
-2022,4316907,Santa Maria,T Neves - Casa 23,Ameaça,1,SSP-RS
 2022,4316907,Santa Maria,Tancredo Neves,Ameaça,65,SSP-RS
 2022,4316907,Santa Maria,Tancredo Neves,Descumprimento de medida protetiva,3,SSP-RS
 2022,4316907,Santa Maria,Tancredo Neves,Estelionato,71,SSP-RS
@@ -35181,7 +35149,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4317202,Santa Rosa,Bela União,Lesão corporal,1,SSP-RS
 2022,4317202,Santa Rosa,Bela União -Interior,Ameaça,1,SSP-RS
 2022,4317202,Santa Rosa,Bela Vista,Furto,2,SSP-RS
-2022,4317202,Santa Rosa,Bl 3/ Apt 301,Furto,1,SSP-RS
 2022,4317202,Santa Rosa,Bnh,Furto,1,SSP-RS
 2022,4317202,Santa Rosa,Bnh,Furto de veículo,1,SSP-RS
 2022,4317202,Santa Rosa,Bom Jesus,Ameaça,1,SSP-RS
@@ -35424,7 +35391,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4317202,Santa Rosa,km45,Furto,1,SSP-RS
 2022,4317202,Santa Rosa,localidad Bela União,Furto,1,SSP-RS
 2022,4317202,Santa Rosa,loteamento Silva,Estelionato,1,SSP-RS
-2022,4317202,Santa Rosa,vizinho casa 486,Furto,1,SSP-RS
 2022,4317251,Santa Tereza,Centro,Estelionato,5,SSP-RS
 2022,4317251,Santa Tereza,Centro,Estupro de vulnerável,1,SSP-RS
 2022,4317251,Santa Tereza,Centro,Furto,1,SSP-RS
@@ -36573,7 +36539,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4317509,Santo Ângelo,Alvorada,Ameaça,1,SSP-RS
 2022,4317509,Santo Ângelo,Alvorada,Estelionato,1,SSP-RS
 2022,4317509,Santo Ângelo,Alvorada,Lesão corporal,1,SSP-RS
-2022,4317509,Santo Ângelo,Ap101,Furto,1,SSP-RS
 2022,4317509,Santo Ângelo,Assistencial Braga,Ameaça,6,SSP-RS
 2022,4317509,Santo Ângelo,Assistencial Braga,Descumprimento de medida protetiva,1,SSP-RS
 2022,4317509,Santo Ângelo,Assistencial Braga,Furto,3,SSP-RS
@@ -37441,7 +37406,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4320008,Sapucaia do Sul,Camboim,Lesão corporal,17,SSP-RS
 2022,4320008,Sapucaia do Sul,Camboim,Perseguição,2,SSP-RS
 2022,4320008,Sapucaia do Sul,Camboim,Tráfico de drogas,8,SSP-RS
-2022,4320008,Sapucaia do Sul,Camboim - APT 102,Furto,1,SSP-RS
 2022,4320008,Sapucaia do Sul,Capão da Cruz,Ameaça,56,SSP-RS
 2022,4320008,Sapucaia do Sul,Capão da Cruz,Descumprimento de medida protetiva,9,SSP-RS
 2022,4320008,Sapucaia do Sul,Capão da Cruz,Estelionato,58,SSP-RS
@@ -40818,8 +40782,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4318804,São Lourenço do Sul,Zona Rural,Furto,5,SSP-RS
 2022,4318804,São Lourenço do Sul,Zona Rural,Furto de veículo,1,SSP-RS
 2022,4318804,São Lourenço do Sul,Zona Rural,Lesão corporal,1,SSP-RS
-2022,4318804,São Lourenço do Sul,ap 102 bairro sete,Ameaça,1,SSP-RS
-2022,4318804,São Lourenço do Sul,"centro, apto 101, b2",Estelionato,1,SSP-RS
 2022,4318804,São Lourenço do Sul,cerntro,Descumprimento de medida protetiva,1,SSP-RS
 2022,4318804,São Lourenço do Sul,inteior,Lesão corporal,1,SSP-RS
 2022,4318804,São Lourenço do Sul,nova esperancai,Lesão corporal,1,SSP-RS
@@ -43185,7 +43147,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4321451,Teutônia,Vila KS,Ameaça,1,SSP-RS
 2022,4321451,Teutônia,Zona Rural,Estelionato,1,SSP-RS
 2022,4321451,Teutônia,aleasgut,Ameaça,1,SSP-RS
-2022,4321451,Teutônia,apto 501,Ameaça,1,SSP-RS
 2022,4321451,Teutônia,arco-iria,Furto,1,SSP-RS
 2022,4321451,Teutônia,caanbarro,Ameaça,1,SSP-RS
 2022,4321451,Teutônia,centro admini,Ameaça,1,SSP-RS
@@ -43907,7 +43868,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4321600,Tramandaí,Zona Nova Sul,Violência psicológica contra a mulher,1,SSP-RS
 2022,4321600,Tramandaí,balneario da lagoa,Estelionato,1,SSP-RS
 2022,4321600,Tramandaí,n tramandai,Furto,1,SSP-RS
-2022,4321600,Tramandaí,"rua Butia, 219",Lesão corporal,1,SSP-RS
 2022,4321626,Travesseiro,Centro,Ameaça,2,SSP-RS
 2022,4321626,Travesseiro,Centro,Estelionato,2,SSP-RS
 2022,4321626,Travesseiro,Interior,Estelionato,1,SSP-RS
@@ -45033,7 +44993,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,4322400,Uruguaiana,Anita Garibaldi,Ameaça,1,SSP-RS
 2022,4322400,Uruguaiana,Anita Garibaldi,Furto,1,SSP-RS
 2022,4322400,Uruguaiana,Anita Gribaldi,Furto,1,SSP-RS
-2022,4322400,Uruguaiana,"Ap 313, Ed. Itália",Ameaça,1,SSP-RS
 2022,4322400,Uruguaiana,Assent. irma Maria,Ameaça,1,SSP-RS
 2022,4322400,Uruguaiana,Bairro Betanea,Tráfico de drogas,1,SSP-RS
 2022,4322400,Uruguaiana,Bairro Cristal,Ameaça,1,SSP-RS

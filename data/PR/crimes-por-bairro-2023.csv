@@ -13550,8 +13550,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4105508,Cianorte,Angelo Liberati,Furto,1,SESP-PR
 2023,4105508,Cianorte,Aona 01,Estelionato,1,SESP-PR
 2023,4105508,Cianorte,Aona Rural,Furto,1,SESP-PR
-2023,4105508,Cianorte,Apto 201-A,Estelionato,1,SESP-PR
-2023,4105508,Cianorte,Apto 301,Estelionato,1,SESP-PR
 2023,4105508,Cianorte,Aqueles Comar,Ameaça,1,SESP-PR
 2023,4105508,Cianorte,Aquiles,Furto,1,SESP-PR
 2023,4105508,Cianorte,Aquiles Comar,Ameaça,15,SESP-PR
@@ -19316,7 +19314,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4107603,Faxinal,Jardim Sao Pedro,Violência doméstica (lesão corporal),1,SESP-PR
 2023,4107603,Faxinal,Jd Araci,Violência doméstica (lesão corporal),1,SESP-PR
 2023,4107603,Faxinal,Jd Aracy,Lesão corporal,3,SESP-PR
-2023,4107603,Faxinal,Jd Bella Casa 2,Violência doméstica (lesão corporal),1,SESP-PR
 2023,4107603,Faxinal,Jd Casavechia,Ameaça,1,SESP-PR
 2023,4107603,Faxinal,Jd Garcia,Ameaça,1,SESP-PR
 2023,4107603,Faxinal,Jd Garcia,Furto,1,SESP-PR
@@ -19463,7 +19460,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4107652,Fazenda Rio Grande,Campo Do Rio Santa Terezinha,Estelionato,1,SESP-PR
 2023,4107652,Fazenda Rio Grande,Campo Do Santana,Estelionato,1,SESP-PR
 2023,4107652,Fazenda Rio Grande,Capela Velha,Furto,1,SESP-PR
-2023,4107652,Fazenda Rio Grande,Casa 2,Estelionato,2,SESP-PR
 2023,4107652,Fazenda Rio Grande,Centro,Ameaça,15,SESP-PR
 2023,4107652,Fazenda Rio Grande,Centro,Estelionato,14,SESP-PR
 2023,4107652,Fazenda Rio Grande,Centro,Estupro,2,SESP-PR
@@ -20361,7 +20357,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4108304,Foz do Iguaçu,Carima,Tráfico de drogas,2,SESP-PR
 2023,4108304,Foz do Iguaçu,Carima,Violência doméstica (lesão corporal),9,SESP-PR
 2023,4108304,Foz do Iguaçu,Carnauba,Estelionato,1,SESP-PR
-2023,4108304,Foz do Iguaçu,Casa 04,Estelionato,1,SESP-PR
 2023,4108304,Foz do Iguaçu,Cataratas,Ameaça,17,SESP-PR
 2023,4108304,Foz do Iguaçu,Cataratas,Estelionato,11,SESP-PR
 2023,4108304,Foz do Iguaçu,Cataratas,Furto,20,SESP-PR
@@ -21236,7 +21231,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4108304,Foz do Iguaçu,Profilurb Ii,Furto,3,SESP-PR
 2023,4108304,Foz do Iguaçu,Proflurb 2,Estelionato,1,SESP-PR
 2023,4108304,Foz do Iguaçu,Ptesidente Ii,Furto,1,SESP-PR
-2023,4108304,Foz do Iguaçu,"R. Alm. Barroso, 1738 - Centro, Foz Do Iguacu - Pr",Estelionato,1,SESP-PR
 2023,4108304,Foz do Iguaçu,Regiao Central,Furto,3,SESP-PR
 2023,4108304,Foz do Iguaçu,Remannso Grande,Estelionato,1,SESP-PR
 2023,4108304,Foz do Iguaçu,Remanso,Ameaça,6,SESP-PR
@@ -23412,7 +23406,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4109609,Guaratuba,Nereidas,Furto,54,SESP-PR
 2023,4109609,Guaratuba,Nereidas,Lesão corporal,5,SESP-PR
 2023,4109609,Guaratuba,Nereidas,Violência doméstica (lesão corporal),1,SESP-PR
-2023,4109609,Guaratuba,Nereidas - Casa N 461,Furto,1,SESP-PR
 2023,4109609,Guaratuba,Nereidas 2,Furto,1,SESP-PR
 2023,4109609,Guaratuba,Nereidas 3,Furto,1,SESP-PR
 2023,4109609,Guaratuba,Nereidas I,Furto,1,SESP-PR
@@ -30537,7 +30530,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4113700,Londrina,Atlanta,Furto,1,SESP-PR
 2023,4113700,Londrina,Aurora,Estelionato,38,SESP-PR
 2023,4113700,Londrina,Aurora,Furto,12,SESP-PR
-2023,4113700,Londrina,Av Arc Geraldo Fernandes - Fte 3299 Prox Min Trab,Furto,1,SESP-PR
 2023,4113700,Londrina,Av Maringa,Estelionato,1,SESP-PR
 2023,4113700,Londrina,Avelino Antonio Vieira,Estelionato,1,SESP-PR
 2023,4113700,Londrina,Avelino Vieira,Estelionato,3,SESP-PR
@@ -30589,8 +30581,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4113700,Londrina,Bem Viver Londrina,Estelionato,1,SESP-PR
 2023,4113700,Londrina,Bernardo Trindade,Estelionato,1,SESP-PR
 2023,4113700,Londrina,Betel,Furto,1,SESP-PR
-2023,4113700,Londrina,Bloco 3 Apto 204,Estelionato,1,SESP-PR
-2023,4113700,Londrina,Bloco 4 Apto 304,Estelionato,2,SESP-PR
 2023,4113700,Londrina,Boa Vista,Ameaça,1,SESP-PR
 2023,4113700,Londrina,Boa Vista,Estelionato,15,SESP-PR
 2023,4113700,Londrina,Boa Vista,Furto,13,SESP-PR
@@ -31078,7 +31068,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4113700,Londrina,Dos Bancarios,Furto,4,SESP-PR
 2023,4113700,Londrina,Dos Estados,Furto,2,SESP-PR
 2023,4113700,Londrina,Dr Farid Libos,Estelionato,2,SESP-PR
-2023,4113700,Londrina,"Edificio Jk, Av. Chedid Jafet, 200 - Vila Olimpia",Estelionato,1,SESP-PR
 2023,4113700,Londrina,Edy,Furto,1,SESP-PR
 2023,4113700,Londrina,Eldorado,Estelionato,1,SESP-PR
 2023,4113700,Londrina,Eldorado,Furto,2,SESP-PR
@@ -32887,7 +32876,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4113700,Londrina,Royal Golf,Estelionato,2,SESP-PR
 2023,4113700,Londrina,Royal Golf Residence,Estelionato,2,SESP-PR
 2023,4113700,Londrina,Rua Francisco De Paula Seixas,Estelionato,1,SESP-PR
-2023,4113700,Londrina,Rua Noel Porfirio De Andrade 202,Estelionato,1,SESP-PR
 2023,4113700,Londrina,Rui Barbosa,Estelionato,1,SESP-PR
 2023,4113700,Londrina,Rui Barbosa,Furto,1,SESP-PR
 2023,4113700,Londrina,Rui Virmond Carnascialli,Estelionato,1,SESP-PR
@@ -33804,8 +33792,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4114005,Mamborê,Residencial Mambore,Estelionato,1,SESP-PR
 2023,4114005,Mamborê,Residencial Vitoria,Ameaça,1,SESP-PR
 2023,4114005,Mamborê,Rodovia,Ameaça,1,SESP-PR
-2023,4114005,Mamborê,Rua Projetada 2,Ameaça,1,SESP-PR
-2023,4114005,Mamborê,Rua Projetada 2,Lesão corporal,1,SESP-PR
 2023,4114005,Mamborê,Rural,Estelionato,2,SESP-PR
 2023,4114005,Mamborê,Rural,Furto,3,SESP-PR
 2023,4114005,Mamborê,Sagrada Familia,Ameaça,1,SESP-PR
@@ -35115,7 +35101,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4114500,Manoel Ribas,Bairro Dos Galo,Furto,1,SESP-PR
 2023,4114500,Manoel Ribas,Bairros Dos Galos,Ameaça,1,SESP-PR
 2023,4114500,Manoel Ribas,Bela Casa,Estelionato,1,SESP-PR
-2023,4114500,Manoel Ribas,Bela Casa 01,Estupro de vulnerável,1,SESP-PR
 2023,4114500,Manoel Ribas,Bela Vista,Estelionato,1,SESP-PR
 2023,4114500,Manoel Ribas,Bela Vista,Furto,1,SESP-PR
 2023,4114500,Manoel Ribas,Bela Vista,Lesão corporal,1,SESP-PR
@@ -35240,7 +35225,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4114609,Marechal Cândido Rondon,Ana Paula Ii,Ameaça,1,SESP-PR
 2023,4114609,Marechal Cândido Rondon,Andorinha,Furto,1,SESP-PR
 2023,4114609,Marechal Cândido Rondon,Andorinhas- Assemar,Ameaça,1,SESP-PR
-2023,4114609,Marechal Cândido Rondon,Apartamento 402,Estelionato,1,SESP-PR
 2023,4114609,Marechal Cândido Rondon,Area Industrial,Furto,1,SESP-PR
 2023,4114609,Marechal Cândido Rondon,Area Rural,Furto,3,SESP-PR
 2023,4114609,Marechal Cândido Rondon,Area Rural,Tráfico de drogas,2,SESP-PR
@@ -39764,7 +39748,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4116059,Missal,Loteamento Follmann,Furto,1,SESP-PR
 2023,4116059,Missal,Loteamento Marasca,Furto,1,SESP-PR
 2023,4116059,Missal,Loteamento Sausen,Estelionato,1,SESP-PR
-2023,4116059,Missal,"Loteamento Schwendler- Rua Da Paz, 320",Furto,1,SESP-PR
 2023,4116059,Missal,Missal,Ameaça,1,SESP-PR
 2023,4116059,Missal,Missal,Estelionato,1,SESP-PR
 2023,4116059,Missal,Missal,Furto,4,SESP-PR
@@ -43450,7 +43433,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4118204,Paranaguá,America De Baixo,Furto,1,SESP-PR
 2023,4118204,Paranaguá,Amparo,Ameaça,1,SESP-PR
 2023,4118204,Paranaguá,Area Portuaria,Furto,13,SESP-PR
-2023,4118204,Paranaguá,Av. Portuaria 89,Estelionato,1,SESP-PR
 2023,4118204,Paranaguá,Avenida Airton Senna Da Silva,Furto,1,SESP-PR
 2023,4118204,Paranaguá,Avenida Bento Munhoz Da Rocha,Furto,1,SESP-PR
 2023,4118204,Paranaguá,Avenida Jose Da Costa Leite,Furto,1,SESP-PR
@@ -45639,7 +45621,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4119152,Pinhais,Amelia,Estelionato,1,SESP-PR
 2023,4119152,Pinhais,Amiliano Perneta,Furto,1,SESP-PR
 2023,4119152,Pinhais,Ana Caroline,Furto,1,SESP-PR
-2023,4119152,Pinhais,Ap 105,Furto,1,SESP-PR
 2023,4119152,Pinhais,Area Colonial,Estelionato,2,SESP-PR
 2023,4119152,Pinhais,Aruba,Furto,1,SESP-PR
 2023,4119152,Pinhais,Atuba,Ameaça,72,SESP-PR
@@ -47608,7 +47589,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4119905,Ponta Grossa,Aroeira,Estelionato,1,SESP-PR
 2023,4119905,Ponta Grossa,Athenas,Estelionato,1,SESP-PR
 2023,4119905,Ponta Grossa,Avenida Continental,Furto,1,SESP-PR
-2023,4119905,Ponta Grossa,Avenida Ernesto Vilela 2220,Furto,1,SESP-PR
 2023,4119905,Ponta Grossa,Avenida Jardim,Estelionato,2,SESP-PR
 2023,4119905,Ponta Grossa,Bairro Contorno,Estelionato,1,SESP-PR
 2023,4119905,Ponta Grossa,Bairro Neves - Lagoa Dourada,Furto,1,SESP-PR
@@ -57535,7 +57515,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4126504,Sertanópolis,Rodovia,Ameaça,2,SESP-PR
 2023,4126504,Sertanópolis,Rodovia,Estelionato,1,SESP-PR
 2023,4126504,Sertanópolis,Rodovia,Lesão corporal,1,SESP-PR
-2023,4126504,Sertanópolis,Rua Domingos Goncalves De Paula Filho 49,Estelionato,1,SESP-PR
 2023,4126504,Sertanópolis,Rui Barbosa,Lesão corporal,1,SESP-PR
 2023,4126504,Sertanópolis,Rural,Ameaça,3,SESP-PR
 2023,4126504,Sertanópolis,Rural,Estelionato,1,SESP-PR
@@ -58901,7 +58880,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4125506,São José dos Pinhais,Roseira Sao Jose Dos Pinhais,Furto,1,SESP-PR
 2023,4125506,São José dos Pinhais,Roseira Sao Sebastiao,Estelionato,5,SESP-PR
 2023,4125506,São José dos Pinhais,Roseria,Estelionato,1,SESP-PR
-2023,4125506,São José dos Pinhais,Rua Alexadre Zanchetta Numero 131,Estelionato,1,SESP-PR
 2023,4125506,São José dos Pinhais,S Sebastiao,Furto,1,SESP-PR
 2023,4125506,São José dos Pinhais,Sa0 Cristova0,Furto,1,SESP-PR
 2023,4125506,São José dos Pinhais,Saltinho Da Malhada,Ameaça,1,SESP-PR

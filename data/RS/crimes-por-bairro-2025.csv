@@ -1398,7 +1398,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4301305,Arroio Grande,Fazenda Santo Antôni,Furto,1,SSP-RS
 2025,4301305,Arroio Grande,Getúlio Vargas,Estupro de vulnerável,1,SSP-RS
 2025,4301305,Arroio Grande,Granja Alcir Nunes,Violência psicológica contra a mulher,1,SSP-RS
-2025,4301305,Arroio Grande,Lote N°3,Furto,1,SSP-RS
 2025,4301305,Arroio Grande,Maua,Furto,1,SSP-RS
 2025,4301305,Arroio Grande,Novo Milênio,Estupro de vulnerável,1,SSP-RS
 2025,4301305,Arroio Grande,Novo Milênio,Lesão corporal,1,SSP-RS
@@ -2084,7 +2083,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4301602,Bagé,Alcides Almeida,Ameaça,1,SSP-RS
 2025,4301602,Bagé,Alcides Almeida,Estelionato,1,SSP-RS
 2025,4301602,Bagé,Anexo a Escola Caic,Ameaça,1,SSP-RS
-2025,4301602,Bagé,Ap 03,Furto,1,SSP-RS
 2025,4301602,Bagé,Area Rural,Descumprimento de medida protetiva,1,SSP-RS
 2025,4301602,Bagé,Area Rural,Estelionato,1,SSP-RS
 2025,4301602,Bagé,Area Rural,Lesão corporal,1,SSP-RS
@@ -4058,7 +4056,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4302402,Bom Retiro do Sul,São João,Violência psicológica contra a mulher,4,SSP-RS
 2025,4302402,Bom Retiro do Sul,Tres Portos,Furto,1,SSP-RS
 2025,4302402,Bom Retiro do Sul,Águas Boas,Estelionato,1,SSP-RS
-2025,4302451,Boqueirão do Leão,Apto 02,Ameaça,1,SSP-RS
 2025,4302451,Boqueirão do Leão,Centro,Ameaça,14,SSP-RS
 2025,4302451,Boqueirão do Leão,Centro,Estelionato,9,SSP-RS
 2025,4302451,Boqueirão do Leão,Centro,Furto,4,SSP-RS
@@ -4493,7 +4490,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4303004,Cachoeira do Sul,Beco dos Trilhos,Lesão corporal,1,SSP-RS
 2025,4303004,Cachoeira do Sul,Beco dos Trilhos,Tráfico de drogas,1,SSP-RS
 2025,4303004,Cachoeira do Sul,Betânia,Ameaça,1,SSP-RS
-2025,4303004,Cachoeira do Sul,Bloco 05 - apto 419,Lesão corporal,1,SSP-RS
 2025,4303004,Cachoeira do Sul,Bom Retiro,Ameaça,14,SSP-RS
 2025,4303004,Cachoeira do Sul,Bom Retiro,Descumprimento de medida protetiva,10,SSP-RS
 2025,4303004,Cachoeira do Sul,Bom Retiro,Estelionato,11,SSP-RS
@@ -7826,7 +7822,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4304606,Canoas,Vila Rosa,Furto de celular,1,SSP-RS
 2025,4304606,Canoas,Vl Igara,Estelionato,1,SSP-RS
 2025,4304606,Canoas,Vl M Velho,Estelionato,1,SSP-RS
-2025,4304606,Canoas,ap 423,Descumprimento de medida protetiva,1,SSP-RS
 2025,4304614,Canudos do Vale,Centro,Ameaça,2,SSP-RS
 2025,4304614,Canudos do Vale,Centro,Estelionato,2,SSP-RS
 2025,4304614,Canudos do Vale,Centro,Extorsão,1,SSP-RS
@@ -8399,8 +8394,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4304630,Capão da Canoa,Zona Nova,Tráfico de drogas,12,SSP-RS
 2025,4304630,Capão da Canoa,Zona Nova,Violência psicológica contra a mulher,13,SSP-RS
 2025,4304630,Capão da Canoa,Zona Nova Capão Da C,Estelionato,1,SSP-RS
-2025,4304630,Capão da Canoa,ap 23,Estelionato,1,SSP-RS
-2025,4304630,Capão da Canoa,apto 202,Furto,1,SSP-RS
 2025,4304630,Capão da Canoa,atrás da Tumelero,Ameaça,1,SSP-RS
 2025,4304630,Capão da Canoa,até próx. Macromix,Perseguição,1,SSP-RS
 2025,4304630,Capão da Canoa,bairro Vale verde,Ameaça,1,SSP-RS
@@ -8408,7 +8401,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4304630,Capão da Canoa,bairro Vale verde,Lesão corporal,2,SSP-RS
 2025,4304630,Capão da Canoa,bairro Vale verde,Tráfico de drogas,1,SSP-RS
 2025,4304630,Capão da Canoa,bairro Vale verde,Violência psicológica contra a mulher,1,SSP-RS
-2025,4304630,Capão da Canoa,casa 17,Furto,1,SSP-RS
 2025,4304630,Capão da Canoa,com Maranguab,Furto,1,SSP-RS
 2025,4304630,Capão da Canoa,com Maranguab,Furto de veículo,1,SSP-RS
 2025,4304630,Capão da Canoa,cond Dubai,Ameaça,1,SSP-RS
@@ -8586,7 +8578,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4304705,Carazinho,Cantares,Lesão corporal,1,SSP-RS
 2025,4304705,Carazinho,Capão Leão,Estelionato,1,SSP-RS
 2025,4304705,Carazinho,Carazinho,Homicídio doloso,1,SSP-RS
-2025,4304705,Carazinho,Casa 24,Lesão corporal,1,SSP-RS
 2025,4304705,Carazinho,Central,Ameaça,6,SSP-RS
 2025,4304705,Carazinho,Central,Descumprimento de medida protetiva,1,SSP-RS
 2025,4304705,Carazinho,Central,Estelionato,9,SSP-RS
@@ -8930,7 +8921,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4304705,Carazinho,Wincler,Furto de veículo,1,SSP-RS
 2025,4304705,Carazinho,Xv Novembro,Estelionato,1,SSP-RS
 2025,4304705,Carazinho,Zona Rural,Ameaça,1,SSP-RS
-2025,4304705,Carazinho,ap 401,Estelionato,1,SSP-RS
 2025,4304705,Carazinho,colonia saudades,Furto,1,SSP-RS
 2025,4304705,Carazinho,loef,Estelionato,1,SSP-RS
 2025,4304713,Caraá,Alto Pedra Branca,Estelionato,1,SSP-RS
@@ -11651,7 +11641,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4305959,Cotiporã,Sag. Cor. De Jesus,Furto,1,SSP-RS
 2025,4305959,Cotiporã,Santo Antonio,Ameaça,1,SSP-RS
 2025,4305959,Cotiporã,São Caetano,Furto,1,SSP-RS
-2025,4305975,Coxilha,Ao Lado Casa N° 190,Ameaça,1,SSP-RS
 2025,4305975,Coxilha,Bairro Dos Trabalhad,Ameaça,1,SSP-RS
 2025,4305975,Coxilha,Bairrotrabalhadores,Ameaça,1,SSP-RS
 2025,4305975,Coxilha,Centro,Ameaça,13,SSP-RS
@@ -13316,7 +13305,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4306809,Encantado,Barra dos Costi,Estelionato,1,SSP-RS
 2025,4306809,Encantado,Barra dos Costi,Furto,1,SSP-RS
 2025,4306809,Encantado,Barra dos Costi,Perseguição,1,SSP-RS
-2025,4306809,Encantado,Bl 03 ap 402 - Jacar,Ameaça,1,SSP-RS
 2025,4306809,Encantado,Boate Elevee,Ameaça,1,SSP-RS
 2025,4306809,Encantado,Centro,Ameaça,47,SSP-RS
 2025,4306809,Encantado,Centro,Descumprimento de medida protetiva,6,SSP-RS
@@ -14420,7 +14408,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4307401,Esmeralda,Vila Regina,Ameaça,1,SSP-RS
 2025,4307401,Esmeralda,Vl Regina,Violência psicológica contra a mulher,1,SSP-RS
 2025,4307401,Esmeralda,Zona Rural,Estelionato,1,SSP-RS
-2025,4307450,Esperança do Sul,Casa 02,Ameaça,1,SSP-RS
 2025,4307450,Esperança do Sul,Centro,Ameaça,3,SSP-RS
 2025,4307450,Esperança do Sul,Centro,Estelionato,6,SSP-RS
 2025,4307450,Esperança do Sul,Centro,Estupro de vulnerável,1,SSP-RS
@@ -14683,7 +14670,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4307708,Esteio,Navegantes,Extorsão,1,SSP-RS
 2025,4307708,Esteio,Navegantes,Furto,1,SSP-RS
 2025,4307708,Esteio,Navegantes,Tráfico de drogas,3,SSP-RS
-2025,4307708,Esteio,Navegantes - Ap 101,Estelionato,1,SSP-RS
 2025,4307708,Esteio,Niterói,Ameaça,1,SSP-RS
 2025,4307708,Esteio,Niterói,Furto,1,SSP-RS
 2025,4307708,Esteio,Nova Sapucaia,Estelionato,1,SSP-RS
@@ -18307,7 +18293,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4309258,Guabiju,Interior,Violência psicológica contra a mulher,1,SSP-RS
 2025,4309407,Guaporé,0,Ameaça,2,SSP-RS
 2025,4309407,Guaporé,0,Estelionato,1,SSP-RS
-2025,4309407,Guaporé,Ap 202,Lesão corporal,1,SSP-RS
 2025,4309407,Guaporé,Aparecida,Ameaça,3,SSP-RS
 2025,4309407,Guaporé,Aparecida,Estelionato,1,SSP-RS
 2025,4309407,Guaporé,Aparecida,Lesão corporal,1,SSP-RS
@@ -28757,10 +28742,8 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4314407,Pelotas,Zona Rural,Estelionato,2,SSP-RS
 2025,4314407,Pelotas,Zona Rural,Furto,1,SSP-RS
 2025,4314407,Pelotas,Zona Rural,Violência psicológica contra a mulher,1,SSP-RS
-2025,4314407,Pelotas,ap 10 Lindoia,Furto,1,SSP-RS
 2025,4314407,Pelotas,apo 204,Descumprimento de medida protetiva,1,SSP-RS
 2025,4314407,Pelotas,assentamento herdeir,Descumprimento de medida protetiva,1,SSP-RS
-2025,4314407,Pelotas,"bloco N, AP203",Tráfico de drogas,1,SSP-RS
 2025,4314407,Pelotas,colonia pycrespo,Ameaça,1,SSP-RS
 2025,4314407,Pelotas,continuaçao bachini,Ameaça,1,SSP-RS
 2025,4314407,Pelotas,gabiroba,Ameaça,1,SSP-RS
@@ -31588,7 +31571,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4315602,Rio Grande,América,Tráfico de drogas,3,SSP-RS
 2025,4315602,Rio Grande,América,Violência psicológica contra a mulher,1,SSP-RS
 2025,4315602,Rio Grande,Antiga Vila Dos Pesc,Furto,1,SSP-RS
-2025,4315602,Rio Grande,Ao Lado Da Casa 99,Furto,1,SSP-RS
 2025,4315602,Rio Grande,Areal,Furto,1,SSP-RS
 2025,4315602,Rio Grande,Arraial,Estelionato,1,SSP-RS
 2025,4315602,Rio Grande,Arraial,Furto,1,SSP-RS
@@ -32489,7 +32471,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4315602,Rio Grande,Zona Portuário,Furto,1,SSP-RS
 2025,4315602,Rio Grande,Zona Rural,Estelionato,1,SSP-RS
 2025,4315602,Rio Grande,antiga rua do riacho,Descumprimento de medida protetiva,1,SSP-RS
-2025,4315602,Rio Grande,apto 201,Estelionato,1,SSP-RS
 2025,4315602,Rio Grande,bl F - Cidade nova,Lesão corporal,1,SSP-RS
 2025,4315602,Rio Grande,"br471, km 05",Furto,1,SSP-RS
 2025,4315602,Rio Grande,bucos,Ameaça,1,SSP-RS
@@ -34898,7 +34879,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4316907,Santa Maria,Alto da Colina,Estelionato,3,SSP-RS
 2025,4316907,Santa Maria,Alto da Colina,Furto,1,SSP-RS
 2025,4316907,Santa Maria,Anchieta,Furto,1,SSP-RS
-2025,4316907,Santa Maria,"Ap 101, Caturrita",Ameaça,1,SSP-RS
 2025,4316907,Santa Maria,Arco Iris,Ameaça,3,SSP-RS
 2025,4316907,Santa Maria,Arenal,Furto,3,SSP-RS
 2025,4316907,Santa Maria,Arroio Grande,Estelionato,1,SSP-RS
@@ -35844,7 +35824,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4316907,Santa Maria,T Neves,Perseguição,1,SSP-RS
 2025,4316907,Santa Maria,T Neves,Violência psicológica contra a mulher,1,SSP-RS
 2025,4316907,Santa Maria,"T Neves, Bloco B2",Ameaça,1,SSP-RS
-2025,4316907,Santa Maria,"T. Neves, casa 21",Estelionato,1,SSP-RS
 2025,4316907,Santa Maria,Tancredo Neves,Ameaça,72,SSP-RS
 2025,4316907,Santa Maria,Tancredo Neves,Descumprimento de medida protetiva,16,SSP-RS
 2025,4316907,Santa Maria,Tancredo Neves,Estelionato,97,SSP-RS
@@ -35935,7 +35914,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4316907,Santa Maria,Zilda Arns,Ameaça,2,SSP-RS
 2025,4316907,Santa Maria,Zona Rural,Furto,1,SSP-RS
 2025,4316907,Santa Maria,Zoona Rural,Tráfico de drogas,1,SSP-RS
-2025,4316907,Santa Maria,"bloco L, apto 446",Ameaça,1,SSP-RS
 2025,4316907,Santa Maria,colonia grapia,Ameaça,1,SSP-RS
 2025,4316907,Santa Maria,das Tropas,Descumprimento de medida protetiva,1,SSP-RS
 2025,4316907,Santa Maria,j1 - ARCO VERDE,Estupro,1,SSP-RS
@@ -36765,7 +36743,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4317400,Santiago,Zamperetti,Perseguição,1,SSP-RS
 2025,4317400,Santiago,Zamperetti,Tráfico de drogas,1,SSP-RS
 2025,4317400,Santiago,Zona Rural,Furto,1,SSP-RS
-2025,4317400,Santiago,ap4,Ameaça,1,SSP-RS
 2025,4317608,Santo Antônio da Patrulha,1° Distrito,Ameaça,1,SSP-RS
 2025,4317608,Santo Antônio da Patrulha,2 distrito,Estupro de vulnerável,1,SSP-RS
 2025,4317608,Santo Antônio da Patrulha,3° Distrito,Furto,1,SSP-RS
@@ -37383,7 +37360,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4317509,Santo Ângelo,Alvorada,Ameaça,3,SSP-RS
 2025,4317509,Santo Ângelo,Anel Rodoviário,Furto,1,SSP-RS
 2025,4317509,Santo Ângelo,Anel Rodoviário,Furto de veículo,1,SSP-RS
-2025,4317509,Santo Ângelo,Ap01,Ameaça,1,SSP-RS
 2025,4317509,Santo Ângelo,Assistencial Braga,Ameaça,3,SSP-RS
 2025,4317509,Santo Ângelo,Assistencial Braga,Descumprimento de medida protetiva,2,SSP-RS
 2025,4317509,Santo Ângelo,Assistencial Braga,Estelionato,1,SSP-RS
@@ -38190,7 +38166,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4319901,Sapiranga,Vôo Livre,Violência psicológica contra a mulher,2,SSP-RS
 2025,4319901,Sapiranga,Zona Rural,Ameaça,2,SSP-RS
 2025,4320008,Sapucaia do Sul,143,Furto,1,SSP-RS
-2025,4320008,Sapucaia do Sul,Ap402,Ameaça,1,SSP-RS
 2025,4320008,Sapucaia do Sul,Bairro Zoologico,Ameaça,3,SSP-RS
 2025,4320008,Sapucaia do Sul,Bairro Zoologico,Descumprimento de medida protetiva,1,SSP-RS
 2025,4320008,Sapucaia do Sul,Bairro Zoologico,Estelionato,2,SSP-RS
@@ -39709,7 +39684,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4318002,São Borja,Várzea,Tráfico de drogas,9,SSP-RS
 2025,4318002,São Borja,Várzea,Violência psicológica contra a mulher,2,SSP-RS
 2025,4318002,São Borja,ao lado usina,Furto,1,SSP-RS
-2025,4318002,São Borja,apto 304,Tráfico de drogas,1,SSP-RS
 2025,4318002,São Borja,frente à CORSAN,Furto,1,SSP-RS
 2025,4318002,São Borja,interior/ proximo,Furto,1,SSP-RS
 2025,4318002,São Borja,prox ponte internaci,Lesão corporal,1,SSP-RS
@@ -40962,7 +40936,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4318432,São João do Polêsine,Vila Nova São Lucas,Descumprimento de medida protetiva,1,SSP-RS
 2025,4318432,São João do Polêsine,Vila Nova São Lucas,Estupro de vulnerável,2,SSP-RS
 2025,4318432,São João do Polêsine,Vila Nova São Lucas,Lesão corporal,1,SSP-RS
-2025,4318705,São Leopoldo,Ap.404 Stos. Dumont,Descumprimento de medida protetiva,1,SSP-RS
 2025,4318705,São Leopoldo,Arrio Da Manteiga,Ameaça,1,SSP-RS
 2025,4318705,São Leopoldo,Arroio Da Mantega,Estelionato,1,SSP-RS
 2025,4318705,São Leopoldo,Arroio da Manteiga,Ameaça,160,SSP-RS
@@ -41366,8 +41339,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4318705,São Leopoldo,Vila Nova,Ameaça,1,SSP-RS
 2025,4318705,São Leopoldo,Vila Suica,Furto,1,SSP-RS
 2025,4318705,São Leopoldo,antonio leite,Ameaça,1,SSP-RS
-2025,4318705,São Leopoldo,ap 401 Sao Miguel,Ameaça,1,SSP-RS
-2025,4318705,São Leopoldo,ap 401 Sao Miguel,Violência psicológica contra a mulher,1,SSP-RS
 2025,4318705,São Leopoldo,bloco 1571 sao migue,Perseguição,1,SSP-RS
 2025,4318705,São Leopoldo,centro-gal sperb,Estelionato,1,SSP-RS
 2025,4318705,São Leopoldo,estacao trensurb sao,Furto,1,SSP-RS
@@ -44405,7 +44376,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4321600,Tramandaí,Aldeia da Lagoa,Estelionato,3,SSP-RS
 2025,4321600,Tramandaí,Aldeia da Lagoa,Furto,1,SSP-RS
 2025,4321600,Tramandaí,Aldeia da Lagoa,Lesão corporal,2,SSP-RS
-2025,4321600,Tramandaí,Ao lado do nº 4228,Furto,1,SSP-RS
 2025,4321600,Tramandaí,Bairro Indianópolis,Furto,1,SSP-RS
 2025,4321600,Tramandaí,Bairro Petrobras,Estelionato,1,SSP-RS
 2025,4321600,Tramandaí,Bairro Petrobras,Lesão corporal,1,SSP-RS
@@ -46981,7 +46951,6 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4322608,Venâncio Aires,Bl 05 - Bela Vista,Violência psicológica contra a mulher,1,SSP-RS
 2025,4322608,Venâncio Aires,Bl 07,Ameaça,1,SSP-RS
 2025,4322608,Venâncio Aires,Bl C - Centro,Ameaça,1,SSP-RS
-2025,4322608,Venâncio Aires,Bloco 15 Apto 304,Ameaça,1,SSP-RS
 2025,4322608,Venâncio Aires,Brands,Ameaça,8,SSP-RS
 2025,4322608,Venâncio Aires,Brands,Estelionato,3,SSP-RS
 2025,4322608,Venâncio Aires,Brands,Estupro de vulnerável,1,SSP-RS
