@@ -1,0 +1,235 @@
+ano,codigo,area,bairro,crime,total,fonte
+2021,3300100,Angra dos Reis,Areal,Tentativa de feminicídio,2,ISP-RJ
+2021,3300100,Angra dos Reis,Banqueta,Tentativa de feminicídio,1,ISP-RJ
+2021,3300100,Angra dos Reis,Bracui,Feminicídio,3,ISP-RJ
+2021,3300100,Angra dos Reis,Frade,Tentativa de feminicídio,1,ISP-RJ
+2021,3300100,Angra dos Reis,Santa Rita do Bracui,Tentativa de feminicídio,1,ISP-RJ
+2021,3300209,Araruama,Parque Mataruna,Tentativa de feminicídio,1,ISP-RJ
+2021,3300209,Araruama,Praia Seca,Tentativa de feminicídio,1,ISP-RJ
+2021,3300233,Armação dos Búzios,Jose Goncalves,Tentativa de feminicídio,1,ISP-RJ
+2021,3300407,Barra Mansa,Santa Izabel,Tentativa de feminicídio,1,ISP-RJ
+2021,3300407,Barra Mansa,Sao Francisco de Assis,Feminicídio,1,ISP-RJ
+2021,3300308,Barra do Piraí,Belvedere da Taquara,Tentativa de feminicídio,1,ISP-RJ
+2021,3300308,Barra do Piraí,Centro,Feminicídio,1,ISP-RJ
+2021,3300308,Barra do Piraí,Morro da Gama,Tentativa de feminicídio,1,ISP-RJ
+2021,3300308,Barra do Piraí,Muqueca,Tentativa de feminicídio,1,ISP-RJ
+2021,3300308,Barra do Piraí,Nossa Senhora de Santana,Tentativa de feminicídio,2,ISP-RJ
+2021,3300456,Belford Roxo,Itaipu,Feminicídio,1,ISP-RJ
+2021,3300456,Belford Roxo,Jardim Patricia,Tentativa de feminicídio,1,ISP-RJ
+2021,3300456,Belford Roxo,Nova Aurora,Feminicídio,1,ISP-RJ
+2021,3300704,Cabo Frio,Aquarius,Tentativa de feminicídio,2,ISP-RJ
+2021,3300704,Cabo Frio,Celula Mater,Feminicídio,1,ISP-RJ
+2021,3300704,Cabo Frio,Celula Mater,Tentativa de feminicídio,1,ISP-RJ
+2021,3300704,Cabo Frio,Jacare,Tentativa de feminicídio,3,ISP-RJ
+2021,3300704,Cabo Frio,Monte Alegre,Tentativa de feminicídio,1,ISP-RJ
+2021,3300704,Cabo Frio,Vila do Sol,Tentativa de feminicídio,2,ISP-RJ
+2021,3300803,Cachoeiras de Macacu,Japuiba,Tentativa de feminicídio,1,ISP-RJ
+2021,3300803,Cachoeiras de Macacu,Parque Ribeira,Feminicídio,1,ISP-RJ
+2021,3301009,Campos dos Goytacazes,Custodopolis,Feminicídio,1,ISP-RJ
+2021,3301009,Campos dos Goytacazes,Parque Alvorada,Tentativa de feminicídio,1,ISP-RJ
+2021,3301009,Campos dos Goytacazes,Parque Leopoldina,Tentativa de feminicídio,2,ISP-RJ
+2021,3301009,Campos dos Goytacazes,Parque Novo Jockey,Tentativa de feminicídio,1,ISP-RJ
+2021,3301009,Campos dos Goytacazes,Santa Rosa,Feminicídio,1,ISP-RJ
+2021,3301009,Campos dos Goytacazes,Santa Rosa,Tentativa de feminicídio,1,ISP-RJ
+2021,3301009,Campos dos Goytacazes,Travessao de Campos Km 13,Tentativa de feminicídio,1,ISP-RJ
+2021,3301157,Cardoso Moreira,Praca Tiradentes,Tentativa de feminicídio,1,ISP-RJ
+2021,3301207,Carmo,Morro do Estado,Tentativa de feminicídio,1,ISP-RJ
+2021,3301306,Casimiro de Abreu,BNH,Tentativa de feminicídio,1,ISP-RJ
+2021,3301306,Casimiro de Abreu,Centro,Feminicídio,1,ISP-RJ
+2021,3301405,Conceição de Macabu,Paraiso,Feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Aliado- Parque Indepencia- Pro,Tentativa de feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,"Bairro Olimpo, Xerem",Tentativa de feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Chacaras Rio-Petropolis,Feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Engenho do Porto,Tentativa de feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Figueira,Tentativa de feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Fonseca,Tentativa de feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Jadim Primavera,Feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Jardim Anhanga,Feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Jardim Anhanga,Tentativa de feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Jardim Balneario Ana Clara,Tentativa de feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Jardim Gramacho,Tentativa de feminicídio,4,ISP-RJ
+2021,3301702,Duque de Caxias,Jardim Iris,Tentativa de feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Jardim Primavera,Tentativa de feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Morabi,Tentativa de feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Nossa Senhora do Carmo,Tentativa de feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Nova Campinas,Feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Parque Esperanca,Tentativa de feminicídio,3,ISP-RJ
+2021,3301702,Duque de Caxias,Parque Felicidade,Tentativa de feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Parque Xerem,Feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Santo Antonio,Tentativa de feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Saracuruna,Tentativa de feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Sarapui,Tentativa de feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Vila Leopoldina,Tentativa de feminicídio,4,ISP-RJ
+2021,3301702,Duque de Caxias,Vila Santo Antonio,Tentativa de feminicídio,1,ISP-RJ
+2021,3301702,Duque de Caxias,Xerem,Tentativa de feminicídio,1,ISP-RJ
+2021,3301801,Engenheiro Paulo de Frontin,Morro Azul,Feminicídio,1,ISP-RJ
+2021,3301801,Engenheiro Paulo de Frontin,Morro Azul,Tentativa de feminicídio,1,ISP-RJ
+2021,3301850,Guapimirim,Parada Ideal,Tentativa de feminicídio,1,ISP-RJ
+2021,3301900,Itaboraí,Apolo II (Manilha),Tentativa de feminicídio,1,ISP-RJ
+2021,3301900,Itaboraí,Manilha,Feminicídio,1,ISP-RJ
+2021,3301900,Itaboraí,Manilha,Tentativa de feminicídio,1,ISP-RJ
+2021,3301900,Itaboraí,Marambaia,Feminicídio,1,ISP-RJ
+2021,3301900,Itaboraí,Retiro Sao Joaquim,Tentativa de feminicídio,1,ISP-RJ
+2021,3301900,Itaboraí,Vila Brasil (Manilha),Tentativa de feminicídio,1,ISP-RJ
+2021,3302007,Itaguaí,Engenho,Feminicídio,1,ISP-RJ
+2021,3302007,Itaguaí,Itaguai,Feminicídio,1,ISP-RJ
+2021,3302007,Itaguaí,Ponte Preta,Tentativa de feminicídio,1,ISP-RJ
+2021,3302007,Itaguaí,Vila Ibirapitanga,Tentativa de feminicídio,1,ISP-RJ
+2021,3302205,Itaperuna,Sao Francisco,Tentativa de feminicídio,1,ISP-RJ
+2021,3302205,Itaperuna,Sao Joaquim,Tentativa de feminicídio,1,ISP-RJ
+2021,3302254,Itatiaia,Maromba,Tentativa de feminicídio,1,ISP-RJ
+2021,3302254,Itatiaia,Vila Florida,Tentativa de feminicídio,1,ISP-RJ
+2021,3302270,Japeri,Centro,Tentativa de feminicídio,1,ISP-RJ
+2021,3302270,Japeri,Japeri,Tentativa de feminicídio,1,ISP-RJ
+2021,3302403,Macaé,Ajuda de Baixo,Tentativa de feminicídio,1,ISP-RJ
+2021,3302403,Macaé,Botafogo,Tentativa de feminicídio,1,ISP-RJ
+2021,3302403,Macaé,Visconde de Araujo,Tentativa de feminicídio,1,ISP-RJ
+2021,3302502,Magé,BNH,Tentativa de feminicídio,1,ISP-RJ
+2021,3302502,Magé,Buraco da Onca,Tentativa de feminicídio,1,ISP-RJ
+2021,3302502,Magé,Cidade Horacio,Tentativa de feminicídio,1,ISP-RJ
+2021,3302502,Magé,Fragoso,Feminicídio,1,ISP-RJ
+2021,3302502,Magé,Parque Sao Jorge,Tentativa de feminicídio,1,ISP-RJ
+2021,3302502,Magé,Piabeta,Tentativa de feminicídio,1,ISP-RJ
+2021,3302502,Magé,Sertao,Tentativa de feminicídio,1,ISP-RJ
+2021,3302601,Mangaratiba,Ribeira - Centro,Tentativa de feminicídio,1,ISP-RJ
+2021,3302700,Maricá,Jacaroa,Feminicídio,1,ISP-RJ
+2021,3303302,Niterói,Barreto,Tentativa de feminicídio,1,ISP-RJ
+2021,3303302,Niterói,Caramujo,Tentativa de feminicídio,2,ISP-RJ
+2021,3303302,Niterói,Centro,Tentativa de feminicídio,1,ISP-RJ
+2021,3303302,Niterói,Charitas,Tentativa de feminicídio,1,ISP-RJ
+2021,3303302,Niterói,Fonseca,Tentativa de feminicídio,1,ISP-RJ
+2021,3303302,Niterói,Piratininga,Tentativa de feminicídio,1,ISP-RJ
+2021,3303401,Nova Friburgo,Conego,Feminicídio,2,ISP-RJ
+2021,3303401,Nova Friburgo,Fazenda Laje,Tentativa de feminicídio,1,ISP-RJ
+2021,3303401,Nova Friburgo,Rui Sanglard,Feminicídio,1,ISP-RJ
+2021,3303401,Nova Friburgo,Sao Geraldo,Tentativa de feminicídio,1,ISP-RJ
+2021,3303500,Nova Iguaçu,Comendador Soares,Tentativa de feminicídio,4,ISP-RJ
+2021,3303500,Nova Iguaçu,Jardim Palmares,Tentativa de feminicídio,1,ISP-RJ
+2021,3303500,Nova Iguaçu,Jardim Pernambuco,Tentativa de feminicídio,2,ISP-RJ
+2021,3303500,Nova Iguaçu,Marapicu,Tentativa de feminicídio,1,ISP-RJ
+2021,3303500,Nova Iguaçu,Moqueta,Tentativa de feminicídio,1,ISP-RJ
+2021,3303500,Nova Iguaçu,Nova America,Tentativa de feminicídio,1,ISP-RJ
+2021,3303500,Nova Iguaçu,Palhada,Tentativa de feminicídio,2,ISP-RJ
+2021,3303500,Nova Iguaçu,Santa Rita,Tentativa de feminicídio,2,ISP-RJ
+2021,3303500,Nova Iguaçu,Valverde,Tentativa de feminicídio,1,ISP-RJ
+2021,3303609,Paracambi,Guarajuba,Tentativa de feminicídio,1,ISP-RJ
+2021,3303807,Paraty,Condado,Feminicídio,1,ISP-RJ
+2021,3303807,Paraty,Pantanal,Feminicídio,1,ISP-RJ
+2021,3303807,Paraty,Pantanal,Tentativa de feminicídio,1,ISP-RJ
+2021,3303708,Paraíba do Sul,Bela Vista,Tentativa de feminicídio,1,ISP-RJ
+2021,3303708,Paraíba do Sul,Retiro,Tentativa de feminicídio,1,ISP-RJ
+2021,3303906,Petrópolis,Alto da Serra,Tentativa de feminicídio,1,ISP-RJ
+2021,3303906,Petrópolis,Independencia,Feminicídio,1,ISP-RJ
+2021,3303906,Petrópolis,Mosela,Feminicídio,1,ISP-RJ
+2021,3303906,Petrópolis,Sao Sebastiao,Feminicídio,1,ISP-RJ
+2021,3303906,Petrópolis,Valparaiso,Feminicídio,1,ISP-RJ
+2021,3304102,Porciúncula,Santo Antonio,Tentativa de feminicídio,1,ISP-RJ
+2021,3304110,Porto Real,Parque Mariana,Tentativa de feminicídio,1,ISP-RJ
+2021,3304144,Queimados,Nova Cidade,Feminicídio,1,ISP-RJ
+2021,3304144,Queimados,Sao Manoel,Feminicídio,1,ISP-RJ
+2021,3304144,Queimados,Vila Avante,Tentativa de feminicídio,1,ISP-RJ
+2021,3304144,Queimados,Vila Gomes,Tentativa de feminicídio,1,ISP-RJ
+2021,3304144,Queimados,Vila do Tingua,Tentativa de feminicídio,1,ISP-RJ
+2021,3304300,Rio Bonito,Boqueirao,Feminicídio,1,ISP-RJ
+2021,3304300,Rio Bonito,Bosque Clube - Bela Vista,Tentativa de feminicídio,1,ISP-RJ
+2021,3304508,Rio das Flores,Manoel Duarte,Tentativa de feminicídio,1,ISP-RJ
+2021,3304524,Rio das Ostras,Ancora,Tentativa de feminicídio,2,ISP-RJ
+2021,3304524,Rio das Ostras,Enseada das Gaivotas,Tentativa de feminicídio,1,ISP-RJ
+2021,3304524,Rio das Ostras,Lagoa,Feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Acari,Tentativa de feminicídio,2,ISP-RJ
+2021,3304557,Rio de Janeiro,Anchieta,Tentativa de feminicídio,3,ISP-RJ
+2021,3304557,Rio de Janeiro,Anil,Feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Anil,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Bangu,Feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Bangu,Tentativa de feminicídio,2,ISP-RJ
+2021,3304557,Rio de Janeiro,Barra da Tijuca,Tentativa de feminicídio,2,ISP-RJ
+2021,3304557,Rio de Janeiro,Barros Filho,Feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Bonsucesso,Feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Bonsucesso,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Bras de Pina,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Campo Grande,Feminicídio,3,ISP-RJ
+2021,3304557,Rio de Janeiro,Campo Grande,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Catiri,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Cavalcante,Feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Centro,Feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Centro,Tentativa de feminicídio,3,ISP-RJ
+2021,3304557,Rio de Janeiro,Cidade de Deus,Feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Coelho Neto,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Copacabana,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Cosmos,Feminicídio,2,ISP-RJ
+2021,3304557,Rio de Janeiro,Curicica,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Flamengo,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Grajau,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Guaratiba,Feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Guaratiba,Tentativa de feminicídio,3,ISP-RJ
+2021,3304557,Rio de Janeiro,Inhoaiba,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Jacare,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Jacarepagua,Tentativa de feminicídio,2,ISP-RJ
+2021,3304557,Rio de Janeiro,Jardim America,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Jardim Carioca,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Jardim Sulacap,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Leblon,Tentativa de feminicídio,2,ISP-RJ
+2021,3304557,Rio de Janeiro,Mangueiral - Campo Grande,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Marechal Hermes,Tentativa de feminicídio,2,ISP-RJ
+2021,3304557,Rio de Janeiro,Nova Sepetiba,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Olaria,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Parque Anchieta,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Pavuna,Tentativa de feminicídio,2,ISP-RJ
+2021,3304557,Rio de Janeiro,Pechincha,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Penha,Feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Penha,Tentativa de feminicídio,2,ISP-RJ
+2021,3304557,Rio de Janeiro,Piraque - Guariatba,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Praca Seca,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Ramos,Tentativa de feminicídio,2,ISP-RJ
+2021,3304557,Rio de Janeiro,Realengo,Feminicídio,3,ISP-RJ
+2021,3304557,Rio de Janeiro,Realengo,Tentativa de feminicídio,2,ISP-RJ
+2021,3304557,Rio de Janeiro,Recreio dos Bandeirantes,Tentativa de feminicídio,3,ISP-RJ
+2021,3304557,Rio de Janeiro,Rio Comprido,Tentativa de feminicídio,3,ISP-RJ
+2021,3304557,Rio de Janeiro,Rio das Pedras,Feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Rocha,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Santa Cruz,Feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Santa Cruz,Tentativa de feminicídio,6,ISP-RJ
+2021,3304557,Rio de Janeiro,Sao Cristovao,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Sepetiba,Tentativa de feminicídio,3,ISP-RJ
+2021,3304557,Rio de Janeiro,Tanque,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Taquara,Tentativa de feminicídio,5,ISP-RJ
+2021,3304557,Rio de Janeiro,Tijuca,Tentativa de feminicídio,3,ISP-RJ
+2021,3304557,Rio de Janeiro,Vargem Pequena,Tentativa de feminicídio,1,ISP-RJ
+2021,3304557,Rio de Janeiro,Vila do Joao - Complexo da Mar,Feminicídio,1,ISP-RJ
+2021,3305505,Saquarema,Itaunas,Tentativa de feminicídio,1,ISP-RJ
+2021,3305554,Seropédica,Campo Lindo,Feminicídio,1,ISP-RJ
+2021,3305554,Seropédica,Campo Lindo,Tentativa de feminicídio,2,ISP-RJ
+2021,3304805,São Fidélis,Penedo - Zona Rural,Feminicídio,1,ISP-RJ
+2021,3304904,São Gonçalo,Almerinda,Tentativa de feminicídio,1,ISP-RJ
+2021,3304904,São Gonçalo,Brasilandia,Tentativa de feminicídio,1,ISP-RJ
+2021,3304904,São Gonçalo,Eliane,Tentativa de feminicídio,1,ISP-RJ
+2021,3304904,São Gonçalo,Guaxindiba,Feminicídio,1,ISP-RJ
+2021,3304904,São Gonçalo,Joquei,Feminicídio,1,ISP-RJ
+2021,3304904,São Gonçalo,Mutondo,Tentativa de feminicídio,1,ISP-RJ
+2021,3304904,São Gonçalo,Mutuaguacu,Feminicídio,1,ISP-RJ
+2021,3304904,São Gonçalo,Vista Alegre,Feminicídio,1,ISP-RJ
+2021,3305158,São José do Vale do Rio Preto,Camboata,Tentativa de feminicídio,1,ISP-RJ
+2021,3305109,São João de Meriti,Centro,Tentativa de feminicídio,1,ISP-RJ
+2021,3305109,São João de Meriti,Jardim Jose Bonifacio,Tentativa de feminicídio,1,ISP-RJ
+2021,3305109,São João de Meriti,Parque Alian,Feminicídio,1,ISP-RJ
+2021,3305109,São João de Meriti,Vila Santa Rita,Tentativa de feminicídio,1,ISP-RJ
+2021,3305109,São João de Meriti,Vila Tiradentes,Tentativa de feminicídio,3,ISP-RJ
+2021,3305109,São João de Meriti,Vilar dos Teles,Feminicídio,1,ISP-RJ
+2021,3305109,São João de Meriti,Vilar dos Teles,Tentativa de feminicídio,5,ISP-RJ
+2021,3305208,São Pedro da Aldeia,Flexeira,Feminicídio,1,ISP-RJ
+2021,3305752,Tanguá,Posse,Feminicídio,1,ISP-RJ
+2021,3305802,Teresópolis,Barra do Imbui,Feminicídio,1,ISP-RJ
+2021,3305802,Teresópolis,Barra do Imbui,Tentativa de feminicídio,1,ISP-RJ
+2021,3305802,Teresópolis,Barroso,Tentativa de feminicídio,2,ISP-RJ
+2021,3305802,Teresópolis,Prata,Tentativa de feminicídio,1,ISP-RJ
+2021,3305802,Teresópolis,Varzea,Tentativa de feminicídio,1,ISP-RJ
+2021,3306008,Três Rios,Cantagalo,Feminicídio,1,ISP-RJ
+2021,3306008,Três Rios,Centro,Feminicídio,1,ISP-RJ
+2021,3306008,Três Rios,Habitat Novo,Tentativa de feminicídio,1,ISP-RJ
+2021,3306008,Três Rios,Ponto Azul,Tentativa de feminicídio,1,ISP-RJ
+2021,3306206,Vassouras,Esquina da Alegria,Tentativa de feminicídio,2,ISP-RJ
+2021,3306305,Volta Redonda,Aero Clube,Feminicídio,1,ISP-RJ
+2021,3306305,Volta Redonda,Conforto,Tentativa de feminicídio,1,ISP-RJ
+2021,3306305,Volta Redonda,Santa Cruz,Tentativa de feminicídio,1,ISP-RJ
+2021,3306305,Volta Redonda,Vila Americana,Feminicídio,1,ISP-RJ
+2021,3306305,Volta Redonda,Volta Grande II,Tentativa de feminicídio,1,ISP-RJ

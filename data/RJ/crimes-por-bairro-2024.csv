@@ -1,0 +1,359 @@
+ano,codigo,area,bairro,crime,total,fonte
+2024,3300100,Angra dos Reis,Boa Vista - Parque Mambucaba,Feminicídio,1,ISP-RJ
+2024,3300100,Angra dos Reis,Campo Belo II,Tentativa de feminicídio,2,ISP-RJ
+2024,3300100,Angra dos Reis,Centro,Tentativa de feminicídio,1,ISP-RJ
+2024,3300100,Angra dos Reis,Encruzo da Enseada,Tentativa de feminicídio,1,ISP-RJ
+2024,3300100,Angra dos Reis,Frade,Feminicídio,1,ISP-RJ
+2024,3300100,Angra dos Reis,Japuiba,Tentativa de feminicídio,1,ISP-RJ
+2024,3300100,Angra dos Reis,Morro do Abel,Tentativa de feminicídio,1,ISP-RJ
+2024,3300100,Angra dos Reis,Morro do Santo Antonio,Tentativa de feminicídio,2,ISP-RJ
+2024,3300100,Angra dos Reis,Village,Tentativa de feminicídio,1,ISP-RJ
+2024,3300159,Aperibé,Porto das Barcas,Tentativa de feminicídio,1,ISP-RJ
+2024,3300209,Araruama,Centro,Feminicídio,1,ISP-RJ
+2024,3300209,Araruama,Itatiquara,Tentativa de feminicídio,1,ISP-RJ
+2024,3300209,Araruama,Outeiro,Tentativa de feminicídio,1,ISP-RJ
+2024,3300209,Araruama,Parati - Novo Horizonte,Tentativa de feminicídio,1,ISP-RJ
+2024,3300258,Arraial do Cabo,Canaa,Tentativa de feminicídio,1,ISP-RJ
+2024,3300258,Arraial do Cabo,Vila Canaa,Tentativa de feminicídio,1,ISP-RJ
+2024,3300407,Barra Mansa,Goiabal,Tentativa de feminicídio,1,ISP-RJ
+2024,3300407,Barra Mansa,Morada do Vale,Tentativa de feminicídio,1,ISP-RJ
+2024,3300407,Barra Mansa,Rialto,Tentativa de feminicídio,1,ISP-RJ
+2024,3300407,Barra Mansa,Roselandia,Tentativa de feminicídio,1,ISP-RJ
+2024,3300308,Barra do Piraí,Santo Antonio,Tentativa de feminicídio,1,ISP-RJ
+2024,3300456,Belford Roxo,Andrade Araujo,Tentativa de feminicídio,1,ISP-RJ
+2024,3300456,Belford Roxo,Heliopolis,Feminicídio,1,ISP-RJ
+2024,3300456,Belford Roxo,Heliopolis,Tentativa de feminicídio,1,ISP-RJ
+2024,3300456,Belford Roxo,Jardim Bom Pastor,Feminicídio,1,ISP-RJ
+2024,3300456,Belford Roxo,Jardim Limeira,Tentativa de feminicídio,1,ISP-RJ
+2024,3300456,Belford Roxo,Jardim Patricia,Tentativa de feminicídio,1,ISP-RJ
+2024,3300456,Belford Roxo,Jardim Sao Francisco,Feminicídio,1,ISP-RJ
+2024,3300456,Belford Roxo,Jardim Sao Francisco,Tentativa de feminicídio,1,ISP-RJ
+2024,3300456,Belford Roxo,Jardim Xavantes,Tentativa de feminicídio,1,ISP-RJ
+2024,3300456,Belford Roxo,Parque Roseiral,Tentativa de feminicídio,1,ISP-RJ
+2024,3300456,Belford Roxo,Parque Sao Bernardo,Feminicídio,1,ISP-RJ
+2024,3300456,Belford Roxo,Parque Sao Jose,Feminicídio,1,ISP-RJ
+2024,3300456,Belford Roxo,Shangri-La,Tentativa de feminicídio,1,ISP-RJ
+2024,3300456,Belford Roxo,Sublime,Tentativa de feminicídio,1,ISP-RJ
+2024,3300456,Belford Roxo,Vila Entre Rios,Tentativa de feminicídio,2,ISP-RJ
+2024,3300456,Belford Roxo,Vila Heliopolis,Tentativa de feminicídio,1,ISP-RJ
+2024,3300456,Belford Roxo,Vila Santa Teresa,Tentativa de feminicídio,1,ISP-RJ
+2024,3300456,Belford Roxo,Vila Verde,Feminicídio,1,ISP-RJ
+2024,3300456,Belford Roxo,Wona,Feminicídio,1,ISP-RJ
+2024,3300704,Cabo Frio,Braga,Feminicídio,1,ISP-RJ
+2024,3300704,Cabo Frio,Manoel Correa,Tentativa de feminicídio,1,ISP-RJ
+2024,3300704,Cabo Frio,Porto do Carro,Tentativa de feminicídio,1,ISP-RJ
+2024,3300704,Cabo Frio,Rasa,Feminicídio,1,ISP-RJ
+2024,3300704,Cabo Frio,Unamar,Tentativa de feminicídio,1,ISP-RJ
+2024,3300803,Cachoeiras de Macacu,Papucaia,Tentativa de feminicídio,1,ISP-RJ
+2024,3300803,Cachoeiras de Macacu,Rasgo,Tentativa de feminicídio,1,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Amendoeira-Travessao,Tentativa de feminicídio,1,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Caxias de Tocos,Feminicídio,1,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Centro,Tentativa de feminicídio,1,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Donana,Tentativa de feminicídio,1,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Jardim Carioca,Feminicídio,1,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Jardim Flamboyant I,Tentativa de feminicídio,1,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Marrecas,Tentativa de feminicídio,1,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Novo Jockey,Tentativa de feminicídio,1,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Parque Aurora,Tentativa de feminicídio,1,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Parque Cidade Luz,Tentativa de feminicídio,1,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Parque Corrientes,Tentativa de feminicídio,2,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Parque Leopoldina,Tentativa de feminicídio,1,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Parque Niteroi,Tentativa de feminicídio,1,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Parque Quinze de Novembro,Tentativa de feminicídio,1,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Parque Zuza Mota,Tentativa de feminicídio,1,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Rio Preto,Tentativa de feminicídio,1,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Santa Catarina,Tentativa de feminicídio,1,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Tocos,Tentativa de feminicídio,1,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Travessao,Tentativa de feminicídio,2,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Travessao (Arraial),Feminicídio,1,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Travessao de Campos,Feminicídio,1,ISP-RJ
+2024,3301009,Campos dos Goytacazes,Travessao de Campos,Tentativa de feminicídio,1,ISP-RJ
+2024,3301157,Cardoso Moreira,Cachoeiro,Tentativa de feminicídio,1,ISP-RJ
+2024,3301207,Carmo,Centro,Tentativa de feminicídio,1,ISP-RJ
+2024,3301207,Carmo,Influencia,Tentativa de feminicídio,2,ISP-RJ
+2024,3301306,Casimiro de Abreu,Santa Ely,Tentativa de feminicídio,1,ISP-RJ
+2024,3301504,Cordeiro,Rodolfo Goncalves,Tentativa de feminicídio,1,ISP-RJ
+2024,3301702,Duque de Caxias,Chacaras Maria Helena,Tentativa de feminicídio,1,ISP-RJ
+2024,3301702,Duque de Caxias,Doutor Laureano,Tentativa de feminicídio,1,ISP-RJ
+2024,3301702,Duque de Caxias,Gramacho,Tentativa de feminicídio,1,ISP-RJ
+2024,3301702,Duque de Caxias,Jardim Anhanga,Tentativa de feminicídio,2,ISP-RJ
+2024,3301702,Duque de Caxias,Jardim Gramacho,Feminicídio,3,ISP-RJ
+2024,3301702,Duque de Caxias,Jardim Gramacho,Tentativa de feminicídio,2,ISP-RJ
+2024,3301702,Duque de Caxias,Jardim Rotsen,Tentativa de feminicídio,1,ISP-RJ
+2024,3301702,Duque de Caxias,Matiquira,Tentativa de feminicídio,1,ISP-RJ
+2024,3301702,Duque de Caxias,Parque Bom Retiro,Tentativa de feminicídio,1,ISP-RJ
+2024,3301702,Duque de Caxias,Parque Marilandia,Tentativa de feminicídio,2,ISP-RJ
+2024,3301702,Duque de Caxias,Parque Sao Bento,Tentativa de feminicídio,1,ISP-RJ
+2024,3301702,Duque de Caxias,Parque Sao Joao,Tentativa de feminicídio,1,ISP-RJ
+2024,3301702,Duque de Caxias,Parque Sarapui,Tentativa de feminicídio,1,ISP-RJ
+2024,3301702,Duque de Caxias,Santa Lucia,Tentativa de feminicídio,1,ISP-RJ
+2024,3301702,Duque de Caxias,Sao Bento,Tentativa de feminicídio,1,ISP-RJ
+2024,3301702,Duque de Caxias,Vila Bela Vista,Tentativa de feminicídio,1,ISP-RJ
+2024,3301702,Duque de Caxias,Vila Ema,Feminicídio,1,ISP-RJ
+2024,3301702,Duque de Caxias,Vila Leopoldina,Tentativa de feminicídio,2,ISP-RJ
+2024,3301702,Duque de Caxias,Vila Luis,Tentativa de feminicídio,1,ISP-RJ
+2024,3301702,Duque de Caxias,Vila Santo Antonio,Feminicídio,1,ISP-RJ
+2024,3301702,Duque de Caxias,Vila Sarapui,Feminicídio,1,ISP-RJ
+2024,3301850,Guapimirim,Beira Linha,Tentativa de feminicídio,1,ISP-RJ
+2024,3301850,Guapimirim,Centro,Tentativa de feminicídio,1,ISP-RJ
+2024,3301850,Guapimirim,Vale das Pedrinhas,Tentativa de feminicídio,1,ISP-RJ
+2024,3301900,Itaboraí,Cabucu,Tentativa de feminicídio,1,ISP-RJ
+2024,3301900,Itaboraí,Centro,Tentativa de feminicídio,2,ISP-RJ
+2024,3301900,Itaboraí,Itaborai,Tentativa de feminicídio,1,ISP-RJ
+2024,3302007,Itaguaí,California,Tentativa de feminicídio,1,ISP-RJ
+2024,3302007,Itaguaí,Vila Geni,Feminicídio,1,ISP-RJ
+2024,3302007,Itaguaí,Vila Ibirapitanga,Feminicídio,1,ISP-RJ
+2024,3302056,Italva,Saudade,Tentativa de feminicídio,2,ISP-RJ
+2024,3302254,Itatiaia,Vila Maia,Tentativa de feminicídio,1,ISP-RJ
+2024,3302270,Japeri,Bananal,Tentativa de feminicídio,1,ISP-RJ
+2024,3302270,Japeri,Centro de Engenheiro Pedreira,Tentativa de feminicídio,1,ISP-RJ
+2024,3302270,Japeri,Dos Eucaliptos,Tentativa de feminicídio,1,ISP-RJ
+2024,3302270,Japeri,Jardim Delamare,Tentativa de feminicídio,1,ISP-RJ
+2024,3302270,Japeri,Nova Belem,Tentativa de feminicídio,4,ISP-RJ
+2024,3302403,Macaé,Ajuda,Tentativa de feminicídio,1,ISP-RJ
+2024,3302403,Macaé,Barra de Macae,Tentativa de feminicídio,1,ISP-RJ
+2024,3302403,Macaé,Centro,Feminicídio,1,ISP-RJ
+2024,3302403,Macaé,Imbetiba,Tentativa de feminicídio,1,ISP-RJ
+2024,3302403,Macaé,Parque Aeroporto,Tentativa de feminicídio,1,ISP-RJ
+2024,3302403,Macaé,Sana,Tentativa de feminicídio,1,ISP-RJ
+2024,3302403,Macaé,Sao Marcos,Tentativa de feminicídio,1,ISP-RJ
+2024,3302403,Macaé,Visconde de Araujo,Tentativa de feminicídio,2,ISP-RJ
+2024,3302502,Magé,Bongaba,Tentativa de feminicídio,1,ISP-RJ
+2024,3302502,Magé,Fragoso,Tentativa de feminicídio,1,ISP-RJ
+2024,3302502,Magé,Jardim da Paz,Tentativa de feminicídio,1,ISP-RJ
+2024,3302502,Magé,Jardim da Prata,Tentativa de feminicídio,1,ISP-RJ
+2024,3302502,Magé,Maurimarcia,Tentativa de feminicídio,1,ISP-RJ
+2024,3302502,Magé,Ponte Preta,Feminicídio,1,ISP-RJ
+2024,3302601,Mangaratiba,Conceicao de Jacarei,Tentativa de feminicídio,2,ISP-RJ
+2024,3302601,Mangaratiba,Itacuruca,Tentativa de feminicídio,1,ISP-RJ
+2024,3302601,Mangaratiba,Itacurussa,Tentativa de feminicídio,1,ISP-RJ
+2024,3302601,Mangaratiba,Muriqui,Tentativa de feminicídio,1,ISP-RJ
+2024,3302700,Maricá,Boqueirao,Tentativa de feminicídio,1,ISP-RJ
+2024,3302700,Maricá,Centro,Feminicídio,2,ISP-RJ
+2024,3302700,Maricá,Cordeirinho (Ponta Negra),Tentativa de feminicídio,1,ISP-RJ
+2024,3302700,Maricá,Eldorado,Feminicídio,1,ISP-RJ
+2024,3302700,Maricá,Inoa (Inoa),Tentativa de feminicídio,1,ISP-RJ
+2024,3302700,Maricá,Itaipuacu,Tentativa de feminicídio,1,ISP-RJ
+2024,3302700,Maricá,Jardim Atlantico,Tentativa de feminicídio,1,ISP-RJ
+2024,3302700,Maricá,Jardim Atlantico Leste (Itaipu,Tentativa de feminicídio,1,ISP-RJ
+2024,3302700,Maricá,Jd. Atlantico - Itaipuacu,Feminicídio,1,ISP-RJ
+2024,3302700,Maricá,Ponta Negra,Tentativa de feminicídio,2,ISP-RJ
+2024,3302700,Maricá,Praia de Itaipuacu (Itaipuacu),Tentativa de feminicídio,1,ISP-RJ
+2024,3302700,Maricá,Sao Bento da Lagoa,Tentativa de feminicídio,1,ISP-RJ
+2024,3302700,Maricá,Sao Jose do Imbassai,Tentativa de feminicídio,1,ISP-RJ
+2024,3302700,Maricá,Vale da Figueira,Tentativa de feminicídio,1,ISP-RJ
+2024,3302858,Mesquita,Centro,Tentativa de feminicídio,1,ISP-RJ
+2024,3302858,Mesquita,Edison Passos,Tentativa de feminicídio,1,ISP-RJ
+2024,3302858,Mesquita,Jacutinga,Tentativa de feminicídio,1,ISP-RJ
+2024,3302858,Mesquita,Santa Terezinha,Tentativa de feminicídio,1,ISP-RJ
+2024,3302908,Miguel Pereira,Parque Guararapes,Tentativa de feminicídio,1,ISP-RJ
+2024,3303203,Nilópolis,Cabois,Tentativa de feminicídio,1,ISP-RJ
+2024,3303203,Nilópolis,Centro,Tentativa de feminicídio,2,ISP-RJ
+2024,3303203,Nilópolis,Olinda,Tentativa de feminicídio,2,ISP-RJ
+2024,3303302,Niterói,Badu,Tentativa de feminicídio,1,ISP-RJ
+2024,3303302,Niterói,Barreto,Tentativa de feminicídio,1,ISP-RJ
+2024,3303302,Niterói,Centro,Tentativa de feminicídio,2,ISP-RJ
+2024,3303302,Niterói,Cubango,Tentativa de feminicídio,1,ISP-RJ
+2024,3303302,Niterói,Fatima,Tentativa de feminicídio,1,ISP-RJ
+2024,3303302,Niterói,Icarai,Tentativa de feminicídio,1,ISP-RJ
+2024,3303302,Niterói,Piratininga,Tentativa de feminicídio,1,ISP-RJ
+2024,3303302,Niterói,Santa Rosa,Tentativa de feminicídio,1,ISP-RJ
+2024,3303302,Niterói,Sao Lourenco,Tentativa de feminicídio,2,ISP-RJ
+2024,3303302,Niterói,Serra Grande - Itaipu,Feminicídio,1,ISP-RJ
+2024,3303302,Niterói,Vicoso Jardim,Tentativa de feminicídio,1,ISP-RJ
+2024,3303401,Nova Friburgo,Alto do Floresta,Tentativa de feminicídio,1,ISP-RJ
+2024,3303401,Nova Friburgo,Boa Esperanca,Feminicídio,1,ISP-RJ
+2024,3303401,Nova Friburgo,Conquista,Tentativa de feminicídio,1,ISP-RJ
+2024,3303401,Nova Friburgo,Suspiro,Tentativa de feminicídio,1,ISP-RJ
+2024,3303500,Nova Iguaçu,Ambai,Tentativa de feminicídio,1,ISP-RJ
+2024,3303500,Nova Iguaçu,Austin,Feminicídio,2,ISP-RJ
+2024,3303500,Nova Iguaçu,Austin,Tentativa de feminicídio,1,ISP-RJ
+2024,3303500,Nova Iguaçu,Carmari,Tentativa de feminicídio,1,ISP-RJ
+2024,3303500,Nova Iguaçu,Comendador Soares,Tentativa de feminicídio,1,ISP-RJ
+2024,3303500,Nova Iguaçu,Corumba,Tentativa de feminicídio,1,ISP-RJ
+2024,3303500,Nova Iguaçu,Gerard Danon,Tentativa de feminicídio,1,ISP-RJ
+2024,3303500,Nova Iguaçu,Ipiranga,Tentativa de feminicídio,2,ISP-RJ
+2024,3303500,Nova Iguaçu,Jardim Canaa,Feminicídio,1,ISP-RJ
+2024,3303500,Nova Iguaçu,Nova America,Tentativa de feminicídio,2,ISP-RJ
+2024,3303500,Nova Iguaçu,Parque Sao Vicente de Paulo,Tentativa de feminicídio,1,ISP-RJ
+2024,3303500,Nova Iguaçu,Ponto Chic,Tentativa de feminicídio,1,ISP-RJ
+2024,3303500,Nova Iguaçu,Ponto Chique,Tentativa de feminicídio,1,ISP-RJ
+2024,3303500,Nova Iguaçu,Santa Rita,Tentativa de feminicídio,1,ISP-RJ
+2024,3303500,Nova Iguaçu,Val Verde,Tentativa de feminicídio,1,ISP-RJ
+2024,3303500,Nova Iguaçu,Vila Iguacuana,Tentativa de feminicídio,1,ISP-RJ
+2024,3303609,Paracambi,Ponte Coberta,Feminicídio,1,ISP-RJ
+2024,3303807,Paraty,Pedra Branca,Tentativa de feminicídio,1,ISP-RJ
+2024,3303708,Paraíba do Sul,Amapa,Tentativa de feminicídio,1,ISP-RJ
+2024,3303856,Paty do Alferes,Grotao,Tentativa de feminicídio,1,ISP-RJ
+2024,3303906,Petrópolis,Araras,Feminicídio,1,ISP-RJ
+2024,3303906,Petrópolis,Battailard,Tentativa de feminicídio,1,ISP-RJ
+2024,3303906,Petrópolis,Carangola,Tentativa de feminicídio,1,ISP-RJ
+2024,3303906,Petrópolis,Independencia,Tentativa de feminicídio,1,ISP-RJ
+2024,3303906,Petrópolis,Itaipava,Tentativa de feminicídio,3,ISP-RJ
+2024,3303955,Pinheiral,Ipe,Tentativa de feminicídio,1,ISP-RJ
+2024,3304003,Piraí,Santa Teresa,Tentativa de feminicídio,1,ISP-RJ
+2024,3304110,Porto Real,Jardim das Acacias,Tentativa de feminicídio,1,ISP-RJ
+2024,3304144,Queimados,Parque Ipiranga,Tentativa de feminicídio,1,ISP-RJ
+2024,3304144,Queimados,Queimados,Feminicídio,1,ISP-RJ
+2024,3304144,Queimados,Vila Marileia,Tentativa de feminicídio,1,ISP-RJ
+2024,3304201,Resende,Baixada da Itapuca,Tentativa de feminicídio,1,ISP-RJ
+2024,3304300,Rio Bonito,Boqueirao,Tentativa de feminicídio,1,ISP-RJ
+2024,3304300,Rio Bonito,Praca Cruzeiro,Feminicídio,1,ISP-RJ
+2024,3304300,Rio Bonito,Praca Cruzeiro,Tentativa de feminicídio,1,ISP-RJ
+2024,3304524,Rio das Ostras,Cidade Beira Mar,Tentativa de feminicídio,1,ISP-RJ
+2024,3304524,Rio das Ostras,Nova Cidade,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Acari,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Alto da Boa Vista,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Areal - Rio das Pedras,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Areinha Rio das Pedras Jacarep,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,"Bancarios, Ilha do Governador",Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Bangu,Feminicídio,2,ISP-RJ
+2024,3304557,Rio de Janeiro,Bangu,Tentativa de feminicídio,5,ISP-RJ
+2024,3304557,Rio de Janeiro,Barra da Tijuca,Feminicídio,2,ISP-RJ
+2024,3304557,Rio de Janeiro,Barra da Tijuca,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Barra de Guaratiba,Tentativa de feminicídio,2,ISP-RJ
+2024,3304557,Rio de Janeiro,Benfica,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Botafogo,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Botafogo,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Bras de Pina,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Cacuia,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Caju,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Campinho,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Campo Grande,Feminicídio,3,ISP-RJ
+2024,3304557,Rio de Janeiro,Campo Grande,Tentativa de feminicídio,5,ISP-RJ
+2024,3304557,Rio de Janeiro,Cascadura,Tentativa de feminicídio,2,ISP-RJ
+2024,3304557,Rio de Janeiro,Cavalcanti,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Cavalcanti,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Centro,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Centro,Tentativa de feminicídio,2,ISP-RJ
+2024,3304557,Rio de Janeiro,Cocota,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Comunidade Aguia de Ouro,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Comunidade Rocinha,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Copacabana,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Cordovil,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Cordovil,Tentativa de feminicídio,3,ISP-RJ
+2024,3304557,Rio de Janeiro,Cosmos,Feminicídio,2,ISP-RJ
+2024,3304557,Rio de Janeiro,Cosmos,Tentativa de feminicídio,2,ISP-RJ
+2024,3304557,Rio de Janeiro,Costa Barros,Tentativa de feminicídio,2,ISP-RJ
+2024,3304557,Rio de Janeiro,Curicica,Tentativa de feminicídio,6,ISP-RJ
+2024,3304557,Rio de Janeiro,Del Castilho,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Engenheiro Leal,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Estacio,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Galeao,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Gamboa,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Gardenia Azul,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Gloria,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Grajau,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Guadalupe,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Guaratiba,Tentativa de feminicídio,2,ISP-RJ
+2024,3304557,Rio de Janeiro,Inhoaiba,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Inhoaiba,Tentativa de feminicídio,3,ISP-RJ
+2024,3304557,Rio de Janeiro,Jacare,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Jacare,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Jacarepagua,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Jacarepagua - Rio das Pedras,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Jardim Carioca,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Jardim Carioca,Tentativa de feminicídio,3,ISP-RJ
+2024,3304557,Rio de Janeiro,Jardim Guanabara,Feminicídio,2,ISP-RJ
+2024,3304557,Rio de Janeiro,Laranjeiras,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Leblon,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Madureira,Tentativa de feminicídio,4,ISP-RJ
+2024,3304557,Rio de Janeiro,Manguinhos,Tentativa de feminicídio,3,ISP-RJ
+2024,3304557,Rio de Janeiro,Meier,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Meier,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Morro Sao Joao,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Nova Sepetiba,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Paciencia,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Paciencia,Tentativa de feminicídio,2,ISP-RJ
+2024,3304557,Rio de Janeiro,Parada de Lucas,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Pavuna,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Pavuna,Tentativa de feminicídio,2,ISP-RJ
+2024,3304557,Rio de Janeiro,Pilares,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Praca Seca,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Quintino Bocaiuva,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Quintino Bocaiuva,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Realengo,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Recreio dos Bandeirantes,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Recreio dos Bandeirantes,Tentativa de feminicídio,4,ISP-RJ
+2024,3304557,Rio de Janeiro,Riachuelo,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Rio das Pedras,Feminicídio,3,ISP-RJ
+2024,3304557,Rio de Janeiro,Rio das Pedras,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Sampaio,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Santa Cruz,Feminicídio,2,ISP-RJ
+2024,3304557,Rio de Janeiro,Santa Cruz,Tentativa de feminicídio,2,ISP-RJ
+2024,3304557,Rio de Janeiro,Santa Teresa,Tentativa de feminicídio,3,ISP-RJ
+2024,3304557,Rio de Janeiro,Santa Tereza - Belford Roxo,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Santissimo,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Santissimo,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Senador Camara,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Senador Camara,Tentativa de feminicídio,2,ISP-RJ
+2024,3304557,Rio de Janeiro,Senador Vasconcelos,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Senador Vasconcelos,Tentativa de feminicídio,2,ISP-RJ
+2024,3304557,Rio de Janeiro,Sepetiba,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Sepetiba,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Sta Cruz,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Sto Cristo,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Taquara,Feminicídio,3,ISP-RJ
+2024,3304557,Rio de Janeiro,Taquara,Tentativa de feminicídio,4,ISP-RJ
+2024,3304557,Rio de Janeiro,Taua,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Taua,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Tijuca,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Todos Os Santos,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Vargem Grande,Tentativa de feminicídio,2,ISP-RJ
+2024,3304557,Rio de Janeiro,Vidigal,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Vigario Geral,Tentativa de feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Vila Isabel,Tentativa de feminicídio,2,ISP-RJ
+2024,3304557,Rio de Janeiro,Vila Valqueire,Feminicídio,1,ISP-RJ
+2024,3304557,Rio de Janeiro,Vila Valqueire,Tentativa de feminicídio,1,ISP-RJ
+2024,3305505,Saquarema,Jacone,Tentativa de feminicídio,3,ISP-RJ
+2024,3305505,Saquarema,Madressilva,Feminicídio,1,ISP-RJ
+2024,3305505,Saquarema,Vilatur,Feminicídio,1,ISP-RJ
+2024,3305554,Seropédica,Dutra,Tentativa de feminicídio,1,ISP-RJ
+2024,3305703,Sumidouro,Centro,Tentativa de feminicídio,1,ISP-RJ
+2024,3304805,São Fidélis,Nova Divineia,Tentativa de feminicídio,1,ISP-RJ
+2024,3304805,São Fidélis,Parque Tinola,Tentativa de feminicídio,1,ISP-RJ
+2024,3304755,São Francisco de Itabapoana,Barra do Itabapoana,Tentativa de feminicídio,1,ISP-RJ
+2024,3304904,São Gonçalo,Arsenal,Tentativa de feminicídio,1,ISP-RJ
+2024,3304904,São Gonçalo,Gradim,Tentativa de feminicídio,1,ISP-RJ
+2024,3304904,São Gonçalo,Guaxindiba,Tentativa de feminicídio,1,ISP-RJ
+2024,3304904,São Gonçalo,Ipiiba,Tentativa de feminicídio,1,ISP-RJ
+2024,3304904,São Gonçalo,Monjolos,Feminicídio,1,ISP-RJ
+2024,3304904,São Gonçalo,Nova Cidade,Tentativa de feminicídio,1,ISP-RJ
+2024,3304904,São Gonçalo,Pacheco,Tentativa de feminicídio,1,ISP-RJ
+2024,3304904,São Gonçalo,Porto Madama,Tentativa de feminicídio,1,ISP-RJ
+2024,3304904,São Gonçalo,Raul Veiga,Tentativa de feminicídio,1,ISP-RJ
+2024,3304904,São Gonçalo,Sacramento,Tentativa de feminicídio,2,ISP-RJ
+2024,3304904,São Gonçalo,Santa Catarina,Tentativa de feminicídio,1,ISP-RJ
+2024,3305133,São José de Ubá,Centro,Tentativa de feminicídio,3,ISP-RJ
+2024,3305133,São José de Ubá,Loteamento,Tentativa de feminicídio,1,ISP-RJ
+2024,3305000,São João da Barra,Campo de Areia,Tentativa de feminicídio,1,ISP-RJ
+2024,3305109,São João de Meriti,Coelho da Rocha,Feminicídio,1,ISP-RJ
+2024,3305109,São João de Meriti,Jardim Jose Bonifacio,Tentativa de feminicídio,1,ISP-RJ
+2024,3305109,São João de Meriti,Jardim Metropole,Tentativa de feminicídio,1,ISP-RJ
+2024,3305109,São João de Meriti,Parque Barreto,Tentativa de feminicídio,1,ISP-RJ
+2024,3305109,São João de Meriti,Vilar dos Teles,Tentativa de feminicídio,2,ISP-RJ
+2024,3305752,Tanguá,Minerios,Tentativa de feminicídio,1,ISP-RJ
+2024,3305802,Teresópolis,Barra do Imbui,Feminicídio,1,ISP-RJ
+2024,3305802,Teresópolis,Calame,Tentativa de feminicídio,1,ISP-RJ
+2024,3305802,Teresópolis,Parque do Imbui,Tentativa de feminicídio,1,ISP-RJ
+2024,3305802,Teresópolis,Prata,Tentativa de feminicídio,1,ISP-RJ
+2024,3305802,Teresópolis,Sao Pedro,Tentativa de feminicídio,1,ISP-RJ
+2024,3305802,Teresópolis,Vale da Revolta,Tentativa de feminicídio,1,ISP-RJ
+2024,3305802,Teresópolis,Vale do Paquequer,Feminicídio,1,ISP-RJ
+2024,3306008,Três Rios,Morro da Ctb,Feminicídio,1,ISP-RJ
+2024,3306008,Três Rios,Vila Isabel,Feminicídio,2,ISP-RJ
+2024,3306008,Três Rios,Vila Isabel,Tentativa de feminicídio,1,ISP-RJ
+2024,3306107,Valença,Jardim Valenca,Tentativa de feminicídio,1,ISP-RJ
+2024,3306156,Varre-Sai,Zona Rural,Tentativa de feminicídio,1,ISP-RJ
+2024,3306206,Vassouras,Andrade Pinto,Tentativa de feminicídio,1,ISP-RJ
+2024,3306206,Vassouras,Barao de Vassouras,Tentativa de feminicídio,1,ISP-RJ
+2024,3306206,Vassouras,Grecco,Tentativa de feminicídio,1,ISP-RJ
+2024,3306305,Volta Redonda,Conforto,Tentativa de feminicídio,1,ISP-RJ
+2024,3306305,Volta Redonda,Fazendinha,Tentativa de feminicídio,1,ISP-RJ
+2024,3306305,Volta Redonda,Jardim Amalia,Tentativa de feminicídio,1,ISP-RJ
+2024,3306305,Volta Redonda,Jardim Belvedere,Tentativa de feminicídio,1,ISP-RJ
+2024,3306305,Volta Redonda,Ponte Alta,Tentativa de feminicídio,1,ISP-RJ
+2024,3306305,Volta Redonda,Retiro,Tentativa de feminicídio,1,ISP-RJ
+2024,3306305,Volta Redonda,Roma,Tentativa de feminicídio,1,ISP-RJ
+2024,3306305,Volta Redonda,Tres Pocos,Tentativa de feminicídio,1,ISP-RJ
+2024,3306305,Volta Redonda,Vila Mury,Tentativa de feminicídio,1,ISP-RJ
