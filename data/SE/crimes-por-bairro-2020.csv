@@ -1,0 +1,58 @@
+ano,codigo,area,bairro,crime,total,fonte
+2020,2800308,Aracaju,Centro,Tentativa de feminicídio,1,SSP-SE
+2020,2800308,Aracaju,Coroa do Meio,Tentativa de feminicídio,1,SSP-SE
+2020,2800308,Aracaju,Industrial,Tentativa de feminicídio,1,SSP-SE
+2020,2800308,Aracaju,Ponto Novo,Tentativa de feminicídio,1,SSP-SE
+2020,2800308,Aracaju,Santa Maria,Tentativa de feminicídio,1,SSP-SE
+2020,2800308,Aracaju,Zona de Expansao - Mosqueiro,Tentativa de feminicídio,1,SSP-SE
+2020,2800407,Arauá,Centro,Tentativa de feminicídio,1,SSP-SE
+2020,2800407,Arauá,Povoado Casa Caiada,Tentativa de feminicídio,1,SSP-SE
+2020,2800506,Areia Branca,Povoado Manilha,Tentativa de feminicídio,1,SSP-SE
+2020,2800605,Barra dos Coqueiros,Marivan,Tentativa de feminicídio,1,SSP-SE
+2020,2800670,Boquim,Povoado Colônia Boquim,Tentativa de feminicídio,1,SSP-SE
+2020,2800704,Brejo Grande,Centro,Feminicídio,1,SSP-SE
+2020,2801009,Campo do Brito,Conjunto Invasão,Tentativa de feminicídio,1,SSP-SE
+2020,2801504,Carmópolis,Centro,Tentativa de feminicídio,2,SSP-SE
+2020,2801603,Cedro de São João,Centro,Tentativa de feminicídio,1,SSP-SE
+2020,2802106,Estância,Centro,Tentativa de feminicídio,1,SSP-SE
+2020,2802205,Feira Nova,Centro,Feminicídio,1,SSP-SE
+2020,2802502,General Maynard,Povoado Pinga Fogo,Tentativa de feminicídio,1,SSP-SE
+2020,2802601,Graccho Cardoso,Povoado Ponto Chique,Feminicídio,1,SSP-SE
+2020,2802700,Ilha das Flores,Povoado Bolivar,Feminicídio,1,SSP-SE
+2020,2802908,Itabaiana,Mamede Paes Mendonça,Tentativa de feminicídio,2,SSP-SE
+2020,2802908,Itabaiana,Mutirão/Invasão,Tentativa de feminicídio,1,SSP-SE
+2020,2802908,Itabaiana,Povoado Piçarreira,Feminicídio,1,SSP-SE
+2020,2802908,Itabaiana,Povoado Rio das Pedras,Feminicídio,1,SSP-SE
+2020,2802908,Itabaiana,São Cristóvão,Feminicídio,1,SSP-SE
+2020,2803500,Lagarto,Novo Horizonte,Tentativa de feminicídio,1,SSP-SE
+2020,2803500,Lagarto,Povoado Alto da Boa Vista,Feminicídio,1,SSP-SE
+2020,2803906,Malhador,Centro,Tentativa de feminicídio,1,SSP-SE
+2020,2804102,Moita Bonita,Povoado Figueiras,Tentativa de feminicídio,1,SSP-SE
+2020,2804201,Monte Alegre de Sergipe,Centro,Tentativa de feminicídio,1,SSP-SE
+2020,2804409,Neópolis,Centro,Tentativa de feminicídio,1,SSP-SE
+2020,2804508,Nossa Senhora da Glória,Centro,Tentativa de feminicídio,1,SSP-SE
+2020,2804607,Nossa Senhora das Dores,Acoita / Cruzeiro das Moças,Tentativa de feminicídio,1,SSP-SE
+2020,2804706,Nossa Senhora de Lourdes,Lagoas,Tentativa de feminicídio,1,SSP-SE
+2020,2804805,Nossa Senhora do Socorro,Conjunto Fernando Collor de Melo,Tentativa de feminicídio,1,SSP-SE
+2020,2804805,Nossa Senhora do Socorro,Conjunto Piabeta,Tentativa de feminicídio,1,SSP-SE
+2020,2804805,Nossa Senhora do Socorro,Estiva,Feminicídio,1,SSP-SE
+2020,2804805,Nossa Senhora do Socorro,Loteamento Guajará,Tentativa de feminicídio,1,SSP-SE
+2020,2804805,Nossa Senhora do Socorro,Loteamento Parque dos Farois,Feminicídio,1,SSP-SE
+2020,2804805,Nossa Senhora do Socorro,Povoado Taiçoca de Fora,Tentativa de feminicídio,2,SSP-SE
+2020,2804904,Pacatuba,Centro,Tentativa de feminicídio,1,SSP-SE
+2020,2805307,Pirambu,Povoado,Tentativa de feminicídio,1,SSP-SE
+2020,2805307,Pirambu,Povoado Lagoa Redonda,Feminicídio,1,SSP-SE
+2020,2805604,Porto da Folha,Centro,Tentativa de feminicídio,1,SSP-SE
+2020,2805604,Porto da Folha,Coroa do Meio,Tentativa de feminicídio,1,SSP-SE
+2020,2805604,Porto da Folha,Lagoa Salgada,Feminicídio,1,SSP-SE
+2020,2805703,Propriá,Povoado Sao Vicente,Feminicídio,1,SSP-SE
+2020,2805703,Propriá,Sede,Tentativa de feminicídio,1,SSP-SE
+2020,2806008,Ribeirópolis,Povoado Lagoa D'Água,Tentativa de feminicídio,1,SSP-SE
+2020,2806008,Ribeirópolis,Povoado Serra do Machado,Tentativa de feminicídio,1,SSP-SE
+2020,2806107,Rosário do Catete,Centro,Tentativa de feminicídio,1,SSP-SE
+2020,2806305,Santa Luzia do Itanhy,Centro,Tentativa de feminicídio,1,SSP-SE
+2020,2807105,Simão Dias,Triunfo,Tentativa de feminicídio,1,SSP-SE
+2020,2806701,São Cristóvão,Loteamento Varzea Grande,Feminicídio,1,SSP-SE
+2020,2806701,São Cristóvão,Rosa Elze,Tentativa de feminicídio,1,SSP-SE
+2020,2807501,Tomar do Geru,Sede,Tentativa de feminicídio,3,SSP-SE
+2020,2807600,Umbaúba,Centro,Tentativa de feminicídio,1,SSP-SE
