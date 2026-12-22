@@ -19,7 +19,7 @@ Fonte: [SESP-ES, portal de dados abertos](https://dados.es.gov.br/dataset?q=roub
 - Os arquivos se sobrepõem: 18.608 boletins estão em pessoa e em celular. É preciso contar por número do boletim.
 - Com os arquivos de residência, comércio, bicicleta e transporte coletivo, são 53.243 roubos no mapa.
 - [Abrir no mapa](https://crime.felipe.software/?uf=ES): roubos (2023 a 2025); roubo seguido de morte (latrocínio) (2019 a 2026).
-- **Outras opções no mapa:** homicídio doloso (2016 a 2026); feminicídio (2016 a 2026); tentativa de homicídio (2018 a 2026); tentativa de feminicídio (2023 a 2026); lesão corporal seguida de morte (2016 a 2026); mortes por agressão (saúde) (1996 a 2025); violência doméstica contra a mulher (2022 a 2026); furto a pessoa (2023 a 2025); furto de bicicleta (2023 a 2025); furto de celular (2023 a 2025); furto de veículo (2023 a 2025); furto em comércio (2023 a 2025); furto em residência (2023 a 2025); furto em transporte coletivo (2023 a 2025); estelionato (2023 a 2025); crimes informáticos (2023 a 2025). Fontes e avisos em [data/ES](../data/ES/README.md).
+- **Outras opções no mapa:** homicídio doloso (2016 a 2026); feminicídio (2016 a 2026); tentativa de homicídio (2018 a 2026); tentativa de feminicídio (2023 a 2026); lesão corporal seguida de morte (2016 a 2026); mortes por agressão (saúde) (1996 a 2025); violência doméstica contra a mulher (2019 a 2026); furto a pessoa (2023 a 2025); furto de bicicleta (2023 a 2025); furto de celular (2023 a 2025); furto de veículo (2023 a 2025); furto em comércio (2023 a 2025); furto em residência (2023 a 2025); furto em transporte coletivo (2023 a 2025); estelionato (2023 a 2025); crimes informáticos (2023 a 2025). Fontes e avisos em [data/ES](../data/ES/README.md).
 
 ## Processos
 

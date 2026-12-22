@@ -72,7 +72,7 @@ Com o Scrape.do: 992 créditos no início, em 22/12/2026; 142 gastos e 850 de so
 
 ## O que foi corrigido
 
-- **ES, violência doméstica:** 2022 e 2026 contavam toda violência contra a mulher, e 2023 a 2025 só a Lei Maria da Penha. A queda de 31 mil para 20 mil entre 2022 e 2023 não existiu. A série de 2019 a 2026 agora usa uma regra só.
+- **ES, violência doméstica:** 2022 e 2026 contavam toda violência contra a mulher, e 2023 a 2025 só a Lei Maria da Penha. A queda de 31 mil para 20 mil entre 2022 e 2023 não existiu. A série de 2019 a 2026 agora usa uma regra só. O mapa recebeu a mesma correção.
 - **MG, furto de 2026 por cidade:** ia até julho, agora vai até novembro.
 - **MT, violência contra a mulher de 2026:** ia até março, agora vai até outubro.
 - **Endereço no campo de bairro:** 422 linhas de MG, PR, RS e SP traziam número de casa ou de apartamento. Saíram dos arquivos por bairro e continuam no total da cidade.
