@@ -6,10 +6,13 @@ Registro do que foi baixado, do que falhou e por quê. Só contagens por cidade 
 
 | Resultado dos 409 links | Links |
 | --- | --- |
-| Baixou | 163 |
-| Site bloqueia robô | 122 |
-| Fora do ar ou com erro | 78 |
-| Página não existe mais | 46 |
+| Baixou | 155 |
+| Baixou a cópia do Internet Archive | 34 |
+| Site bloqueia robô (tentativa seguinte mais abaixo) | 122 |
+| Fora do ar ou com erro | 58 |
+| Página não existe mais | 40 |
+
+As cópias do Internet Archive não trouxeram número novo por cidade ou bairro.
 
 Dos 194 painéis Power BI, 178 abriram. Os outros 16 foram removidos ou pedem login.
 
@@ -38,7 +41,7 @@ Dos 194 painéis Power BI, 178 abriram. Os outros 16 foram removidos ou pedem lo
 
 ## Páginas que bloqueiam robô
 
-Com o Scrape.do: 992 créditos no início, em 22/12/2026; 144 gastos e cerca de 848 de sobra.
+Com o Scrape.do: 992 créditos no início, em 22/12/2026; 142 gastos e 850 de sobra. As 79 páginas bloqueadas que não foram tentadas são quase todas notícia, lei, IBGE ou página de apresentação.
 
 **Sites de governo: terminado, 44 créditos.** Quase tudo abriu com um navegador comum, sem gastar crédito.
 
@@ -56,7 +59,7 @@ Com o Scrape.do: 992 créditos no início, em 22/12/2026; 144 gastos e cerca de 
 | RO, dados abertos | fora do ar |
 | DF, catálogo novo | não carregou |
 
-**Estudos e notícias: terminado, 100 créditos.** Em 40 pedidos, nenhuma página bloqueada trouxe tabela completa por cidade ou bairro. O dado da Paraíba veio de uma monografia aberta.
+**Estudos e notícias: terminado, cerca de 100 créditos.** Em 40 pedidos, nenhuma página bloqueada trouxe tabela completa por cidade ou bairro. O dado da Paraíba veio de uma monografia aberta.
 
 | Alvo | Resultado |
 | --- | --- |
@@ -83,6 +86,7 @@ Com o Scrape.do: 992 créditos no início, em 22/12/2026; 144 gastos e cerca de 
 - **MS, tentativa de feminicídio de 2015 a 2019:** quase metade dos casos foi desclassificada depois.
 - **AM, mortes de Manaus de 2017 a 2026:** o painel da Assembleia se diz "ilustrativo de trabalho interno" e erra dois bairros.
 - **AM e BA, homicídios de estudos:** um traz só os 10 bairros da Zona Norte de Manaus (2015 a 2017); o outro, só os 10 bairros com mais mortes de Salvador (2011 a 2013). O resto da cidade pareceria zerado.
+- **AL, roubo em Maceió (2015 a 2017):** o estudo da UFAL só tem mapa por faixa de cor e os 10 bairros com mais casos.
 - **MA, São Luís:** só traz os 10 bairros mais violentos de um semestre.
 - **PB e ES, duas planilhas:** uma não diz o ano; a outra é lista de pedidos de cidadãos.
 - **CE, crimes violentos de 2014 e racismo de jun/2026:** faltam meses na planilha da fonte.

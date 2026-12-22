@@ -1,6 +1,6 @@
 # Fontes de crimes por município, 27 UFs
 
-Atualizado em 22/12/2026 19:43. Cada link foi aberto antes de entrar; os que falharam estão marcados.
+Atualizado em 22/12/2026 19:46. Cada link foi aberto antes de entrar; os que falharam estão marcados.
 
 - **[conferido]**: abri e vi o recorte, os crimes e os anos no próprio arquivo ou painel. Sem essa marca, o link abre, mas a descrição vem da busca.
 - **completo**: crimes contra a vida e contra o patrimônio por município (ou menor) em todo o estado. **parcial**: falta crime, ano ou parte do estado. Em AL, MA, PI, SC e SE, os crimes contra o patrimônio por município vêm de sites de terceiros que citam a SSP (Crime Brasil e Dados de Riscos). Dois casos mais fracos: em GO o patrimônio vem num número só (roubo, furto e outros) e para em 2017; na PB o roubo em todos os municípios existe só para 2022, em mapa por faixa de cor.
@@ -94,7 +94,7 @@ Atualizado em 22/12/2026 19:43. Cada link foi aberto antes de entrar; os que fal
 - [SSP-AL](https://seguranca.al.gov.br/wp-content/uploads/2026/03/BOLETIM-ANUAL-CVLI-ALAGOAS-%E2%80%93-2025.pdf): SSP-AL, boletim anual de 2025: mortes violentas por município e mês; PDF em imagem
 - [USP](https://teses.usp.br/teses/disponiveis/8/8136/tde-26112026-172406/publico/2026_DhiegoAntonioDeMedeiros_VCor.pdf): USP, tese de 2026 sobre violência em Alagoas, com municípios e bairros; PDF
 - [UFU/Hygeia](https://seer.ufu.br/index.php/hygeia/article/download/69021/38206/332190): UFU/Hygeia, homicídio por bairro de Maceió, 2015 a 2017; PDF
-- [UFAL](https://www.repositorio.ufal.br/bitstream/riufal/6808/1/Din%C3%A2micas%20intraurbanas%20e%20mobilidade%20criminal%3A%20uma%20an%C3%A1lise%20ecol%C3%B3gica%20da%20criminilidade%20em%20Macei%C3%B3%28AL%29.pdf): UFAL, roubo a transeunte e homicídio por bairro de Maceió, 2015 a 2017, com pedidos de LAI nos apêndices; PDF **(não abriu no meu teste: sem resposta)**
+- [UFAL](https://www.repositorio.ufal.br/bitstream/riufal/6808/1/Din%C3%A2micas%20intraurbanas%20e%20mobilidade%20criminal%3A%20uma%20an%C3%A1lise%20ecol%C3%B3gica%20da%20criminilidade%20em%20Macei%C3%B3%28AL%29.pdf): UFAL, roubo a transeunte e homicídio por bairro de Maceió, 2015 a 2017, só em mapa por faixa de cor; número só dos 10 bairros com mais casos; PDF **(não abriu no meu teste: sem resposta)**
 - [UFAL Arapiraca](https://ud10.arapiraca.ufal.br/repositorio/publicacoes/4199): UFAL Arapiraca, ocorrências por bairro de Arapiraca, 2016 a 2019; PDF
 - [Artigo com dados da SSP-AL via LAI](https://ojs.studiespublicacoes.com.br/ojs/index.php/cadped/article/download/6761/4260/18171): Artigo com dados da SSP-AL via LAI: mortes violentas de 2021 por município e bairro de Maceió; PDF
 - [Saúde-AL](https://www.saude.al.gov.br/wp-content/uploads/2025/11/Boletim-Epidemiologico-No-12-Violencia-contra-Meninas-e-Mulheres-em-Alagoas1.pdf): Saúde-AL, violência contra meninas e mulheres por município, 2020 a 2024; PDF
