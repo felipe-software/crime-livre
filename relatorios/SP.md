@@ -17,7 +17,7 @@ Fonte: [SSP-SP, dados criminais](https://www.ssp.sp.gov.br/estatistica/consultas
 - Ponto exato em 87%; quase todo o resto fica no centro do bairro.
 - De 2001 a 2021 há só o total por município: 5.210.434 roubos, sem contar os de veículo.
 - O número do BO às vezes aparece no processo: de 11 BOs de 2025 e 2026 citados em publicações, 4 estavam na planilha de 2026 (2 de roubo, 2 de furto).
-- [Abrir no mapa](../mapa.html?uf=SP): roubos (2022 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
+- [Abrir no mapa](http://localhost:3000/?uf=SP): roubos (2022 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
 - **Outras opções no mapa:** roubo (exceto veículo) (2001 a 2021); roubo de carga (2022 a 2026); roubo de veículo (2022 a 2026); homicídio doloso (2001 a 2026); feminicídio (2015 a 2026); tentativa de homicídio (2015 a 2026); tentativa de feminicídio (2015 a 2026); lesão corporal seguida de morte (2016 a 2026); mortes por agressão (saúde) (1996 a 2025); estupro (2022 a 2026); estupro de vulnerável (2022 a 2026); lesão corporal dolosa (2022 a 2026); furto (exceto veículo) (2001 a 2026); furto de carga (2022 a 2026); furto de veículo (2022 a 2026); furto e roubo de veículo (2001 a 2021); extorsão mediante sequestro (2022 a 2026); tráfico de drogas (2022 a 2026). Fontes e avisos em [data/SP](../data/SP/README.md).
 
 ## Processos

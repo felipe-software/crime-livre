@@ -16,7 +16,7 @@ Fonte: [SESP-MT, base de roubos e furtos de 2024](https://geoportal.sesp.mt.gov.
 - 4.214 roubos consumados em 2024, um por linha, com município; bairro em 71%.
 - A coordenada da fonte vem arredondada para o grau inteiro e não serve para o mapa.
 - A [série anual](https://www.sesp.mt.gov.br/estatisticas-mt) da própria SESP-MT dá 4.170 em 2024 e, nos outros anos, só o total por região policial (RISP), de 2013 a 2024.
-- [Abrir no mapa](../mapa.html?uf=MT): roubos por município (2024); roubo seguido de morte (latrocínio) (2019 a 2026).
+- [Abrir no mapa](http://localhost:3000/?uf=MT): roubos por município (2024); roubo seguido de morte (latrocínio) (2019 a 2026).
 - **Outras opções no mapa:** homicídio doloso (2015 a 2026); feminicídio (2019 a 2026); tentativa de homicídio (2015 a 2026); tentativa de feminicídio (2019 a 2026); lesão corporal seguida de morte (2015 a 2026); mortes por agressão (saúde) (1996 a 2025); estupro (vítima mulher) (2019 a 2026); importunação sexual (2019 a 2026); violência psicológica contra a mulher (2019 a 2026); ameaça contra a mulher (2019 a 2026); perseguição contra a mulher (2019 a 2026); descumprimento de medida protetiva (2019 a 2026); lesão corporal contra a mulher (2019 a 2026). Fontes e avisos em [data/MT](../data/MT/README.md).
 
 ## Processos

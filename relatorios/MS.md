@@ -16,7 +16,7 @@ Fonte: [SEJUSP-MS, portal de dados abertos](https://www.dados.ms.gov.br/datastor
 - 5.631 roubos de veículo de 2016 a 2026; bairro em 83%.
 - O portal só abre com www no endereço.
 - Roubo em geral não está no portal. O Crime Brasil diz ter recebido esses microdados (2022 a 2026) direto da SEJUSP-MS.
-- [Abrir no mapa](../mapa.html?uf=MS): roubos de veículo (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
+- [Abrir no mapa](http://localhost:3000/?uf=MS): roubos de veículo (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
 - **Outras opções no mapa:** roubo de veículo (2016 a 2026); homicídio doloso (2015 a 2026); feminicídio (2015 a 2026); mortes violentas (CVLI) (2016 a 2026); tentativa de homicídio (2015 a 2026); tentativa de feminicídio (2025 a 2026); lesão corporal seguida de morte (2015 a 2026); mortes por agressão (saúde) (1996 a 2025); furto de veículo (2016 a 2026); tráfico de drogas (2015 a 2026); contrabando (2016 a 2026); descaminho (2016 a 2026). Fontes e avisos em [data/MS](../data/MS/README.md).
 
 ## Processos

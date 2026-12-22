@@ -1,44 +1,44 @@
 # Relatórios por estado: roubo
 
-[Abrir o mapa do Brasil](../mapa.html). [Boa Vista e Roraima](../mapa.html?uf=RR&cidade=Boa%20Vista).
+[Abrir o mapa do Brasil](http://localhost:3000). [Boa Vista e Roraima](http://localhost:3000/?uf=RR&cidade=Boa%20Vista).
 
 Atualizado em 22/12/2026; as colunas de processos são de 18/12/2026. Um arquivo por estado, do local mais preciso para o menos preciso.
 
 | Estado | Onde aconteceu | Mapa | Conferido | Ações no DataJud | Com publicação | Texto longo |
 |---|---|---|---|---|---|---|
-| [Pará](PA.md) | Ponto exato | [abrir](../mapa.html?uf=PA) | sim | 785 | 5 de 10 | 2 |
-| [São Paulo](SP.md) | Ponto exato | [abrir](../mapa.html?uf=SP) | sim | 4.128 | 8 de 10 | 0 |
-| [Amazonas](AM.md) | Ponto exato, só Manaus em 2021 | [abrir](../mapa.html?uf=AM) | sim | 371 | 10 de 10 | 2 |
-| [Sergipe](SE.md) | Ponto exato, só 2014 e 2015 | [abrir](../mapa.html?uf=SE) | não | 182 | 8 de 10 | 3 |
-| [Espírito Santo](ES.md) | Rua | [abrir](../mapa.html?uf=ES) | sim | 300 | 6 de 10 | 2 |
-| [Paraná](PR.md) | Rua, só Curitiba; bairro no resto | [abrir](../mapa.html?uf=PR) | sim | 685 | 10 de 10 | 9 |
-| [Minas Gerais](MG.md) | Bairro | [abrir](../mapa.html?uf=MG) | sim | 1.852 | 9 de 10 | 5 |
-| [Rio Grande do Sul](RS.md) | Bairro | [abrir](../mapa.html?uf=RS) | sim | 691 | 8 de 10 | 0 |
-| [Acre](AC.md) | Bairro | [abrir](../mapa.html?uf=AC) | não | 129 | 3 de 9 | 1 |
-| [Alagoas](AL.md) | Bairro, só roubo seguido de morte | [abrir](../mapa.html?uf=AL) | não | 119 | 8 de 10 | 2 |
-| [Bahia](BA.md) | Bairro, só roubo de veículo; município nos outros | [abrir](../mapa.html?uf=BA) | sim | 734 | 9 de 10 | 5 |
-| [Mato Grosso do Sul](MS.md) | Bairro, só roubo de veículo | [abrir](../mapa.html?uf=MS) | sim | 252 | 5 de 10 | 2 |
-| [Roraima](RR.md) | Bairro, só celular e veículo | [abrir](../mapa.html?uf=RR) | sim | 74 | 4 de 10 | 1 |
-| [Mato Grosso](MT.md) | Bairro, só 2024 | [abrir](../mapa.html?uf=MT) | não | 168 | 5 de 10 | 3 |
-| [Distrito Federal](DF.md) | Região Administrativa | [abrir](../mapa.html?uf=DF) | não | 264 | 8 de 10 | 7 |
-| [Ceará](CE.md) | Área policial | [abrir](../mapa.html?uf=CE) | sim | 689 | 4 de 10 | 0 |
-| [Rio de Janeiro](RJ.md) | Área de delegacia | [abrir](../mapa.html?uf=RJ) | sim | 1.897 | 8 de 10 | 3 |
-| [Rio Grande do Norte](RN.md) | Município | [abrir](../mapa.html?uf=RN) | não | 404 | 8 de 10 | 5 |
-| [Rondônia](RO.md) | Município | [abrir](../mapa.html?uf=RO) | não | 202 | 8 de 10 | 3 |
-| [Tocantins](TO.md) | Município | [abrir](../mapa.html?uf=TO) | não | 122 | 7 de 10 | 0 |
-| [Pernambuco](PE.md) | Município; ponto só no Recife em 2022 | [abrir](../mapa.html?uf=PE) | sim | 1.237 | 5 de 10 | 2 |
-| [Amapá](AP.md) | Município, só janeiro a junho de 2026 | [abrir](../mapa.html?uf=AP) | não | 155 | 7 de 10 | 4 |
-| [Piauí](PI.md) | Município, só Teresina | [abrir](../mapa.html?uf=PI) | não | 429 | 10 de 10 | 7 |
-| [Paraíba](PB.md) | Município, só 7 cidades em 2024 | [abrir](../mapa.html?uf=PB) | não | 307 | 9 de 10 | 6 |
-| [Goiás](GO.md) | Total do estado | [abrir](../mapa.html?uf=GO) | não | 328 | 4 de 10 | 2 |
-| [Santa Catarina](SC.md) | Total do estado | [abrir](../mapa.html?uf=SC) | não | 388 | 10 de 10 | 6 |
-| [Maranhão](MA.md) | Nada achado em fonte oficial | [abrir](../mapa.html?uf=MA) | não | 621 | 8 de 10 | 6 |
+| [Pará](PA.md) | Ponto exato | [abrir](http://localhost:3000/?uf=PA) | sim | 785 | 5 de 10 | 2 |
+| [São Paulo](SP.md) | Ponto exato | [abrir](http://localhost:3000/?uf=SP) | sim | 4.128 | 8 de 10 | 0 |
+| [Amazonas](AM.md) | Ponto exato, só Manaus em 2021 | [abrir](http://localhost:3000/?uf=AM) | sim | 371 | 10 de 10 | 2 |
+| [Sergipe](SE.md) | Ponto exato, só 2014 e 2015 | [abrir](http://localhost:3000/?uf=SE) | não | 182 | 8 de 10 | 3 |
+| [Espírito Santo](ES.md) | Rua | [abrir](http://localhost:3000/?uf=ES) | sim | 300 | 6 de 10 | 2 |
+| [Paraná](PR.md) | Rua, só Curitiba; bairro no resto | [abrir](http://localhost:3000/?uf=PR) | sim | 685 | 10 de 10 | 9 |
+| [Minas Gerais](MG.md) | Bairro | [abrir](http://localhost:3000/?uf=MG) | sim | 1.852 | 9 de 10 | 5 |
+| [Rio Grande do Sul](RS.md) | Bairro | [abrir](http://localhost:3000/?uf=RS) | sim | 691 | 8 de 10 | 0 |
+| [Acre](AC.md) | Bairro | [abrir](http://localhost:3000/?uf=AC) | não | 129 | 3 de 9 | 1 |
+| [Alagoas](AL.md) | Bairro, só roubo seguido de morte | [abrir](http://localhost:3000/?uf=AL) | não | 119 | 8 de 10 | 2 |
+| [Bahia](BA.md) | Bairro, só roubo de veículo; município nos outros | [abrir](http://localhost:3000/?uf=BA) | sim | 734 | 9 de 10 | 5 |
+| [Mato Grosso do Sul](MS.md) | Bairro, só roubo de veículo | [abrir](http://localhost:3000/?uf=MS) | sim | 252 | 5 de 10 | 2 |
+| [Roraima](RR.md) | Bairro, só celular e veículo | [abrir](http://localhost:3000/?uf=RR) | sim | 74 | 4 de 10 | 1 |
+| [Mato Grosso](MT.md) | Bairro, só 2024 | [abrir](http://localhost:3000/?uf=MT) | não | 168 | 5 de 10 | 3 |
+| [Distrito Federal](DF.md) | Região Administrativa | [abrir](http://localhost:3000/?uf=DF) | não | 264 | 8 de 10 | 7 |
+| [Ceará](CE.md) | Área policial | [abrir](http://localhost:3000/?uf=CE) | sim | 689 | 4 de 10 | 0 |
+| [Rio de Janeiro](RJ.md) | Área de delegacia | [abrir](http://localhost:3000/?uf=RJ) | sim | 1.897 | 8 de 10 | 3 |
+| [Rio Grande do Norte](RN.md) | Município | [abrir](http://localhost:3000/?uf=RN) | não | 404 | 8 de 10 | 5 |
+| [Rondônia](RO.md) | Município | [abrir](http://localhost:3000/?uf=RO) | não | 202 | 8 de 10 | 3 |
+| [Tocantins](TO.md) | Município | [abrir](http://localhost:3000/?uf=TO) | não | 122 | 7 de 10 | 0 |
+| [Pernambuco](PE.md) | Município; ponto só no Recife em 2022 | [abrir](http://localhost:3000/?uf=PE) | sim | 1.237 | 5 de 10 | 2 |
+| [Amapá](AP.md) | Município, só janeiro a junho de 2026 | [abrir](http://localhost:3000/?uf=AP) | não | 155 | 7 de 10 | 4 |
+| [Piauí](PI.md) | Município, só Teresina | [abrir](http://localhost:3000/?uf=PI) | não | 429 | 10 de 10 | 7 |
+| [Paraíba](PB.md) | Município, só 7 cidades em 2024 | [abrir](http://localhost:3000/?uf=PB) | não | 307 | 9 de 10 | 6 |
+| [Goiás](GO.md) | Total do estado | [abrir](http://localhost:3000/?uf=GO) | não | 328 | 4 de 10 | 2 |
+| [Santa Catarina](SC.md) | Total do estado | [abrir](http://localhost:3000/?uf=SC) | não | 388 | 10 de 10 | 6 |
+| [Maranhão](MA.md) | Nada achado em fonte oficial | [abrir](http://localhost:3000/?uf=MA) | não | 621 | 8 de 10 | 6 |
 
 ## Como ler
 
 - **Onde aconteceu:** menor recorte de local achado em fonte pública oficial.
-- **Mapa:** abre com todos os anos juntos e todas as cidades; dá para escolher um ano só. Tem 3.663.914 registros de roubo em 4.090 cidades de 23 estados.
-- **Um mapa só:** as cidades coloridas e os pontos de roubo aparecem juntos. É só aproximar, do Brasil até a rua, sem trocar de mapa.
+- **Mapa:** de longe mostra os estados; aproximando, as cidades, depois o mapa de calor (ou as delegacias no Rio e as regiões no DF) e, por fim, cada rua. São 3.663.914 registros de roubo em 4.090 cidades de 23 estados.
+- **Cor do mapa:** crimes por ano a cada 100 mil habitantes, na média dos anos desde 2019 ou no ano escolhido. No mapa de calor, a cor compara só os lugares que estão na tela.
 - **Sem coordenada:** quando a fonte só dá a rua, o mapa pinta a rua inteira, com o traçado do Mapbox. Sem rua, o registro fica no centro do bairro. Sem bairro, na cidade.
 - **Outros crimes:** o mapa também tem homicídio, feminicídio, tentativas e mortes por agressão por cidade nos 27, e furto, estupro, tráfico e outros onde o estado publica. O relatório de cada estado lista as opções e os anos.
 - **Sem roubo por cidade:** Alagoas, Goiás, Maranhão e Santa Catarina não têm fonte oficial achada. Amapá só tem o 1º semestre de 2026, Mato Grosso só tem 2024, a Paraíba só tem 7 cidades em 2024 e o Piauí só tem Teresina.

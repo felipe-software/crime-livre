@@ -16,7 +16,7 @@ Fonte: [SSPDS-CE, dados detalhados](https://www.ce.gov.br/sspds/estatisticas/dad
 - Uma linha por caso, com município, área policial (AIS), data e hora. 12.207 casos em 2026.
 - Há arquivo de 2009 a 2025.
 - Mistura roubo com outros crimes violentos contra o patrimônio, sem coluna de tipo.
-- [Abrir no mapa](../mapa.html?uf=CE): crimes violentos contra o patrimônio (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
+- [Abrir no mapa](http://localhost:3000/?uf=CE): crimes violentos contra o patrimônio (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
 - **Outras opções no mapa:** homicídio doloso (2015 a 2026); feminicídio (2018 a 2026); mortes violentas (CVLI) (2009 a 2026); tentativa de homicídio (2015 a 2026); tentativa de feminicídio (2018 a 2026); lesão corporal seguida de morte (2015 a 2026); mortes por agressão (saúde) (1996 a 2025); crimes sexuais (2009 a 2026); violência doméstica contra a mulher (2012 a 2026); furto (2009 a 2026). Fontes e avisos em [data/CE](../data/CE/README.md).
 
 ## Processos

@@ -15,7 +15,7 @@ Fonte: [SESDEC-RO, observatório](https://observatorio.sepog.ro.gov.br/seguranca
 
 - 121.729 roubos de 2019 a 15/12/2026, por mês e município.
 - Não há bairro, rua ou coordenada.
-- [Abrir no mapa](../mapa.html?uf=RO): roubos (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
+- [Abrir no mapa](http://localhost:3000/?uf=RO): roubos (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
 - **Outras opções no mapa:** homicídio doloso (2015 a 2026); feminicídio (2019 a 2026); tentativa de homicídio (2015 a 2026); tentativa de feminicídio (2024 a 2026); lesão corporal seguida de morte (2015 a 2017, 2019 a 2022 e 2024 a 2026); morte por intervenção policial (2020 a 2025); mortes por agressão (saúde) (1996 a 2025). Fontes e avisos em [data/RO](../data/RO/README.md).
 
 ## Processos

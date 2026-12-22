@@ -15,7 +15,7 @@ Fonte: [SEJUSP-AP, painel](https://sejusp.portal.ap.gov.br)
 
 - 1.212 roubos de janeiro a junho de 2026, por município; 987 são de Macapá.
 - O [painel](https://lookerstudio.google.com/embed/u/0/reporting/3385d6c6-a741-4bca-adca-6d2567e76ba7/page/QZy5D) não tem arquivo para baixar. Os números foram copiados da tela em 21/12/2026.
-- [Abrir no mapa](../mapa.html?uf=AP): roubos por município (2026); roubo seguido de morte (latrocínio) (2019 a 2026).
+- [Abrir no mapa](http://localhost:3000/?uf=AP): roubos por município (2026); roubo seguido de morte (latrocínio) (2019 a 2026).
 - **Outras opções no mapa:** homicídio doloso (2015 a 2026); feminicídio (2015 a 2026); tentativa de homicídio (2015 a 2026); tentativa de feminicídio (2018 a 2026); lesão corporal seguida de morte (2015 a 2026); mortes por agressão (saúde) (1996 a 2025). Fontes e avisos em [data/AP](../data/AP/README.md).
 
 ## Processos

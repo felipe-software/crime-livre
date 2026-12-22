@@ -17,7 +17,7 @@ Fonte: [Guarda Municipal de Curitiba, SiGesGuarda](http://dadosabertos.c3sl.ufpr
 - Só inclui casos atendidos pela Guarda Municipal, uma fração dos roubos da cidade.
 - No estado todo, a [base do painel da SESP-PR](https://bi2.pr.gov.br/single/?appid=7b305a9c-4a32-4746-8af5-d3f93270b4e5&sheet=273198fc-73f7-4347-aeb4-57f2d9966375) dá 151.535 roubos consumados de janeiro de 2020 a outubro de 2026, com bairro em quase todos. Sem rua e sem coordenada.
 - Não some as duas bases: o mesmo roubo pode estar nas duas.
-- [Abrir no mapa](../mapa.html?uf=PR): roubos em Curitiba (2022 a 2026); roubos por município (2020 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
+- [Abrir no mapa](http://localhost:3000/?uf=PR): roubos em Curitiba (2022 a 2026); roubos por município (2020 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
 - **Outras opções no mapa:** homicídio doloso (2015 a 2026); feminicídio (2017 a 2026); tentativa de homicídio (2015 a 2026); tentativa de feminicídio (2017 a 2026); lesão corporal seguida de morte (2015 a 2026); mortes por agressão (saúde) (1996 a 2025); estupro (2020 a 2026); estupro de vulnerável (2020 a 2026); violência doméstica (lesão corporal) (2020 a 2026); ameaça (2020 a 2026); lesão corporal (2020 a 2026); furto (2020 a 2026); estelionato (2020 a 2026); extorsão mediante sequestro (2020 a 2026); tráfico de drogas (2020 a 2026). Fontes e avisos em [data/PR](../data/PR/README.md).
 
 ## Processos
