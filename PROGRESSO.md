@@ -17,7 +17,7 @@ Dos 194 painéis Power BI, 178 abriram. Os outros 16 foram removidos ou pedem lo
 
 | Estado | Dado | Anos | Situação |
 | --- | --- | --- | --- |
-| MG | Furto, lesão corporal e veículos, por bairro | 2012 a 2026 | em andamento |
+| MG | Furto (3.972.933), lesão corporal (991.997), furto de veículo (301.628), roubo de veículo (122.438), furto por lugar e homicídio (47.643 vítimas), por bairro | 2012 a 2026; veículo e lugar desde 2015 | entrou |
 | SP | Celulares e veículos, por bairro | 2017 a 2026 | em andamento |
 | ES | Furtos e roubos, por bairro | 2018 a 2026 | em andamento |
 | RO | Ocorrências e violência doméstica, por bairro | 2015 a 2026 | em andamento |
