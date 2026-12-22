@@ -23,6 +23,13 @@ const colorOfBand = (band: ExpressionSpecification): ExpressionSpecification => 
 
 export const stateBandColor = colorOfBand(["number", ["feature-state", "band"], -1])
 
+export const colorOfStates = (bands: Map<string, number>): ExpressionSpecification => [
+    "match",
+    ["get", "state"],
+    ...[...bands].flatMap(([state, band]) => [state, COLORS[band] ?? NO_DATA_COLOR]),
+    NO_DATA_COLOR
+]
+
 export const colorOfRate = (
     rate: ExpressionSpecification,
     breaks: number[]

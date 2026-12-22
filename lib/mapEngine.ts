@@ -20,8 +20,6 @@ export interface Screen {
     canTilt: boolean
 }
 
-const CLOSEUP_SOURCES = ["districts", "district-names", "neighborhood-names", "places"] as const
-
 export interface Listeners {
     onReady: (menu: CrimeMenu, destinations: Destination[]) => void
     onYears: (years: string[]) => void
@@ -35,6 +33,7 @@ export interface Listeners {
 
 export class MapEngine {
     readonly view: MapView
+    private readonly pointer: MapPointer
     private atlas?: Atlas
     private cities: City[] = []
     private scene?: Scene
@@ -51,18 +50,21 @@ export class MapEngine {
     ) {
         this.view = new MapView(container, startsAtBrazil)
         const { map } = this.view
-        const pointer = new MapPointer(
+        this.pointer = new MapPointer(
             this.view,
             () => this.scene && { scene: this.scene, level: this.level },
             listeners
         )
         map.on("style.load", () => this.mount())
-        map.on("moveend", () => this.update())
+        map.on("moveend", () => {
+            this.pointer.settle()
+            this.update()
+        })
         map.on("idle", () => this.update())
-        map.on("mousemove", (event) => pointer.hover(event))
-        map.on("mouseout", () => pointer.release())
-        map.on("dragstart", () => pointer.release())
-        map.on("click", (event) => pointer.open(event))
+        map.on("mousemove", (event) => this.pointer.hover(event))
+        map.on("mouseout", () => this.pointer.leave())
+        map.on("dragstart", () => this.pointer.leave())
+        map.on("click", (event) => this.pointer.open(event))
     }
 
     get choice() {
@@ -110,7 +112,7 @@ export class MapEngine {
                 this.scene?.retire()
                 this.scene = scene
                 this.listeners.onYears(years)
-                this.clearCloseup()
+                this.view.clearCloseup()
                 this.repaint()
                 const tallies = await loadCityTallies(atlas.catalog, selection.crime)
                 if (!isCurrent()) return
@@ -124,8 +126,10 @@ export class MapEngine {
 
     async goTo({ id, state, bounds }: Destination) {
         this.listeners.onCard(null)
+        this.pointer.leave()
         const core =
             id !== state && this.scene ? await findCityCore(this.scene, state, id) : undefined
+        this.scene?.open(state)
         this.fit(core ?? bounds)
     }
 
@@ -155,15 +159,7 @@ export class MapEngine {
     }
 
     private placeOutlines() {
-        if (!this.atlas) return
-        this.view.setFeatures("states", this.atlas.outlines)
-        this.view.addRevealed(this.atlas.states)
-    }
-
-    private clearCloseup() {
-        for (const source of CLOSEUP_SOURCES) this.view.setFeatures(source, [])
-        this.view.clearNeighborhoods()
-        this.view.setTracts([], [])
+        if (this.atlas) this.view.setFeatures("states", this.atlas.outlines)
     }
 
     private repaint() {
@@ -171,6 +167,7 @@ export class MapEngine {
         this.scene.choropleth.cities = this.cities
         this.scene.redraw()
         this.lastView = ""
+        if (!this.view.opened) this.pointer.settle()
         this.update()
     }
 

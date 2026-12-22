@@ -46,6 +46,16 @@ export class Camera {
         if (x || y) this.map.panBy([x, y], { duration: 300 })
     }
 
+    middle(): Position {
+        const { clientWidth, clientHeight } = this.map.getContainer()
+        const { top, bottom, left, right } = this.padding()
+        const { lng, lat } = this.map.unproject([
+            (left + clientWidth - right) / 2,
+            (top + clientHeight - bottom) / 2
+        ])
+        return [lng, lat]
+    }
+
     private padding() {
         const isWide = this.map.getContainer().clientWidth > WIDE_SCREEN
         return isWide

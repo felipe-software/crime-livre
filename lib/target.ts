@@ -1,6 +1,7 @@
 import type { Position } from "@lib/types"
 import type { GeoJSONFeature } from "mapbox-gl"
 
+import { NEIGHBORS } from "@lib/layers/areas"
 import { EXTRUSION_SUFFIX } from "@lib/layers/extrusions"
 
 export interface Target {
@@ -20,17 +21,18 @@ export const LABELS = new Map([
     ["cities", "city-names"]
 ])
 
-const LABELED = new Map([...LABELS].map(([area, label]) => [label, area]))
+const AREAS = new Map([...LABELS].map(([area, label]) => [label, area])).set(NEIGHBORS, "states")
 
 export function readTarget({ layer, id, properties, geometry }: GeoJSONFeature): Target {
     const layerId = (layer?.id ?? "").replace(EXTRUSION_SUFFIX, "")
+    const state = String(properties?.state ?? "")
     const target = {
-        layer: LABELED.get(layerId) ?? layerId,
-        id: String(id ?? properties?.id),
+        layer: AREAS.get(layerId) ?? layerId,
+        id: layerId === NEIGHBORS ? state : String(id ?? properties?.id),
         index: Number(properties?.index),
         from: Number(properties?.from ?? 0),
         name: String(properties?.name ?? ""),
-        state: String(properties?.state ?? ""),
+        state,
         isCluster: Boolean(properties?.cluster),
         place: String(properties?.place ?? "")
     }

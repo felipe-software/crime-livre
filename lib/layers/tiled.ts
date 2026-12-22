@@ -1,6 +1,5 @@
+import type { Bounds } from "@lib/types"
 import type { VectorSourceSpecification } from "mapbox-gl"
-
-const BRAZIL: [number, number, number, number] = [-74.1, -33.9, -28.6, 5.5]
 
 export const TILED = {
     cities: { "source-layer": "municipios", minzoom: 3, maxzoom: 8 },
@@ -16,12 +15,12 @@ export const isTiled = (source: string): source is TiledSource => source in TILE
 export const layerOf = (source: string) =>
     isTiled(source) ? { "source-layer": TILED[source]["source-layer"] } : {}
 
-export function createTiledSource(source: TiledSource): VectorSourceSpecification {
+export function createTiledSource(source: TiledSource, bounds: Bounds): VectorSourceSpecification {
     const { minzoom, maxzoom, "source-layer": folder } = TILED[source]
     return {
         type: "vector",
         tiles: [`${location.origin}/map/brasil/${folder}/{z}/{x}/{y}.pbf`],
-        bounds: BRAZIL,
+        bounds,
         promoteId: "id",
         minzoom,
         maxzoom

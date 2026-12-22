@@ -2,7 +2,6 @@ import type { MapView } from "@lib/mapView"
 import type { Selection, StatePoints } from "@lib/selection"
 import type { Bounds, Neighborhood, PointFile } from "@lib/types"
 
-import { statesIn } from "@lib/atlas"
 import { ZOOM } from "@lib/config"
 import { partialCoverageOf } from "@lib/crimes"
 import { loadNeighborhoods, loadPoints } from "@lib/files"
@@ -30,93 +29,78 @@ export interface LoadedState {
 }
 
 export class Closeup {
-    readonly loaded = new Map<string, LoadedState>()
-    private readonly files = new Map<string, PointFile>()
-    private readonly loading = new Map<string, Promise<void>>()
+    loaded?: LoadedState
+    private readonly points?: StatePoints
+    private file?: PointFile
+    private loading?: Promise<void>
     private isRetired = false
+    private isPainted = false
+    private revealed = ""
     private placesKey = ""
-    private labelsKey = ""
-    private readonly painted = new Set<string>()
 
     constructor(
         private readonly view: MapView,
         private readonly selection: Selection,
         private readonly onChange: () => void
-    ) {}
+    ) {
+        this.points = view.opened ? selection.pointsOf(view.opened) : undefined
+    }
 
-    pointsInView(): StatePoints[] {
-        const bounds = this.view.bounds()
-        return statesIn(this.selection.atlas, bounds).flatMap((state) => {
-            const points = this.selection.pointsOf(state)
-            const area = points?.dataset.bounds
-            return points && area && overlaps(bounds, area) ? [points] : []
-        })
+    pointsInView() {
+        const area = this.points?.dataset.bounds
+        return area && overlaps(this.view.bounds(), area) ? this.points : undefined
     }
 
     hasNeighborhoodsInView() {
         const { zoom } = this.view
         const bounds = this.view.bounds()
-        return this.loadedInView().some(({ areas }) =>
-            areas.some(({ label, from }) => from <= zoom && contains(bounds, label))
-        )
+        const areas = this.loaded?.areas ?? []
+        return areas.some(({ label, from }) => from <= zoom && contains(bounds, label))
     }
 
     hasExactPlacesInView() {
-        return this.loadedInView().some(({ hasExactPlaces }) => hasExactPlaces)
+        return Boolean(this.loaded?.hasExactPlaces && this.pointsInView())
     }
 
     partialNotice() {
-        const partial = this.pointsInView().find(
-            ({ state, dataset }) =>
-                dataset.onlyCity || partialCoverageOf(this.selection.crime, state)
-        )
-        return partial?.dataset.notice?.replace(AFTER_FIRST_SENTENCE, ".")
+        const points = this.pointsInView()
+        if (!points) return
+        const { state, dataset } = points
+        const isPartial = dataset.onlyCity || partialCoverageOf(this.selection.crime, state)
+        return isPartial ? dataset.notice?.replace(AFTER_FIRST_SENTENCE, ".") : undefined
     }
 
     yearsInView() {
-        return this.pointsInView().flatMap(({ years }) => years)
+        return this.pointsInView()?.years ?? []
     }
 
     async load() {
-        const isNear = this.view.zoom >= ZOOM.neighborhood - LOAD_MARGIN
-        await Promise.all(
-            this.pointsInView().map(async ({ state }) => {
-                await this.loadState(state)
-                if (isNear && !this.isRetired) this.paintNewStates()
-            })
-        )
-        if (!isNear || this.isRetired) return
-        this.drawLabels()
+        const points = this.pointsInView()
+        if (!points) return
+        await this.loadState()
+        if (this.isRetired || this.view.zoom < ZOOM.neighborhood - LOAD_MARGIN) return
+        this.paintState()
         this.onChange()
         if (this.view.zoom < ZOOM.number - LOAD_MARGIN) return
-        await Promise.all(this.loadedInView().map(({ state }) => this.loadFile(state)))
-        if (!this.isRetired) this.drawPlaces()
+        this.file = await loadPoints(points.state)
+        this.drawPlaces()
     }
 
-    loadState(state: string) {
-        const known = this.loading.get(state)
-        if (known) return known
-        const points = this.selection.pointsOf(state)
-        if (!points) return Promise.resolve()
-        const pending = this.prepareState(points)
-        this.loading.set(state, pending)
-        pending.catch(() => this.loading.delete(state))
-        return pending
-    }
-
-    reveal(state: string, city: string, isRevealed: boolean) {
-        const loaded = this.loaded.get(state)
-        if (loaded && !this.isRetired)
-            this.paint(loaded, { isRevealed }, (area) => cityOf(area) === city)
+    async reveal(city: string) {
+        if (city === this.revealed) return
+        this.paintCity(false)
+        this.revealed = city
+        if (!city) return
+        await this.loadState()
+        if (city === this.revealed) this.paintCity(true)
     }
 
     redraw() {
         this.placesKey = ""
-        this.labelsKey = ""
-        this.painted.clear()
+        this.isPainted = false
+        this.paintCity(true)
         if (this.view.zoom < ZOOM.neighborhood - LOAD_MARGIN) return
-        this.paintNewStates()
-        this.drawLabels()
+        this.paintState()
         this.drawPlaces()
     }
 
@@ -124,12 +108,11 @@ export class Closeup {
         this.isRetired = true
     }
 
-    private loadedInView() {
-        return this.pointsInView().flatMap(({ state }) => this.loaded.get(state) ?? [])
-    }
-
-    private async loadFile(state: string) {
-        this.files.set(state, await loadPoints(state))
+    private async loadState() {
+        if (!this.points) return
+        this.loading ??= this.prepareState(this.points)
+        this.loading.catch(() => (this.loading = undefined))
+        await this.loading
     }
 
     private async prepareState({ state, dataset, years }: StatePoints) {
@@ -143,7 +126,7 @@ export class Closeup {
                 ? sum(years.map((year) => file.years[year]?.[i] ?? 0)) / duration
                 : undefined
         )
-        this.loaded.set(state, {
+        this.loaded = {
             state,
             duration,
             areas,
@@ -152,14 +135,15 @@ export class Closeup {
             perYear,
             years: new Set(years.map(Number)),
             rates: areas.map(({ population }, i) => rateOf(perYear[i], population))
-        })
+        }
     }
 
     private paint(
-        { areas, rates }: LoadedState,
         flags: Record<string, boolean>,
         isIncluded: (area: Neighborhood) => boolean = () => true
     ) {
+        if (!this.loaded || this.isRetired) return
+        const { areas, rates } = this.loaded
         const { breaks } = this.selection
         for (const [i, area] of areas.entries()) {
             if (!isIncluded(area)) continue
@@ -169,39 +153,30 @@ export class Closeup {
         }
     }
 
-    private paintNewStates() {
-        const fresh = this.loadedInView().filter(({ state }) => !this.painted.has(state))
-        if (!fresh.length) return
-        for (const loaded of fresh) {
-            this.paint(loaded, { isPainted: true })
-            this.painted.add(loaded.state)
-        }
-        this.view.setPainted([...this.painted])
-        const exact = [...this.loaded.values()].filter(
-            ({ state, hasExactPlaces }) => hasExactPlaces && this.painted.has(state)
-        )
-        this.view.setTracts(exact, this.selection.breaks)
+    private paintCity(isRevealed: boolean) {
+        const city = this.revealed
+        if (city) this.paint({ isRevealed }, (area) => cityOf(area) === city)
     }
 
-    private drawLabels() {
-        const loaded = this.loadedInView()
-        const key = loaded.map(({ state }) => state).join()
-        if (key === this.labelsKey) return
-        this.labelsKey = key
-        this.view.setFeatures("neighborhood-names", loaded.flatMap(createNeighborhoodLabels))
+    private paintState() {
+        if (this.isPainted || !this.loaded) return
+        this.isPainted = true
+        this.paint({ isPainted: true })
+        this.view.showNeighborhoods()
+        const tracts = this.loaded.hasExactPlaces ? [this.loaded] : []
+        this.view.setTracts(tracts, this.selection.breaks)
+        this.view.setFeatures("neighborhood-names", createNeighborhoodLabels(this.loaded))
     }
 
     private drawPlaces() {
+        const { loaded, file } = this
+        if (this.isRetired || !loaded || !file) return
         if (this.view.zoom < ZOOM.number - LOAD_MARGIN) return
         const area: Bounds = snap(this.view.bounds(), PLACE_GRID, PLACE_MARGIN)
-        const key = [...this.files.keys(), ...area].join()
+        const key = area.join()
         if (key === this.placesKey) return
         this.placesKey = key
-        const features = [...this.files].flatMap(([state, file]) => {
-            const loaded = this.loaded.get(state)
-            if (!loaded) return []
-            return createPlaceFeatures({ loaded, file }, (position) => contains(area, position))
-        })
-        this.view.setFeatures("places", features)
+        const isVisible = (position: [number, number]) => contains(area, position)
+        this.view.setFeatures("places", createPlaceFeatures({ loaded, file }, isVisible))
     }
 }

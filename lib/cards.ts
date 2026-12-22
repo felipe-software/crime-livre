@@ -45,7 +45,7 @@ export function summarize(scene: Scene, target: Target): Summary {
         case "neighborhoods":
             return {
                 title: target.name,
-                text: describeRate(scene.closeup.loaded.get(target.state)?.rates[target.index])
+                text: describeRate(scene.closeup.loaded?.rates[target.index])
             }
         case "districts":
             return { title: target.name, text: describeRate(scene.districts?.rates[target.id]) }
@@ -125,7 +125,7 @@ function noteNeighborhood({ areas, perYear, duration }: LoadedState, index: numb
 }
 
 async function detailNeighborhood({ closeup, selection }: Scene, { state, index }: Target) {
-    const loaded = closeup.loaded.get(state)
+    const { loaded } = closeup
     if (!loaded) return { notes: [] }
     const { name, city, bounds } = loaded.areas[index]
     const title = `${name}, ${city}`
@@ -148,8 +148,8 @@ async function detailNeighborhood({ closeup, selection }: Scene, { state, index 
     return { title, notes, list: records.length ? listRecords("", records) : undefined }
 }
 
-async function detailPlace({ closeup }: Scene, { state, place }: Target) {
-    const loaded = closeup.loaded.get(state)
+async function detailPlace({ closeup }: Scene, { place }: Target) {
+    const { loaded } = closeup
     if (!loaded) return { notes: [] }
     const isHere = ([block, i]: CrimeRecord) =>
         cellOf(block.lat[i], block.lon[i]) === place &&
