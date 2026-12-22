@@ -1,156 +1,391 @@
 ano,codigo,area,bairro,crime,total,fonte
 2020,1400050,Alto Alegre,Centro,Estelionato,4,Polícia Civil de Roraima
 2020,1400050,Alto Alegre,Imperatriz,Tráfico de drogas,1,Polícia Civil de Roraima
+2020,1400050,Alto Alegre,Interior,Feminicídio,2,Polícia Civil de Roraima
+2020,1400050,Alto Alegre,Interior,Homicídio doloso,12,Polícia Civil de Roraima
+2020,1400050,Alto Alegre,Placa 60,Furto de veículo,1,Polícia Civil de Roraima
 2020,1400050,Alto Alegre,Vicinal,Estelionato,1,Polícia Civil de Roraima
 2020,1400050,Alto Alegre,Zona Rural,Estelionato,2,Polícia Civil de Roraima
+2020,1400050,Alto Alegre,Zona Rural,Furto de veículo,1,Polícia Civil de Roraima
+2020,1400050,Alto Alegre,Zona Rural,Roubo seguido de morte (latrocínio),1,Polícia Civil de Roraima
 2020,1400050,Alto Alegre,Zona Rural,Tráfico de drogas,2,Polícia Civil de Roraima
+2020,1400027,Amajari,Centro,Furto de celular,1,Polícia Civil de Roraima
+2020,1400027,Amajari,Interior,Homicídio doloso,6,Polícia Civil de Roraima
+2020,1400027,Amajari,Tres Coraçoes,Furto de veículo,1,Polícia Civil de Roraima
+2020,1400027,Amajari,Vila Tapequem,Furto de celular,1,Polícia Civil de Roraima
+2020,1400027,Amajari,Zona Rural,Furto de celular,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Aeroporto,Estelionato,47,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Aeroporto,Furto de celular,28,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Aeroporto,Furto de veículo,21,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Aeroporto,Homicídio doloso,1,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Aeroporto,Lesão corporal seguida de morte,3,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Aeroporto,Morte por intervenção policial,8,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Aeroporto,Tráfico de drogas,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Alvorada,Estelionato,49,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Alvorada,Furto de celular,19,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Alvorada,Furto de veículo,14,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Alvorada,Homicídio doloso,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Alvorada,Tráfico de drogas,6,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Asa Branca,Estelionato,120,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Asa Branca,Furto de celular,47,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Asa Branca,Furto de veículo,20,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Asa Branca,Homicídio doloso,1,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Asa Branca,Roubo seguido de morte (latrocínio),1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Asa Branca,Tráfico de drogas,9,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Bairro Nao Identificado,Estelionato,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Bela Vista,Estelionato,18,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Bela Vista,Furto de celular,9,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Bela Vista,Furto de veículo,10,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Bela Vista,Tráfico de drogas,3,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Buritis,Estelionato,56,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Buritis,Furto de celular,21,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Buritis,Furto de veículo,7,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Buritis,Roubo seguido de morte (latrocínio),1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Buritis,Tráfico de drogas,3,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Caimbé,Estelionato,40,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Caimbé,Furto de celular,19,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Caimbé,Furto de veículo,12,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Caimbé,Homicídio doloso,1,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Caimbé,Roubo seguido de morte (latrocínio),1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Caimbé,Tráfico de drogas,10,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Calunga,Estelionato,8,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Calunga,Furto de celular,2,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Calunga,Furto de veículo,3,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Calunga,Homicídio doloso,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Calunga,Tráfico de drogas,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Cambará,Estelionato,24,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Cambará,Furto de celular,15,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Cambará,Furto de veículo,4,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Cambará,Tráfico de drogas,3,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Canarinho,Estelionato,19,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Canarinho,Furto de celular,3,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Canarinho,Furto de veículo,4,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Canarinho,Homicídio doloso,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Canarinho,Tráfico de drogas,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Caranã,Estelionato,63,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Caranã,Furto de celular,25,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Caranã,Furto de veículo,6,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Caranã,Homicídio doloso,3,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Caranã,Tráfico de drogas,7,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Cauamé,Estelionato,48,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Cauamé,Furto de celular,19,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Cauamé,Furto de veículo,13,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Cauamé,Homicídio doloso,3,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Cauamé,Tráfico de drogas,5,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Caçari,Estelionato,72,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Caçari,Furto de celular,8,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Caçari,Furto de veículo,2,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Caçari,Tráfico de drogas,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Centenário,Estelionato,46,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Centenário,Furto de celular,14,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Centenário,Furto de veículo,7,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Centenário,Homicídio doloso,2,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Centenário,Tráfico de drogas,4,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Centro,Estelionato,227,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Centro,Feminicídio,1,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Centro,Furto de celular,106,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Centro,Furto de veículo,53,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Centro,Homicídio doloso,2,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Centro,Tráfico de drogas,35,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Cidade Satélite,Estelionato,99,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Cidade Satélite,Furto de celular,48,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Cidade Satélite,Furto de veículo,95,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Cidade Satélite,Homicídio doloso,4,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Cidade Satélite,Tráfico de drogas,43,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Cidade Universitária,Furto de celular,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Cinco de Outubro,Estelionato,1,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Cinco de Outubro,Furto de veículo,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Cinturão Verde,Estelionato,49,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Cinturão Verde,Furto de celular,7,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Cinturão Verde,Furto de veículo,5,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Cinturão Verde,Morte por intervenção policial,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Cinturão Verde,Tráfico de drogas,5,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Conjunto Cidadão,Estelionato,1,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Conjunto Cidadão,Furto de celular,2,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Conjunto Cidadão,Furto de veículo,5,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Conjunto Cidadão,Homicídio doloso,2,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Conjunto Cidadão,Tráfico de drogas,10,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Conjunto Pérola,Feminicídio,1,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Conjunto Pérola,Homicídio doloso,2,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Cruviana,Feminicídio,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Dos Estados,Estelionato,18,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Dos Estados,Furto de celular,7,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Dos Estados,Furto de veículo,4,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Dos Estados,Homicídio doloso,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Dos Estados,Tráfico de drogas,1,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Doutor Sílvio Botelho,Furto de celular,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),Estelionato,27,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),Furto de celular,8,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),Furto de veículo,5,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),Tráfico de drogas,2,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Dr. Silvio Botelho,Estelionato,25,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Dr. Silvio Botelho,Furto de celular,7,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Dr. Silvio Botelho,Furto de veículo,13,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Dr. Silvio Botelho,Homicídio doloso,3,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Dr. Silvio Botelho,Tráfico de drogas,3,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Dr. Silvio Leite,Estelionato,34,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Dr. Silvio Leite,Furto de celular,15,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Dr. Silvio Leite,Furto de veículo,14,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Dr. Silvio Leite,Morte por intervenção policial,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Dr. Silvio Leite,Tráfico de drogas,14,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Equatorial,Estelionato,31,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Equatorial,Furto de celular,12,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Equatorial,Furto de veículo,10,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Equatorial,Tráfico de drogas,2,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Governador Aquilino Mota Duarte (Distrito Industrial),Estelionato,6,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Governador Aquilino Mota Duarte (Distrito Industrial),Furto de celular,3,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Governador Aquilino Mota Duarte (Distrito Industrial),Furto de veículo,1,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Governador Aquilino Mota Duarte (Distrito Industrial),Roubo seguido de morte (latrocínio),1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Governador Aquilino Mota Duarte (Distrito Industrial),Tráfico de drogas,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Jardim Caranã,Estelionato,13,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Jardim Caranã,Furto de celular,7,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Jardim Caranã,Furto de veículo,6,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Jardim Caranã,Tráfico de drogas,3,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Jardim Equatorial,Feminicídio,1,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Jardim Equatorial,Homicídio doloso,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Jardim Floresta,Estelionato,52,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Jardim Floresta,Furto de celular,15,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Jardim Floresta,Furto de veículo,6,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Jardim Floresta,Tráfico de drogas,2,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Jardim Olímpico,Homicídio doloso,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Jardim Primavera,Estelionato,27,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Jardim Primavera,Furto de celular,11,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Jardim Primavera,Furto de veículo,5,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Jardim Primavera,Homicídio doloso,4,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Jardim Primavera,Roubo seguido de morte (latrocínio),1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Jardim Primavera,Tráfico de drogas,6,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Jardim Tropical,Estelionato,20,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Jardim Tropical,Furto de celular,8,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Jardim Tropical,Furto de veículo,6,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Jardim Tropical,Homicídio doloso,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Jardim Tropical,Tráfico de drogas,3,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Jardim das Copaíbas,Homicídio doloso,1,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Joquei Clube,Homicídio doloso,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Jóquei Clube,Estelionato,54,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Jóquei Clube,Furto de celular,6,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Jóquei Clube,Furto de veículo,9,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Jóquei Clube,Tráfico de drogas,3,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Laura Moreira (Cruviana),Estelionato,13,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Laura Moreira (Cruviana),Furto de celular,3,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Laura Moreira (Cruviana),Furto de veículo,10,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Laura Moreira (Cruviana),Tráfico de drogas,2,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Liberdade,Estelionato,57,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Liberdade,Furto de celular,13,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Liberdade,Furto de veículo,4,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Liberdade,Homicídio doloso,1,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Liberdade,Morte por intervenção policial,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Liberdade,Tráfico de drogas,3,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Marechal Rondon,Estelionato,1,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Marechal Rondon,Furto de celular,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Mecejana,Estelionato,66,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Mecejana,Furto de celular,14,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Mecejana,Furto de veículo,10,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Mecejana,Homicídio doloso,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Monte Cristo,Estelionato,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Murilo Teixeira Cidade (Satélite City),Estelionato,8,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Murilo Teixeira Cidade (Satélite City),Furto de celular,1,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Murilo Teixeira Cidade (Satélite City),Furto de veículo,2,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Nossa Senhora Aparecida (Aparecida),Estelionato,59,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Nossa Senhora Aparecida (Aparecida),Furto de celular,7,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Nossa Senhora Aparecida (Aparecida),Furto de veículo,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Nova Canaã,Estelionato,15,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Nova Canaã,Furto de celular,9,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Nova Canaã,Furto de veículo,6,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Nova Canaã,Homicídio doloso,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Nova Canaã,Tráfico de drogas,7,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Nova Cidade,Estelionato,24,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Nova Cidade,Furto de celular,21,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Nova Cidade,Furto de veículo,18,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Nova Cidade,Roubo seguido de morte (latrocínio),1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Nova Cidade,Tráfico de drogas,6,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Não se Aplica,Estelionato,16,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Olímpico,Estelionato,5,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Olímpico,Furto de celular,5,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Olímpico,Furto de veículo,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Olímpico,Tráfico de drogas,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Operário,Estelionato,5,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Operário,Furto de celular,7,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Operário,Furto de veículo,5,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Operário,Tráfico de drogas,2,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Paraviana,Estelionato,79,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Paraviana,Furto de celular,10,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Paraviana,Furto de veículo,2,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Paraviana,Tráfico de drogas,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Pintolândia,Estelionato,52,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Pintolândia,Furto de celular,20,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Pintolândia,Furto de veículo,28,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Pintolândia,Homicídio doloso,2,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Pintolândia,Tráfico de drogas,12,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Piscicultura,Estelionato,3,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Piscicultura,Furto de celular,2,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Piscicultura,Furto de veículo,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Pricumã,Estelionato,69,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Pricumã,Furto de celular,16,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Pricumã,Furto de veículo,7,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Pricumã,Tráfico de drogas,5,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Professora Araceli Souto Maior,Estelionato,13,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Professora Araceli Souto Maior,Furto de celular,7,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Professora Araceli Souto Maior,Furto de veículo,7,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Professora Araceli Souto Maior,Homicídio doloso,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Professora Araceli Souto Maior,Tráfico de drogas,7,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Psicultura,Lesão corporal seguida de morte,1,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Psicultura,Roubo seguido de morte (latrocínio),1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Pérola,Estelionato,2,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Pérola,Furto de celular,1,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Pérola,Furto de veículo,3,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Pérola,Tráfico de drogas,4,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Raiar do Sol,Estelionato,55,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Raiar do Sol,Furto de celular,23,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Raiar do Sol,Furto de veículo,24,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Raiar do Sol,Homicídio doloso,4,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Raiar do Sol,Tráfico de drogas,15,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Said Salomão,Estelionato,8,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Said Salomão,Furto de celular,2,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Said Salomão,Furto de veículo,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Santa Cecília,Estelionato,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Santa Luzia,Estelionato,22,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Santa Luzia,Furto de celular,13,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Santa Luzia,Furto de veículo,13,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Santa Luzia,Homicídio doloso,4,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Santa Luzia,Roubo seguido de morte (latrocínio),1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Santa Luzia,Tráfico de drogas,2,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Santa Tereza,Estelionato,28,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Santa Tereza,Feminicídio,1,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Santa Tereza,Furto de celular,12,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Santa Tereza,Furto de veículo,9,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Santa Tereza,Homicídio doloso,2,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Santa Tereza,Tráfico de drogas,5,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Senador Hélio Campos,Estelionato,63,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Senador Hélio Campos,Furto de celular,43,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Senador Hélio Campos,Furto de veículo,57,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Senador Hélio Campos,Homicídio doloso,6,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Senador Hélio Campos,Tráfico de drogas,38,Polícia Civil de Roraima
 2020,1400100,Boa Vista,São Bento,Estelionato,23,Polícia Civil de Roraima
+2020,1400100,Boa Vista,São Bento,Furto de celular,12,Polícia Civil de Roraima
+2020,1400100,Boa Vista,São Bento,Furto de veículo,15,Polícia Civil de Roraima
+2020,1400100,Boa Vista,São Bento,Homicídio doloso,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,São Bento,Tráfico de drogas,12,Polícia Civil de Roraima
 2020,1400100,Boa Vista,São Francisco,Estelionato,117,Polícia Civil de Roraima
+2020,1400100,Boa Vista,São Francisco,Furto de celular,8,Polícia Civil de Roraima
+2020,1400100,Boa Vista,São Francisco,Furto de veículo,9,Polícia Civil de Roraima
 2020,1400100,Boa Vista,São Francisco,Tráfico de drogas,2,Polícia Civil de Roraima
 2020,1400100,Boa Vista,São Pedro,Estelionato,17,Polícia Civil de Roraima
+2020,1400100,Boa Vista,São Pedro,Furto de celular,6,Polícia Civil de Roraima
+2020,1400100,Boa Vista,São Pedro,Furto de veículo,3,Polícia Civil de Roraima
 2020,1400100,Boa Vista,São Pedro,Tráfico de drogas,2,Polícia Civil de Roraima
 2020,1400100,Boa Vista,São Vicente,Estelionato,66,Polícia Civil de Roraima
+2020,1400100,Boa Vista,São Vicente,Furto de celular,39,Polícia Civil de Roraima
+2020,1400100,Boa Vista,São Vicente,Furto de veículo,27,Polícia Civil de Roraima
+2020,1400100,Boa Vista,São Vicente,Homicídio doloso,3,Polícia Civil de Roraima
+2020,1400100,Boa Vista,São Vicente,Roubo seguido de morte (latrocínio),2,Polícia Civil de Roraima
 2020,1400100,Boa Vista,São Vicente,Tráfico de drogas,6,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Tancredo Neves,Estelionato,44,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Tancredo Neves,Furto de celular,24,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Tancredo Neves,Furto de veículo,11,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Tancredo Neves,Homicídio doloso,2,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Tancredo Neves,Tráfico de drogas,40,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Treze de Setembro,Estelionato,34,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Treze de Setembro,Furto de celular,20,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Treze de Setembro,Furto de veículo,6,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Treze de Setembro,Homicídio doloso,9,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Treze de Setembro,Roubo seguido de morte (latrocínio),1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Treze de Setembro,Tráfico de drogas,8,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Trinta e Um de Março,Furto de celular,2,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Trinta e um de Março,Estelionato,13,Polícia Civil de Roraima
 2020,1400100,Boa Vista,União,Estelionato,18,Polícia Civil de Roraima
+2020,1400100,Boa Vista,União,Furto de celular,6,Polícia Civil de Roraima
+2020,1400100,Boa Vista,União,Furto de veículo,5,Polícia Civil de Roraima
 2020,1400100,Boa Vista,União,Tráfico de drogas,2,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Vila do Passarão,Homicídio doloso,1,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Zona Rural,Estelionato,11,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Zona Rural,Furto de celular,11,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Zona Rural,Furto de veículo,10,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Zona Rural,Homicídio doloso,12,Polícia Civil de Roraima
 2020,1400100,Boa Vista,Zona Rural,Tráfico de drogas,9,Polícia Civil de Roraima
+2020,1400159,Bonfim,Aeroporto,Morte por intervenção policial,1,Polícia Civil de Roraima
+2020,1400159,Bonfim,Centro,Furto de celular,1,Polícia Civil de Roraima
+2020,1400159,Bonfim,Centro,Furto de veículo,1,Polícia Civil de Roraima
+2020,1400159,Bonfim,Interior,Homicídio doloso,7,Polícia Civil de Roraima
+2020,1400159,Bonfim,Interior,Roubo seguido de morte (latrocínio),1,Polícia Civil de Roraima
 2020,1400159,Bonfim,Senador hélio Campos,Estelionato,1,Polícia Civil de Roraima
 2020,1400175,Cantá,Bairro Novo,Estelionato,1,Polícia Civil de Roraima
 2020,1400175,Cantá,Centro,Estelionato,2,Polícia Civil de Roraima
+2020,1400175,Cantá,Interior,Feminicídio,1,Polícia Civil de Roraima
+2020,1400175,Cantá,Interior,Homicídio doloso,11,Polícia Civil de Roraima
+2020,1400175,Cantá,Samaúma,Furto de celular,1,Polícia Civil de Roraima
+2020,1400175,Cantá,Santa Cecília,Furto de veículo,1,Polícia Civil de Roraima
 2020,1400175,Cantá,Zona Rural,Estelionato,1,Polícia Civil de Roraima
+2020,1400175,Cantá,Zona Rural,Furto de celular,1,Polícia Civil de Roraima
 2020,1400175,Cantá,tucuma,Tráfico de drogas,1,Polícia Civil de Roraima
 2020,1400209,Caracaraí,Centro,Estelionato,5,Polícia Civil de Roraima
+2020,1400209,Caracaraí,Centro,Furto de celular,7,Polícia Civil de Roraima
+2020,1400209,Caracaraí,Centro,Morte por intervenção policial,1,Polícia Civil de Roraima
 2020,1400209,Caracaraí,Facebook,Estelionato,1,Polícia Civil de Roraima
+2020,1400209,Caracaraí,Interior,Homicídio doloso,4,Polícia Civil de Roraima
+2020,1400209,Caracaraí,Interior,Roubo seguido de morte (latrocínio),1,Polícia Civil de Roraima
 2020,1400209,Caracaraí,Invasão,Tráfico de drogas,2,Polícia Civil de Roraima
+2020,1400209,Caracaraí,Invasão do Bairro Santo Antonio,Furto de veículo,1,Polícia Civil de Roraima
 2020,1400209,Caracaraí,Livramento,Estelionato,1,Polícia Civil de Roraima
 2020,1400209,Caracaraí,Livramento,Tráfico de drogas,2,Polícia Civil de Roraima
+2020,1400209,Caracaraí,Nossa Senhora do Livramento,Furto de veículo,2,Polícia Civil de Roraima
+2020,1400209,Caracaraí,Novo Paraiso,Furto de celular,1,Polícia Civil de Roraima
+2020,1400209,Caracaraí,Reis Magos,Furto de celular,1,Polícia Civil de Roraima
 2020,1400209,Caracaraí,Santa Luzia,Estelionato,1,Polícia Civil de Roraima
+2020,1400209,Caracaraí,Santa Luzia,Furto de veículo,1,Polícia Civil de Roraima
+2020,1400209,Caracaraí,Santo Antonio,Furto de celular,1,Polícia Civil de Roraima
+2020,1400209,Caracaraí,Santo Antonio,Furto de veículo,1,Polícia Civil de Roraima
+2020,1400209,Caracaraí,São Francisco,Furto de celular,1,Polícia Civil de Roraima
+2020,1400209,Caracaraí,São Jorge,Furto de celular,1,Polícia Civil de Roraima
 2020,1400209,Caracaraí,São José Operário,Estelionato,1,Polícia Civil de Roraima
+2020,1400209,Caracaraí,São José Operário,Furto de celular,1,Polícia Civil de Roraima
 2020,1400209,Caracaraí,São José Operário,Tráfico de drogas,2,Polícia Civil de Roraima
+2020,1400209,Caracaraí,Zona Rural,Furto de celular,1,Polícia Civil de Roraima
 2020,1400209,Caracaraí,Zona Rural,Tráfico de drogas,2,Polícia Civil de Roraima
 2020,1400209,Caracaraí,petrolina,Estelionato,1,Polícia Civil de Roraima
 2020,1400209,Caracaraí,são pedro,Tráfico de drogas,1,Polícia Civil de Roraima
+2020,1400209,Caracaraí,Área Rural,Furto de veículo,1,Polícia Civil de Roraima
+2020,1400233,Caroebe,Centro,Furto de veículo,1,Polícia Civil de Roraima
+2020,1400233,Caroebe,Interior,Homicídio doloso,4,Polícia Civil de Roraima
 2020,1400282,Iracema,Campos Novos,Estelionato,1,Polícia Civil de Roraima
 2020,1400282,Iracema,Centro,Estelionato,4,Polícia Civil de Roraima
+2020,1400282,Iracema,Centro,Furto de celular,3,Polícia Civil de Roraima
 2020,1400282,Iracema,Centro,Tráfico de drogas,1,Polícia Civil de Roraima
+2020,1400282,Iracema,Interior,Homicídio doloso,3,Polícia Civil de Roraima
+2020,1400282,Iracema,Novo- Iracema,Furto de celular,1,Polícia Civil de Roraima
 2020,1400308,Mucajaí,Apiau,Estelionato,1,Polícia Civil de Roraima
 2020,1400308,Mucajaí,Centro,Estelionato,7,Polícia Civil de Roraima
 2020,1400308,Mucajaí,Centro,Tráfico de drogas,1,Polícia Civil de Roraima
+2020,1400308,Mucajaí,Interior,Homicídio doloso,9,Polícia Civil de Roraima
 2020,1400308,Mucajaí,Nova Jerusalém,Estelionato,1,Polícia Civil de Roraima
+2020,1400308,Mucajaí,Sagrada Família,Furto de veículo,1,Polícia Civil de Roraima
 2020,1400308,Mucajaí,Zona Rural,Tráfico de drogas,2,Polícia Civil de Roraima
+2020,1400407,Normandia,Interior,Homicídio doloso,1,Polícia Civil de Roraima
+2020,1400407,Normandia,Interior,Roubo seguido de morte (latrocínio),1,Polícia Civil de Roraima
 2020,1400407,Normandia,Área rural,Estelionato,1,Polícia Civil de Roraima
 2020,1400456,Pacaraima,Centro,Estelionato,1,Polícia Civil de Roraima
+2020,1400456,Pacaraima,Interior,Homicídio doloso,6,Polícia Civil de Roraima
 2020,1400472,Rorainópolis,Campolândia,Estelionato,2,Polícia Civil de Roraima
+2020,1400472,Rorainópolis,Campolândia,Furto de celular,1,Polícia Civil de Roraima
 2020,1400472,Rorainópolis,Centro,Estelionato,3,Polícia Civil de Roraima
+2020,1400472,Rorainópolis,Centro,Furto de celular,1,Polícia Civil de Roraima
+2020,1400472,Rorainópolis,Centro,Furto de veículo,2,Polícia Civil de Roraima
+2020,1400472,Rorainópolis,Cicero Basilio,Furto de celular,1,Polícia Civil de Roraima
+2020,1400472,Rorainópolis,Cidade Nova,Furto de celular,2,Polícia Civil de Roraima
 2020,1400472,Rorainópolis,Gentil Carneiro Brito,Estelionato,1,Polícia Civil de Roraima
+2020,1400472,Rorainópolis,Interior,Homicídio doloso,7,Polícia Civil de Roraima
 2020,1400472,Rorainópolis,João de Barro,Estelionato,1,Polícia Civil de Roraima
+2020,1400472,Rorainópolis,Novo Horizonte,Furto de veículo,1,Polícia Civil de Roraima
 2020,1400472,Rorainópolis,Pantanal,Tráfico de drogas,1,Polícia Civil de Roraima
 2020,1400472,Rorainópolis,Parque Amazonia,Estelionato,2,Polícia Civil de Roraima
 2020,1400472,Rorainópolis,Parque Das Orquídeas,Estelionato,1,Polícia Civil de Roraima
+2020,1400472,Rorainópolis,Rorainopolis,Furto de celular,1,Polícia Civil de Roraima
+2020,1400472,Rorainópolis,Suelândia,Furto de celular,1,Polícia Civil de Roraima
+2020,1400472,Rorainópolis,Vilna Nova Colina,Furto de celular,1,Polícia Civil de Roraima
+2020,1400472,Rorainópolis,Zona Rural,Furto de veículo,1,Polícia Civil de Roraima
 2020,1400472,Rorainópolis,pprejudicado,Tráfico de drogas,1,Polícia Civil de Roraima
 2020,1400506,São João da Baliza,Centro,Estelionato,1,Polícia Civil de Roraima
+2020,1400506,São João da Baliza,Interior,Feminicídio,1,Polícia Civil de Roraima
+2020,1400506,São João da Baliza,Interior,Homicídio doloso,2,Polícia Civil de Roraima
 2020,1400605,São Luiz do Anauá,Airton Sena,Estelionato,1,Polícia Civil de Roraima
+2020,1400605,São Luiz do Anauá,Interior,Homicídio doloso,1,Polícia Civil de Roraima
+2020,1400704,Uiramutã,Interior,Homicídio doloso,1,Polícia Civil de Roraima

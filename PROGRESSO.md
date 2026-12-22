@@ -26,7 +26,11 @@ Dos 194 painéis Power BI, 178 abriram. Os outros 16 foram removidos ou pedem lo
 | MS | Feminicídio (363) e tentativa (669); bairro só em Campo Grande | 2015 a 2026 | entrou |
 | RJ | Crimes com vítima mulher (1.344.370), furtos por lugar, drogas e armas (689.173), por cidade; feminicídio e tentativa (3.690) por bairro | 2007 a 2026 | entrou |
 | PR | Violência doméstica, furto e roubo por lugar (934.757), por cidade; Guarda de Curitiba (11.299) por bairro | 2020 a mar/2026 | entrou |
-| BA, MT, AM, MA | Mortes e roubos, por bairro | varia | em andamento |
+| BA | Mortes violentas (28.994, bairro em 14 cidades), veículos (10.888) por bairro; crimes contra a mulher (111.283) por cidade | 2022 a 2026 | entrou |
+| MT | Furto e veículos (2024) e mortes (2.257) por bairro; crimes contra a mulher por cidade, com 2026 completado até out | 2019 a 2026 | entrou |
+| AM | Homicídio por bairro (1.077) e mortes violentas por bairro de Manaus (4.423) | 2010 a 2014, 2025 e 2026 | entrou |
+| CE | Armas e drogas apreendidas, crimes violentos contra o patrimônio (495.089), racismo, homofobia e maus-tratos a animais, por cidade | 2009 a 2026 | entrou |
+| RR | Furto de celular e de veículo (15.245) e mortes (1.325), por bairro | 2019 a 2025 | entrou |
 
 ## Páginas que bloqueiam robô
 
@@ -38,6 +42,10 @@ Em andamento, com o Scrape.do: 992 créditos no início, em 22/12/2026.
 - **RN, painéis da PM e por localidade:** a PM cobre 20 cidades em 2025 e 109 em 2026; o outro repete o Ministério da Justiça.
 - **MG, furto por lugar "Outros" e "Instituição Financeira":** sem definição clara.
 - **MS, tentativa de feminicídio de 2015 a 2019:** quase metade dos casos foi desclassificada depois.
+- **AM, mortes de Manaus de 2017 a 2026:** o painel da Assembleia se diz "ilustrativo de trabalho interno" e erra dois bairros.
+- **MA, São Luís:** só traz os 10 bairros mais violentos de um semestre.
+- **PB e ES, duas planilhas:** uma não diz o ano; a outra é lista de pedidos de cidadãos.
+- **CE, crimes violentos de 2014 e racismo de jun/2026:** faltam meses na planilha da fonte.
 
 ## O que não dá para baixar
 

@@ -2,6 +2,8 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,1400050,Alto Alegre,Area Urbana,Estelionato,1,Polícia Civil de Roraima
 2024,1400050,Alto Alegre,Azul,Estelionato,1,Polícia Civil de Roraima
 2024,1400050,Alto Alegre,Centro,Estelionato,46,Polícia Civil de Roraima
+2024,1400050,Alto Alegre,Centro,Furto de celular,4,Polícia Civil de Roraima
+2024,1400050,Alto Alegre,Centro,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400050,Alto Alegre,Comunidade Indígena Sucuba,Estelionato,1,Polícia Civil de Roraima
 2024,1400050,Alto Alegre,Frederico Pinheiro Viana,Estelionato,1,Polícia Civil de Roraima
 2024,1400050,Alto Alegre,Frederico Viana,Estelionato,2,Polícia Civil de Roraima
@@ -14,6 +16,10 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,1400050,Alto Alegre,Vila São Silvestre,Tráfico de drogas,2,Polícia Civil de Roraima
 2024,1400050,Alto Alegre,Vila recrea,Estelionato,1,Polícia Civil de Roraima
 2024,1400050,Alto Alegre,Zona Rural,Estelionato,17,Polícia Civil de Roraima
+2024,1400050,Alto Alegre,Zona Rural,Feminicídio,1,Polícia Civil de Roraima
+2024,1400050,Alto Alegre,Zona Rural,Furto de celular,4,Polícia Civil de Roraima
+2024,1400050,Alto Alegre,Zona Rural,Furto de veículo,4,Polícia Civil de Roraima
+2024,1400050,Alto Alegre,Zona Rural,Homicídio doloso,5,Polícia Civil de Roraima
 2024,1400050,Alto Alegre,comunidade indígena,Estelionato,1,Polícia Civil de Roraima
 2024,1400050,Alto Alegre,final da avenida,Estelionato,1,Polícia Civil de Roraima
 2024,1400050,Alto Alegre,maria benta dias,Estelionato,3,Polícia Civil de Roraima
@@ -22,7 +28,10 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,1400050,Alto Alegre,área rural,Estelionato,1,Polícia Civil de Roraima
 2024,1400027,Amajari,Amajari,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400027,Amajari,Centro,Estelionato,6,Polícia Civil de Roraima
+2024,1400027,Amajari,Centro,Furto de celular,2,Polícia Civil de Roraima
+2024,1400027,Amajari,Centro,Furto de veículo,2,Polícia Civil de Roraima
 2024,1400027,Amajari,Comunidade Leão de ouro,Estelionato,1,Polícia Civil de Roraima
+2024,1400027,Amajari,Comunidade Três Corações,Furto de celular,1,Polícia Civil de Roraima
 2024,1400027,Amajari,Modestino Galvão,Estelionato,1,Polícia Civil de Roraima
 2024,1400027,Amajari,Mordestino Galvao,Estelionato,1,Polícia Civil de Roraima
 2024,1400027,Amajari,Parque das aves,Estelionato,1,Polícia Civil de Roraima
@@ -31,280 +40,549 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,1400027,Amajari,S/b,Estelionato,1,Polícia Civil de Roraima
 2024,1400027,Amajari,Sede,Estelionato,1,Polícia Civil de Roraima
 2024,1400027,Amajari,Vila tepequém,Estelionato,1,Polícia Civil de Roraima
+2024,1400027,Amajari,Zona Rural,Homicídio doloso,2,Polícia Civil de Roraima
 2024,1400027,Amajari,Zona rural,Estelionato,2,Polícia Civil de Roraima
 2024,1400027,Amajari,mobestino galvão,Estelionato,1,Polícia Civil de Roraima
 2024,1400027,Amajari,tepequem,Estelionato,1,Polícia Civil de Roraima
 2024,1400027,Amajari,Área Rural,Estelionato,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Aeroporto,Estelionato,97,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Aeroporto,Furto de celular,37,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Aeroporto,Furto de veículo,4,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Aeroporto,Homicídio doloso,11,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Aeroporto,Lesão corporal seguida de morte,2,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Aeroporto,Morte por intervenção policial,2,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Alvorada,Estelionato,103,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Alvorada,Furto de celular,34,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Alvorada,Furto de veículo,9,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Alvorada,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Alvorada,Tráfico de drogas,4,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Asa Branca,Estelionato,154,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Asa Branca,Furto de celular,37,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Asa Branca,Furto de veículo,21,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Asa Branca,Tráfico de drogas,11,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Bela Vista,Estelionato,43,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Bela Vista,Furto de celular,3,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Bela Vista,Furto de veículo,3,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Bela Vista,Tráfico de drogas,7,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Boa Vista,Furto de celular,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Buritis,Estelionato,127,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Buritis,Furto de celular,25,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Buritis,Furto de veículo,9,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Buritis,Homicídio doloso,2,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Buritis,Tráfico de drogas,8,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Caimbé,Estelionato,101,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Caimbé,Furto de celular,19,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Caimbé,Furto de veículo,4,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Caimbé,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Caimbé,Tráfico de drogas,5,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Calunga,Estelionato,29,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Calunga,Furto de celular,8,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Calunga,Furto de veículo,1,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Calunga,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Calunga,Tráfico de drogas,2,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Cambará,Estelionato,56,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Cambará,Furto de celular,32,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Cambará,Furto de veículo,15,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Cambará,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Cambará,Tráfico de drogas,3,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Canarinho,Estelionato,32,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Canarinho,Furto de celular,15,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Canarinho,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Canarinho,Tráfico de drogas,2,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Caranã,Estelionato,142,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Caranã,Feminicídio,1,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Caranã,Furto de celular,35,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Caranã,Furto de veículo,14,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Caranã,Tráfico de drogas,20,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Cauamé,Estelionato,110,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Cauamé,Furto de celular,29,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Cauamé,Furto de veículo,12,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Cauamé,Tráfico de drogas,6,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Caçari,Estelionato,126,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Caçari,Furto de celular,40,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Caçari,Furto de veículo,8,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Caçari,Tráfico de drogas,3,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Centenário,Estelionato,122,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Centenário,Furto de celular,18,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Centenário,Furto de veículo,14,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Centenário,Tráfico de drogas,5,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Centro,Estelionato,357,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Centro,Furto de celular,136,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Centro,Furto de veículo,35,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Centro,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Centro,Tráfico de drogas,20,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Cidade Satélite,Estelionato,271,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Cidade Satélite,Furto de celular,58,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Cidade Satélite,Furto de veículo,40,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Cidade Satélite,Homicídio doloso,2,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Cidade Satélite,Tráfico de drogas,13,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Cidade Universitária,Estelionato,1,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Cidade Universitária,Furto de celular,1,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Cinco de Outubro,Furto de celular,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Cinturão Verde,Estelionato,94,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Cinturão Verde,Furto de celular,19,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Cinturão Verde,Furto de veículo,10,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Cinturão Verde,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Cinturão Verde,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Conjunto Cidadão,Estelionato,11,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Conjunto Cidadão,Furto de celular,7,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Conjunto Cidadão,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Conjunto Cidadão,Tráfico de drogas,5,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Dos Estados,Estelionato,56,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Dos Estados,Furto de celular,11,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Dos Estados,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Dos Estados,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),Estelionato,61,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),Furto de celular,14,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),Furto de veículo,4,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),Tráfico de drogas,2,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Dr. Silvio Botelho,Estelionato,57,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Dr. Silvio Botelho,Furto de celular,18,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Dr. Silvio Botelho,Furto de veículo,9,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Dr. Silvio Botelho,Tráfico de drogas,6,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Dr. Silvio Leite,Estelionato,104,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Dr. Silvio Leite,Furto de celular,35,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Dr. Silvio Leite,Furto de veículo,13,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Dr. Silvio Leite,Morte por intervenção policial,2,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Dr. Silvio Leite,Tráfico de drogas,6,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Equatorial,Estelionato,100,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Equatorial,Furto de celular,17,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Equatorial,Furto de veículo,8,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Equatorial,Tráfico de drogas,10,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Governador Aquilino Mota Duarte (Distrito Industrial),Estelionato,20,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Governador Aquilino Mota Duarte (Distrito Industrial),Furto de celular,9,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Governador Aquilino Mota Duarte (Distrito Industrial),Furto de veículo,11,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Governador Aquilino Mota Duarte (Distrito Industrial),Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Jardim Caranã,Estelionato,34,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Jardim Caranã,Furto de celular,6,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Jardim Caranã,Furto de veículo,2,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Jardim Caranã,Tráfico de drogas,3,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Jardim Floresta,Estelionato,79,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Jardim Floresta,Furto de celular,24,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Jardim Floresta,Furto de veículo,5,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Jardim Floresta,Tráfico de drogas,2,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Jardim Primavera,Estelionato,64,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Jardim Primavera,Furto de celular,17,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Jardim Primavera,Furto de veículo,4,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Jardim Primavera,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Jardim Primavera,Tráfico de drogas,4,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Jardim Tropical,Estelionato,61,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Jardim Tropical,Furto de celular,9,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Jardim Tropical,Furto de veículo,7,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Jardim Tropical,Tráfico de drogas,5,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Joquei Clube,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Jóquei Clube,Estelionato,89,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Jóquei Clube,Furto de celular,14,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Jóquei Clube,Furto de veículo,12,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Jóquei Clube,Tráfico de drogas,4,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Laura Moreira (Cruviana),Estelionato,60,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Laura Moreira (Cruviana),Furto de celular,13,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Laura Moreira (Cruviana),Furto de veículo,5,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Laura Moreira (Cruviana),Tráfico de drogas,9,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Liberdade,Estelionato,78,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Liberdade,Furto de celular,27,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Liberdade,Furto de veículo,4,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Liberdade,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Liberdade,Tráfico de drogas,4,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Marechal Rondon,Estelionato,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Mecejana,Estelionato,121,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Mecejana,Furto de celular,41,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Mecejana,Furto de veículo,8,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Mecejana,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Mecejana,Tráfico de drogas,3,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Monte Cristo,Estelionato,11,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Monte Cristo,Furto de celular,7,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Monte Cristo,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Monte das Oliveiras,Estelionato,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Murilo Teixeira Cidade (Satélite City),Estelionato,27,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Murilo Teixeira Cidade (Satélite City),Furto de celular,3,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Murilo Teixeira Cidade (Satélite City),Furto de veículo,4,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Murilo Teixeira Cidade (Satélite City),Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Nossa Senhora Aparecida (Aparecida),Estelionato,72,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Nossa Senhora Aparecida (Aparecida),Furto de celular,11,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Nossa Senhora Aparecida (Aparecida),Furto de veículo,6,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Nossa Senhora Aparecida (Aparecida),Tráfico de drogas,3,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Nova Canaã,Estelionato,45,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Nova Canaã,Furto de celular,22,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Nova Canaã,Furto de veículo,13,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Nova Canaã,Tráfico de drogas,9,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Nova Cidade,Estelionato,71,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Nova Cidade,Furto de celular,23,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Nova Cidade,Furto de veículo,6,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Nova Cidade,Tráfico de drogas,8,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Não se Aplica,Estelionato,40,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Olímpico,Estelionato,12,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Olímpico,Furto de celular,10,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Olímpico,Furto de veículo,3,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Olímpico,Tráfico de drogas,2,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Operário,Estelionato,43,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Operário,Furto de celular,9,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Operário,Furto de veículo,5,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Operário,Tráfico de drogas,4,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Paraviana,Estelionato,111,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Paraviana,Furto de celular,6,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Paraviana,Furto de veículo,4,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Paraviana,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Pedra Pintada,Estelionato,34,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Pedra Pintada,Furto de celular,4,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Pedra Pintada,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Pedra Pintada,Tráfico de drogas,2,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Pintolândia,Estelionato,100,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Pintolândia,Furto de celular,55,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Pintolândia,Furto de veículo,33,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Pintolândia,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Pintolândia,Tráfico de drogas,6,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Piscicultura,Estelionato,12,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Piscicultura,Furto de celular,3,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Piscicultura,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Piscicultura,Tráfico de drogas,2,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Pricumã,Estelionato,117,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Pricumã,Furto de celular,20,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Pricumã,Furto de veículo,5,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Pricumã,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Pricumã,Tráfico de drogas,12,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Professora Araceli Souto Maior,Estelionato,49,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Professora Araceli Souto Maior,Furto de celular,16,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Professora Araceli Souto Maior,Furto de veículo,4,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Professora Araceli Souto Maior,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Pérola,Estelionato,8,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Pérola,Furto de celular,3,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Pérola,Furto de veículo,2,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Pérola,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Raiar do Sol,Estelionato,84,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Raiar do Sol,Furto de celular,39,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Raiar do Sol,Furto de veículo,17,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Raiar do Sol,Tráfico de drogas,14,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Said Salomão,Estelionato,13,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Said Salomão,Furto de celular,2,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Said Salomão,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Santa Cecília,Estelionato,5,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Santa Cecília,Furto de celular,2,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Santa Cecília,Furto de veículo,2,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Santa Luzia,Estelionato,61,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Santa Luzia,Furto de celular,16,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Santa Luzia,Furto de veículo,8,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Santa Luzia,Homicídio doloso,2,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Santa Luzia,Tráfico de drogas,3,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Santa Tereza,Estelionato,120,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Santa Tereza,Furto de celular,32,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Santa Tereza,Furto de veículo,10,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Santa Tereza,Lesão corporal seguida de morte,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Santa Tereza,Tráfico de drogas,10,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Senador Hélio Campos,Estelionato,190,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Senador Hélio Campos,Furto de celular,57,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Senador Hélio Campos,Furto de veículo,46,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Senador Hélio Campos,Homicídio doloso,3,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Senador Hélio Campos,Tráfico de drogas,23,Polícia Civil de Roraima
 2024,1400100,Boa Vista,São Bento,Estelionato,80,Polícia Civil de Roraima
+2024,1400100,Boa Vista,São Bento,Furto de celular,29,Polícia Civil de Roraima
+2024,1400100,Boa Vista,São Bento,Furto de veículo,9,Polícia Civil de Roraima
+2024,1400100,Boa Vista,São Bento,Homicídio doloso,2,Polícia Civil de Roraima
 2024,1400100,Boa Vista,São Bento,Tráfico de drogas,17,Polícia Civil de Roraima
 2024,1400100,Boa Vista,São Francisco,Estelionato,103,Polícia Civil de Roraima
+2024,1400100,Boa Vista,São Francisco,Furto de celular,19,Polícia Civil de Roraima
+2024,1400100,Boa Vista,São Francisco,Furto de veículo,7,Polícia Civil de Roraima
 2024,1400100,Boa Vista,São Francisco,Tráfico de drogas,4,Polícia Civil de Roraima
 2024,1400100,Boa Vista,São Pedro,Estelionato,22,Polícia Civil de Roraima
+2024,1400100,Boa Vista,São Pedro,Furto de celular,7,Polícia Civil de Roraima
+2024,1400100,Boa Vista,São Pedro,Furto de veículo,2,Polícia Civil de Roraima
 2024,1400100,Boa Vista,São Pedro,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,São Vicente,Estelionato,123,Polícia Civil de Roraima
+2024,1400100,Boa Vista,São Vicente,Furto de celular,39,Polícia Civil de Roraima
+2024,1400100,Boa Vista,São Vicente,Furto de veículo,14,Polícia Civil de Roraima
+2024,1400100,Boa Vista,São Vicente,Homicídio doloso,2,Polícia Civil de Roraima
 2024,1400100,Boa Vista,São Vicente,Tráfico de drogas,6,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Tancredo Neves,Estelionato,102,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Tancredo Neves,Furto de celular,32,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Tancredo Neves,Furto de veículo,15,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Tancredo Neves,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Tancredo Neves,Tráfico de drogas,16,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Treze de Setembro,Estelionato,80,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Treze de Setembro,Furto de celular,47,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Treze de Setembro,Furto de veículo,11,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Treze de Setembro,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Treze de Setembro,Tráfico de drogas,14,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Trinta e Um de Março,Furto de celular,2,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Trinta e Um de Março,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Trinta e um de Março,Estelionato,24,Polícia Civil de Roraima
 2024,1400100,Boa Vista,União,Estelionato,40,Polícia Civil de Roraima
+2024,1400100,Boa Vista,União,Furto de celular,20,Polícia Civil de Roraima
+2024,1400100,Boa Vista,União,Furto de veículo,5,Polícia Civil de Roraima
 2024,1400100,Boa Vista,União,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Zona Rural,Estelionato,44,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Zona Rural,Furto de celular,19,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Zona Rural,Furto de veículo,11,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Zona Rural,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400100,Boa Vista,Zona Rural,Tráfico de drogas,6,Polícia Civil de Roraima
 2024,1400159,Bonfim,1 de Julho,Estelionato,1,Polícia Civil de Roraima
+2024,1400159,Bonfim,13 de Maio,Furto de celular,5,Polícia Civil de Roraima
+2024,1400159,Bonfim,13 de Maio,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400159,Bonfim,Bairro Cidade Nova,Estelionato,1,Polícia Civil de Roraima
+2024,1400159,Bonfim,Bonfim,Furto de veículo,1,Polícia Civil de Roraima
+2024,1400159,Bonfim,Caimbé,Furto de celular,1,Polícia Civil de Roraima
 2024,1400159,Bonfim,Centro,Estelionato,7,Polícia Civil de Roraima
+2024,1400159,Bonfim,Centro,Furto de celular,7,Polícia Civil de Roraima
+2024,1400159,Bonfim,Centro,Furto de veículo,2,Polícia Civil de Roraima
 2024,1400159,Bonfim,Cidade Nova,Estelionato,8,Polícia Civil de Roraima
+2024,1400159,Bonfim,Cidade Nova,Furto de celular,3,Polícia Civil de Roraima
+2024,1400159,Bonfim,Cidade Nova,Roubo seguido de morte (latrocínio),2,Polícia Civil de Roraima
 2024,1400159,Bonfim,Comunidade Indigena,Estelionato,1,Polícia Civil de Roraima
+2024,1400159,Bonfim,Dr Silvio Leite,Furto de celular,1,Polícia Civil de Roraima
 2024,1400159,Bonfim,Getúlio Vargas,Estelionato,3,Polícia Civil de Roraima
+2024,1400159,Bonfim,Getúlio Vargas,Furto de celular,5,Polícia Civil de Roraima
+2024,1400159,Bonfim,Getúlio Vargas,Furto de veículo,2,Polícia Civil de Roraima
 2024,1400159,Bonfim,Pa Taboca,Estelionato,1,Polícia Civil de Roraima
+2024,1400159,Bonfim,Rural,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400159,Bonfim,São Francisco,Estelionato,3,Polícia Civil de Roraima
+2024,1400159,Bonfim,São Francisco,Furto de celular,2,Polícia Civil de Roraima
+2024,1400159,Bonfim,São Francisco,Homicídio doloso,1,Polícia Civil de Roraima
+2024,1400159,Bonfim,São Salvador,Furto de celular,1,Polícia Civil de Roraima
+2024,1400159,Bonfim,Vila,Furto de celular,1,Polícia Civil de Roraima
 2024,1400159,Bonfim,Vila Nova Esperança,Estelionato,1,Polícia Civil de Roraima
 2024,1400159,Bonfim,Zona Rural,Estelionato,4,Polícia Civil de Roraima
+2024,1400159,Bonfim,Zona Rural,Feminicídio,1,Polícia Civil de Roraima
+2024,1400159,Bonfim,Zona Rural,Furto de celular,2,Polícia Civil de Roraima
+2024,1400159,Bonfim,Zona Rural,Furto de veículo,2,Polícia Civil de Roraima
 2024,1400159,Bonfim,area rural,Estelionato,5,Polícia Civil de Roraima
 2024,1400159,Bonfim,comunidade moscou,Estelionato,1,Polícia Civil de Roraima
 2024,1400159,Bonfim,fronteira,Estelionato,1,Polícia Civil de Roraima
 2024,1400175,Cantá,Bairro Novo,Estelionato,3,Polícia Civil de Roraima
+2024,1400175,Cantá,Bairro Novo,Furto de celular,2,Polícia Civil de Roraima
 2024,1400175,Cantá,Bairro das palmeiras,Estelionato,1,Polícia Civil de Roraima
 2024,1400175,Cantá,Br 432,Estelionato,1,Polícia Civil de Roraima
 2024,1400175,Cantá,Br-207,Estelionato,1,Polícia Civil de Roraima
 2024,1400175,Cantá,Cantazinho,Estelionato,1,Polícia Civil de Roraima
 2024,1400175,Cantá,Cantá,Estelionato,2,Polícia Civil de Roraima
 2024,1400175,Cantá,Centro,Estelionato,18,Polícia Civil de Roraima
+2024,1400175,Cantá,Centro,Furto de celular,4,Polícia Civil de Roraima
+2024,1400175,Cantá,Centro,Furto de veículo,2,Polícia Civil de Roraima
 2024,1400175,Cantá,Centro,Tráfico de drogas,2,Polícia Civil de Roraima
 2024,1400175,Cantá,Comunidade Campinho,Estelionato,2,Polícia Civil de Roraima
+2024,1400175,Cantá,Das Palmeiras,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400175,Cantá,Distrito De Santa Cecília,Estelionato,1,Polícia Civil de Roraima
+2024,1400175,Cantá,Haras Cunha Pucá,Furto de celular,2,Polícia Civil de Roraima
 2024,1400175,Cantá,Maria Oliveira Barbosa,Estelionato,1,Polícia Civil de Roraima
 2024,1400175,Cantá,Novo,Estelionato,1,Polícia Civil de Roraima
+2024,1400175,Cantá,Novo,Furto de celular,1,Polícia Civil de Roraima
 2024,1400175,Cantá,Palmeiras,Estelionato,2,Polícia Civil de Roraima
+2024,1400175,Cantá,Santa Cecilia,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400175,Cantá,Santa Cecília,Estelionato,17,Polícia Civil de Roraima
+2024,1400175,Cantá,Santa Cecília,Furto de celular,6,Polícia Civil de Roraima
+2024,1400175,Cantá,Santa Cecília,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400175,Cantá,Santa Cecília,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400175,Cantá,Senador Hélio Campos,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400175,Cantá,Serra Grande I,Estelionato,1,Polícia Civil de Roraima
+2024,1400175,Cantá,Serra Grande I,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400175,Cantá,Sítio Boa Esperança,Estelionato,1,Polícia Civil de Roraima
 2024,1400175,Cantá,Vila Central,Estelionato,3,Polícia Civil de Roraima
 2024,1400175,Cantá,Vila Santa Luzia,Tráfico de drogas,1,Polícia Civil de Roraima
+2024,1400175,Cantá,Vila Santa Rita,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400175,Cantá,Vila São José,Estelionato,3,Polícia Civil de Roraima
 2024,1400175,Cantá,Vila São José,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400175,Cantá,Vila União,Estelionato,1,Polícia Civil de Roraima
+2024,1400175,Cantá,Vila União,Furto de veículo,1,Polícia Civil de Roraima
+2024,1400175,Cantá,Vila dos Oleiros,Furto de celular,1,Polícia Civil de Roraima
 2024,1400175,Cantá,Zona Rural,Estelionato,9,Polícia Civil de Roraima
+2024,1400175,Cantá,Zona Rural,Furto de celular,2,Polícia Civil de Roraima
+2024,1400175,Cantá,Zona Rural,Furto de veículo,1,Polícia Civil de Roraima
+2024,1400175,Cantá,Zona Rural,Homicídio doloso,5,Polícia Civil de Roraima
 2024,1400175,Cantá,Zona Rural - Vila dos Oleiros,Estelionato,1,Polícia Civil de Roraima
+2024,1400175,Cantá,Zonar Rural,Furto de celular,1,Polícia Civil de Roraima
 2024,1400175,Cantá,das Palmeiras,Estelionato,1,Polícia Civil de Roraima
 2024,1400175,Cantá,logradouro Vila São José,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400175,Cantá,rural,Estelionato,4,Polícia Civil de Roraima
 2024,1400175,Cantá,sede,Estelionato,2,Polícia Civil de Roraima
 2024,1400175,Cantá,zona,Estelionato,1,Polícia Civil de Roraima
 2024,1400175,Cantá,Às Margens Do Rio Quitauau,Estelionato,1,Polícia Civil de Roraima
+2024,1400175,Cantá,Área Rural,Furto de celular,1,Polícia Civil de Roraima
 2024,1400209,Caracaraí,Ambiente Virtual,Estelionato,2,Polícia Civil de Roraima
 2024,1400209,Caracaraí,Caracaraí,Tráfico de drogas,2,Polícia Civil de Roraima
 2024,1400209,Caracaraí,Centro,Estelionato,16,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Centro,Furto de celular,13,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Centro,Furto de veículo,3,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Centro,Homicídio doloso,1,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Invasão,Furto de celular,1,Polícia Civil de Roraima
 2024,1400209,Caracaraí,Livramento,Estelionato,4,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Livramento,Furto de celular,3,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Livramento,Furto de veículo,2,Polícia Civil de Roraima
 2024,1400209,Caracaraí,Livramento,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400209,Caracaraí,Nossa Senhora Do Livramento,Estelionato,1,Polícia Civil de Roraima
 2024,1400209,Caracaraí,Nossa Senhora Do Livramento,Tráfico de drogas,1,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Nossa Sra. do Livramento,Furto de celular,2,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Operário,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400209,Caracaraí,Pj,Estelionato,1,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Quarentenário,Furto de celular,1,Polícia Civil de Roraima
 2024,1400209,Caracaraí,Residencial,Estelionato,1,Polícia Civil de Roraima
 2024,1400209,Caracaraí,Rural,Estelionato,1,Polícia Civil de Roraima
 2024,1400209,Caracaraí,Santa Luzia,Estelionato,1,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Santa Luzia,Furto de celular,3,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Santa Luzia,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400209,Caracaraí,Santo Antonio,Estelionato,2,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Santo Antonio,Furto de celular,2,Polícia Civil de Roraima
+2024,1400209,Caracaraí,São Francisco,Furto de celular,6,Polícia Civil de Roraima
 2024,1400209,Caracaraí,São Jorge,Estelionato,3,Polícia Civil de Roraima
 2024,1400209,Caracaraí,São José Operário,Estelionato,11,Polícia Civil de Roraima
+2024,1400209,Caracaraí,São José Operário,Furto de celular,9,Polícia Civil de Roraima
+2024,1400209,Caracaraí,São José Operário,Furto de veículo,2,Polícia Civil de Roraima
+2024,1400209,Caracaraí,São José Operário,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400209,Caracaraí,São José Operário,Tráfico de drogas,1,Polícia Civil de Roraima
+2024,1400209,Caracaraí,São Pedro,Furto de celular,1,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Vila Novo Paraíso,Furto de veículo,2,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Vila Vista Alegre,Furto de celular,1,Polícia Civil de Roraima
 2024,1400209,Caracaraí,Vila do itan,Estelionato,1,Polícia Civil de Roraima
 2024,1400209,Caracaraí,Vista alegre,Estelionato,1,Polícia Civil de Roraima
 2024,1400209,Caracaraí,Zona Rural,Estelionato,2,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Zona Rural,Feminicídio,1,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Zona Rural,Furto de veículo,1,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Zona Rural,Homicídio doloso,1,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Zona Rural,Lesão corporal seguida de morte,1,Polícia Civil de Roraima
 2024,1400209,Caracaraí,não possui,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400209,Caracaraí,são pedro,Estelionato,1,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Área Rural,Furto de celular,2,Polícia Civil de Roraima
+2024,1400233,Caroebe,B13,Furto de celular,2,Polícia Civil de Roraima
 2024,1400233,Caroebe,Bela Vista,Estelionato,2,Polícia Civil de Roraima
+2024,1400233,Caroebe,Bela Vista,Furto de veículo,2,Polícia Civil de Roraima
 2024,1400233,Caroebe,Bela Vista,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400233,Caroebe,Caroebe,Estelionato,2,Polícia Civil de Roraima
 2024,1400233,Caroebe,Caroebe,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400233,Caroebe,Carrapichal,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400233,Caroebe,Centro,Estelionato,12,Polícia Civil de Roraima
+2024,1400233,Caroebe,Centro,Furto de celular,2,Polícia Civil de Roraima
+2024,1400233,Caroebe,Centro,Furto de veículo,4,Polícia Civil de Roraima
+2024,1400233,Caroebe,Centro,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400233,Caroebe,Centro,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400233,Caroebe,Entre Rios,Estelionato,2,Polícia Civil de Roraima
+2024,1400233,Caroebe,Festa da Banana,Furto de celular,1,Polícia Civil de Roraima
 2024,1400233,Caroebe,Nova Canaã,Estelionato,1,Polícia Civil de Roraima
 2024,1400233,Caroebe,Nova Canâ,Estelionato,1,Polícia Civil de Roraima
 2024,1400233,Caroebe,Rural,Estelionato,2,Polícia Civil de Roraima
 2024,1400233,Caroebe,Vila De Entre Rios,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400233,Caroebe,Zona Rural,Estelionato,8,Polícia Civil de Roraima
+2024,1400233,Caroebe,Zona Rural,Furto de veículo,3,Polícia Civil de Roraima
+2024,1400282,Iracema,Alvarada,Furto de celular,1,Polícia Civil de Roraima
 2024,1400282,Iracema,Alvorada,Estelionato,1,Polícia Civil de Roraima
+2024,1400282,Iracema,Bairro Novo,Furto de celular,1,Polícia Civil de Roraima
 2024,1400282,Iracema,Bem-te-vi,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400282,Iracema,Br 174 Iracema,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400282,Iracema,Campos Novos,Estelionato,1,Polícia Civil de Roraima
 2024,1400282,Iracema,Campos Novos - Zona Rural,Estelionato,1,Polícia Civil de Roraima
 2024,1400282,Iracema,Centro,Estelionato,13,Polícia Civil de Roraima
+2024,1400282,Iracema,Centro,Furto de celular,4,Polícia Civil de Roraima
+2024,1400282,Iracema,Centro,Furto de veículo,5,Polícia Civil de Roraima
+2024,1400282,Iracema,Centro,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400282,Iracema,Centro,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400282,Iracema,Do mamão,Estelionato,1,Polícia Civil de Roraima
 2024,1400282,Iracema,Iracema,Estelionato,1,Polícia Civil de Roraima
 2024,1400282,Iracema,Novo,Estelionato,2,Polícia Civil de Roraima
+2024,1400282,Iracema,Novo,Furto de celular,2,Polícia Civil de Roraima
 2024,1400282,Iracema,Zona Rural,Estelionato,1,Polícia Civil de Roraima
+2024,1400282,Iracema,Zona Rural,Furto de celular,1,Polícia Civil de Roraima
+2024,1400282,Iracema,Zona Rural,Furto de veículo,1,Polícia Civil de Roraima
+2024,1400282,Iracema,Zona Rural,Homicídio doloso,3,Polícia Civil de Roraima
 2024,1400282,Iracema,Zona Rural,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400282,Iracema,ambiente virtual,Estelionato,3,Polícia Civil de Roraima
 2024,1400282,Iracema,rede bancaria,Estelionato,1,Polícia Civil de Roraima
 2024,1400282,Iracema,vicinal 5 de campos novos,Estelionato,1,Polícia Civil de Roraima
+2024,1400282,Iracema,Área Rural,Furto de celular,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Area Rural,Estelionato,1,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Area Rural,Furto de celular,2,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Bairro Sagrada Família,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Br 174,Estelionato,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,CeLojão das Confecções o Barateirontro,Estelionato,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Centro,Estelionato,26,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Centro,Feminicídio,1,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Centro,Furto de celular,13,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Centro,Furto de veículo,7,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Centro,Tráfico de drogas,3,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Dos Estados,Estelionato,4,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Dos Estados,Furto de celular,2,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Dos Estados,Tráfico de drogas,1,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Dos Pioneiros,Furto de veículo,1,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Estados,Furto de celular,2,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Fazenda,Estelionato,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,J. Flores,Estelionato,3,Polícia Civil de Roraima
+2024,1400308,Mucajaí,J. Flores,Furto de celular,1,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Mangueiral,Furto de celular,1,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Mangueiral,Furto de veículo,1,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Monte Sinai,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Monte Sinai,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Monte demais,Estelionato,1,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Mucajai,Furto de celular,2,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Mucajaí,Tráfico de drogas,1,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Nova Estrela,Furto de celular,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Nova Jerusalém,Estelionato,10,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Nova Jerusalém,Furto de celular,3,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Nova Jerusalém,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Nova Jerusalém,Tráfico de drogas,3,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Nova estrela,Estelionato,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Novo Jerusalém,Estelionato,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Pioneiro,Estelionato,1,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Pioneiro,Furto de celular,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Pioneiros,Estelionato,2,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Povoado vila da Penha,Estelionato,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Raiar Do Sol,Estelionato,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,S/N,Estelionato,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Sagrada Família,Estelionato,8,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Sagrada Família,Furto de celular,11,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Sagrada Família,Furto de veículo,2,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Sagrada Família,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Samaúma,Estelionato,1,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Saída Pra Boa Vista,Furto de celular,1,Polícia Civil de Roraima
+2024,1400308,Mucajaí,São José,Furto de celular,2,Polícia Civil de Roraima
+2024,1400308,Mucajaí,São José,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,São José,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,São Raimundo,Estelionato,1,Polícia Civil de Roraima
+2024,1400308,Mucajaí,São Raimundo,Roubo seguido de morte (latrocínio),1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Tamandare,Estelionato,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Vicinal 15- Apiaú,Estelionato,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Vila Pirilândia,Estelionato,1,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Vila Pirilândia,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Vila Sumaúma,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Zona Rural,Estelionato,13,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Zona Rural,Furto de celular,1,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Zona Rural,Furto de veículo,8,Polícia Civil de Roraima
 2024,1400308,Mucajaí,Zona Rural,Tráfico de drogas,1,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Zona Rural de Iracema,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400308,Mucajaí,sagrado familia,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400407,Normandia,Area Indígena,Estelionato,2,Polícia Civil de Roraima
 2024,1400407,Normandia,Centro,Estelionato,9,Polícia Civil de Roraima
+2024,1400407,Normandia,Centro,Furto de celular,6,Polícia Civil de Roraima
+2024,1400407,Normandia,Centro,Furto de veículo,5,Polícia Civil de Roraima
 2024,1400407,Normandia,Centro,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400407,Normandia,Comunidade Escondido,Estelionato,1,Polícia Civil de Roraima
+2024,1400407,Normandia,Comunidade Lameiro,Furto de celular,1,Polícia Civil de Roraima
 2024,1400407,Normandia,Normandia,Estelionato,1,Polícia Civil de Roraima
+2024,1400407,Normandia,Normandia,Furto de celular,2,Polícia Civil de Roraima
 2024,1400407,Normandia,Normandia,Tráfico de drogas,3,Polícia Civil de Roraima
 2024,1400407,Normandia,S/B,Estelionato,1,Polícia Civil de Roraima
 2024,1400407,Normandia,Zona Rural,Estelionato,2,Polícia Civil de Roraima
+2024,1400407,Normandia,Zona Rural,Homicídio doloso,2,Polícia Civil de Roraima
 2024,1400407,Normandia,conjunto III,Estelionato,1,Polícia Civil de Roraima
 2024,1400407,Normandia,conjunto habitacional,Estelionato,1,Polícia Civil de Roraima
 2024,1400407,Normandia,milagre,Estelionato,1,Polícia Civil de Roraima
 2024,1400407,Normandia,Área Rual,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Ambiente Virtual,Estelionato,1,Polícia Civil de Roraima
+2024,1400456,Pacaraima,Anel Viario,Furto de celular,1,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Anel Viário,Estelionato,1,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Area Rural,Estelionato,2,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Area Rural Comunidade Indigena Ouro Preto,Estelionato,1,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Bairro Vila Nova,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Centro,Estelionato,22,Polícia Civil de Roraima
+2024,1400456,Pacaraima,Centro,Furto de celular,16,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Centro,Tráfico de drogas,1,Polícia Civil de Roraima
+2024,1400456,Pacaraima,Cidade de Pacaraima,Furto de celular,1,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Comunidade Alto São Marco Tarau Paru,Estelionato,1,Polícia Civil de Roraima
+2024,1400456,Pacaraima,Comunidade Indígena Nova Morada,Furto de celular,1,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Comunidade Indígena Nova Vitória,Estelionato,1,Polícia Civil de Roraima
+2024,1400456,Pacaraima,Comunidade Indígena Sorocaima 2,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Contão,Estelionato,2,Polícia Civil de Roraima
+2024,1400456,Pacaraima,Da Balança,Furto de celular,1,Polícia Civil de Roraima
+2024,1400456,Pacaraima,Das Orquídeas,Furto de celular,1,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Elzo monte negro,Estelionato,1,Polícia Civil de Roraima
+2024,1400456,Pacaraima,Fronteira,Furto de celular,1,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Ilzo Monte Negro,Estelionato,1,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Ilzo Montenegro,Estelionato,2,Polícia Civil de Roraima
+2024,1400456,Pacaraima,Ilzo Montenegro,Furto de celular,2,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Ilzo Montenegro,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Internet,Estelionato,1,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Izo Monte Negro,Estelionato,1,Polícia Civil de Roraima
@@ -312,48 +590,87 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,1400456,Pacaraima,Orquidea,Estelionato,1,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Orquídeas,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Pacaraima,Estelionato,1,Polícia Civil de Roraima
+2024,1400456,Pacaraima,Pacaraima,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Pacaraima,Tráfico de drogas,3,Polícia Civil de Roraima
+2024,1400456,Pacaraima,Raiar do Sol,Furto de celular,1,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Suapi,Estelionato,4,Polícia Civil de Roraima
+2024,1400456,Pacaraima,Suapi,Furto de celular,1,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Vila Nova,Estelionato,12,Polícia Civil de Roraima
+2024,1400456,Pacaraima,Vila Nova,Furto de celular,7,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Vila Nova,Tráfico de drogas,2,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Vila Velha,Estelionato,2,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Vila Velha,Tráfico de drogas,2,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Zona Rural,Estelionato,2,Polícia Civil de Roraima
+2024,1400456,Pacaraima,Zona Rural,Furto de celular,2,Polícia Civil de Roraima
+2024,1400456,Pacaraima,Zona Rural,Furto de veículo,1,Polícia Civil de Roraima
+2024,1400456,Pacaraima,Zona Rural,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400456,Pacaraima,Zona Rural,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400456,Pacaraima,villa nova,Estelionato,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Andaraí,Estelionato,6,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Andaraí,Furto de celular,7,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Andaraí,Furto de veículo,2,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Andaraí,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Andaraí,Tráfico de drogas,3,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Area Rural,Estelionato,2,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Bairro Andaraí,Furto de celular,1,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Bairro das Orquideas,Furto de celular,1,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Bairro das Orquideas,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Boa Esperança,Estelionato,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Campolândia,Estelionato,5,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Campolândia,Furto de celular,7,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Campolândia,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Centro,Estelionato,42,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Centro,Furto de celular,17,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Centro,Furto de veículo,5,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Centro,Tráfico de drogas,5,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Centro (Rodoviária),Furto de celular,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Centro - Vila Martins Pereira,Estelionato,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Centro-Nova Colina,Estelionato,1,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Centroi,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Cidade Nova,Estelionato,7,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Cidade Nova,Furto de celular,4,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Cidade Nova,Homicídio doloso,2,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Ciudade nova,Estelionato,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Cnetro,Estelionato,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Distrito De Martins Pereira,Estelionato,1,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Distrito Nova Colina,Furto de celular,1,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,El Dorado,Furto de celular,1,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Estados,Furto de celular,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Gentil Carneiro,Estelionato,2,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Gentil Carneiro Brito,Estelionato,4,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Gentil Carneiro Brito,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Internet,Estelionato,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Intert,Estelionato,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Jardim Floresta,Estelionato,1,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Jardim Floresta,Furto de celular,2,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Jardim Tropical,Estelionato,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,João de Barro,Estelionato,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Julia Arcanjo/ Vila Nova Colina,Estelionato,1,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Julio Arcanjo,Furto de celular,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Julio Arcanjo Vila de Nova Colina,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Nova Colina,Estelionato,2,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Nova Colina - Centro,Estelionato,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Nova Vitória,Estelionato,6,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Nova Vitória,Furto de celular,3,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Nova Vitória,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Nova Vitória,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Novo Brasil,Estelionato,7,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Novo Brasil,Furto de celular,7,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Novo Brasil,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Novo Horizonte,Estelionato,10,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Novo Horizonte,Furto de celular,5,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Novo Horizonte,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Novo Horizonte,Tráfico de drogas,4,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Novo Paraíso,Furto de celular,1,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Novo Paraíso,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Novo planalto,Estelionato,2,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Nvo Brasil,Furto de celular,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Osmar Pereira,Estelionato,6,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Osmar Pereira,Furto de celular,1,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Osmar Pereira,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Pantanal,Estelionato,6,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Pantanal,Furto de celular,6,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Pantanal,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Pantanal,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Park Amazônia,Estelionato,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Parque Amazonas,Estelionato,1,Polícia Civil de Roraima
@@ -363,21 +680,33 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,1400472,Rorainópolis,Pj,Estelionato,2,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Pj,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Portelinha,Estelionato,2,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Portelinha,Furto de celular,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Portelinha,Tráfico de drogas,3,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Portelinha Vila de Nova Colina,Tráfico de drogas,2,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Portelinha/ Vila Nova Colina,Tráfico de drogas,1,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Roraima,Furto de celular,1,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Rorainopolis,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Rorainópolis,Estelionato,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Rorainópolis,Tráfico de drogas,4,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Santa Felicidade,Estelionato,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Suelandia,Estelionato,4,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Suelandia,Tráfico de drogas,1,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Suelândia,Furto de celular,4,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Suelândia,Furto de veículo,3,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Vicinal,Estelionato,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Vila,Estelionato,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Vila De Nova Colina,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Vila Equador,Estelionato,1,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Vila Equador,Furto de celular,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Vila Jundiá,Estelionato,1,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Vila Martins Pereira,Furto de celular,1,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Vila do Equador,Furto de celular,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Vila nova,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Zona Rural,Estelionato,5,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Zona Rural,Feminicídio,1,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Zona Rural,Furto de celular,2,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Zona Rural,Furto de veículo,4,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Zona Rural,Homicídio doloso,4,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Zona Rural - Distrito De Nova Colina,Estelionato,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Zona Rural Da Vila Do Jundiá,Estelionato,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Zona Rural De Rorainópolis,Estelionato,1,Polícia Civil de Roraima
@@ -391,11 +720,21 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,1400472,Rorainópolis,vila do equador,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,vila do jundia,Tráfico de drogas,3,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,xxx,Tráfico de drogas,1,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Área Rural,Furto de celular,1,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Área Rural,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400472,Rorainópolis,Área Urbana,Estelionato,1,Polícia Civil de Roraima
 2024,1400506,São João da Baliza,Centro,Estelionato,20,Polícia Civil de Roraima
+2024,1400506,São João da Baliza,Centro,Furto de celular,9,Polícia Civil de Roraima
+2024,1400506,São João da Baliza,Centro,Furto de veículo,6,Polícia Civil de Roraima
+2024,1400506,São João da Baliza,Eugenio Alves,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400506,São João da Baliza,Industrial,Estelionato,1,Polícia Civil de Roraima
 2024,1400506,São João da Baliza,Manoel Bezerra,Estelionato,1,Polícia Civil de Roraima
+2024,1400506,São João da Baliza,Manoel Bezerra,Furto de celular,1,Polícia Civil de Roraima
+2024,1400506,São João da Baliza,Manoel Bezerra,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400506,São João da Baliza,Nova Esperança,Estelionato,5,Polícia Civil de Roraima
+2024,1400506,São João da Baliza,Nova Esperança,Furto de celular,4,Polícia Civil de Roraima
+2024,1400506,São João da Baliza,Nova Esperança,Furto de veículo,1,Polícia Civil de Roraima
+2024,1400506,São João da Baliza,Nova Esperança,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400506,São João da Baliza,Nova Esperança,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400506,São João da Baliza,Nã Informado,Estelionato,1,Polícia Civil de Roraima
 2024,1400506,São João da Baliza,São João da Baliza,Tráfico de drogas,2,Polícia Civil de Roraima
@@ -404,26 +743,41 @@ ano,codigo,area,bairro,crime,total,fonte
 2024,1400506,São João da Baliza,Vicinal 27,Estelionato,1,Polícia Civil de Roraima
 2024,1400506,São João da Baliza,Vicinal 27 km 04,Estelionato,1,Polícia Civil de Roraima
 2024,1400506,São João da Baliza,Vila Olimpica,Estelionato,2,Polícia Civil de Roraima
+2024,1400506,São João da Baliza,Vila Olimpica,Furto de celular,1,Polícia Civil de Roraima
 2024,1400506,São João da Baliza,Zona Rural,Estelionato,4,Polícia Civil de Roraima
+2024,1400506,São João da Baliza,Zona Rural,Furto de celular,3,Polícia Civil de Roraima
+2024,1400506,São João da Baliza,Zona Rural,Furto de veículo,4,Polícia Civil de Roraima
+2024,1400506,São João da Baliza,Zona Rural,Homicídio doloso,1,Polícia Civil de Roraima
 2024,1400506,São João da Baliza,avenida são paulo,Tráfico de drogas,1,Polícia Civil de Roraima
 2024,1400605,São Luiz do Anauá,Ayrton Senna,Estelionato,1,Polícia Civil de Roraima
 2024,1400605,São Luiz do Anauá,Borbatlântida,Estelionato,1,Polícia Civil de Roraima
+2024,1400605,São Luiz do Anauá,Campos Elizios (Suvaco da Cobra),Furto de celular,1,Polícia Civil de Roraima
 2024,1400605,São Luiz do Anauá,Campos Elísio,Tráfico de drogas,1,Polícia Civil de Roraima
+2024,1400605,São Luiz do Anauá,Campos Elízios,Furto de celular,2,Polícia Civil de Roraima
 2024,1400605,São Luiz do Anauá,Centro,Estelionato,11,Polícia Civil de Roraima
+2024,1400605,São Luiz do Anauá,Centro,Furto de celular,5,Polícia Civil de Roraima
+2024,1400605,São Luiz do Anauá,Centro,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400605,São Luiz do Anauá,Conj Morbatlantida,Estelionato,1,Polícia Civil de Roraima
 2024,1400605,São Luiz do Anauá,Conjunto Morbatlantida,Estelionato,1,Polícia Civil de Roraima
 2024,1400605,São Luiz do Anauá,Jardim Floresta,Estelionato,1,Polícia Civil de Roraima
 2024,1400605,São Luiz do Anauá,Km3 lote 01,Estelionato,1,Polícia Civil de Roraima
 2024,1400605,São Luiz do Anauá,Morbatlantida,Estelionato,2,Polícia Civil de Roraima
 2024,1400605,São Luiz do Anauá,São Luiz,Estelionato,1,Polícia Civil de Roraima
+2024,1400605,São Luiz do Anauá,São Luiz,Furto de veículo,2,Polícia Civil de Roraima
 2024,1400605,São Luiz do Anauá,São Luiz,Tráfico de drogas,3,Polícia Civil de Roraima
 2024,1400605,São Luiz do Anauá,Vila Moderna,Estelionato,2,Polícia Civil de Roraima
 2024,1400605,São Luiz do Anauá,Zona Rural,Estelionato,2,Polícia Civil de Roraima
+2024,1400605,São Luiz do Anauá,Zona Rural,Furto de celular,1,Polícia Civil de Roraima
+2024,1400605,São Luiz do Anauá,Zona Rural,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400605,São Luiz do Anauá,airton senna,Estelionato,2,Polícia Civil de Roraima
 2024,1400605,São Luiz do Anauá,sitio,Estelionato,1,Polícia Civil de Roraima
+2024,1400704,Uiramutã,Centro,Furto de celular,1,Polícia Civil de Roraima
+2024,1400704,Uiramutã,Centro,Furto de veículo,1,Polícia Civil de Roraima
 2024,1400704,Uiramutã,Comunidade Canapã,Estelionato,1,Polícia Civil de Roraima
 2024,1400704,Uiramutã,Comunidade Indígena Erenmutaken,Estelionato,1,Polícia Civil de Roraima
 2024,1400704,Uiramutã,Comunidade Indígena Waromadá,Estelionato,1,Polícia Civil de Roraima
 2024,1400704,Uiramutã,Comunidade Mudubi,Estelionato,1,Polícia Civil de Roraima
 2024,1400704,Uiramutã,Uiramutã,Estelionato,2,Polícia Civil de Roraima
+2024,1400704,Uiramutã,Uiramutã,Furto de celular,3,Polícia Civil de Roraima
+2024,1400704,Uiramutã,Zona Rural,Homicídio doloso,2,Polícia Civil de Roraima
 2024,1400704,Uiramutã,comunidade Indigena Uiramutã,Estelionato,1,Polícia Civil de Roraima
