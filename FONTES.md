@@ -1,6 +1,6 @@
 # Fontes de crimes por município, 27 UFs
 
-Atualizado em 22/12/2026 19:42. Cada link foi aberto antes de entrar; os que falharam estão marcados.
+Atualizado em 22/12/2026 19:43. Cada link foi aberto antes de entrar; os que falharam estão marcados.
 
 - **[conferido]**: abri e vi o recorte, os crimes e os anos no próprio arquivo ou painel. Sem essa marca, o link abre, mas a descrição vem da busca.
 - **completo**: crimes contra a vida e contra o patrimônio por município (ou menor) em todo o estado. **parcial**: falta crime, ano ou parte do estado. Em AL, MA, PI, SC e SE, os crimes contra o patrimônio por município vêm de sites de terceiros que citam a SSP (Crime Brasil e Dados de Riscos). Dois casos mais fracos: em GO o patrimônio vem num número só (roubo, furto e outros) e para em 2017; na PB o roubo em todos os municípios existe só para 2022, em mapa por faixa de cor.
@@ -118,6 +118,7 @@ Atualizado em 22/12/2026 19:42. Cada link foi aberto antes de entrar; os que fal
 - [UFAM](https://tede.ufam.edu.br/bitstream/tede/9179/4/Disserta%C3%A7%C3%A3o_CarolineCruz_PPGEOG.pdf): UFAM, homicídio, latrocínio, roubo e tráfico por zona e bairro de Manaus, 2016 a 2020; PDF
 - [SSP-AM](https://services3.arcgis.com/5yrshRp0yzXAppIi/ArcGIS/rest/services/HOMICIDIOS_25/FeatureServer): SSP-AM, homicídio por bairro, 2025 e 2026; ArcGIS [conferido]
 - [SSP-AM](https://services3.arcgis.com/5yrshRp0yzXAppIi/ArcGIS/rest/services/Bairros_Manaus/FeatureServer): SSP-AM, mortes violentas por bairro de Manaus, 2010 a 2014; ArcGIS [conferido]
+- [UEA](https://periodicos.uea.edu.br/index.php/novahileia/article/download/2673/1461): UEA, homicídio nos 10 bairros da Zona Norte de Manaus, 2015 a 2017; PDF [conferido]
 - [SSP-AM](https://services3.arcgis.com/5yrshRp0yzXAppIi/arcgis/rest/services/Roubos_Manaus_2021/FeatureServer): SSP-AM, roubos em Manaus em 2021
 - [SSP-AM](https://www.ssp.am.gov.br/ssp-dados/): SSP-AM, estatísticas do estado
 - [SSP-AM](https://app.powerbi.com/view?r=eyJrIjoiYWQ1OTI2ODUtZjg2OS00NmJhLTgzMmUtNGI0ZjI3OGYxNWVlIiwidCI6Ijg1NDczOTk4LTFmODEtNDAxMS1iYzk3LTg3YWUwNGU2MTIwNCJ9): SSP-AM, painel de dados
@@ -165,6 +166,7 @@ Atualizado em 22/12/2026 19:42. Cada link foi aberto antes de entrar; os que fal
 - [Dados de Riscos](https://dadosderiscos.com.br/mapa-roubo-furto-veiculos-bahia/): Dados de Riscos, roubo e furto de veículo por bairro em 335 municípios, 2026, com dado da SSP-BA; mapa de terceiros [conferido]
 - [SSP-BA](https://app.powerbi.com/view?r=eyJrIjoiMWU4YTgyOTgtMzNhNi00M2UwLWJiNzctZWY4OGY4NWJlNzU3IiwidCI6IjRjZDgzNWY0LTU0NDAtNDA4Zi05M2EzLTk3NWZjMTdjMzg0YSIsImMiOjR9): SSP-BA, mortes violentas e por intervenção policial, 2022 a 2026, com bairro em 14 cidades; Power BI [conferido]
 - [SSP-BA](https://www.ba.gov.br/ssp/sites/site-ssp/files/2026-11/06_VIOLENCIA_CONTRA_MULHER.xlsx): SSP-BA, crimes com vítima mulher por município, 2026; XLSX [conferido]
+- [Cadernos do CEAS](https://portaldeperiodicos.ucsal.br/index.php/cadernosdoceas/article/download/248/222/626): Cadernos do CEAS, homicídio em Salvador e nos 10 bairros com mais mortes, 2011 a 2014; PDF [conferido]
 - [SSP-BA](https://www.ba.gov.br/ssp/publicacoes/87697/microdados-veiculos): SSP-BA, microdados de veículos
 - [SSP-BA](https://www.ba.gov.br/ssp/publicacoes/87700/outros-delitos-estado): SSP-BA, outros delitos por município
 

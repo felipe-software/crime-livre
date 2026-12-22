@@ -105,6 +105,7 @@ PA,Outros crimes,"DATASUS, SIM",http://tabnet.datasus.gov.br/cgi/deftohtm.exe?si
 PB,Outros crimes,SESDS-PB,https://datawrapper.dwcdn.net/msiWI/43/dataset.csv,2010,2023,Mortes violentas (CVLI).
 PB,Outros crimes,"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2015,2026,"Feminicídio, Homicídio doloso, Lesão corporal seguida de morte, Roubo seguido de morte (latrocínio), Tentativa de feminicídio, Tentativa de homicídio."
 PB,Outros crimes,"DATASUS, SIM",http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sim/cnv/ext10pb.def,1996,2025,Mortes por agressão (saúde).
+PB,Outros crimes,"SESDS-PB, em monografia da UFPB",https://repositorio.ufpb.br/jspui/bitstream/123456789/657/1/FSRD06082014.pdf,2012,2013,Mortes violentas por bairro de João Pessoa.
 PE,Outros crimes,SDS-PE,https://www.sds.pe.gov.br/estatisticas,2004,2026,"Estupro, Estupro de vulnerável, Mortes violentas (CVLI), Violência doméstica contra a mulher."
 PE,Outros crimes,"Ministério da Justiça, SINESP VDE",https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1,2015,2026,"Feminicídio, Homicídio doloso, Lesão corporal seguida de morte, Roubo seguido de morte (latrocínio), Tentativa de feminicídio, Tentativa de homicídio."
 PE,Outros crimes,"DATASUS, SIM",http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sim/cnv/ext10pe.def,1996,2025,Mortes por agressão (saúde).

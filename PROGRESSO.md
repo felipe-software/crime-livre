@@ -33,11 +33,12 @@ Dos 194 painéis Power BI, 178 abriram. Os outros 16 foram removidos ou pedem lo
 | RR | Furto de celular e de veículo (15.245) e mortes (1.325), por bairro | 2019 a 2025 | entrou |
 | RS | Furto (3.603.786), roubo (1.227.186), estelionato, veículos, drogas, armas, abigeato e homicídio, por cidade | 2002 a 2026 | entrou |
 | SC | Violência doméstica contra a mulher (483.220), por tipo e cidade | 2020 a jul/2026 | entrou |
+| PB | Mortes violentas (1.030) por bairro, só em João Pessoa | 2012 e 2013 | entrou |
 | GO | Agressões socorridas pelos bombeiros (19.127), por bairro; não é registro de polícia | 2021 a 2025 | entrou |
 
 ## Páginas que bloqueiam robô
 
-Com o Scrape.do: 992 créditos no início, em 22/12/2026.
+Com o Scrape.do: 992 créditos no início, em 22/12/2026; 144 gastos e cerca de 848 de sobra.
 
 **Sites de governo: terminado, 44 créditos.** Quase tudo abriu com um navegador comum, sem gastar crédito.
 
@@ -55,7 +56,16 @@ Com o Scrape.do: 992 créditos no início, em 22/12/2026.
 | RO, dados abertos | fora do ar |
 | DF, catálogo novo | não carregou |
 
-**Estudos e notícias: em andamento.**
+**Estudos e notícias: terminado, 100 créditos.** Em 40 pedidos, nenhuma página bloqueada trouxe tabela completa por cidade ou bairro. O dado da Paraíba veio de uma monografia aberta.
+
+| Alvo | Resultado |
+| --- | --- |
+| ResearchGate, 12 estudos | 11 abriram: mapas, taxas, dado de saúde ou só os bairros com mais mortes |
+| SciELO, UFBA e outras revistas | abriu: sem contagem por bairro |
+| Fogo Cruzado, 5 relatórios | abriu: só as 5 a 10 cidades ou bairros com mais tiroteios |
+| Mais Goiás e Jornal Opção | abriu: total do estado ou número solto de uma cidade |
+| FAMIG, Tribunal de Justiça da PB e um estudo de PE | não abriu |
+| Correio, "Mil Vidas" (mortes por bairro de Salvador, 2011 a 2021) | os arquivos saíram do ar e não têm cópia; dá para pedir ao jornal |
 
 ## O que foi corrigido
 
@@ -72,6 +82,7 @@ Com o Scrape.do: 992 créditos no início, em 22/12/2026.
 - **MG, furto por lugar "Outros" e "Instituição Financeira":** sem definição clara.
 - **MS, tentativa de feminicídio de 2015 a 2019:** quase metade dos casos foi desclassificada depois.
 - **AM, mortes de Manaus de 2017 a 2026:** o painel da Assembleia se diz "ilustrativo de trabalho interno" e erra dois bairros.
+- **AM e BA, homicídios de estudos:** um traz só os 10 bairros da Zona Norte de Manaus (2015 a 2017); o outro, só os 10 bairros com mais mortes de Salvador (2011 a 2013). O resto da cidade pareceria zerado.
 - **MA, São Luís:** só traz os 10 bairros mais violentos de um semestre.
 - **PB e ES, duas planilhas:** uma não diz o ano; a outra é lista de pedidos de cidadãos.
 - **CE, crimes violentos de 2014 e racismo de jun/2026:** faltam meses na planilha da fonte.

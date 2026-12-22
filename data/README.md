@@ -30,7 +30,7 @@ Campo vazio quer dizer que a fonte não informou.
 ## Outros crimes: `<UF>/crimes-por-*.csv`
 
 - `crimes-por-cidade.csv`, nos 27: `ano`, `codigo`, `area`, `crime`, `total`, `fonte`.
-- `crimes-por-bairro-<ano>.csv`, em 17 estados (AC, AL, AM, BA, ES, GO, MG, MS, MT, PA, PR, RJ, RO, RR, RS, SE e SP): igual, com `bairro`. Registro sem bairro, ou com CEP, coordenada ou número de casa no lugar do nome, fica só no arquivo por cidade.
+- `crimes-por-bairro-<ano>.csv`, em 18 estados (AC, AL, AM, BA, ES, GO, MG, MS, MT, PA, PB, PR, RJ, RO, RR, RS, SE e SP): igual, com `bairro`. Registro sem bairro, ou com CEP, coordenada ou número de casa no lugar do nome, fica só no arquivo por cidade.
 - `DF/crimes-por-regiao-administrativa.csv`: o mesmo, por Região Administrativa.
 - `brasil/crimes-por-estado.csv`: crimes que a base nacional só dá por estado.
 - Um crime pode estar dentro de outro, como furto de celular dentro de furto. Não some a coluna `total` inteira. O README do estado diz o que entra em cada nome.

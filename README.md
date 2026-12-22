@@ -1,6 +1,6 @@
 # crime-livre
 
-Mapa dos roubos no Brasil, do país até a rua, feito só com dados públicos. São 3.663.914 roubos em 4.090 cidades de 23 estados. A lista abaixo reúne 379 fontes de dados de crime dos 26 estados, do DF e do Brasil.
+Mapa dos roubos no Brasil, do país até a rua, feito só com dados públicos. São 3.663.914 roubos em 4.090 cidades de 23 estados. A lista abaixo reúne 381 fontes de dados de crime dos 26 estados, do DF e do Brasil.
 
 ## Rodar
 
@@ -89,7 +89,7 @@ Clique no estado para abrir. **em uso** marca o que já está em `data/`; o rest
 
 </details>
 <details>
-<summary><b>Amazonas</b> (14)</summary>
+<summary><b>Amazonas</b> (15)</summary>
 
 | Fonte | Dados |
 | --- | --- |
@@ -107,10 +107,11 @@ Clique no estado para abrir. **em uso** marca o que já está em `data/`; o rest
 | [Assembleia do AM](https://observatoriocsp.aleam.gov.br/) | endereço oficial do Observatório |
 | [SSP-AM](https://www.ssp.am.gov.br/wp-content/uploads/2025/05/Anuario-2025-SSP-AM.pdf) | homicídio por município 2017 a 2024 (Quadro 5) |
 | [UFAM](https://tede.ufam.edu.br/bitstream/tede/9179/4/Disserta%C3%A7%C3%A3o_CarolineCruz_PPGEOG.pdf) | homicídio, roubo e tráfico por bairro de Manaus, 2016 a 2020 |
+| [UEA](https://periodicos.uea.edu.br/index.php/novahileia/article/download/2673/1461) | homicídio nos 10 bairros da Zona Norte de Manaus, 2015 a 2017 |
 
 </details>
 <details>
-<summary><b>Bahia</b> (20)</summary>
+<summary><b>Bahia</b> (21)</summary>
 
 | Fonte | Dados |
 | --- | --- |
@@ -134,6 +135,7 @@ Clique no estado para abrir. **em uso** marca o que já está em `data/`; o rest
 | [SSP-BA](https://app.powerbi.com/view?r=eyJrIjoiMWU4YTgyOTgtMzNhNi00M2UwLWJiNzctZWY4OGY4NWJlNzU3IiwidCI6IjRjZDgzNWY0LTU0NDAtNDA4Zi05M2EzLTk3NWZjMTdjMzg0YSIsImMiOjR9) | mortes violentas e por intervenção policial, 2022 a 2026, com bairro em 14 cidades **em uso** |
 | [SSP-BA](https://www.ba.gov.br/ssp/sites/site-ssp/files/2026-11/06_VIOLENCIA_CONTRA_MULHER.xlsx) | crimes com vítima mulher por município, 2026 **em uso** |
 | [Dados de Riscos](https://dadosderiscos.com.br/mapa-roubo-furto-veiculos-bahia/) | roubo e furto de veículo por bairro, 335 municípios, 2026 |
+| [Cadernos do CEAS](https://portaldeperiodicos.ucsal.br/index.php/cadernosdoceas/article/download/248/222/626) | homicídio em Salvador e nos 10 bairros com mais mortes, 2011 a 2014 |
 
 </details>
 <details>
@@ -350,7 +352,7 @@ Clique no estado para abrir. **em uso** marca o que já está em `data/`; o rest
 | [SESDS-PB](https://sites.google.com/view/anuariosesds/in%C3%ADcio) | anuários de vários anos |
 | [Observatório PB](https://mulherespb.vercel.app/) | violência contra a mulher, 2020 a 2026 |
 | [UFPB](https://repositorio.ufpb.br/jspui/bitstream/123456789/16029/1/PMS09102019.pdf) | mortes violentas por bairro de João Pessoa, 2015 a 2018 |
-| [UFPB](https://repositorio.ufpb.br/jspui/bitstream/123456789/657/1/FSRD06082014.pdf) | mortes violentas por cidade da região metropolitana e bairro de João Pessoa |
+| [UFPB](https://repositorio.ufpb.br/jspui/bitstream/123456789/657/1/FSRD06082014.pdf) | mortes violentas por cidade da região metropolitana e bairro de João Pessoa **em uso** |
 | [G1](https://g1.globo.com/pb/paraiba/noticia/2015/05/estudo-faz-mapeamento-dos-homicidios-em-campina-grande.html) | mortes violentas por bairro de Campina Grande em 2014 |
 | [TCE-PB](https://tce.pb.gov.br/wp-content/uploads/2024/12/PCA2024INDICADORES-1.pdf) | taxa de homicídio de 4 cidades, 2022 e 2023 |
 | [G1 via LAI](https://g1.globo.com/pb/paraiba/noticia/2024/02/28/mais-de-450-roubos-e-furtos-de-veiculos-sao-registrados-por-mes-na-paraiba.ghtml) | roubo e furto de veículo em 6 cidades, 2023 |
