@@ -3,8 +3,9 @@
     "private": true,
     "scripts": {
         "dev": "next dev",
-        "build": "next build",
-        "start": "next start",
+        "build": "next build && node tools/openTiles.mts",
+        "start": "wrangler dev",
+        "deploy": "pnpm build && wrangler deploy",
         "typecheck": "tsc --noEmit",
         "lint": "oxlint",
         "lint:fix": "oxlint --fix",
@@ -32,6 +33,7 @@
         "oxfmt": "0.83.0",
         "oxlint": "1.98.0",
         "tailwindcss": "^4.3.5",
-        "typescript": "^6.0.3"
+        "typescript": "^6.0.3",
+        "wrangler": "^4.176.2"
     }
 }

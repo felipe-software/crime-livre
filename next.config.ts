@@ -1,8 +1,10 @@
 import type { NextConfig } from "next"
 
+import { PHASE_DEVELOPMENT_SERVER } from "next/constants"
+
 const TILES = "/map/:folder/:layer(setores|municipios|bairros)/:tile*"
 
-const config: NextConfig = {
+const development: NextConfig = {
     devIndicators: false,
     async redirects() {
         return [
@@ -30,4 +32,6 @@ const config: NextConfig = {
     }
 }
 
-export default config
+const production: NextConfig = { output: "export" }
+
+export default (phase: string) => (phase === PHASE_DEVELOPMENT_SERVER ? development : production)

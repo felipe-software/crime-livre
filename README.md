@@ -11,6 +11,15 @@ pnpm dev
 
 Abra http://localhost:3000.
 
+## Publicar
+
+```
+pnpm wrangler login
+pnpm run deploy
+```
+
+Vai para a Cloudflare, em https://crime.felipe.software. Para ver a versão final antes, rode `pnpm build` e `pnpm start`.
+
 ## Fontes
 
 Clique no estado para abrir. **em uso** marca o que já está em `data/`; o resto ainda não foi usado. O status de cada estado está em [FONTES.md](FONTES.md).

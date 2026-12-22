@@ -1,0 +1,14 @@
+{
+    "$schema": "node_modules/wrangler/config-schema.json",
+    "name": "crime-livre",
+    "account_id": "3d27509b531bc736aca85a7b6ad9a629",
+    "compatibility_date": "2026-12-17",
+    "main": "worker/index.ts",
+    "workers_dev": false,
+    "routes": [{ "pattern": "crime.felipe.software", "custom_domain": true }],
+    "assets": {
+        "directory": "out",
+        "binding": "ASSETS",
+        "not_found_handling": "404-page"
+    }
+}
