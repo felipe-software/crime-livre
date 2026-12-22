@@ -1,6 +1,6 @@
 # Fontes de crimes por município, 27 UFs
 
-Atualizado em 21/12/2026 21:43. Cada link foi aberto antes de entrar; os que falharam estão marcados.
+Atualizado em 22/12/2026 19:42. Cada link foi aberto antes de entrar; os que falharam estão marcados.
 
 - **[conferido]**: abri e vi o recorte, os crimes e os anos no próprio arquivo ou painel. Sem essa marca, o link abre, mas a descrição vem da busca.
 - **completo**: crimes contra a vida e contra o patrimônio por município (ou menor) em todo o estado. **parcial**: falta crime, ano ou parte do estado. Em AL, MA, PI, SC e SE, os crimes contra o patrimônio por município vêm de sites de terceiros que citam a SSP (Crime Brasil e Dados de Riscos). Dois casos mais fracos: em GO o patrimônio vem num número só (roubo, furto e outros) e para em 2017; na PB o roubo em todos os municípios existe só para 2022, em mapa por faixa de cor.
@@ -8,7 +8,7 @@ Atualizado em 21/12/2026 21:43. Cada link foi aberto antes de entrar; os que fal
 
 | UF | Status | Crimes | Anos | Menor recorte | Melhor fonte |
 | --- | --- | --- | --- | --- | --- |
-| AC | completo | roubo, furto, mortes violentas, feminicídio, violência doméstica, estupro | 2013 a 2026 | bairro (roubo, 2019 a 2026); município | [abrir](https://app.powerbi.com/view?r=eyJrIjoiOTY3OTdkZjUtYTI3OS00YzZlLTliNzItOTcxYmMyMDcxOWY4IiwidCI6IjdmZDRjZTRmLWRjN2UtNDZhMS04ODlhLTg4OWI1ZWFhYjVmZiJ9) |
+| AC | completo | roubo, furto, mortes violentas, feminicídio, violência doméstica, estupro | 2013 a 2026 | bairro (roubo, mortes violentas e violência doméstica); município | [abrir](https://app.powerbi.com/view?r=eyJrIjoiOTY3OTdkZjUtYTI3OS00YzZlLTliNzItOTcxYmMyMDcxOWY4IiwidCI6IjdmZDRjZTRmLWRjN2UtNDZhMS04ODlhLTg4OWI1ZWFhYjVmZiJ9) |
 | AL | completo | mortes violentas, roubo a transeunte, a residência e de veículo, violência contra a mulher | 2012 a 2026 | registro a registro (mortes); bairro (roubo) | [abrir](https://dados.al.gov.br/catalogo/dataset/84d4489d-edb6-4b87-97d7-fe48d410c684/resource/546e1b4f-4cb7-44ac-9dcc-1c33dc213b6c/download/cvli_microdados_alagoas_2012_novembro_de_2026.csv) |
 | AM | completo | mortes violentas, roubo, furto, estupro, tráfico, feminicídio | 2011 a 2026 | ponto (roubo em Manaus em 2021 e 2025); bairro de Manaus; município | [abrir](https://www.observatoriodeseguranca.site/painel-criminal/index.html) |
 | AP | completo | mortes violentas, roubo, furto, tráfico (Macapá), violência doméstica | 2013 a 2026 | município; bairro em Macapá (mortes) | [abrir](https://lookerstudio.google.com/embed/u/0/reporting/3385d6c6-a741-4bca-adca-6d2567e76ba7/page/QZy5D) |
@@ -18,17 +18,17 @@ Atualizado em 21/12/2026 21:43. Cada link foi aberto antes de entrar; os que fal
 | ES | completo | homicídio, feminicídio, roubo, furto, estelionato, violência doméstica | 2010 a 2026 | bairro | [abrir](https://dados.es.gov.br/dataset/roubo-a-pessoa) |
 | GO | completo | crimes contra o patrimônio (roubo, furto e outros num número só), contra a pessoa, sexuais, tráfico, homicídio, feminicídio; roubo e furto separados em 9 cidades; veículo segurado | 2000 a 2025 (patrimônio no estado todo: 2011, 2012, 2015 e 2017) | município; CEP (veículo segurado); bairro em Goiânia, Formosa, Anápolis e Cidade Ocidental | [abrir](https://goias.gov.br/imb/wp-content/uploads/sites/29/2019/02/idm2018-327.pdf) |
 | MA | completo | furto, roubo, estelionato, ameaça, lesão, tráfico, mortes violentas, feminicídio | 2014 a 2026 | bairro (2025, estado todo); município nos outros anos | [abrir](https://dataimesc.imesc.ma.gov.br/series/786/show) |
-| MG | completo | crimes violentos, roubo, furto, homicídio, violência doméstica | 1998 a 2026 | município e mês; bairro em BH, Uberlândia e Juiz de Fora | [abrir](https://github.com/Observatorio-de-Seguranca-Publica/dados_abertos_sosp/releases/download/v2026.10/Crimes.Violentos.-.Jan.2022.a.Nov.2026.csv) |
-| MS | completo | mortes violentas, roubo e furto, veículos, estupro, violência doméstica, drogas, armas | 2015 a 2026 | município; bairro em Dourados | [abrir](https://estatistica.sigo.ms.gov.br/) |
+| MG | completo | crimes violentos, roubo, furto, homicídio, violência doméstica | 1998 a 2026 | bairro (furto, homicídio e veículos, estado todo); município e mês | [abrir](https://github.com/Observatorio-de-Seguranca-Publica/dados_abertos_sosp/releases/download/v2026.10/Crimes.Violentos.-.Jan.2022.a.Nov.2026.csv) |
+| MS | completo | mortes violentas, roubo e furto, veículos, estupro, violência doméstica, drogas, armas | 2015 a 2026 | município; bairro em Dourados e, para feminicídio, em Campo Grande | [abrir](https://estatistica.sigo.ms.gov.br/) |
 | MT | completo | roubo, furto, mortes violentas, feminicídio, violência contra a mulher | 2006 a 2026 | ponto arredondado, bairro e município (2024) | [abrir](https://geoportal.sesp.mt.gov.br/geoserver/rest/services/Hosted/roubos_furtos_2024/FeatureServer) |
 | PA | completo | todos os crimes registrados | 2010 a 2026 | bairro | [abrir](https://codec.segup.pa.gov.br/) |
 | PB | completo | mortes violentas, feminicídio, crimes contra o patrimônio, violência doméstica; roubo e furto de veículo segurado | 2000 a 2026 (roubo no estado todo: só 2022) | município (mortes em número; roubo em mapa por faixa de cor); CEP (veículo segurado); AISP e 7 cidades (roubo em número); bairro em João Pessoa e Campina Grande | [abrir](https://datawrapper.dwcdn.net/msiWI/43/dataset.csv) |
 | PE | completo | mortes violentas, roubo, furto, violência doméstica, estupro | 2004 a 2026 | município; bairro no Recife (saúde) | [abrir](https://www.sds.pe.gov.br/estatisticas/indicadores-criminais/crimes-contra-o-patrimonio) |
 | PI | completo | furto, roubo, estelionato, ameaça, lesão, mortes violentas, feminicídio | 2012 a 2026 | bairro (2025 e 2026) | [abrir](https://dashboards.dados.ssp.pi.gov.br/cvli) |
 | PR | completo | todas as naturezas | 2009 a 2026 | bairro | [abrir](https://bi2.pr.gov.br/single/?appid=7b305a9c-4a32-4746-8af5-d3f93270b4e5&sheet=273198fc-73f7-4347-aeb4-57f2d9966375) |
-| RJ | completo | todos os registros do ISP: homicídio, roubo, furto, estupro, lesão, estelionato, tráfico, tiroteio | 2003 a 2026 | delegacia (CISP) e município; ponto só para tiroteio | [abrir](https://www.ispdados.rj.gov.br/Arquivos/BaseDPEvolucaoMensalCisp.csv) |
+| RJ | completo | todos os registros do ISP: homicídio, roubo, furto, estupro, lesão, estelionato, tráfico, tiroteio | 2003 a 2026 | delegacia (CISP) e município; bairro só para feminicídio; ponto só para tiroteio | [abrir](https://www.ispdados.rj.gov.br/Arquivos/BaseDPEvolucaoMensalCisp.csv) |
 | RN | completo | mortes violentas, feminicídio, violência doméstica, roubo (todos os municípios em 2025 e 2026) | 2011 a 2026 | município; bairro e setor censitário em Natal | [abrir](https://poli.control.rn.gov.br/monitoramento/seguranca/) |
-| RO | completo | homicídio, roubo, furto, estelionato, violência doméstica, lesão, tráfico | 2017 a 2026 | município | [abrir](https://observatorio.sepog.ro.gov.br/segurancapublica/indicadores) |
+| RO | completo | homicídio, roubo, furto, estelionato, violência doméstica, lesão, tráfico | 2015 a 2026 | município; bairro (2015 a 2020; violência doméstica da PM até 2026) | [abrir](https://observatorio.sepog.ro.gov.br/segurancapublica/indicadores) |
 | RR | completo | mortes violentas, tráfico, estelionato, roubo e furto de celular e veículo, violência contra a mulher | 2019 a 2025 | registro a registro com bairro, 15 municípios | [abrir](https://policiacivil.rr.gov.br/estatisticas/) |
 | RS | completo | cerca de 20 tipos: homicídio, roubo, furto, estupro, tráfico, estelionato, violência contra a mulher | 2002 a 2026 | registro a registro com bairro | [abrir](https://ssp.rs.gov.br/dados-abertos) |
 | SC | completo | homicídio, feminicídio, estupro, lesão, ameaça, furto de veículo, roubo a comércio; roubo e furto gerais só em Florianópolis | 2011 a 2026 | bairro (ameaça, lesão, furto de veículo, estado todo) | [abrir](https://ssp.sc.gov.br/segurancaemnumeros/) |
@@ -116,6 +116,8 @@ Atualizado em 21/12/2026 21:43. Cada link foi aberto antes de entrar; os que fal
 - [Assembleia do AM](https://observatoriocsp.aleam.gov.br/): Assembleia do AM, endereço oficial do Observatório; página
 - [SSP-AM](https://www.ssp.am.gov.br/wp-content/uploads/2025/05/Anuario-2025-SSP-AM.pdf): SSP-AM, homicídio por município 2017 a 2024 (Quadro 5); PDF [conferido]
 - [UFAM](https://tede.ufam.edu.br/bitstream/tede/9179/4/Disserta%C3%A7%C3%A3o_CarolineCruz_PPGEOG.pdf): UFAM, homicídio, latrocínio, roubo e tráfico por zona e bairro de Manaus, 2016 a 2020; PDF
+- [SSP-AM](https://services3.arcgis.com/5yrshRp0yzXAppIi/ArcGIS/rest/services/HOMICIDIOS_25/FeatureServer): SSP-AM, homicídio por bairro, 2025 e 2026; ArcGIS [conferido]
+- [SSP-AM](https://services3.arcgis.com/5yrshRp0yzXAppIi/ArcGIS/rest/services/Bairros_Manaus/FeatureServer): SSP-AM, mortes violentas por bairro de Manaus, 2010 a 2014; ArcGIS [conferido]
 - [SSP-AM](https://services3.arcgis.com/5yrshRp0yzXAppIi/arcgis/rest/services/Roubos_Manaus_2021/FeatureServer): SSP-AM, roubos em Manaus em 2021
 - [SSP-AM](https://www.ssp.am.gov.br/ssp-dados/): SSP-AM, estatísticas do estado
 - [SSP-AM](https://app.powerbi.com/view?r=eyJrIjoiYWQ1OTI2ODUtZjg2OS00NmJhLTgzMmUtNGI0ZjI3OGYxNWVlIiwidCI6Ijg1NDczOTk4LTFmODEtNDAxMS1iYzk3LTg3YWUwNGU2MTIwNCJ9): SSP-AM, painel de dados
@@ -161,6 +163,8 @@ Atualizado em 21/12/2026 21:43. Cada link foi aberto antes de entrar; os que fal
 - [SSP-BA](https://www.ba.gov.br/ssp/sites/site-ssp/files/2026-03/05_OUTROS_DELITOS_ESTADO_2024.pdf): SSP-BA, a mesma tabela por município, ano de 2024; PDF [conferido]
 - [SSP-BA](https://www.ba.gov.br/ssp/sites/site-ssp/files/2025-12/05_OUTROS_DELITOS_ESTADO_2023.pdf): SSP-BA, a mesma tabela por município, ano de 2023; PDF [conferido]
 - [Dados de Riscos](https://dadosderiscos.com.br/mapa-roubo-furto-veiculos-bahia/): Dados de Riscos, roubo e furto de veículo por bairro em 335 municípios, 2026, com dado da SSP-BA; mapa de terceiros [conferido]
+- [SSP-BA](https://app.powerbi.com/view?r=eyJrIjoiMWU4YTgyOTgtMzNhNi00M2UwLWJiNzctZWY4OGY4NWJlNzU3IiwidCI6IjRjZDgzNWY0LTU0NDAtNDA4Zi05M2EzLTk3NWZjMTdjMzg0YSIsImMiOjR9): SSP-BA, mortes violentas e por intervenção policial, 2022 a 2026, com bairro em 14 cidades; Power BI [conferido]
+- [SSP-BA](https://www.ba.gov.br/ssp/sites/site-ssp/files/2026-11/06_VIOLENCIA_CONTRA_MULHER.xlsx): SSP-BA, crimes com vítima mulher por município, 2026; XLSX [conferido]
 - [SSP-BA](https://www.ba.gov.br/ssp/publicacoes/87697/microdados-veiculos): SSP-BA, microdados de veículos
 - [SSP-BA](https://www.ba.gov.br/ssp/publicacoes/87700/outros-delitos-estado): SSP-BA, outros delitos por município
 
@@ -204,6 +208,8 @@ Atualizado em 21/12/2026 21:43. Cada link foi aberto antes de entrar; os que fal
 - [Prefeitura de Vila Velha](https://indicador.vilavelha.es.gov.br/objetivo/16/indicador/999): Prefeitura de Vila Velha, roubo em via pública; painel
 - [Ouvidoria-ES](https://ouvidoria.es.gov.br/media/Documentos/Pedidos%20e%20Respostas/Pedidos%20Jul%20a%20Ago%20-%202021.xlsx?v=1665082852000): Ouvidoria-ES, pedidos de LAI respondidos em jul e ago/2021, alguns com homicídio por bairro; XLSX
 - [Controle Interno](https://pci.es.gov.br/media/Relat%C3%B3rios/RelatoriodeAuditoria-Vioencia-contra-a-mulher.pdf): Controle Interno, violência contra a mulher por município, 2021 a 2023; PDF
+- [SESP-ES](https://observatorio.sesp.es.gov.br/painel-de-furtos-e-roubos): SESP-ES, furto e roubo por lugar, estelionato e crimes informáticos por bairro, 2018 a 2026; painel [conferido]
+- [SESP-ES](https://observatorio.sesp.es.gov.br/painel-de-violencia-contra-a-mulher): SESP-ES, violência doméstica e crimes contra a mulher por bairro, 2019 a 2026; painel [conferido]
 - [SESP-ES](https://dados.es.gov.br/dataset/roubo-a-pessoa): SESP-ES, roubo a pessoa
 - [SESP-ES](https://dados.es.gov.br/dataset/roubo-a-pessoa-em-via-publica): SESP-ES, roubo a pessoa em via pública
 - [SESP-ES](https://dados.es.gov.br/dataset/roubo-celular): SESP-ES, roubo de celular
@@ -251,6 +257,7 @@ Atualizado em 21/12/2026 21:43. Cada link foi aberto antes de entrar; os que fal
 - [PM-GO](https://dspace.pm.go.gov.br/server/api/core/bitstreams/428041bd-d0d3-49dc-8133-aad072335cfa/content): PM-GO, Quirinópolis: homicídio, 2013 a 2017; PDF [conferido]
 - [PM-GO](https://dspace.pm.go.gov.br/bitstreams/f2864266-6298-422c-8a20-0da7cb9b25eb/download): PM-GO, Aparecida de Goiânia: roubo em 7 anos, até 2023; PDF com gráfico [conferido]
 - [UFG](https://dialnet.unirioja.es/descarga/articulo/10104864.pdf): UFG, furto e roubo em propriedade rural: totais por região e cidades com mais casos, 2017 e 2018; PDF [conferido]
+- [Corpo de Bombeiros de Goiás](https://dadosabertos.go.gov.br/dataset/base-de-atendimento-geral): Corpo de Bombeiros de Goiás, agressões socorridas pelos bombeiros por bairro, 2021 a 2025; CSV [conferido]
 - [SSP-GO](https://goias.gov.br/seguranca/estatisticas/): SSP-GO, estatísticas; não tem roubo por local
 - [SSP-GO](https://goias.gov.br/seguranca/wp-content/uploads/sites/56/2026/04/Estatisticas-de-2019-2020-2021-2022-2023-e-2024.pdf): SSP-GO, estatísticas de 2019 a 2024; não tem roubo por local
 - [SSP-GO](https://goias.gov.br/seguranca/wp-content/uploads/sites/56/2026/04/Estatisticas-de-2025.pdf): SSP-GO, estatísticas de 2025; não tem roubo por local
@@ -301,6 +308,7 @@ Atualizado em 21/12/2026 21:43. Cada link foi aberto antes de entrar; os que fal
 - [SEJUSP-MS](http://monitorviolenciacontramulher.sejusp.ms.gov.br/): SEJUSP-MS, violência doméstica, feminicídio e estupro por município; painel
 - [UFMS](https://observatoriodacidadania.ufms.br/evidencia-da-violencia-contra-as-mulheres/): UFMS, violência doméstica, estupro e feminicídio nos 79 municípios, 2015 a 2025; painel
 - [Governo de MS](https://www.naosecale.ms.gov.br/wp-content/uploads/2022/06/Mapa-do-Feminicidio-2022-Entrega-Final-1.pdf): Governo de MS, feminicídio por município, 2015 a 2021; PDF
+- [MP-MS](https://feminicidio.mpms.mp.br/): MP-MS, feminicídio por município e por bairro de Campo Grande, 2015 a 2026; painel [conferido]
 - [SEJUSP-MS](https://www.dados.ms.gov.br/datastore/dump/veiculos-roubo-sejusp): SEJUSP-MS, roubos de veículo
 
 Ângulos já tentados: SEJUSP/SIGO, dados abertos, MP (painel interno), TCE, prefeitura de Campo Grande, UFMS, UFGD (Dourados por bairro, 2007 a 2012), CGE/LAI.
@@ -317,6 +325,10 @@ Atualizado em 21/12/2026 21:43. Cada link foi aberto antes de entrar; os que fal
 - [Polícia Civil](https://www.pjc.mt.gov.br/documents/d/pjc/relat-feminicidios-2025-v-1-1-final-pdf): Polícia Civil, feminicídio por município em 2025; PDF
 - [Polícia Civil](https://www.pjc.mt.gov.br/documents/d/pjc/feminicidios-2024-finalizado-17-02-2025-pdf): Polícia Civil, feminicídio por município em 2024; PDF
 - [UFMT](https://periodicoscientificos.ufmt.br/ojs/index.php/eng/article/download/7599/5210/0): UFMT, ameaça, lesão, homicídio e roubo em 56 municípios, 2015; PDF
+- [SESP-MT](https://app.powerbi.com/view?r=eyJrIjoiNTVmNTQ4MDItMjYxMy00MmEyLTllMDktNmRkNjk5NDBmZDljIiwidCI6IjY1OWNlMmI4LTA3MTQtNDE5OC04YzM4LWRjOWI2MGFhYmI1NyJ9): SESP-MT, ocorrências com vítimas mulheres, 2019 a 2026, com feminicídio por bairro; Power BI [conferido]
+- [SESP-MT](https://geoportal.sesp.mt.gov.br/geoserver/rest/services/Hosted/roubo_furto_veiculos/FeatureServer): SESP-MT, roubo e furto de veículo por bairro, 2024; ArcGIS [conferido]
+- [SESP-MT](https://geoportal.sesp.mt.gov.br/geoserver/rest/services/Hosted/CVLI2024/FeatureServer): SESP-MT, mortes violentas por bairro, 2024; ArcGIS [conferido]
+- [SESP-MT](https://geoportal.sesp.mt.gov.br/geoserver/rest/services/Hosted/morte_transito_2024/FeatureServer): SESP-MT, mortes no trânsito por bairro, 2024; ArcGIS [conferido]
 - [SESP-MT](https://www.sesp.mt.gov.br/estatisticas-mt): SESP-MT, estatísticas; não tem roubo por local
 - [SESP-MT](https://geoportal.sesp.mt.gov.br/geo/apps/dashboards/86d96485937e48a1b5661bbe76b655c4): SESP-MT, painel de roubos e furtos de 2024
 - [SESP-MT](https://geoportal.sesp.mt.gov.br/geoserver/rest/services/Hosted/roubos_furtos_2024/FeatureServer): SESP-MT, base de roubos e furtos de 2024
@@ -361,14 +373,14 @@ Atualizado em 21/12/2026 21:43. Cada link foi aberto antes de entrar; os que fal
 - [SESDS-PB](https://paraiba.pb.gov.br/diretas/secretaria-da-seguranca-e-defesa-social/indicadores-criminais): SESDS-PB, indicadores criminais; não tem roubo por local
 - [SESDS-PB](https://qa.site-padrao.portais.rke.codatahml.pb.gov.br/documents/418/Anuario_2025_digital_completo_final.pdf): SESDS-PB, Anuário 2025
 
-Ângulos já tentados: SESDS, MP (painéis de processo), TCE, TJ (por comarca), UFPB, UFCG, jornais. A página de indicadores bloqueia robô e não foi contornada. LAI da Rede Paraíba, Sebrae, Folha da Segurança (só estado) e SUSEP. No SINESP, veículo sai só no total do estado. Datawrapper e Flourish do anuário (achou mortes de 2010 a 2023), pasta de downloads da SESDS, anuários do IDEME, TCE-PB (indicadores de cidades só têm mortes; o Índice de Eficiência Municipal de dez/2026 usa segurança, mas não publicou a tabela). O mapa municipal de roubo de 2022 saiu do site da SESDS e sobrou no artigo da Unicap. Falta: o número de roubos de cada município, que o mapa só mostra por faixa.
+Ângulos já tentados: SESDS, MP (painéis de processo), TCE, TJ (por comarca), UFPB, UFCG, jornais. A página de indicadores bloqueia robô, mas abre pelo servidor do próprio governo: só tem os anuários que já estão aqui. LAI da Rede Paraíba, Sebrae, Folha da Segurança (só estado) e SUSEP. No SINESP, veículo sai só no total do estado. Datawrapper e Flourish do anuário (achou mortes de 2010 a 2023), pasta de downloads da SESDS, anuários do IDEME, TCE-PB (indicadores de cidades só têm mortes; o Índice de Eficiência Municipal de dez/2026 usa segurança, mas não publicou a tabela). O mapa municipal de roubo de 2022 saiu do site da SESDS e sobrou no artigo da Unicap. Falta: o número de roubos de cada município, que o mapa só mostra por faixa.
 
 ## Pernambuco (PE)
 
 - [SDS-PE](https://www.sds.pe.gov.br/estatisticas): SDS-PE, mortes, roubo, furto, estupro e violência doméstica por município; planilhas e painel
 - [Condepe/Fidem](https://cf.pe.gov.br/observatorio/fontes/sds_mvi): Condepe/Fidem, mortes violentas por município e ano; página
 - [Vigilância Recife](https://gabriellearruda.github.io/documentacao-paineis-recife/): Vigilância Recife, violência doméstica, sexual e interpessoal por bairro, 2016 a 2025 (dado da saúde); XLSX
-- [Prefeitura do Recife](https://dados.recife.pe.gov.br/lv/datastore/dump/0cfca7c3-cded-4cac-8f0a-9b9c00190569?bom=True): Prefeitura do Recife, violência contra a mulher com bairro; CSV
+- [Prefeitura do Recife](https://dados.recife.pe.gov.br/lv/datastore/dump/0cfca7c3-cded-4cac-8f0a-9b9c00190569?bom=True): Prefeitura do Recife, pedidos de informação sobre violência contra a mulher; não tem número de crime; CSV
 - [TCE-PE](https://www.tce.pe.gov.br/internet/docs/relatoriocontasgoverno/7376/13-0264315relatorio.pdf): TCE-PE, mortes violentas nas cidades com mais vítimas, 2010 a 2020; PDF
 - [SDS-PE](https://www.sds.pe.gov.br/estatisticas/indicadores-criminais/crimes-contra-o-patrimonio): SDS-PE, crimes contra o patrimônio
 
@@ -409,12 +421,13 @@ Atualizado em 21/12/2026 21:43. Cada link foi aberto antes de entrar; os que fal
 - [ISP](https://www.rj.gov.br/isp/mulher): ISP, Dossiê Mulher, 2018 a 2025; PDF
 - [Secretaria da Mulher](https://www.observatoriofeminicidiorj.com.br/dados): Secretaria da Mulher, violência contra a mulher por município; painel
 - [GENI/UFF](https://geni.uff.br/relatorios/): GENI/UFF, relatórios sobre operações e grupos armados; PDF
+- [ISP-RJ](https://www.ispdados.rj.gov.br/Arquivos/ArmasApreendidasEvolucaoCisp.csv): ISP-RJ, armas apreendidas por delegacia, 2007 a 2026; CSV [conferido]
 - [ISP-RJ](https://www.ispdados.rj.gov.br/Arquivos/BaseDPEvolucaoMensalCisp.csv): ISP-RJ, séries por delegacia
 - [ISP-RJ](https://www.ispdados.rj.gov.br/Arquivos/BaseMunicipioMensal.csv): ISP-RJ, séries por município
 - [ISP-RJ](https://www.ispdados.rj.gov.br/estatistica.html): ISP-RJ, todas as bases
 - [ISP-RJ](https://ispconecta.rj.gov.br/microdados/): ISP-RJ, microdados
 
-Ângulos já tentados: ISP, MP, Data.Rio, Defensoria, TJ, UFF, Fogo Cruzado. Falta: bairro, que o ISP não publica.
+Ângulos já tentados: ISP, MP, Data.Rio, Defensoria, TJ, UFF, Fogo Cruzado. Falta: bairro, que o ISP só publica para feminicídio.
 
 ## Rio Grande do Norte (RN)
 
@@ -438,9 +451,11 @@ Atualizado em 21/12/2026 21:43. Cada link foi aberto antes de entrar; os que fal
 - [SESDEC-RO](https://observatorio.sepog.ro.gov.br/sesdec/comparativo): SESDEC-RO, compara dois períodos por município e crime; painel
 - [Biblioteca do MJ](https://bibliotecadigital.mj.gov.br/bitstream/1/4654/1/Distribui%C3%A7%C3%A3o%20Espacial%20dos%20Crimes%20Violentos%20Contra%20o%20Patrim%C3%B4nio%20no%20Munic%C3%ADpio%20de%20Porto%20Velho.pdf): Biblioteca do MJ, crimes contra o patrimônio em Porto Velho; PDF
 - [MP-RO](https://mapadaviolenciadomestica-publico.mpro.mp.br/): MP-RO, mapa da violência doméstica; painel
+- [SESDEC-RO](https://app.powerbi.com/view?r=eyJrIjoiYmZlYjVmZWYtMjE5YS00MjMxLTk0NmMtNWQ3MGU1ZTUzMGE4IiwidCI6ImMyYjg1OWJiLTZjMzItNDRhYS05NmM1LWI0MTA2OWQ5MDI3NSJ9): SESDEC-RO, análise criminal: furto, roubo, ameaça, lesão, violência doméstica por bairro, 2015 a 2019; Power BI [conferido]
+- [SESDEC-RO](https://app.powerbi.com/view?r=eyJrIjoiZGVhOWM5Y2MtNmUxZC00OGFjLWFkMzktYTgzMjc4NTI2YmQ4IiwidCI6ImZkZTI3MjRlLWFmYmQtNDdiNy1iMmRiLTY4OWNmOWJiZmZhZSJ9): SESDEC-RO, os mesmos crimes por bairro, 2020; Power BI [conferido]
 - [SESDEC-RO](https://observatorio.sepog.ro.gov.br/segurancapublica/indicadores): SESDEC-RO, observatório
 
-Ângulos já tentados: SESDEC/SEPOG, dados abertos (erro 502), MP, Assembleia, UNIR, e-SIC (pedidos publicados, um pede bairros de Porto Velho). Falta: bairro.
+Ângulos já tentados: SESDEC/SEPOG, dados abertos (erro 502), MP, Assembleia, UNIR, e-SIC (pedidos publicados, um pede bairros de Porto Velho). Falta: bairro de 2021 em diante, menos na violência doméstica registrada pela PM.
 
 ## Roraima (RR)
 
@@ -500,6 +515,7 @@ Atualizado em 21/12/2026 21:43. Cada link foi aberto antes de entrar; os que fal
 - [Saúde-SE](https://saude.se.gov.br/wp-content/uploads/2026/08/INFOGRAFICO-VIOLENCIA-CONTRA-A-MULHER-EM-SERGIPE-2021-2025-1.pdf): Saúde-SE, violência contra a mulher, 2021 a 2025; PDF
 - [Crime Brasil](https://crimebrasil.com.br/cidade/se/aracaju): Crime Brasil, furto, roubo, estelionato, ameaça e lesão por município e bairro, out/2025 a out/2026; site de terceiros que cita a SSP; o arquivo original não foi achado [conferido]
 - [Crime Brasil](https://crimebrasil.com.br/estado/sergipe): Crime Brasil, página do estado com a lista de cidades [conferido]
+- [SSP-SE](https://www.se.gov.br/servicos/546): SSP-SE, Mapa da Mulher Sergipana: crimes com vítima mulher por bairro, 2017 a 2026; planilhas [conferido]
 - [SSP-SE](https://www.arcgis.com/home/item.html?id=446545c4cf444fe7b4c44767ce451087): SSP-SE, mapa 1 no ArcGIS
 - [SSP-SE](https://www.arcgis.com/home/item.html?id=d672129528f74c6abb586eb161fe803a): SSP-SE, mapa 2 no ArcGIS
 - [SSP-SE](https://www.arcgis.com/home/item.html?id=6258abfad2824bca8e0f66491abd6c73): SSP-SE, mapa 3 no ArcGIS
