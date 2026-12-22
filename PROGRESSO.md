@@ -31,10 +31,31 @@ Dos 194 painéis Power BI, 178 abriram. Os outros 16 foram removidos ou pedem lo
 | AM | Homicídio por bairro (1.077) e mortes violentas por bairro de Manaus (4.423) | 2010 a 2014, 2025 e 2026 | entrou |
 | CE | Armas e drogas apreendidas, crimes violentos contra o patrimônio (495.089), racismo, homofobia e maus-tratos a animais, por cidade | 2009 a 2026 | entrou |
 | RR | Furto de celular e de veículo (15.245) e mortes (1.325), por bairro | 2019 a 2025 | entrou |
+| RS | Furto (3.603.786), roubo (1.227.186), estelionato, veículos, drogas, armas, abigeato e homicídio, por cidade | 2002 a 2026 | entrou |
+| SC | Violência doméstica contra a mulher (483.220), por tipo e cidade | 2020 a jul/2026 | entrou |
+| GO | Agressões socorridas pelos bombeiros (19.127), por bairro; não é registro de polícia | 2021 a 2025 | entrou |
 
 ## Páginas que bloqueiam robô
 
-Em andamento, com o Scrape.do: 992 créditos no início, em 22/12/2026.
+Com o Scrape.do: 992 créditos no início, em 22/12/2026.
+
+**Sites de governo: terminado, 44 créditos.** Quase tudo abriu com um navegador comum, sem gastar crédito.
+
+| Alvo | Resultado |
+| --- | --- |
+| RS, indicadores por município | abriu: 25 planilhas, 2002 a 2026 |
+| SC, painel de violência contra a mulher | abriu: tabela por cidade |
+| GO, portal de dados abertos | abriu: sem dado de polícia; só bombeiros |
+| PB, indicadores da SESDS | abriu: só anuários, que já tínhamos |
+| AL, mortes violentas | abriu: igual ao que já temos |
+| CE, painel da SUPESP | abriu: mesmos dados das planilhas da SSPDS |
+| MP-SP e TCE-SC | abriu: sem número novo por cidade |
+| PB, SIGSEG e painel do Tribunal de Justiça | não abriu |
+| BA, dois PDFs do Ministério Público | não abriu: erro no servidor deles |
+| RO, dados abertos | fora do ar |
+| DF, catálogo novo | não carregou |
+
+**Estudos e notícias: em andamento.**
 
 ## O que foi corrigido
 
