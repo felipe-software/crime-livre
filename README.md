@@ -1,6 +1,6 @@
 # crime-livre
 
-Mapa dos roubos no Brasil, do país até a rua, feito só com dados públicos. São 3.663.914 roubos em 4.090 cidades de 23 estados. Também traz homicídio, furto, estupro, violência doméstica e outros crimes por cidade nos 26 estados e no DF e, em 11 estados, por bairro. A lista abaixo reúne 364 fontes de dados de crime dos 26 estados, do DF e do Brasil.
+Mapa dos roubos no Brasil, do país até a rua, feito só com dados públicos. São 3.663.914 roubos em 4.090 cidades de 23 estados. A lista abaixo reúne 364 fontes de dados de crime dos 26 estados, do DF e do Brasil.
 
 ## Fontes
 
