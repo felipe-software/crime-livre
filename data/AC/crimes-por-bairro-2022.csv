@@ -1,72 +1,113 @@
 ano,codigo,area,bairro,crime,total,fonte
 2022,1200013,Acrelândia,28 de Abril,Furto,6,SEJUSP-AC
 2022,1200013,Acrelândia,28 de Abril,Furto de veículo,1,SEJUSP-AC
+2022,1200013,Acrelândia,28 de Abril,Violência doméstica contra a mulher,15,SEJUSP-AC
+2022,1200013,Acrelândia,COHAB,Violência doméstica contra a mulher,8,SEJUSP-AC
+2022,1200013,Acrelândia,Cageacre,Violência doméstica contra a mulher,6,SEJUSP-AC
+2022,1200013,Acrelândia,Centro,Feminicídio,1,SEJUSP-AC
 2022,1200013,Acrelândia,Centro,Furto,52,SEJUSP-AC
 2022,1200013,Acrelândia,Centro,Furto de celular,8,SEJUSP-AC
 2022,1200013,Acrelândia,Centro,Furto de veículo,1,SEJUSP-AC
+2022,1200013,Acrelândia,Centro,Homicídio doloso,1,SEJUSP-AC
 2022,1200013,Acrelândia,Centro,Roubo de celular,3,SEJUSP-AC
 2022,1200013,Acrelândia,Centro,Roubo de veículo,3,SEJUSP-AC
+2022,1200013,Acrelândia,Centro,Violência doméstica contra a mulher,59,SEJUSP-AC
 2022,1200013,Acrelândia,Cohab,Furto,1,SEJUSP-AC
+2022,1200013,Acrelândia,Loteamento Paraiso,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200013,Acrelândia,Nossa Senhora,Furto,7,SEJUSP-AC
 2022,1200013,Acrelândia,Nossa Senhora,Furto de celular,2,SEJUSP-AC
 2022,1200013,Acrelândia,Nossa Senhora,Furto de veículo,2,SEJUSP-AC
 2022,1200013,Acrelândia,Nossa Senhora,Roubo de veículo,3,SEJUSP-AC
+2022,1200013,Acrelândia,Nossa Senhora,Violência doméstica contra a mulher,20,SEJUSP-AC
+2022,1200013,Acrelândia,União,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200013,Acrelândia,Vila Redenção,Furto,8,SEJUSP-AC
 2022,1200013,Acrelândia,Vila Redenção,Furto de celular,1,SEJUSP-AC
 2022,1200013,Acrelândia,Vila Redenção,Roubo de veículo,2,SEJUSP-AC
+2022,1200013,Acrelândia,Vila Redenção,Violência doméstica contra a mulher,14,SEJUSP-AC
+2022,1200013,Acrelândia,Zona Rural,Homicídio doloso,3,SEJUSP-AC
 2022,1200054,Assis Brasil,Bela Vista,Furto,10,SEJUSP-AC
 2022,1200054,Assis Brasil,Bela Vista,Furto de celular,4,SEJUSP-AC
 2022,1200054,Assis Brasil,Bela Vista,Roubo de celular,3,SEJUSP-AC
+2022,1200054,Assis Brasil,Bela Vista,Violência doméstica contra a mulher,11,SEJUSP-AC
 2022,1200054,Assis Brasil,Cascata,Furto,14,SEJUSP-AC
 2022,1200054,Assis Brasil,Cascata,Furto de celular,7,SEJUSP-AC
+2022,1200054,Assis Brasil,Cascata,Violência doméstica contra a mulher,6,SEJUSP-AC
 2022,1200054,Assis Brasil,Centro,Furto,33,SEJUSP-AC
 2022,1200054,Assis Brasil,Centro,Furto de celular,7,SEJUSP-AC
 2022,1200054,Assis Brasil,Centro,Furto de veículo,3,SEJUSP-AC
+2022,1200054,Assis Brasil,Centro,Homicídio doloso,1,SEJUSP-AC
 2022,1200054,Assis Brasil,Centro,Roubo de celular,2,SEJUSP-AC
+2022,1200054,Assis Brasil,Centro,Violência doméstica contra a mulher,16,SEJUSP-AC
 2022,1200054,Assis Brasil,Cidade Nova,Furto,2,SEJUSP-AC
+2022,1200054,Assis Brasil,Cidade Nova,Violência doméstica contra a mulher,1,SEJUSP-AC
+2022,1200054,Assis Brasil,Da Cascata,Feminicídio,1,SEJUSP-AC
 2022,1200054,Assis Brasil,Invasão do KM 02,Furto,8,SEJUSP-AC
 2022,1200054,Assis Brasil,Invasão do KM 02,Furto de celular,3,SEJUSP-AC
 2022,1200054,Assis Brasil,Invasão do KM 02,Furto de veículo,1,SEJUSP-AC
 2022,1200054,Assis Brasil,Invasão do KM 02,Roubo de celular,1,SEJUSP-AC
+2022,1200054,Assis Brasil,Invasão do KM 02,Violência doméstica contra a mulher,10,SEJUSP-AC
+2022,1200054,Assis Brasil,Plácido de Castro,Homicídio doloso,1,SEJUSP-AC
+2022,1200054,Assis Brasil,Plácido de Castro,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200054,Assis Brasil,Ramal São Francisco,Furto,2,SEJUSP-AC
+2022,1200054,Assis Brasil,Ramal da Amélia,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200054,Assis Brasil,Ramal da Preguiça no KM 17,Furto,1,SEJUSP-AC
 2022,1200054,Assis Brasil,Ramal do 88 no KM 22,Furto,1,SEJUSP-AC
+2022,1200054,Assis Brasil,Ramal do 88 no KM 22,Violência doméstica contra a mulher,5,SEJUSP-AC
 2022,1200054,Assis Brasil,Ramal do Beija Flor,Furto,1,SEJUSP-AC
+2022,1200054,Assis Brasil,Ramal do Beija Flor,Violência doméstica contra a mulher,4,SEJUSP-AC
+2022,1200054,Assis Brasil,Ramal do Cumaru / Santa do Bom Sucesso,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200054,Assis Brasil,Ramal do Erecê,Furto,1,SEJUSP-AC
+2022,1200054,Assis Brasil,Ramal do Gilfran,Violência doméstica contra a mulher,1,SEJUSP-AC
+2022,1200054,Assis Brasil,Ramal do Icuriâ,Violência doméstica contra a mulher,2,SEJUSP-AC
+2022,1200054,Assis Brasil,Ramal do Jacu,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200054,Assis Brasil,Ramal do Livramento,Furto,1,SEJUSP-AC
+2022,1200054,Assis Brasil,Ramal do Livramento,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200054,Assis Brasil,Ramal do Sol a Sol no KM 18,Furto,1,SEJUSP-AC
+2022,1200054,Assis Brasil,Zona Rural,Homicídio doloso,1,SEJUSP-AC
 2022,1200054,Assis Brasil,ramal do Recife,Furto,2,SEJUSP-AC
 2022,1200054,Assis Brasil,ramal do Recife,Furto de celular,1,SEJUSP-AC
 2022,1200104,Brasiléia,Alberto Castro,Furto,22,SEJUSP-AC
 2022,1200104,Brasiléia,Alberto Castro,Furto de celular,3,SEJUSP-AC
 2022,1200104,Brasiléia,Alberto Castro,Furto de veículo,2,SEJUSP-AC
 2022,1200104,Brasiléia,Alberto Castro,Roubo de celular,4,SEJUSP-AC
+2022,1200104,Brasiléia,Alberto Castro,Violência doméstica contra a mulher,23,SEJUSP-AC
 2022,1200104,Brasiléia,Beira Rio,Furto,1,SEJUSP-AC
 2022,1200104,Brasiléia,Centro,Furto,90,SEJUSP-AC
 2022,1200104,Brasiléia,Centro,Furto de celular,10,SEJUSP-AC
 2022,1200104,Brasiléia,Centro,Furto de veículo,7,SEJUSP-AC
 2022,1200104,Brasiléia,Centro,Roubo de celular,15,SEJUSP-AC
 2022,1200104,Brasiléia,Centro,Roubo de veículo,3,SEJUSP-AC
+2022,1200104,Brasiléia,Centro,Violência doméstica contra a mulher,24,SEJUSP-AC
 2022,1200104,Brasiléia,Eldorado,Furto,65,SEJUSP-AC
 2022,1200104,Brasiléia,Eldorado,Furto de celular,16,SEJUSP-AC
 2022,1200104,Brasiléia,Eldorado,Furto de veículo,4,SEJUSP-AC
+2022,1200104,Brasiléia,Eldorado,Homicídio doloso,8,SEJUSP-AC
+2022,1200104,Brasiléia,Eldorado,Morte por intervenção policial,1,SEJUSP-AC
 2022,1200104,Brasiléia,Eldorado,Roubo de celular,17,SEJUSP-AC
 2022,1200104,Brasiléia,Eldorado,Roubo de veículo,2,SEJUSP-AC
+2022,1200104,Brasiléia,Eldorado,Violência doméstica contra a mulher,28,SEJUSP-AC
 2022,1200104,Brasiléia,Ferreira Silva,Furto,49,SEJUSP-AC
 2022,1200104,Brasiléia,Ferreira Silva,Furto de celular,13,SEJUSP-AC
 2022,1200104,Brasiléia,Ferreira Silva,Furto de veículo,1,SEJUSP-AC
 2022,1200104,Brasiléia,Ferreira Silva,Roubo de celular,11,SEJUSP-AC
 2022,1200104,Brasiléia,Ferreira Silva,Roubo de veículo,2,SEJUSP-AC
+2022,1200104,Brasiléia,Ferreira Silva,Violência doméstica contra a mulher,26,SEJUSP-AC
 2022,1200104,Brasiléia,Francisco Hosé Moreira,Furto,6,SEJUSP-AC
 2022,1200104,Brasiléia,Francisco Hosé Moreira,Furto de celular,1,SEJUSP-AC
 2022,1200104,Brasiléia,Francisco Hosé Moreira,Furto de veículo,1,SEJUSP-AC
+2022,1200104,Brasiléia,Francisco Hosé Moreira,Violência doméstica contra a mulher,6,SEJUSP-AC
 2022,1200104,Brasiléia,Francisco José Moreira,Furto,15,SEJUSP-AC
 2022,1200104,Brasiléia,Francisco José Moreira,Furto de celular,3,SEJUSP-AC
 2022,1200104,Brasiléia,Francisco José Moreira,Furto de veículo,2,SEJUSP-AC
 2022,1200104,Brasiléia,Francisco José Moreira,Roubo de celular,3,SEJUSP-AC
+2022,1200104,Brasiléia,Francisco José Moreira,Violência doméstica contra a mulher,15,SEJUSP-AC
+2022,1200104,Brasiléia,Invasão do Nazaré,Homicídio doloso,2,SEJUSP-AC
 2022,1200104,Brasiléia,José Braúna,Furto,4,SEJUSP-AC
 2022,1200104,Brasiléia,José Braúna,Furto de veículo,1,SEJUSP-AC
 2022,1200104,Brasiléia,José Braúna,Roubo de celular,1,SEJUSP-AC
+2022,1200104,Brasiléia,José Braúna,Violência doméstica contra a mulher,7,SEJUSP-AC
+2022,1200104,Brasiléia,José Peixoto,Homicídio doloso,1,SEJUSP-AC
+2022,1200104,Brasiléia,José Peixoto,Violência doméstica contra a mulher,10,SEJUSP-AC
 2022,1200104,Brasiléia,José Peixoto (Atrás do Hospital Wyldy Viana,Furto,8,SEJUSP-AC
 2022,1200104,Brasiléia,José Peixoto (Atrás do Hospital Wyldy Viana,Furto de celular,1,SEJUSP-AC
 2022,1200104,Brasiléia,José Peixoto (Atrás do Hospital Wyldy Viana,Furto de veículo,2,SEJUSP-AC
@@ -74,15 +115,21 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200104,Brasiléia,José Peixoto (Atrás do Hospital Wyldy Viana,Roubo de veículo,1,SEJUSP-AC
 2022,1200104,Brasiléia,Leonardo Barbosa,Furto,13,SEJUSP-AC
 2022,1200104,Brasiléia,Leonardo Barbosa,Furto de celular,1,SEJUSP-AC
+2022,1200104,Brasiléia,Leonardo Barbosa,Homicídio doloso,3,SEJUSP-AC
+2022,1200104,Brasiléia,Leonardo Barbosa,Morte por intervenção policial,2,SEJUSP-AC
+2022,1200104,Brasiléia,Leonardo Barbosa,Violência doméstica contra a mulher,5,SEJUSP-AC
+2022,1200104,Brasiléia,Marcos Galvão 2,Homicídio doloso,1,SEJUSP-AC
 2022,1200104,Brasiléia,Marcos Galvão I,Furto,8,SEJUSP-AC
 2022,1200104,Brasiléia,Marcos Galvão I,Furto de celular,1,SEJUSP-AC
 2022,1200104,Brasiléia,Marcos Galvão I,Furto de veículo,1,SEJUSP-AC
 2022,1200104,Brasiléia,Marcos Galvão I,Roubo de celular,1,SEJUSP-AC
 2022,1200104,Brasiléia,Marcos Galvão I,Roubo de veículo,1,SEJUSP-AC
+2022,1200104,Brasiléia,Marcos Galvão I,Violência doméstica contra a mulher,10,SEJUSP-AC
 2022,1200104,Brasiléia,Marcos Galvão II,Furto,11,SEJUSP-AC
 2022,1200104,Brasiléia,Marcos Galvão II,Furto de celular,2,SEJUSP-AC
 2022,1200104,Brasiléia,Marcos Galvão II,Furto de veículo,1,SEJUSP-AC
 2022,1200104,Brasiléia,Marcos Galvão II,Roubo de celular,2,SEJUSP-AC
+2022,1200104,Brasiléia,Marcos galvão II,Violência doméstica contra a mulher,7,SEJUSP-AC
 2022,1200104,Brasiléia,Não se aplica,Furto,57,SEJUSP-AC
 2022,1200104,Brasiléia,Não se aplica,Furto de celular,6,SEJUSP-AC
 2022,1200104,Brasiléia,Não se aplica,Furto de veículo,2,SEJUSP-AC
@@ -92,59 +139,86 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200104,Brasiléia,Raimundo Chaar,Furto de celular,7,SEJUSP-AC
 2022,1200104,Brasiléia,Raimundo Chaar,Roubo de celular,5,SEJUSP-AC
 2022,1200104,Brasiléia,Raimundo Chaar,Roubo de veículo,1,SEJUSP-AC
+2022,1200104,Brasiléia,Raimundo Chaar,Violência doméstica contra a mulher,7,SEJUSP-AC
 2022,1200104,Brasiléia,Ramal 18,Furto,1,SEJUSP-AC
 2022,1200104,Brasiléia,Ramal 19,Furto,3,SEJUSP-AC
 2022,1200104,Brasiléia,Ramal 59,Furto,3,SEJUSP-AC
+2022,1200104,Brasiléia,Ramal 59,Violência doméstica contra a mulher,1,SEJUSP-AC
+2022,1200104,Brasiléia,Ramal 67,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200104,Brasiléia,Ramal 75,Furto,2,SEJUSP-AC
 2022,1200104,Brasiléia,Ramal 84,Furto,1,SEJUSP-AC
+2022,1200104,Brasiléia,Ramal 84,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200104,Brasiléia,Ramal do 17,Furto,1,SEJUSP-AC
+2022,1200104,Brasiléia,Ramal do 17,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200104,Brasiléia,Ramal do 26,Furto,4,SEJUSP-AC
+2022,1200104,Brasiléia,Ramal do 26,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200104,Brasiléia,Ramal do 5,Furto,3,SEJUSP-AC
 2022,1200104,Brasiléia,Residencial Jatobá,Furto,2,SEJUSP-AC
 2022,1200104,Brasiléia,Residencial Jatobá,Furto de celular,2,SEJUSP-AC
+2022,1200104,Brasiléia,Residencial Jatobá,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200104,Brasiléia,Sumaúma,Furto,18,SEJUSP-AC
 2022,1200104,Brasiléia,Sumaúma,Furto de celular,4,SEJUSP-AC
 2022,1200104,Brasiléia,Sumaúma,Furto de veículo,1,SEJUSP-AC
 2022,1200104,Brasiléia,Sumaúma,Roubo de celular,8,SEJUSP-AC
 2022,1200104,Brasiléia,Sumaúma,Roubo de veículo,1,SEJUSP-AC
+2022,1200104,Brasiléia,Sumaúma,Violência doméstica contra a mulher,7,SEJUSP-AC
 2022,1200104,Brasiléia,Três Botequins,Furto,38,SEJUSP-AC
 2022,1200104,Brasiléia,Três Botequins,Furto de celular,9,SEJUSP-AC
 2022,1200104,Brasiléia,Três Botequins,Furto de veículo,6,SEJUSP-AC
 2022,1200104,Brasiléia,Três Botequins,Roubo de celular,5,SEJUSP-AC
 2022,1200104,Brasiléia,Três Botequins,Roubo de veículo,2,SEJUSP-AC
+2022,1200104,Brasiléia,Três Botequins,Violência doméstica contra a mulher,13,SEJUSP-AC
+2022,1200104,Brasiléia,Zona Rural,Feminicídio,1,SEJUSP-AC
+2022,1200104,Brasiléia,Zona Rural,Homicídio doloso,3,SEJUSP-AC
 2022,1200138,Bujari,Assentamento Walterace,Furto,3,SEJUSP-AC
 2022,1200138,Bujari,Assentamento Walterace,Furto de celular,1,SEJUSP-AC
 2022,1200138,Bujari,Assentamento Walterace,Roubo de celular,2,SEJUSP-AC
 2022,1200138,Bujari,Assentamento Walterace,Roubo de veículo,1,SEJUSP-AC
+2022,1200138,Bujari,Assentamento Walterace,Violência doméstica contra a mulher,2,SEJUSP-AC
+2022,1200138,Bujari,COHAB,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200138,Bujari,Centro,Furto,66,SEJUSP-AC
 2022,1200138,Bujari,Centro,Furto de celular,14,SEJUSP-AC
+2022,1200138,Bujari,Centro,Homicídio doloso,1,SEJUSP-AC
 2022,1200138,Bujari,Centro,Roubo de celular,9,SEJUSP-AC
 2022,1200138,Bujari,Centro,Roubo de veículo,6,SEJUSP-AC
+2022,1200138,Bujari,Centro,Violência doméstica contra a mulher,42,SEJUSP-AC
 2022,1200138,Bujari,Loteamento Manoel Leão,Furto,7,SEJUSP-AC
 2022,1200138,Bujari,Loteamento Manoel Leão,Furto de celular,1,SEJUSP-AC
 2022,1200138,Bujari,Loteamento Manoel Leão,Furto de veículo,1,SEJUSP-AC
 2022,1200138,Bujari,Loteamento Manoel Leão,Roubo de celular,1,SEJUSP-AC
+2022,1200138,Bujari,Loteamento Manoel Leão,Violência doméstica contra a mulher,13,SEJUSP-AC
 2022,1200138,Bujari,Ramal Bujari -Taboquinha,Furto,2,SEJUSP-AC
 2022,1200138,Bujari,Ramal Bujari -Taboquinha,Roubo de celular,1,SEJUSP-AC
 2022,1200138,Bujari,Ramal Bujari -Taboquinha,Roubo de veículo,1,SEJUSP-AC
 2022,1200138,Bujari,Ramal Copaíba,Furto,1,SEJUSP-AC
 2022,1200138,Bujari,Ramal Copaíba,Roubo de celular,1,SEJUSP-AC
 2022,1200138,Bujari,Ramal Copaíba,Roubo de veículo,1,SEJUSP-AC
+2022,1200138,Bujari,Ramal Copaíba,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200138,Bujari,Ramal Espinhara,Furto,2,SEJUSP-AC
+2022,1200138,Bujari,Ramal Espinhara,Violência doméstica contra a mulher,2,SEJUSP-AC
+2022,1200138,Bujari,Ramal Gavião,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200138,Bujari,Ramal Linha Nova,Furto,12,SEJUSP-AC
+2022,1200138,Bujari,Ramal Linha Nova,Violência doméstica contra a mulher,1,SEJUSP-AC
+2022,1200138,Bujari,Ramal Marizim,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200138,Bujari,Ramal Ponte Coberta II,Furto,1,SEJUSP-AC
 2022,1200138,Bujari,Ramal Pólo Antonio de Holanda,Furto,6,SEJUSP-AC
 2022,1200138,Bujari,Ramal Pólo Antonio de Holanda,Furto de celular,1,SEJUSP-AC
 2022,1200138,Bujari,Ramal Pólo Antonio de Holanda,Roubo de celular,1,SEJUSP-AC
 2022,1200138,Bujari,Ramal Pólo Antonio de Holanda,Roubo de veículo,1,SEJUSP-AC
 2022,1200138,Bujari,Ramal Santa Luzia,Furto,1,SEJUSP-AC
+2022,1200138,Bujari,Ramal Santa Luzia,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200138,Bujari,Ramal da Brama,Roubo de veículo,1,SEJUSP-AC
 2022,1200138,Bujari,Ramal do Cacau,Furto,1,SEJUSP-AC
 2022,1200138,Bujari,Ramal do Cacau,Roubo de celular,1,SEJUSP-AC
+2022,1200138,Bujari,Ramal do Cacau,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200138,Bujari,Ramal do Fumaça,Furto,2,SEJUSP-AC
 2022,1200138,Bujari,Ramal do Ouro Só o Final,Furto,3,SEJUSP-AC
 2022,1200138,Bujari,Ramal do Pólo Dom Moacir I,Furto,2,SEJUSP-AC
+2022,1200138,Bujari,Ramal do Seringueiro,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200138,Bujari,Residencial Açaí,Furto,1,SEJUSP-AC
+2022,1200138,Bujari,Residencial Açaí,Violência doméstica contra a mulher,7,SEJUSP-AC
+2022,1200138,Bujari,Segundo Distrito,Violência doméstica contra a mulher,1,SEJUSP-AC
+2022,1200138,Bujari,Zona Rural,Homicídio doloso,2,SEJUSP-AC
 2022,1200138,Bujari,segundo distrito,Furto,9,SEJUSP-AC
 2022,1200138,Bujari,segundo distrito,Furto de celular,1,SEJUSP-AC
 2022,1200138,Bujari,segundo distrito,Roubo de celular,1,SEJUSP-AC
@@ -153,40 +227,59 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200179,Capixaba,Centro,Furto de celular,7,SEJUSP-AC
 2022,1200179,Capixaba,Centro,Furto de veículo,4,SEJUSP-AC
 2022,1200179,Capixaba,Centro,Roubo de celular,1,SEJUSP-AC
+2022,1200179,Capixaba,Centro,Violência doméstica contra a mulher,32,SEJUSP-AC
 2022,1200179,Capixaba,Conquista,Furto,3,SEJUSP-AC
+2022,1200179,Capixaba,Conquista,Violência doméstica contra a mulher,12,SEJUSP-AC
+2022,1200179,Capixaba,Paraiso,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200179,Capixaba,Quixadá,Furto,7,SEJUSP-AC
 2022,1200179,Capixaba,Quixadá,Furto de celular,4,SEJUSP-AC
+2022,1200179,Capixaba,Quixadá,Violência doméstica contra a mulher,15,SEJUSP-AC
+2022,1200179,Capixaba,Quixadá Amorim,Violência doméstica contra a mulher,2,SEJUSP-AC
+2022,1200179,Capixaba,Zona Rural,Homicídio doloso,3,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Aabb,Furto,18,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Aabb,Furto de celular,3,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Aabb,Roubo de celular,3,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Aabb,Violência doméstica contra a mulher,8,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Aeroporto Velho,Furto,31,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Aeroporto Velho,Furto de celular,6,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Aeroporto Velho,Furto de veículo,4,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Aeroporto Velho,Roubo de celular,3,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Aeroporto Velho,Violência doméstica contra a mulher,55,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Alumínio,Furto,5,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Alumínio,Furto de celular,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Alumínio,Roubo de celular,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Alumínio,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Arthur Maia,Furto,6,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Arthur Maia,Furto de celular,2,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Arthur Maia,Furto de veículo,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Arthur Maia,Roubo de celular,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Arthur Maia,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Badejo de Cima,Furto,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Badejo de Cima,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Badejo do Meio,Furto,2,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Baixa,Furto,13,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Baixa,Furto de celular,3,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Baixa,Roubo de celular,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Baixa,Violência doméstica contra a mulher,12,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Boca da Alemanha,Furto,13,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Boca da Alemanha,Furto de celular,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Boca da Alemanha,Violência doméstica contra a mulher,12,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,COHAB,Homicídio doloso,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,COHAB,Violência doméstica contra a mulher,46,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Centrinho,Furto,3,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Centrinho,Furto de celular,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Centro,Furto,322,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Centro,Furto de celular,37,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Centro,Furto de veículo,8,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Centro,Homicídio doloso,2,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Centro,Morte por intervenção policial,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Centro,Roubo de celular,36,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Centro,Roubo de veículo,3,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Centro,Violência doméstica contra a mulher,73,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Cobal,Furto,9,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Cobal,Furto de celular,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Cobal,Roubo de celular,3,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Cobal,Violência doméstica contra a mulher,14,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Cohab,Furto,29,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Cohab,Furto de celular,6,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Cohab,Furto de veículo,2,SEJUSP-AC
@@ -195,75 +288,101 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200203,Cruzeiro do Sul,Colégio,Furto de celular,5,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Colégio,Furto de veículo,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Colégio,Roubo de celular,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Colégio,Violência doméstica contra a mulher,21,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Conjunto Buriti,Furto,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Conjunto Buriti,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Conjunto Cumarú,Furto,3,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Conjunto Cumarú,Furto de celular,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Conjunto Cumarú,Violência doméstica contra a mulher,14,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Conjunto Mitirizal II,Furto,2,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Conjunto Mâncio Lima,Furto,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Conjunto Mâncio Lima,Violência doméstica contra a mulher,5,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Conjunto Paraíso,Furto,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Conjunto São Salvador,Furto,4,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Cruzeirinho,Furto,8,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Cruzeirinho,Furto de celular,3,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Cruzeirinho,Furto de veículo,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Cruzeirinho,Homicídio doloso,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Cruzeirinho,Roubo de celular,5,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Cruzeirinho,Roubo de veículo,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Cruzeirinho,Violência doméstica contra a mulher,27,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Cruzeirão,Furto,18,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Cruzeirão,Furto de celular,2,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Cruzeirão,Furto de veículo,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Cruzeirão,Roubo de celular,5,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Cruzeirão,Roubo de veículo,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Cruzeirão,Violência doméstica contra a mulher,34,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Da Baixa,Homicídio doloso,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Deracre,Furto,4,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Deracre,Roubo de veículo,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Deracre,Violência doméstica contra a mulher,20,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Divisor,Furto,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Divisor,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Escola Técnica,Furto,14,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Escola Técnica,Furto de celular,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Escola Técnica,Roubo de celular,3,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Escola Técnica,Roubo de veículo,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Escola Técnica,Violência doméstica contra a mulher,16,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Floresta,Furto,38,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Floresta,Furto de celular,9,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Floresta,Furto de veículo,2,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Floresta,Roubo de celular,5,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Floresta,Violência doméstica contra a mulher,26,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Formoso,Furto,20,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Formoso,Furto de celular,4,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Formoso,Furto de veículo,4,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Formoso,Roubo de celular,6,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Formoso,Roubo de veículo,3,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Formoso,Violência doméstica contra a mulher,24,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Igarapé preto/Aeroporto,Furto,15,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Igarapé preto/Aeroporto,Furto de celular,3,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Igarapé preto/Aeroporto,Violência doméstica contra a mulher,13,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,João Alves,Feminicídio,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,João Alves,Furto,49,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,João Alves,Furto de celular,10,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,João Alves,Furto de veículo,4,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,João Alves,Roubo de celular,14,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,João Alves,Violência doméstica contra a mulher,51,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Lagoa,Furto,9,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Lagoa,Furto de celular,2,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Lagoa,Furto de veículo,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Lagoa,Violência doméstica contra a mulher,9,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Lagoinha,Furto,9,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Lagoinha,Furto de veículo,2,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Lagoinha,Roubo de celular,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Lagoinha,Violência doméstica contra a mulher,9,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Manoel Terças,Furto,4,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Manoel Terças,Furto de celular,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Manoel Terças,Furto de veículo,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Manoel Terças,Roubo de celular,2,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Manoel Terças,Violência doméstica contra a mulher,10,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Miritizal,Furto,24,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Miritizal,Furto de celular,5,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Miritizal,Furto de veículo,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Miritizal,Homicídio doloso,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Miritizal,Roubo de celular,6,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Miritizal,Violência doméstica contra a mulher,38,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Morro da Glória,Furto,18,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Morro da Glória,Furto de celular,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Morro da Glória,Furto de veículo,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Morro da Glória,Roubo de celular,6,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Morro da Glória,Violência doméstica contra a mulher,10,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Nossa Senhora das Graças,Furto,8,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Nossa Senhora das Graças,Furto de celular,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Nossa Senhora das Graças,Furto de veículo,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Nossa Senhora das Graças,Roubo de celular,2,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Nossa Senhora das Graças,Violência doméstica contra a mulher,14,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Não se aplica,Furto,31,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Não se aplica,Furto de celular,7,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Não se aplica,Furto de veículo,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Não se aplica,Roubo de celular,5,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Não se aplica,Roubo de veículo,2,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Pentencostes,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Ramal 02,Furto,3,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Ramal 02,Furto de celular,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Ramal 02,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Ramal 03,Furto,2,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Ramal 03,Violência doméstica contra a mulher,7,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Ramal 05,Furto,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Ramal 05,Furto de celular,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Ramal 06,Furto,1,SEJUSP-AC
@@ -275,72 +394,99 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200203,Cruzeiro do Sul,Remanso,Furto de veículo,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Remanso,Roubo de celular,2,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Remanso,Roubo de veículo,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Remanso,Violência doméstica contra a mulher,52,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Saboeiro,Furto,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Saboeiro,Furto de veículo,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Saboeiro,Homicídio doloso,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Saboeiro,Roubo de celular,3,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Saboeiro,Roubo de veículo,2,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Saboeiro,Violência doméstica contra a mulher,17,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Santa Luzia,Furto,3,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Santa Luzia,Violência doméstica contra a mulher,9,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Santa Terezinha,Furto,7,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Santa Terezinha,Roubo de celular,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Santa Terezinha,Roubo de veículo,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Santa Terezinha,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,São Francisco,Furto,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,São Francisco,Furto de veículo,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,São Francisco,Roubo de celular,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,São Francisco,Violência doméstica contra a mulher,5,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,São José,Furto,17,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,São José,Furto de celular,3,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,São José,Furto de veículo,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,São José,Homicídio doloso,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,São José,Roubo de celular,4,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,São José,Roubo de veículo,2,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,São José,Violência doméstica contra a mulher,51,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Telégrafo,Furto,16,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Telégrafo,Furto de celular,5,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Telégrafo,Furto de veículo,3,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Telégrafo,Roubo de celular,5,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Telégrafo,Violência doméstica contra a mulher,39,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Tiro ao Alvo,Furto,3,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Tiro ao Alvo,Furto de celular,2,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Tiro ao Alvo,Roubo de celular,2,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Tiro ao Alvo,Violência doméstica contra a mulher,6,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Vila Rica,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Vinte e Cinco de Agosto,Furto,42,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Vinte e Cinco de Agosto,Furto de celular,9,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Vinte e Cinco de Agosto,Furto de veículo,3,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Vinte e Cinco de Agosto,Roubo de celular,8,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Vinte e Cinco de Agosto,Roubo de veículo,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Vinte e Cinco de Agosto,Violência doméstica contra a mulher,40,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Várzea,Furto,10,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Várzea,Furto de celular,3,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Várzea,Furto de veículo,2,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Várzea,Roubo de celular,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Várzea,Roubo de veículo,1,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Várzea,Violência doméstica contra a mulher,19,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Zona Rural,Furto,35,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Zona Rural,Furto de celular,3,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Zona Rural,Homicídio doloso,3,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Zona Rural,Morte por intervenção policial,1,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Zona Rural,Roubo de celular,3,SEJUSP-AC
 2022,1200203,Cruzeiro do Sul,Zona Rural,Roubo de veículo,3,SEJUSP-AC
+2022,1200203,Cruzeiro do Sul,Zona Rural,Violência doméstica contra a mulher,21,SEJUSP-AC
 2022,1200252,Epitaciolândia,Aeroporto,Furto,46,SEJUSP-AC
 2022,1200252,Epitaciolândia,Aeroporto,Furto de celular,8,SEJUSP-AC
 2022,1200252,Epitaciolândia,Aeroporto,Furto de veículo,4,SEJUSP-AC
+2022,1200252,Epitaciolândia,Aeroporto,Homicídio doloso,2,SEJUSP-AC
 2022,1200252,Epitaciolândia,Aeroporto,Roubo de celular,7,SEJUSP-AC
 2022,1200252,Epitaciolândia,Aeroporto,Roubo de veículo,2,SEJUSP-AC
+2022,1200252,Epitaciolândia,Aeroporto,Violência doméstica contra a mulher,27,SEJUSP-AC
 2022,1200252,Epitaciolândia,Beira Rio,Furto,7,SEJUSP-AC
 2022,1200252,Epitaciolândia,Beira Rio,Roubo de celular,2,SEJUSP-AC
 2022,1200252,Epitaciolândia,Beira Rio,Roubo de veículo,2,SEJUSP-AC
+2022,1200252,Epitaciolândia,Beira Rio,Violência doméstica contra a mulher,8,SEJUSP-AC
 2022,1200252,Epitaciolândia,Centro,Furto,93,SEJUSP-AC
 2022,1200252,Epitaciolândia,Centro,Furto de celular,13,SEJUSP-AC
 2022,1200252,Epitaciolândia,Centro,Furto de veículo,5,SEJUSP-AC
+2022,1200252,Epitaciolândia,Centro,Homicídio doloso,1,SEJUSP-AC
 2022,1200252,Epitaciolândia,Centro,Roubo de celular,5,SEJUSP-AC
 2022,1200252,Epitaciolândia,Centro,Roubo de veículo,2,SEJUSP-AC
+2022,1200252,Epitaciolândia,Centro,Violência doméstica contra a mulher,33,SEJUSP-AC
+2022,1200252,Epitaciolândia,J. C. Mesquita,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200252,Epitaciolândia,J. C. Mesquita (Atrás da Lubri Pneus),Furto,11,SEJUSP-AC
 2022,1200252,Epitaciolândia,J. C. Mesquita (Atrás da Lubri Pneus),Furto de veículo,3,SEJUSP-AC
 2022,1200252,Epitaciolândia,J. C. Mesquita (Atrás da Lubri Pneus),Roubo de celular,1,SEJUSP-AC
 2022,1200252,Epitaciolândia,José Hassem,Furto,24,SEJUSP-AC
 2022,1200252,Epitaciolândia,José Hassem,Furto de celular,4,SEJUSP-AC
 2022,1200252,Epitaciolândia,José Hassem,Furto de veículo,6,SEJUSP-AC
+2022,1200252,Epitaciolândia,José Hassem,Homicídio doloso,1,SEJUSP-AC
 2022,1200252,Epitaciolândia,José Hassem,Roubo de celular,2,SEJUSP-AC
 2022,1200252,Epitaciolândia,José Hassem,Roubo de veículo,7,SEJUSP-AC
+2022,1200252,Epitaciolândia,José Hassem,Violência doméstica contra a mulher,36,SEJUSP-AC
 2022,1200252,Epitaciolândia,Liberdade,Furto,51,SEJUSP-AC
 2022,1200252,Epitaciolândia,Liberdade,Furto de celular,10,SEJUSP-AC
 2022,1200252,Epitaciolândia,Liberdade,Furto de veículo,5,SEJUSP-AC
+2022,1200252,Epitaciolândia,Liberdade,Homicídio doloso,2,SEJUSP-AC
 2022,1200252,Epitaciolândia,Liberdade,Roubo de celular,5,SEJUSP-AC
 2022,1200252,Epitaciolândia,Liberdade,Roubo de veículo,1,SEJUSP-AC
+2022,1200252,Epitaciolândia,Liberdade,Violência doméstica contra a mulher,33,SEJUSP-AC
 2022,1200252,Epitaciolândia,Lírios dos Vales (Buraco do Tatú e Loteamento Gloria),Furto,4,SEJUSP-AC
 2022,1200252,Epitaciolândia,Lírios dos Vales (Buraco do Tatú e Loteamento Gloria),Furto de celular,3,SEJUSP-AC
 2022,1200252,Epitaciolândia,Lírios dos Vales (Buraco do Tatú e Loteamento Gloria),Roubo de celular,1,SEJUSP-AC
+2022,1200252,Epitaciolândia,Lírios dos Vales (Buraco do Tatú e Loteamento Gloria),Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200252,Epitaciolândia,Não se aplica,Furto,48,SEJUSP-AC
 2022,1200252,Epitaciolândia,Não se aplica,Furto de celular,7,SEJUSP-AC
 2022,1200252,Epitaciolândia,Não se aplica,Furto de veículo,4,SEJUSP-AC
@@ -349,10 +495,15 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200252,Epitaciolândia,Por do Sol,Furto,8,SEJUSP-AC
 2022,1200252,Epitaciolândia,Por do Sol,Furto de celular,2,SEJUSP-AC
 2022,1200252,Epitaciolândia,Por do Sol,Furto de veículo,2,SEJUSP-AC
+2022,1200252,Epitaciolândia,Por do Sol,Violência doméstica contra a mulher,11,SEJUSP-AC
 2022,1200252,Epitaciolândia,Ramal Fontenele,Furto,9,SEJUSP-AC
 2022,1200252,Epitaciolândia,Ramal Fontenele,Furto de celular,4,SEJUSP-AC
 2022,1200252,Epitaciolândia,Ramal Fontenele,Furto de veículo,1,SEJUSP-AC
 2022,1200252,Epitaciolândia,Ramal Fontenele,Roubo de celular,1,SEJUSP-AC
+2022,1200252,Epitaciolândia,Ramal Fontenele,Violência doméstica contra a mulher,6,SEJUSP-AC
+2022,1200252,Epitaciolândia,Ramal Porto Rico,Violência doméstica contra a mulher,1,SEJUSP-AC
+2022,1200252,Epitaciolândia,Ramal do Km 15,Violência doméstica contra a mulher,1,SEJUSP-AC
+2022,1200252,Epitaciolândia,Ramal do Km 32,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200252,Epitaciolândia,Ramal do km 32,Furto,4,SEJUSP-AC
 2022,1200252,Epitaciolândia,Ramal do km 32,Roubo de celular,1,SEJUSP-AC
 2022,1200252,Epitaciolândia,Ramal do km 32,Roubo de veículo,1,SEJUSP-AC
@@ -360,161 +511,248 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200252,Epitaciolândia,Satel,Furto de celular,4,SEJUSP-AC
 2022,1200252,Epitaciolândia,Satel,Furto de veículo,5,SEJUSP-AC
 2022,1200252,Epitaciolândia,Satel,Roubo de celular,7,SEJUSP-AC
+2022,1200252,Epitaciolândia,Satel,Violência doméstica contra a mulher,10,SEJUSP-AC
+2022,1200252,Epitaciolândia,Zona Rural,Homicídio doloso,1,SEJUSP-AC
 2022,1200302,Feijó,2º Distrito,Furto,3,SEJUSP-AC
 2022,1200302,Feijó,2º Distrito,Furto de celular,1,SEJUSP-AC
+2022,1200302,Feijó,2º Distrito,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200302,Feijó,Aristides,Furto,4,SEJUSP-AC
 2022,1200302,Feijó,Aristides,Furto de celular,2,SEJUSP-AC
+2022,1200302,Feijó,Aristides,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200302,Feijó,Bairro Vitória,Furto,1,SEJUSP-AC
+2022,1200302,Feijó,Bairro Vitória,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200302,Feijó,Bairro do Hospital,Furto,6,SEJUSP-AC
+2022,1200302,Feijó,Bairro do Hospital,Violência doméstica contra a mulher,3,SEJUSP-AC
+2022,1200302,Feijó,Bairro do Terminal,Violência doméstica contra a mulher,6,SEJUSP-AC
 2022,1200302,Feijó,Bairro do terminal,Furto,1,SEJUSP-AC
 2022,1200302,Feijó,Bairro do terminal,Furto de celular,1,SEJUSP-AC
 2022,1200302,Feijó,Bela Vista,Furto,19,SEJUSP-AC
 2022,1200302,Feijó,Bela Vista,Furto de celular,5,SEJUSP-AC
 2022,1200302,Feijó,Bela Vista,Furto de veículo,2,SEJUSP-AC
+2022,1200302,Feijó,Bela Vista,Violência doméstica contra a mulher,16,SEJUSP-AC
+2022,1200302,Feijó,COHAB,Violência doméstica contra a mulher,6,SEJUSP-AC
 2022,1200302,Feijó,Centro,Furto,122,SEJUSP-AC
 2022,1200302,Feijó,Centro,Furto de celular,20,SEJUSP-AC
 2022,1200302,Feijó,Centro,Furto de veículo,8,SEJUSP-AC
+2022,1200302,Feijó,Centro,Homicídio doloso,1,SEJUSP-AC
 2022,1200302,Feijó,Centro,Roubo de celular,8,SEJUSP-AC
+2022,1200302,Feijó,Centro,Violência doméstica contra a mulher,25,SEJUSP-AC
 2022,1200302,Feijó,Cidade Nova,Furto,18,SEJUSP-AC
 2022,1200302,Feijó,Cidade Nova,Furto de celular,1,SEJUSP-AC
 2022,1200302,Feijó,Cidade Nova,Furto de veículo,3,SEJUSP-AC
 2022,1200302,Feijó,Cidade Nova,Roubo de celular,2,SEJUSP-AC
+2022,1200302,Feijó,Cidade Nova,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200302,Feijó,Cohab,Furto,5,SEJUSP-AC
 2022,1200302,Feijó,Cohab,Furto de celular,1,SEJUSP-AC
 2022,1200302,Feijó,Conquista,Furto,4,SEJUSP-AC
 2022,1200302,Feijó,Conquista,Furto de celular,1,SEJUSP-AC
+2022,1200302,Feijó,Conquista,Homicídio doloso,2,SEJUSP-AC
+2022,1200302,Feijó,Conquista,Violência doméstica contra a mulher,25,SEJUSP-AC
+2022,1200302,Feijó,Do Hospital,Feminicídio,1,SEJUSP-AC
 2022,1200302,Feijó,Eletroacre,Roubo de celular,1,SEJUSP-AC
+2022,1200302,Feijó,Eletroacre,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200302,Feijó,Esperança,Furto,19,SEJUSP-AC
 2022,1200302,Feijó,Esperança,Furto de celular,3,SEJUSP-AC
+2022,1200302,Feijó,Esperança,Homicídio doloso,2,SEJUSP-AC
 2022,1200302,Feijó,Esperança,Roubo de celular,2,SEJUSP-AC
+2022,1200302,Feijó,Esperança,Violência doméstica contra a mulher,18,SEJUSP-AC
+2022,1200302,Feijó,Geni Nunes,Violência doméstica contra a mulher,11,SEJUSP-AC
+2022,1200302,Feijó,Genir Nunes,Violência doméstica contra a mulher,8,SEJUSP-AC
 2022,1200302,Feijó,Invasão do Projeto Envira,Furto,1,SEJUSP-AC
 2022,1200302,Feijó,Loteamentos Pelé Campos,Roubo de celular,1,SEJUSP-AC
+2022,1200302,Feijó,Loteamentos Pelé Campos,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200302,Feijó,Nair Araújo,Furto,17,SEJUSP-AC
 2022,1200302,Feijó,Nair Araújo,Furto de celular,5,SEJUSP-AC
 2022,1200302,Feijó,Nair Araújo,Furto de veículo,5,SEJUSP-AC
 2022,1200302,Feijó,Nair Araújo,Roubo de celular,1,SEJUSP-AC
+2022,1200302,Feijó,Nair Araújo,Violência doméstica contra a mulher,14,SEJUSP-AC
 2022,1200302,Feijó,Não se aplica,Furto,97,SEJUSP-AC
 2022,1200302,Feijó,Não se aplica,Furto de celular,4,SEJUSP-AC
 2022,1200302,Feijó,Não se aplica,Furto de veículo,5,SEJUSP-AC
 2022,1200302,Feijó,Não se aplica,Roubo de celular,2,SEJUSP-AC
 2022,1200302,Feijó,Projeto Envira,Furto,1,SEJUSP-AC
 2022,1200302,Feijó,Projeto Envira,Furto de veículo,1,SEJUSP-AC
+2022,1200302,Feijó,Ramal Assis Vasconcelos,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200302,Feijó,Ramal do Hebe,Furto,2,SEJUSP-AC
 2022,1200302,Feijó,Ramal dos Pintos,Furto,2,SEJUSP-AC
+2022,1200302,Feijó,Seis de Agosto,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200302,Feijó,Vila Dourado,Furto,1,SEJUSP-AC
 2022,1200302,Feijó,Vila Dourado,Furto de celular,1,SEJUSP-AC
+2022,1200302,Feijó,Vitória,Homicídio doloso,1,SEJUSP-AC
+2022,1200302,Feijó,Zenaide Paiva,Feminicídio,1,SEJUSP-AC
 2022,1200302,Feijó,Zenaide Paiva,Furto,11,SEJUSP-AC
 2022,1200302,Feijó,Zenaide Paiva,Furto de celular,3,SEJUSP-AC
 2022,1200302,Feijó,Zenaide Paiva,Furto de veículo,1,SEJUSP-AC
 2022,1200302,Feijó,Zenaide Paiva,Roubo de celular,2,SEJUSP-AC
+2022,1200302,Feijó,Zenaide Paiva,Violência doméstica contra a mulher,22,SEJUSP-AC
+2022,1200302,Feijó,Zona Rural,Homicídio doloso,6,SEJUSP-AC
 2022,1200302,Feijó,geni nunes,Furto,9,SEJUSP-AC
 2022,1200302,Feijó,geni nunes,Furto de celular,3,SEJUSP-AC
 2022,1200302,Feijó,geni nunes,Furto de veículo,2,SEJUSP-AC
 2022,1200302,Feijó,geni nunes,Roubo de celular,4,SEJUSP-AC
 2022,1200302,Feijó,segundo distrito,Furto,1,SEJUSP-AC
 2022,1200328,Jordão,Centro,Furto,2,SEJUSP-AC
+2022,1200328,Jordão,Centro,Violência doméstica contra a mulher,1,SEJUSP-AC
+2022,1200328,Jordão,Lindolfo Mateus,Violência doméstica contra a mulher,2,SEJUSP-AC
+2022,1200328,Jordão,Zona Rural,Homicídio doloso,1,SEJUSP-AC
 2022,1200344,Manoel Urbano,Antonio Dias,Furto,11,SEJUSP-AC
 2022,1200344,Manoel Urbano,Antonio Dias,Furto de celular,2,SEJUSP-AC
 2022,1200344,Manoel Urbano,Antonio Dias,Furto de veículo,1,SEJUSP-AC
 2022,1200344,Manoel Urbano,Antonio Dias,Roubo de celular,1,SEJUSP-AC
+2022,1200344,Manoel Urbano,Antonio Dias,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200344,Manoel Urbano,Aníbal Saraiva,Furto,3,SEJUSP-AC
+2022,1200344,Manoel Urbano,Aníbal Saraiva,Violência doméstica contra a mulher,7,SEJUSP-AC
 2022,1200344,Manoel Urbano,Baixada da Galinha,Furto,1,SEJUSP-AC
 2022,1200344,Manoel Urbano,Centro,Furto,27,SEJUSP-AC
 2022,1200344,Manoel Urbano,Centro,Furto de celular,5,SEJUSP-AC
+2022,1200344,Manoel Urbano,Centro,Homicídio doloso,2,SEJUSP-AC
+2022,1200344,Manoel Urbano,Centro,Violência doméstica contra a mulher,16,SEJUSP-AC
 2022,1200344,Manoel Urbano,Chagas de Castro,Furto,5,SEJUSP-AC
 2022,1200344,Manoel Urbano,Chagas de Castro,Furto de celular,3,SEJUSP-AC
 2022,1200344,Manoel Urbano,Chagas de Castro,Furto de veículo,1,SEJUSP-AC
+2022,1200344,Manoel Urbano,Chagas de Castro,Homicídio doloso,1,SEJUSP-AC
 2022,1200344,Manoel Urbano,Chagas de Castro,Roubo de celular,2,SEJUSP-AC
 2022,1200344,Manoel Urbano,Chagas de Castro,Roubo de veículo,1,SEJUSP-AC
+2022,1200344,Manoel Urbano,Chagas de Castro,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200344,Manoel Urbano,Elshaday,Furto,5,SEJUSP-AC
+2022,1200344,Manoel Urbano,Elshaday,Violência doméstica contra a mulher,3,SEJUSP-AC
+2022,1200344,Manoel Urbano,Luizão,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200344,Manoel Urbano,Pista,Furto,4,SEJUSP-AC
 2022,1200344,Manoel Urbano,Pista,Furto de veículo,1,SEJUSP-AC
+2022,1200344,Manoel Urbano,Pista,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200344,Manoel Urbano,São Francisco,Furto,15,SEJUSP-AC
 2022,1200344,Manoel Urbano,São Francisco,Furto de celular,1,SEJUSP-AC
 2022,1200344,Manoel Urbano,São Francisco,Roubo de veículo,1,SEJUSP-AC
+2022,1200344,Manoel Urbano,São Francisco,Violência doméstica contra a mulher,12,SEJUSP-AC
 2022,1200344,Manoel Urbano,São José,Furto,5,SEJUSP-AC
 2022,1200344,Manoel Urbano,São José,Furto de celular,2,SEJUSP-AC
+2022,1200344,Manoel Urbano,São José,Violência doméstica contra a mulher,5,SEJUSP-AC
+2022,1200344,Manoel Urbano,Triângulo,Violência doméstica contra a mulher,1,SEJUSP-AC
+2022,1200344,Manoel Urbano,Zona Rural,Morte por intervenção policial,1,SEJUSP-AC
 2022,1200351,Marechal Thaumaturgo,Centro,Furto,15,SEJUSP-AC
 2022,1200351,Marechal Thaumaturgo,Centro,Furto de celular,4,SEJUSP-AC
+2022,1200351,Marechal Thaumaturgo,Centro,Homicídio doloso,1,SEJUSP-AC
+2022,1200351,Marechal Thaumaturgo,Centro,Violência doméstica contra a mulher,15,SEJUSP-AC
+2022,1200351,Marechal Thaumaturgo,Mutirão,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200351,Marechal Thaumaturgo,Não se aplica,Furto,7,SEJUSP-AC
+2022,1200351,Marechal Thaumaturgo,Poerinha,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200351,Marechal Thaumaturgo,Ramal da Olaria,Furto,1,SEJUSP-AC
+2022,1200351,Marechal Thaumaturgo,Ramal da Olaria,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200351,Marechal Thaumaturgo,Serraria,Furto,1,SEJUSP-AC
+2022,1200351,Marechal Thaumaturgo,Serraria,Violência doméstica contra a mulher,6,SEJUSP-AC
 2022,1200351,Marechal Thaumaturgo,União,Furto,3,SEJUSP-AC
 2022,1200351,Marechal Thaumaturgo,União,Furto de celular,1,SEJUSP-AC
+2022,1200351,Marechal Thaumaturgo,Zona Rural,Homicídio doloso,2,SEJUSP-AC
 2022,1200336,Mâncio Lima,Bandeirante,Furto,4,SEJUSP-AC
 2022,1200336,Mâncio Lima,Bandeirante,Roubo de celular,1,SEJUSP-AC
+2022,1200336,Mâncio Lima,Bandeirante,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200336,Mâncio Lima,Bethania,Furto,3,SEJUSP-AC
 2022,1200336,Mâncio Lima,Centro,Furto,37,SEJUSP-AC
 2022,1200336,Mâncio Lima,Centro,Furto de celular,6,SEJUSP-AC
 2022,1200336,Mâncio Lima,Centro,Furto de veículo,4,SEJUSP-AC
 2022,1200336,Mâncio Lima,Centro,Roubo de celular,2,SEJUSP-AC
+2022,1200336,Mâncio Lima,Centro,Violência doméstica contra a mulher,16,SEJUSP-AC
 2022,1200336,Mâncio Lima,Cobal,Furto,9,SEJUSP-AC
+2022,1200336,Mâncio Lima,Cobal,Violência doméstica contra a mulher,8,SEJUSP-AC
+2022,1200336,Mâncio Lima,Comunidade Indígena Barão,Violência doméstica contra a mulher,2,SEJUSP-AC
+2022,1200336,Mâncio Lima,Comunidade Maloca,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200336,Mâncio Lima,Comunidade Paraná Pentecoste,Furto,1,SEJUSP-AC
 2022,1200336,Mâncio Lima,Comunidade Pé da Terra,Furto,2,SEJUSP-AC
+2022,1200336,Mâncio Lima,Comunidade Pé da Terra,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200336,Mâncio Lima,Comunidade Santo Antônio,Roubo de celular,1,SEJUSP-AC
+2022,1200336,Mâncio Lima,Comunidade Santo Antônio,Violência doméstica contra a mulher,1,SEJUSP-AC
+2022,1200336,Mâncio Lima,Comunidade São Domingos,Violência doméstica contra a mulher,5,SEJUSP-AC
 2022,1200336,Mâncio Lima,Guarani,Furto,7,SEJUSP-AC
 2022,1200336,Mâncio Lima,Guarani,Furto de veículo,2,SEJUSP-AC
+2022,1200336,Mâncio Lima,Guarani,Violência doméstica contra a mulher,6,SEJUSP-AC
 2022,1200336,Mâncio Lima,Iracema,Furto,1,SEJUSP-AC
 2022,1200336,Mâncio Lima,Iracema,Roubo de celular,1,SEJUSP-AC
+2022,1200336,Mâncio Lima,Iracema,Violência doméstica contra a mulher,5,SEJUSP-AC
 2022,1200336,Mâncio Lima,José Martins,Furto,3,SEJUSP-AC
+2022,1200336,Mâncio Lima,José Martins,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200336,Mâncio Lima,Não se aplica,Furto,17,SEJUSP-AC
 2022,1200336,Mâncio Lima,Não se aplica,Roubo de celular,1,SEJUSP-AC
 2022,1200336,Mâncio Lima,Não se aplica,Roubo de veículo,1,SEJUSP-AC
+2022,1200336,Mâncio Lima,São Francisco,Feminicídio,1,SEJUSP-AC
 2022,1200336,Mâncio Lima,São Francisco,Furto,2,SEJUSP-AC
+2022,1200336,Mâncio Lima,São Francisco,Violência doméstica contra a mulher,19,SEJUSP-AC
 2022,1200336,Mâncio Lima,São Vidal,Furto,11,SEJUSP-AC
 2022,1200336,Mâncio Lima,São Vidal,Furto de celular,2,SEJUSP-AC
+2022,1200336,Mâncio Lima,São Vidal,Violência doméstica contra a mulher,15,SEJUSP-AC
+2022,1200336,Mâncio Lima,Zona Rural,Homicídio doloso,2,SEJUSP-AC
 2022,1200385,Plácido de Castro,Cageacre,Furto,5,SEJUSP-AC
 2022,1200385,Plácido de Castro,Cageacre,Furto de celular,1,SEJUSP-AC
 2022,1200385,Plácido de Castro,Cageacre,Furto de veículo,2,SEJUSP-AC
 2022,1200385,Plácido de Castro,Cageacre,Roubo de celular,1,SEJUSP-AC
 2022,1200385,Plácido de Castro,Cageacre,Roubo de veículo,1,SEJUSP-AC
+2022,1200385,Plácido de Castro,Cageacre,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200385,Plácido de Castro,Centro,Furto,30,SEJUSP-AC
 2022,1200385,Plácido de Castro,Centro,Furto de celular,1,SEJUSP-AC
 2022,1200385,Plácido de Castro,Centro,Furto de veículo,2,SEJUSP-AC
+2022,1200385,Plácido de Castro,Centro,Homicídio doloso,1,SEJUSP-AC
 2022,1200385,Plácido de Castro,Centro,Roubo de celular,3,SEJUSP-AC
 2022,1200385,Plácido de Castro,Centro,Roubo de veículo,5,SEJUSP-AC
+2022,1200385,Plácido de Castro,Centro,Violência doméstica contra a mulher,18,SEJUSP-AC
 2022,1200385,Plácido de Castro,Conjunto Mutirão,Furto,3,SEJUSP-AC
 2022,1200385,Plácido de Castro,Conjunto Mutirão,Furto de veículo,1,SEJUSP-AC
 2022,1200385,Plácido de Castro,Conjunto Mutirão,Roubo de veículo,2,SEJUSP-AC
+2022,1200385,Plácido de Castro,Conjunto Mutirão,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200385,Plácido de Castro,Frei Peregrino,Furto,2,SEJUSP-AC
 2022,1200385,Plácido de Castro,Frei Peregrino,Furto de veículo,1,SEJUSP-AC
+2022,1200385,Plácido de Castro,Frei Peregrino,Violência doméstica contra a mulher,2,SEJUSP-AC
+2022,1200385,Plácido de Castro,Manchete,Homicídio doloso,1,SEJUSP-AC
+2022,1200385,Plácido de Castro,Manchete,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200385,Plácido de Castro,Olaria,Furto,8,SEJUSP-AC
 2022,1200385,Plácido de Castro,Olaria,Furto de veículo,1,SEJUSP-AC
 2022,1200385,Plácido de Castro,Olaria,Roubo de celular,2,SEJUSP-AC
 2022,1200385,Plácido de Castro,Olaria,Roubo de veículo,1,SEJUSP-AC
+2022,1200385,Plácido de Castro,Olaria,Violência doméstica contra a mulher,7,SEJUSP-AC
+2022,1200385,Plácido de Castro,Rapirrâ - I,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200385,Plácido de Castro,Rapirrâ - II,Roubo de veículo,1,SEJUSP-AC
 2022,1200385,Plácido de Castro,Serraria,Furto,7,SEJUSP-AC
 2022,1200385,Plácido de Castro,Serraria,Furto de celular,1,SEJUSP-AC
 2022,1200385,Plácido de Castro,Serraria,Furto de veículo,1,SEJUSP-AC
+2022,1200385,Plácido de Castro,Serraria,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200385,Plácido de Castro,São Cristovão,Furto,2,SEJUSP-AC
 2022,1200385,Plácido de Castro,São Cristovão,Furto de veículo,1,SEJUSP-AC
+2022,1200385,Plácido de Castro,São Cristovão,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200385,Plácido de Castro,Thaumaturgo,Furto,3,SEJUSP-AC
 2022,1200385,Plácido de Castro,Thaumaturgo,Furto de celular,1,SEJUSP-AC
+2022,1200385,Plácido de Castro,Thaumaturgo,Violência doméstica contra a mulher,9,SEJUSP-AC
 2022,1200385,Plácido de Castro,Vila Militar,Furto,1,SEJUSP-AC
 2022,1200385,Plácido de Castro,Vila Militar,Roubo de celular,1,SEJUSP-AC
 2022,1200385,Plácido de Castro,Zona Rural,Roubo de veículo,1,SEJUSP-AC
 2022,1200807,Porto Acre,Centro,Furto,6,SEJUSP-AC
 2022,1200807,Porto Acre,Centro,Furto de celular,1,SEJUSP-AC
+2022,1200807,Porto Acre,Centro,Violência doméstica contra a mulher,8,SEJUSP-AC
 2022,1200807,Porto Acre,Livramento,Furto,2,SEJUSP-AC
 2022,1200807,Porto Acre,Livramento,Furto de celular,2,SEJUSP-AC
+2022,1200807,Porto Acre,Livramento,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200807,Porto Acre,Loteamento Estrela Dalva,Furto,2,SEJUSP-AC
 2022,1200807,Porto Acre,Nova Porto Acre,Furto,4,SEJUSP-AC
+2022,1200807,Porto Acre,Portelinha,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200807,Porto Acre,Ramal Linha 05,Roubo de celular,1,SEJUSP-AC
 2022,1200807,Porto Acre,Ramal Linha 05,Roubo de veículo,1,SEJUSP-AC
 2022,1200807,Porto Acre,Ramal Linha 07,Furto,2,SEJUSP-AC
+2022,1200807,Porto Acre,Ramal Linha 07,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200807,Porto Acre,Ramal Pique do Meio,Furto,1,SEJUSP-AC
+2022,1200807,Porto Acre,Ramal Pique do Meio,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200807,Porto Acre,Ramal Pirapora,Furto,2,SEJUSP-AC
 2022,1200807,Porto Acre,Ramal Pirapora,Roubo de veículo,1,SEJUSP-AC
+2022,1200807,Porto Acre,Ramal Pirapora,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200807,Porto Acre,Ramal Seringueiro,Roubo de celular,1,SEJUSP-AC
 2022,1200807,Porto Acre,Ramal Seringueiro,Roubo de veículo,1,SEJUSP-AC
 2022,1200807,Porto Acre,Ramal do Castanheira,Roubo de celular,1,SEJUSP-AC
 2022,1200807,Porto Acre,Ramal dos Paulistas,Furto,2,SEJUSP-AC
+2022,1200807,Porto Acre,Ramal dos Paulistas,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200807,Porto Acre,Ulisses Guimarães,Furto,2,SEJUSP-AC
 2022,1200807,Porto Acre,Ulisses Guimarães,Furto de celular,1,SEJUSP-AC
+2022,1200807,Porto Acre,Ulisses Guimarães,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200807,Porto Acre,Vila Caquetá,Furto,12,SEJUSP-AC
 2022,1200807,Porto Acre,Vila Caquetá,Furto de veículo,3,SEJUSP-AC
 2022,1200807,Porto Acre,Vila Caquetá,Roubo de celular,3,SEJUSP-AC
 2022,1200807,Porto Acre,Vila Caquetá,Roubo de veículo,1,SEJUSP-AC
+2022,1200807,Porto Acre,Vila Caquetá,Violência doméstica contra a mulher,14,SEJUSP-AC
 2022,1200807,Porto Acre,Vila Do V,Furto,13,SEJUSP-AC
 2022,1200807,Porto Acre,Vila Do V,Furto de veículo,1,SEJUSP-AC
 2022,1200807,Porto Acre,Vila Do V,Roubo de celular,3,SEJUSP-AC
@@ -523,94 +761,133 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200807,Porto Acre,Vila do Incra,Furto de celular,1,SEJUSP-AC
 2022,1200807,Porto Acre,Vila do Incra,Roubo de celular,7,SEJUSP-AC
 2022,1200807,Porto Acre,Vila do Incra,Roubo de veículo,4,SEJUSP-AC
+2022,1200807,Porto Acre,Vila do Incra,Violência doméstica contra a mulher,20,SEJUSP-AC
+2022,1200807,Porto Acre,Vila do V,Violência doméstica contra a mulher,8,SEJUSP-AC
 2022,1200807,Porto Acre,Vila pia,Furto,1,SEJUSP-AC
 2022,1200807,Porto Acre,Vila pia,Furto de celular,1,SEJUSP-AC
+2022,1200807,Porto Acre,Zona Rural,Homicídio doloso,4,SEJUSP-AC
+2022,1200393,Porto Walter,2º Distrito,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200393,Porto Walter,Centro,Furto,16,SEJUSP-AC
 2022,1200393,Porto Walter,Centro,Furto de celular,1,SEJUSP-AC
 2022,1200393,Porto Walter,Centro,Roubo de celular,3,SEJUSP-AC
+2022,1200393,Porto Walter,Centro,Violência doméstica contra a mulher,8,SEJUSP-AC
 2022,1200393,Porto Walter,Cristo Rei,Furto,3,SEJUSP-AC
 2022,1200393,Porto Walter,Cristo Rei,Furto de celular,1,SEJUSP-AC
+2022,1200393,Porto Walter,Cristo Rei,Violência doméstica contra a mulher,1,SEJUSP-AC
+2022,1200393,Porto Walter,Floresta,Homicídio doloso,1,SEJUSP-AC
+2022,1200393,Porto Walter,Floresta,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200393,Porto Walter,Maloca,Furto,2,SEJUSP-AC
+2022,1200393,Porto Walter,Maloca,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200393,Porto Walter,Pista Velha,Furto,1,SEJUSP-AC
+2022,1200393,Porto Walter,Pista Velha,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200393,Porto Walter,Santa Luzia,Furto,4,SEJUSP-AC
+2022,1200393,Porto Walter,Santa Luzia,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200393,Porto Walter,Várzea,Furto,1,SEJUSP-AC
+2022,1200393,Porto Walter,Várzea,Violência doméstica contra a mulher,1,SEJUSP-AC
+2022,1200393,Porto Walter,Zona Rural,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,2º Distrito,Furto,70,SEJUSP-AC
 2022,1200401,Rio Branco,2º Distrito,Furto de celular,29,SEJUSP-AC
 2022,1200401,Rio Branco,2º Distrito,Furto de veículo,6,SEJUSP-AC
 2022,1200401,Rio Branco,2º Distrito,Roubo de celular,56,SEJUSP-AC
 2022,1200401,Rio Branco,2º Distrito,Roubo de veículo,13,SEJUSP-AC
+2022,1200401,Rio Branco,2º Distrito,Violência doméstica contra a mulher,10,SEJUSP-AC
 2022,1200401,Rio Branco,6 De Agosto,Furto,89,SEJUSP-AC
 2022,1200401,Rio Branco,6 De Agosto,Furto de celular,11,SEJUSP-AC
 2022,1200401,Rio Branco,6 De Agosto,Furto de veículo,7,SEJUSP-AC
 2022,1200401,Rio Branco,6 De Agosto,Roubo de celular,60,SEJUSP-AC
 2022,1200401,Rio Branco,6 De Agosto,Roubo de veículo,6,SEJUSP-AC
+2022,1200401,Rio Branco,6 de Agosto,Violência doméstica contra a mulher,54,SEJUSP-AC
 2022,1200401,Rio Branco,7º Bec,Furto,38,SEJUSP-AC
 2022,1200401,Rio Branco,7º Bec,Furto de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,7º Bec,Furto de veículo,4,SEJUSP-AC
 2022,1200401,Rio Branco,7º Bec,Roubo de celular,4,SEJUSP-AC
+2022,1200401,Rio Branco,7º Bec,Violência doméstica contra a mulher,7,SEJUSP-AC
 2022,1200401,Rio Branco,Abraão Alab,Furto,84,SEJUSP-AC
 2022,1200401,Rio Branco,Abraão Alab,Furto de celular,18,SEJUSP-AC
 2022,1200401,Rio Branco,Abraão Alab,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Abraão Alab,Roubo de celular,34,SEJUSP-AC
 2022,1200401,Rio Branco,Abraão Alab,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Abraão Alab,Violência doméstica contra a mulher,8,SEJUSP-AC
 2022,1200401,Rio Branco,Adalberto Aragão,Furto,9,SEJUSP-AC
 2022,1200401,Rio Branco,Adalberto Aragão,Furto de celular,3,SEJUSP-AC
+2022,1200401,Rio Branco,Adalberto Aragão,Violência doméstica contra a mulher,5,SEJUSP-AC
 2022,1200401,Rio Branco,Adalberto Sena,Furto,22,SEJUSP-AC
 2022,1200401,Rio Branco,Adalberto Sena,Furto de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Adalberto Sena,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Adalberto Sena,Roubo de celular,9,SEJUSP-AC
 2022,1200401,Rio Branco,Adalberto Sena,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Adalberto Sena,Violência doméstica contra a mulher,7,SEJUSP-AC
 2022,1200401,Rio Branco,Aeroporto Velho,Furto,73,SEJUSP-AC
 2022,1200401,Rio Branco,Aeroporto Velho,Furto de celular,16,SEJUSP-AC
 2022,1200401,Rio Branco,Aeroporto Velho,Furto de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Aeroporto Velho,Homicídio doloso,2,SEJUSP-AC
 2022,1200401,Rio Branco,Aeroporto Velho,Roubo de celular,42,SEJUSP-AC
 2022,1200401,Rio Branco,Aeroporto Velho,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Aeroporto Velho,Violência doméstica contra a mulher,32,SEJUSP-AC
 2022,1200401,Rio Branco,Alberto Sampaio,Furto,2,SEJUSP-AC
 2022,1200401,Rio Branco,Alberto Sampaio,Roubo de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Alberto Sampaio,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Alberto Sampaio,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200401,Rio Branco,Alto Alegre,Furto,61,SEJUSP-AC
 2022,1200401,Rio Branco,Alto Alegre,Furto de celular,12,SEJUSP-AC
 2022,1200401,Rio Branco,Alto Alegre,Furto de veículo,5,SEJUSP-AC
 2022,1200401,Rio Branco,Alto Alegre,Roubo de celular,19,SEJUSP-AC
 2022,1200401,Rio Branco,Alto Alegre,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Alto Alegre,Violência doméstica contra a mulher,37,SEJUSP-AC
 2022,1200401,Rio Branco,Amapá,Furto,38,SEJUSP-AC
 2022,1200401,Rio Branco,Amapá,Furto de celular,4,SEJUSP-AC
 2022,1200401,Rio Branco,Amapá,Furto de veículo,3,SEJUSP-AC
+2022,1200401,Rio Branco,Amapá,Homicídio doloso,2,SEJUSP-AC
 2022,1200401,Rio Branco,Amapá,Roubo de celular,32,SEJUSP-AC
 2022,1200401,Rio Branco,Amapá,Roubo de veículo,14,SEJUSP-AC
+2022,1200401,Rio Branco,Amapá,Violência doméstica contra a mulher,14,SEJUSP-AC
 2022,1200401,Rio Branco,Apolônio Sales,Furto,26,SEJUSP-AC
 2022,1200401,Rio Branco,Apolônio Sales,Furto de celular,6,SEJUSP-AC
 2022,1200401,Rio Branco,Apolônio Sales,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Apolônio Sales,Roubo de celular,6,SEJUSP-AC
 2022,1200401,Rio Branco,Apolônio Sales,Roubo de veículo,4,SEJUSP-AC
+2022,1200401,Rio Branco,Apolônio Sales,Roubo seguido de morte (latrocínio),1,SEJUSP-AC
+2022,1200401,Rio Branco,Apolônio Sales,Violência doméstica contra a mulher,28,SEJUSP-AC
 2022,1200401,Rio Branco,Areal,Furto,59,SEJUSP-AC
 2022,1200401,Rio Branco,Areal,Furto de celular,18,SEJUSP-AC
 2022,1200401,Rio Branco,Areal,Furto de veículo,6,SEJUSP-AC
+2022,1200401,Rio Branco,Areal,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Areal,Roubo de celular,43,SEJUSP-AC
 2022,1200401,Rio Branco,Areal,Roubo de veículo,10,SEJUSP-AC
+2022,1200401,Rio Branco,Areal,Violência doméstica contra a mulher,19,SEJUSP-AC
 2022,1200401,Rio Branco,Aroeira,Furto,1,SEJUSP-AC
 2022,1200401,Rio Branco,Aroeira,Roubo de celular,1,SEJUSP-AC
+2022,1200401,Rio Branco,Aroeira,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200401,Rio Branco,Aviário,Furto,81,SEJUSP-AC
 2022,1200401,Rio Branco,Aviário,Furto de celular,9,SEJUSP-AC
+2022,1200401,Rio Branco,Aviário,Morte por intervenção policial,1,SEJUSP-AC
 2022,1200401,Rio Branco,Aviário,Roubo de celular,17,SEJUSP-AC
+2022,1200401,Rio Branco,Aviário,Violência doméstica contra a mulher,12,SEJUSP-AC
 2022,1200401,Rio Branco,Ayrton Senna,Furto,18,SEJUSP-AC
 2022,1200401,Rio Branco,Ayrton Senna,Furto de celular,1,SEJUSP-AC
+2022,1200401,Rio Branco,Ayrton Senna,Homicídio doloso,4,SEJUSP-AC
 2022,1200401,Rio Branco,Ayrton Senna,Roubo de celular,8,SEJUSP-AC
 2022,1200401,Rio Branco,Ayrton Senna,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Ayrton Senna,Violência doméstica contra a mulher,33,SEJUSP-AC
 2022,1200401,Rio Branco,Bahia Nova,Furto,24,SEJUSP-AC
 2022,1200401,Rio Branco,Bahia Nova,Furto de celular,5,SEJUSP-AC
 2022,1200401,Rio Branco,Bahia Nova,Furto de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Bahia Nova,Homicídio doloso,2,SEJUSP-AC
 2022,1200401,Rio Branco,Bahia Nova,Roubo de celular,18,SEJUSP-AC
 2022,1200401,Rio Branco,Bahia Nova,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Bahia Nova,Violência doméstica contra a mulher,30,SEJUSP-AC
 2022,1200401,Rio Branco,Bahia Velha,Furto,12,SEJUSP-AC
 2022,1200401,Rio Branco,Bahia Velha,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Bahia Velha,Furto de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Bahia Velha,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Bahia Velha,Roubo de celular,43,SEJUSP-AC
 2022,1200401,Rio Branco,Bahia Velha,Roubo de veículo,9,SEJUSP-AC
+2022,1200401,Rio Branco,Bahia Velha,Violência doméstica contra a mulher,24,SEJUSP-AC
 2022,1200401,Rio Branco,Bairro Santa Helena,Furto,28,SEJUSP-AC
 2022,1200401,Rio Branco,Bairro Santa Helena,Furto de celular,13,SEJUSP-AC
 2022,1200401,Rio Branco,Bairro Santa Helena,Roubo de celular,10,SEJUSP-AC
 2022,1200401,Rio Branco,Bairro Santa Helena,Roubo de veículo,6,SEJUSP-AC
+2022,1200401,Rio Branco,Bairro Santa Helena,Violência doméstica contra a mulher,16,SEJUSP-AC
 2022,1200401,Rio Branco,Baixa Da Cadeia Velha,Furto,2,SEJUSP-AC
 2022,1200401,Rio Branco,Baixa Da Cadeia Velha,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Baixa Da Colina,Furto,8,SEJUSP-AC
@@ -620,93 +897,130 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200401,Rio Branco,Baixa Da Habitasa,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Baixa Da Habitasa,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Baixa Da Habitasa,Roubo de celular,2,SEJUSP-AC
+2022,1200401,Rio Branco,Baixa da Colina,Violência doméstica contra a mulher,4,SEJUSP-AC
+2022,1200401,Rio Branco,Baixa da Habitasa,Violência doméstica contra a mulher,8,SEJUSP-AC
 2022,1200401,Rio Branco,Base,Furto,23,SEJUSP-AC
 2022,1200401,Rio Branco,Base,Furto de celular,7,SEJUSP-AC
 2022,1200401,Rio Branco,Base,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Base,Roubo de celular,6,SEJUSP-AC
+2022,1200401,Rio Branco,Base,Violência doméstica contra a mulher,11,SEJUSP-AC
 2022,1200401,Rio Branco,Bela Vista,Furto,30,SEJUSP-AC
 2022,1200401,Rio Branco,Bela Vista,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Bela Vista,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Bela Vista,Roubo de celular,16,SEJUSP-AC
 2022,1200401,Rio Branco,Bela Vista,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Bela Vista,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200401,Rio Branco,Belo Jardim,Furto,21,SEJUSP-AC
 2022,1200401,Rio Branco,Belo Jardim,Furto de celular,6,SEJUSP-AC
 2022,1200401,Rio Branco,Belo Jardim,Furto de veículo,3,SEJUSP-AC
+2022,1200401,Rio Branco,Belo Jardim,Homicídio doloso,2,SEJUSP-AC
+2022,1200401,Rio Branco,Belo Jardim,Morte por intervenção policial,1,SEJUSP-AC
 2022,1200401,Rio Branco,Belo Jardim,Roubo de celular,23,SEJUSP-AC
 2022,1200401,Rio Branco,Belo Jardim,Roubo de veículo,12,SEJUSP-AC
+2022,1200401,Rio Branco,Belo Jardim,Violência doméstica contra a mulher,12,SEJUSP-AC
 2022,1200401,Rio Branco,Belo Jardim I,Furto,35,SEJUSP-AC
 2022,1200401,Rio Branco,Belo Jardim I,Furto de celular,4,SEJUSP-AC
+2022,1200401,Rio Branco,Belo Jardim I,Homicídio doloso,3,SEJUSP-AC
 2022,1200401,Rio Branco,Belo Jardim I,Roubo de celular,52,SEJUSP-AC
 2022,1200401,Rio Branco,Belo Jardim I,Roubo de veículo,12,SEJUSP-AC
+2022,1200401,Rio Branco,Belo Jardim I,Violência doméstica contra a mulher,35,SEJUSP-AC
 2022,1200401,Rio Branco,Belo Jardim II,Furto,26,SEJUSP-AC
 2022,1200401,Rio Branco,Belo Jardim II,Furto de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Belo Jardim II,Furto de veículo,3,SEJUSP-AC
 2022,1200401,Rio Branco,Belo Jardim II,Roubo de celular,34,SEJUSP-AC
 2022,1200401,Rio Branco,Belo Jardim II,Roubo de veículo,15,SEJUSP-AC
+2022,1200401,Rio Branco,Belo Jardim II,Violência doméstica contra a mulher,22,SEJUSP-AC
 2022,1200401,Rio Branco,Benfica,Furto,15,SEJUSP-AC
 2022,1200401,Rio Branco,Benfica,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Benfica,Furto de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Benfica,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Benfica,Roubo de celular,4,SEJUSP-AC
 2022,1200401,Rio Branco,Benfica,Roubo de veículo,4,SEJUSP-AC
+2022,1200401,Rio Branco,Benfica,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200401,Rio Branco,Boa Esperança,Furto,4,SEJUSP-AC
 2022,1200401,Rio Branco,Boa Esperança,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Boa Esperança,Roubo de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Boa União,Furto,32,SEJUSP-AC
 2022,1200401,Rio Branco,Boa União,Furto de celular,5,SEJUSP-AC
 2022,1200401,Rio Branco,Boa União,Furto de veículo,4,SEJUSP-AC
+2022,1200401,Rio Branco,Boa União,Homicídio doloso,1,SEJUSP-AC
+2022,1200401,Rio Branco,Boa União,Morte por intervenção policial,1,SEJUSP-AC
 2022,1200401,Rio Branco,Boa União,Roubo de celular,30,SEJUSP-AC
 2022,1200401,Rio Branco,Boa União,Roubo de veículo,4,SEJUSP-AC
+2022,1200401,Rio Branco,Boa União,Violência doméstica contra a mulher,23,SEJUSP-AC
 2022,1200401,Rio Branco,Boa Vista,Furto,3,SEJUSP-AC
+2022,1200401,Rio Branco,Boa Vista,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Boa Vista,Roubo de celular,5,SEJUSP-AC
+2022,1200401,Rio Branco,Boa Vista,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200401,Rio Branco,Bosque,Furto,599,SEJUSP-AC
 2022,1200401,Rio Branco,Bosque,Furto de celular,85,SEJUSP-AC
 2022,1200401,Rio Branco,Bosque,Furto de veículo,38,SEJUSP-AC
+2022,1200401,Rio Branco,Bosque,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Bosque,Roubo de celular,81,SEJUSP-AC
 2022,1200401,Rio Branco,Bosque,Roubo de veículo,11,SEJUSP-AC
+2022,1200401,Rio Branco,Bosque,Roubo seguido de morte (latrocínio),1,SEJUSP-AC
+2022,1200401,Rio Branco,Bosque,Violência doméstica contra a mulher,69,SEJUSP-AC
+2022,1200401,Rio Branco,Cabreúva,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Cadeia Velha,Furto,43,SEJUSP-AC
 2022,1200401,Rio Branco,Cadeia Velha,Furto de celular,7,SEJUSP-AC
 2022,1200401,Rio Branco,Cadeia Velha,Furto de veículo,4,SEJUSP-AC
+2022,1200401,Rio Branco,Cadeia Velha,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Cadeia Velha,Roubo de celular,17,SEJUSP-AC
 2022,1200401,Rio Branco,Cadeia Velha,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Cadeia Velha,Violência doméstica contra a mulher,33,SEJUSP-AC
 2022,1200401,Rio Branco,Caladinho,Furto,4,SEJUSP-AC
+2022,1200401,Rio Branco,Caladinho,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200401,Rio Branco,Calafate,Furto,48,SEJUSP-AC
 2022,1200401,Rio Branco,Calafate,Furto de celular,8,SEJUSP-AC
 2022,1200401,Rio Branco,Calafate,Furto de veículo,4,SEJUSP-AC
 2022,1200401,Rio Branco,Calafate,Roubo de celular,25,SEJUSP-AC
 2022,1200401,Rio Branco,Calafate,Roubo de veículo,5,SEJUSP-AC
+2022,1200401,Rio Branco,Calafate,Violência doméstica contra a mulher,56,SEJUSP-AC
 2022,1200401,Rio Branco,Campus Da Univers.Fed. Do Acre,Furto,1,SEJUSP-AC
+2022,1200401,Rio Branco,Campus da Univers.fed. do Acre,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200401,Rio Branco,Canaã,Furto,22,SEJUSP-AC
 2022,1200401,Rio Branco,Canaã,Furto de celular,9,SEJUSP-AC
 2022,1200401,Rio Branco,Canaã,Furto de veículo,3,SEJUSP-AC
+2022,1200401,Rio Branco,Canaã,Homicídio doloso,2,SEJUSP-AC
+2022,1200401,Rio Branco,Canaã,Lesão corporal seguida de morte,1,SEJUSP-AC
 2022,1200401,Rio Branco,Canaã,Roubo de celular,45,SEJUSP-AC
 2022,1200401,Rio Branco,Canaã,Roubo de veículo,24,SEJUSP-AC
+2022,1200401,Rio Branco,Canaã,Violência doméstica contra a mulher,19,SEJUSP-AC
 2022,1200401,Rio Branco,Capoeira,Furto,46,SEJUSP-AC
 2022,1200401,Rio Branco,Capoeira,Furto de celular,10,SEJUSP-AC
 2022,1200401,Rio Branco,Capoeira,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Capoeira,Roubo de celular,14,SEJUSP-AC
 2022,1200401,Rio Branco,Capoeira,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Capoeira,Violência doméstica contra a mulher,8,SEJUSP-AC
+2022,1200401,Rio Branco,Carandá,Homicídio doloso,2,SEJUSP-AC
+2022,1200401,Rio Branco,Casa Nova,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200401,Rio Branco,Castelo Branco,Furto,16,SEJUSP-AC
 2022,1200401,Rio Branco,Castelo Branco,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Castelo Branco,Roubo de celular,12,SEJUSP-AC
 2022,1200401,Rio Branco,Castelo Branco,Roubo de veículo,3,SEJUSP-AC
+2022,1200401,Rio Branco,Castelo Branco,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200401,Rio Branco,Centro,Furto,689,SEJUSP-AC
 2022,1200401,Rio Branco,Centro,Furto de celular,143,SEJUSP-AC
 2022,1200401,Rio Branco,Centro,Furto de veículo,53,SEJUSP-AC
 2022,1200401,Rio Branco,Centro,Roubo de celular,146,SEJUSP-AC
 2022,1200401,Rio Branco,Centro,Roubo de veículo,15,SEJUSP-AC
+2022,1200401,Rio Branco,Centro,Violência doméstica contra a mulher,56,SEJUSP-AC
 2022,1200401,Rio Branco,Cerâmica,Furto,40,SEJUSP-AC
 2022,1200401,Rio Branco,Cerâmica,Furto de celular,11,SEJUSP-AC
 2022,1200401,Rio Branco,Cerâmica,Furto de veículo,3,SEJUSP-AC
 2022,1200401,Rio Branco,Cerâmica,Roubo de celular,4,SEJUSP-AC
 2022,1200401,Rio Branco,Cerâmica,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Cerâmica,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200401,Rio Branco,Chico Mendes,Furto,40,SEJUSP-AC
 2022,1200401,Rio Branco,Chico Mendes,Furto de celular,6,SEJUSP-AC
 2022,1200401,Rio Branco,Chico Mendes,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Chico Mendes,Roubo de celular,6,SEJUSP-AC
 2022,1200401,Rio Branco,Chico Mendes,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Chico Mendes,Violência doméstica contra a mulher,38,SEJUSP-AC
 2022,1200401,Rio Branco,Chácara Ipê,Furto,13,SEJUSP-AC
 2022,1200401,Rio Branco,Chácara Ipê,Furto de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Chácara Ipê,Roubo de celular,5,SEJUSP-AC
+2022,1200401,Rio Branco,Chácara Ipê,Violência doméstica contra a mulher,8,SEJUSP-AC
 2022,1200401,Rio Branco,Cidade Do Povo,Furto,31,SEJUSP-AC
 2022,1200401,Rio Branco,Cidade Do Povo,Furto de celular,5,SEJUSP-AC
 2022,1200401,Rio Branco,Cidade Do Povo,Furto de veículo,3,SEJUSP-AC
@@ -715,122 +1029,162 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200401,Rio Branco,Cidade Nova,Furto,34,SEJUSP-AC
 2022,1200401,Rio Branco,Cidade Nova,Furto de celular,7,SEJUSP-AC
 2022,1200401,Rio Branco,Cidade Nova,Furto de veículo,3,SEJUSP-AC
+2022,1200401,Rio Branco,Cidade Nova,Homicídio doloso,3,SEJUSP-AC
 2022,1200401,Rio Branco,Cidade Nova,Roubo de celular,14,SEJUSP-AC
 2022,1200401,Rio Branco,Cidade Nova,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Cidade Nova,Roubo seguido de morte (latrocínio),1,SEJUSP-AC
+2022,1200401,Rio Branco,Cidade Nova,Violência doméstica contra a mulher,35,SEJUSP-AC
+2022,1200401,Rio Branco,Cidade do Povo,Homicídio doloso,5,SEJUSP-AC
+2022,1200401,Rio Branco,Cidade do Povo,Violência doméstica contra a mulher,56,SEJUSP-AC
 2022,1200401,Rio Branco,Comara,Furto,19,SEJUSP-AC
 2022,1200401,Rio Branco,Comara,Furto de celular,4,SEJUSP-AC
 2022,1200401,Rio Branco,Comara,Roubo de celular,12,SEJUSP-AC
 2022,1200401,Rio Branco,Comara,Roubo de veículo,3,SEJUSP-AC
+2022,1200401,Rio Branco,Comara,Violência doméstica contra a mulher,18,SEJUSP-AC
 2022,1200401,Rio Branco,Conj Habitacional Vila Betel 2,Furto,4,SEJUSP-AC
 2022,1200401,Rio Branco,Conj Habitacional Vila Betel 2,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Conj Habitacional Vila Betel 2,Roubo de celular,3,SEJUSP-AC
+2022,1200401,Rio Branco,Conj Habitacional Vila Betel 2,Violência doméstica contra a mulher,5,SEJUSP-AC
 2022,1200401,Rio Branco,Conj.Esperança III,Furto,17,SEJUSP-AC
 2022,1200401,Rio Branco,Conj.Esperança III,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Conj.Esperança III,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Conj.Esperança III,Roubo de celular,1,SEJUSP-AC
+2022,1200401,Rio Branco,Conj.Esperança III,Violência doméstica contra a mulher,11,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Adalberto Sena,Furto,8,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Adalberto Sena,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Adalberto Sena,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Adalberto Sena,Roubo de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Adalberto Sena,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Conjunto Adalberto Sena,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Bela Vista,Furto,13,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Bela Vista,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Bela Vista,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Bela Vista,Roubo de celular,2,SEJUSP-AC
+2022,1200401,Rio Branco,Conjunto Bela Vista,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Castelo Branco,Furto,7,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Castelo Branco,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Castelo Branco,Roubo de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Esperança,Furto,9,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Esperança,Roubo de celular,5,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Esperança,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Conjunto Esperança,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Guiomard Santos,Furto,1,SEJUSP-AC
+2022,1200401,Rio Branco,Conjunto Guiomard Santos,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Jardim Tropical,Furto,2,SEJUSP-AC
+2022,1200401,Rio Branco,Conjunto Jardim Tropical,Violência doméstica contra a mulher,4,SEJUSP-AC
+2022,1200401,Rio Branco,Conjunto Laélia Alcântara,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Manoel Julião,Furto,9,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Manoel Julião,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Manoel Julião,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Manoel Julião,Roubo de celular,6,SEJUSP-AC
+2022,1200401,Rio Branco,Conjunto Manoel Julião,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Mariana,Furto,3,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Oscar Passos,Furto,1,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Oscar Passos,Roubo de celular,1,SEJUSP-AC
+2022,1200401,Rio Branco,Conjunto Ouricuri,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Ouricuri/Jaguar,Furto,2,SEJUSP-AC
+2022,1200401,Rio Branco,Conjunto Ouricuri/Jaguar,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Rui Lino,Furto,11,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Rui Lino,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Rui Lino,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Rui Lino,Roubo de celular,4,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Rui Lino,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Conjunto Rui Lino,Violência doméstica contra a mulher,12,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto São Francisco,Furto,2,SEJUSP-AC
+2022,1200401,Rio Branco,Conjunto São Francisco,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Tangará,Furto,8,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Tangará,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Tangará,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Tangará,Roubo de celular,3,SEJUSP-AC
+2022,1200401,Rio Branco,Conjunto Tangará,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Tucumã,Furto,48,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Tucumã,Furto de celular,12,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Tucumã,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Tucumã,Roubo de celular,31,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Tucumã,Roubo de veículo,3,SEJUSP-AC
+2022,1200401,Rio Branco,Conjunto Tucumã,Violência doméstica contra a mulher,21,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Universitário,Furto,1,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Universitário,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Universitário,Roubo de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Universitário,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Conjunto Universitário,Violência doméstica contra a mulher,5,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Xavier Maia,Furto,11,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Xavier Maia,Furto de celular,4,SEJUSP-AC
 2022,1200401,Rio Branco,Conjunto Xavier Maia,Roubo de celular,3,SEJUSP-AC
+2022,1200401,Rio Branco,Conjunto Xavier Maia,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200401,Rio Branco,Conquista,Furto,31,SEJUSP-AC
 2022,1200401,Rio Branco,Conquista,Furto de celular,8,SEJUSP-AC
 2022,1200401,Rio Branco,Conquista,Roubo de celular,46,SEJUSP-AC
 2022,1200401,Rio Branco,Conquista,Roubo de veículo,6,SEJUSP-AC
+2022,1200401,Rio Branco,Conquista,Violência doméstica contra a mulher,51,SEJUSP-AC
 2022,1200401,Rio Branco,Corrente,Furto,14,SEJUSP-AC
 2022,1200401,Rio Branco,Corrente,Furto de celular,5,SEJUSP-AC
 2022,1200401,Rio Branco,Corrente,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Corrente,Roubo de celular,7,SEJUSP-AC
 2022,1200401,Rio Branco,Corrente,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Corrente,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200401,Rio Branco,Custodio Freire,Furto,18,SEJUSP-AC
 2022,1200401,Rio Branco,Custodio Freire,Furto de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Custodio Freire,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Custodio Freire,Roubo de celular,7,SEJUSP-AC
 2022,1200401,Rio Branco,Custodio Freire,Roubo de veículo,4,SEJUSP-AC
+2022,1200401,Rio Branco,Custodio Freire,Violência doméstica contra a mulher,6,SEJUSP-AC
 2022,1200401,Rio Branco,Da Paz,Furto,27,SEJUSP-AC
 2022,1200401,Rio Branco,Da Paz,Furto de celular,8,SEJUSP-AC
 2022,1200401,Rio Branco,Da Paz,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Da Paz,Roubo de celular,14,SEJUSP-AC
 2022,1200401,Rio Branco,Da Paz,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Da Paz,Violência doméstica contra a mulher,19,SEJUSP-AC
 2022,1200401,Rio Branco,Defesa Civil,Furto,9,SEJUSP-AC
 2022,1200401,Rio Branco,Defesa Civil,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Defesa Civil,Roubo de celular,4,SEJUSP-AC
+2022,1200401,Rio Branco,Defesa Civil,Violência doméstica contra a mulher,5,SEJUSP-AC
 2022,1200401,Rio Branco,Distrito Industrial,Furto,4,SEJUSP-AC
+2022,1200401,Rio Branco,Distrito Industrial,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Distrito Industrial,Roubo de celular,4,SEJUSP-AC
+2022,1200401,Rio Branco,Distrito Industrial,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200401,Rio Branco,Distrito Industrial I,Furto,105,SEJUSP-AC
 2022,1200401,Rio Branco,Distrito Industrial I,Furto de celular,35,SEJUSP-AC
 2022,1200401,Rio Branco,Distrito Industrial I,Furto de veículo,6,SEJUSP-AC
 2022,1200401,Rio Branco,Distrito Industrial I,Roubo de celular,15,SEJUSP-AC
 2022,1200401,Rio Branco,Distrito Industrial I,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Distrito Industrial I,Violência doméstica contra a mulher,15,SEJUSP-AC
 2022,1200401,Rio Branco,Distrito Industrial II,Furto,4,SEJUSP-AC
 2022,1200401,Rio Branco,Distrito Industrial II,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Distrito Industrial II,Roubo de celular,1,SEJUSP-AC
+2022,1200401,Rio Branco,Distrito Industrial II,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200401,Rio Branco,Doca Furtado,Furto,12,SEJUSP-AC
 2022,1200401,Rio Branco,Doca Furtado,Furto de celular,2,SEJUSP-AC
+2022,1200401,Rio Branco,Doca Furtado,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Doca Furtado,Roubo de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Doca Furtado,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Doca Furtado,Violência doméstica contra a mulher,14,SEJUSP-AC
 2022,1200401,Rio Branco,Dom Giocondo,Furto,68,SEJUSP-AC
 2022,1200401,Rio Branco,Dom Giocondo,Furto de celular,10,SEJUSP-AC
 2022,1200401,Rio Branco,Dom Giocondo,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Dom Giocondo,Roubo de celular,12,SEJUSP-AC
+2022,1200401,Rio Branco,Dom Giocondo,Violência doméstica contra a mulher,5,SEJUSP-AC
 2022,1200401,Rio Branco,Dos Engenheiros,Furto,3,SEJUSP-AC
 2022,1200401,Rio Branco,Dos Engenheiros,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Eldorado,Furto,18,SEJUSP-AC
 2022,1200401,Rio Branco,Eldorado,Furto de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Eldorado,Furto de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Eldorado,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Eldorado,Roubo de celular,9,SEJUSP-AC
 2022,1200401,Rio Branco,Eldorado,Roubo de veículo,5,SEJUSP-AC
+2022,1200401,Rio Branco,Eldorado,Violência doméstica contra a mulher,44,SEJUSP-AC
 2022,1200401,Rio Branco,Esperança,Furto,41,SEJUSP-AC
 2022,1200401,Rio Branco,Esperança,Furto de celular,5,SEJUSP-AC
 2022,1200401,Rio Branco,Esperança,Roubo de celular,11,SEJUSP-AC
 2022,1200401,Rio Branco,Esperança,Roubo de veículo,3,SEJUSP-AC
+2022,1200401,Rio Branco,Esperança,Violência doméstica contra a mulher,23,SEJUSP-AC
 2022,1200401,Rio Branco,Estação Experimental,Furto,153,SEJUSP-AC
 2022,1200401,Rio Branco,Estação Experimental,Furto de celular,30,SEJUSP-AC
 2022,1200401,Rio Branco,Estação Experimental,Furto de veículo,3,SEJUSP-AC
+2022,1200401,Rio Branco,Estação Experimental,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Estação Experimental,Roubo de celular,52,SEJUSP-AC
 2022,1200401,Rio Branco,Estação Experimental,Roubo de veículo,12,SEJUSP-AC
+2022,1200401,Rio Branco,Estação Experimental,Violência doméstica contra a mulher,36,SEJUSP-AC
 2022,1200401,Rio Branco,Flor De Maio,Furto,2,SEJUSP-AC
 2022,1200401,Rio Branco,Flor De Maio,Roubo de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Floresta,Furto,85,SEJUSP-AC
@@ -838,57 +1192,73 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200401,Rio Branco,Floresta,Furto de veículo,3,SEJUSP-AC
 2022,1200401,Rio Branco,Floresta,Roubo de celular,24,SEJUSP-AC
 2022,1200401,Rio Branco,Floresta,Roubo de veículo,8,SEJUSP-AC
+2022,1200401,Rio Branco,Floresta,Violência doméstica contra a mulher,20,SEJUSP-AC
 2022,1200401,Rio Branco,Floresta Sul,Furto,141,SEJUSP-AC
 2022,1200401,Rio Branco,Floresta Sul,Furto de celular,31,SEJUSP-AC
 2022,1200401,Rio Branco,Floresta Sul,Furto de veículo,10,SEJUSP-AC
+2022,1200401,Rio Branco,Floresta Sul,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Floresta Sul,Roubo de celular,44,SEJUSP-AC
 2022,1200401,Rio Branco,Floresta Sul,Roubo de veículo,13,SEJUSP-AC
+2022,1200401,Rio Branco,Floresta Sul,Violência doméstica contra a mulher,44,SEJUSP-AC
 2022,1200401,Rio Branco,Geraldo Fleming,Furto,26,SEJUSP-AC
 2022,1200401,Rio Branco,Geraldo Fleming,Furto de celular,4,SEJUSP-AC
 2022,1200401,Rio Branco,Geraldo Fleming,Furto de veículo,3,SEJUSP-AC
 2022,1200401,Rio Branco,Geraldo Fleming,Roubo de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Geraldo Fleming,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Geraldo Fleming,Violência doméstica contra a mulher,12,SEJUSP-AC
 2022,1200401,Rio Branco,Glória,Furto,39,SEJUSP-AC
 2022,1200401,Rio Branco,Glória,Furto de celular,5,SEJUSP-AC
 2022,1200401,Rio Branco,Glória,Roubo de celular,11,SEJUSP-AC
 2022,1200401,Rio Branco,Glória,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Glória,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200401,Rio Branco,Guiomard Santos,Furto,12,SEJUSP-AC
 2022,1200401,Rio Branco,Guiomard Santos,Furto de celular,2,SEJUSP-AC
+2022,1200401,Rio Branco,Guiomard Santos,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200401,Rio Branco,Habitar Brasil,Furto,17,SEJUSP-AC
 2022,1200401,Rio Branco,Habitar Brasil,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Habitar Brasil,Roubo de celular,4,SEJUSP-AC
+2022,1200401,Rio Branco,Habitar Brasil,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200401,Rio Branco,Habitasa,Furto,34,SEJUSP-AC
 2022,1200401,Rio Branco,Habitasa,Furto de celular,4,SEJUSP-AC
 2022,1200401,Rio Branco,Habitasa,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Habitasa,Roubo de celular,14,SEJUSP-AC
 2022,1200401,Rio Branco,Habitasa,Roubo de veículo,3,SEJUSP-AC
+2022,1200401,Rio Branco,Habitasa,Violência doméstica contra a mulher,6,SEJUSP-AC
 2022,1200401,Rio Branco,Horto Florestal,Furto,1,SEJUSP-AC
 2022,1200401,Rio Branco,Horto Florestal,Roubo de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Ilson Ribeiro,Furto,6,SEJUSP-AC
 2022,1200401,Rio Branco,Ilson Ribeiro,Furto de celular,2,SEJUSP-AC
+2022,1200401,Rio Branco,Ilson Ribeiro,Violência doméstica contra a mulher,12,SEJUSP-AC
 2022,1200401,Rio Branco,Ipase,Furto,66,SEJUSP-AC
 2022,1200401,Rio Branco,Ipase,Furto de celular,13,SEJUSP-AC
 2022,1200401,Rio Branco,Ipase,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Ipase,Roubo de celular,3,SEJUSP-AC
+2022,1200401,Rio Branco,Ipase,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200401,Rio Branco,Irineu Serra,Furto,7,SEJUSP-AC
 2022,1200401,Rio Branco,Irineu Serra,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Irineu Serra,Roubo de celular,4,SEJUSP-AC
 2022,1200401,Rio Branco,Irineu Serra,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Irineu Serra,Violência doméstica contra a mulher,6,SEJUSP-AC
 2022,1200401,Rio Branco,Isaura Parente,Furto,78,SEJUSP-AC
 2022,1200401,Rio Branco,Isaura Parente,Furto de celular,10,SEJUSP-AC
 2022,1200401,Rio Branco,Isaura Parente,Furto de veículo,4,SEJUSP-AC
 2022,1200401,Rio Branco,Isaura Parente,Roubo de celular,26,SEJUSP-AC
 2022,1200401,Rio Branco,Isaura Parente,Roubo de veículo,4,SEJUSP-AC
+2022,1200401,Rio Branco,Isaura Parente,Violência doméstica contra a mulher,16,SEJUSP-AC
 2022,1200401,Rio Branco,Ivete Vargas,Furto,46,SEJUSP-AC
 2022,1200401,Rio Branco,Ivete Vargas,Furto de celular,6,SEJUSP-AC
 2022,1200401,Rio Branco,Ivete Vargas,Roubo de celular,7,SEJUSP-AC
 2022,1200401,Rio Branco,Ivete Vargas,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Ivete Vargas,Violência doméstica contra a mulher,13,SEJUSP-AC
 2022,1200401,Rio Branco,Jarbas Passarinho,Furto,5,SEJUSP-AC
 2022,1200401,Rio Branco,Jarbas Passarinho,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Jarbas Passarinho,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Jarbas Passarinho,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim América,Furto,5,SEJUSP-AC
+2022,1200401,Rio Branco,Jardim América,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim Brasil,Furto,3,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim Brasil,Roubo de celular,2,SEJUSP-AC
+2022,1200401,Rio Branco,Jardim Brasil,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim De Alah,Furto,51,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim De Alah,Furto de celular,8,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim De Alah,Furto de veículo,2,SEJUSP-AC
@@ -897,102 +1267,136 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200401,Rio Branco,Jardim Europa,Furto de celular,10,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim Europa,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim Europa,Roubo de celular,11,SEJUSP-AC
+2022,1200401,Rio Branco,Jardim Europa,Violência doméstica contra a mulher,9,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim Manoel Julião,Furto,12,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim Manoel Julião,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim Manoel Julião,Roubo de celular,2,SEJUSP-AC
+2022,1200401,Rio Branco,Jardim Manoel Julião,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim Nazle,Furto,26,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim Nazle,Furto de celular,5,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim Nazle,Roubo de celular,4,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim Nazle,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Jardim Nazle,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim Primavera,Furto,41,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim Primavera,Furto de celular,9,SEJUSP-AC
+2022,1200401,Rio Branco,Jardim Primavera,Lesão corporal seguida de morte,1,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim Primavera,Roubo de celular,16,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim Primavera,Roubo de veículo,5,SEJUSP-AC
+2022,1200401,Rio Branco,Jardim Primavera,Violência doméstica contra a mulher,12,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim São Francisco,Furto,2,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim São Francisco,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim São Francisco,Roubo de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim São Francisco,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Jardim São Francisco,Violência doméstica contra a mulher,5,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim Tropical,Furto,18,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim Tropical,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim Tropical,Roubo de celular,6,SEJUSP-AC
 2022,1200401,Rio Branco,Jardim Tropical,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Jardim Tropical,Violência doméstica contra a mulher,4,SEJUSP-AC
+2022,1200401,Rio Branco,Jardim de Alah,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200401,Rio Branco,Jequitibá,Furto,2,SEJUSP-AC
 2022,1200401,Rio Branco,Jequitibá,Roubo de celular,1,SEJUSP-AC
+2022,1200401,Rio Branco,Jequitibá,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200401,Rio Branco,Joafra,Furto,5,SEJUSP-AC
 2022,1200401,Rio Branco,Joafra,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Joafra,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Joafra,Roubo de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Joafra,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Joafra,Violência doméstica contra a mulher,6,SEJUSP-AC
 2022,1200401,Rio Branco,Jorge Lavocat,Furto,10,SEJUSP-AC
 2022,1200401,Rio Branco,Jorge Lavocat,Furto de celular,5,SEJUSP-AC
 2022,1200401,Rio Branco,Jorge Lavocat,Furto de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Jorge Lavocat,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Jorge Lavocat,Roubo de celular,7,SEJUSP-AC
+2022,1200401,Rio Branco,Jorge Lavocat,Violência doméstica contra a mulher,31,SEJUSP-AC
 2022,1200401,Rio Branco,José Augusto,Furto,26,SEJUSP-AC
 2022,1200401,Rio Branco,José Augusto,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,José Augusto,Roubo de celular,2,SEJUSP-AC
+2022,1200401,Rio Branco,José Augusto,Violência doméstica contra a mulher,6,SEJUSP-AC
+2022,1200401,Rio Branco,João Eduardo,Homicídio doloso,1,SEJUSP-AC
+2022,1200401,Rio Branco,João Eduardo,Morte por intervenção policial,2,SEJUSP-AC
 2022,1200401,Rio Branco,João Eduardo I,Furto,34,SEJUSP-AC
 2022,1200401,Rio Branco,João Eduardo I,Furto de celular,6,SEJUSP-AC
 2022,1200401,Rio Branco,João Eduardo I,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,João Eduardo I,Roubo de celular,26,SEJUSP-AC
 2022,1200401,Rio Branco,João Eduardo I,Roubo de veículo,8,SEJUSP-AC
+2022,1200401,Rio Branco,João Eduardo I,Violência doméstica contra a mulher,21,SEJUSP-AC
 2022,1200401,Rio Branco,João Eduardo II,Furto,22,SEJUSP-AC
 2022,1200401,Rio Branco,João Eduardo II,Furto de celular,4,SEJUSP-AC
 2022,1200401,Rio Branco,João Eduardo II,Furto de veículo,3,SEJUSP-AC
 2022,1200401,Rio Branco,João Eduardo II,Roubo de celular,21,SEJUSP-AC
 2022,1200401,Rio Branco,João Eduardo II,Roubo de veículo,4,SEJUSP-AC
+2022,1200401,Rio Branco,João Eduardo II,Violência doméstica contra a mulher,23,SEJUSP-AC
 2022,1200401,Rio Branco,João Paulo II,Furto,17,SEJUSP-AC
 2022,1200401,Rio Branco,João Paulo II,Furto de celular,7,SEJUSP-AC
 2022,1200401,Rio Branco,João Paulo II,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,João Paulo II,Roubo de celular,27,SEJUSP-AC
 2022,1200401,Rio Branco,João Paulo II,Roubo de veículo,10,SEJUSP-AC
+2022,1200401,Rio Branco,João Paulo II,Violência doméstica contra a mulher,24,SEJUSP-AC
 2022,1200401,Rio Branco,LBA Vila Betel,Furto,31,SEJUSP-AC
 2022,1200401,Rio Branco,LBA Vila Betel,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,LBA Vila Betel,Roubo de celular,9,SEJUSP-AC
 2022,1200401,Rio Branco,LBA Vila Betel,Roubo de veículo,4,SEJUSP-AC
+2022,1200401,Rio Branco,LBA Vila Betel,Violência doméstica contra a mulher,16,SEJUSP-AC
 2022,1200401,Rio Branco,Laélia Alcântara,Furto,4,SEJUSP-AC
 2022,1200401,Rio Branco,Laélia Alcântara,Furto de celular,1,SEJUSP-AC
+2022,1200401,Rio Branco,Laélia Alcântara,Violência doméstica contra a mulher,5,SEJUSP-AC
 2022,1200401,Rio Branco,Liberdade,Furto,3,SEJUSP-AC
 2022,1200401,Rio Branco,Liberdade,Roubo de celular,11,SEJUSP-AC
 2022,1200401,Rio Branco,Liberdade,Roubo de veículo,3,SEJUSP-AC
+2022,1200401,Rio Branco,Liberdade,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200401,Rio Branco,Lot. Dr. Ilson Alves Ribeiro,Furto,2,SEJUSP-AC
 2022,1200401,Rio Branco,Lot. Dr. Ilson Alves Ribeiro,Roubo de celular,1,SEJUSP-AC
+2022,1200401,Rio Branco,Lot. Dr. Ilson Alves Ribeiro,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200401,Rio Branco,Loteam. Jardim São Francisco,Furto,3,SEJUSP-AC
 2022,1200401,Rio Branco,Loteam. Jardim São Francisco,Furto de celular,1,SEJUSP-AC
+2022,1200401,Rio Branco,Loteam. Jardim São Francisco,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Abunã,Furto,1,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Bom Sucesso,Furto,2,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Bom Sucesso,Roubo de celular,7,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Bom Sucesso,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Loteamento Bom Sucesso,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Isaura Parente,Furto,5,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Isaura Parente,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Isaura Parente,Roubo de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Isaura Parente,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Loteamento Isaura Parente,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Jaguar,Roubo de celular,1,SEJUSP-AC
+2022,1200401,Rio Branco,Loteamento Jaguar,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Joafra,Furto,10,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Joafra,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Joafra,Roubo de celular,5,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Joafra,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Loteamento Joafra,Violência doméstica contra a mulher,6,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Novo Horizonte,Furto,3,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Novo Horizonte,Roubo de celular,4,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Novo Horizonte,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Loteamento Novo Horizonte,Violência doméstica contra a mulher,7,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Praia Do Amapá,Furto,18,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Praia Do Amapá,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Praia Do Amapá,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Praia Do Amapá,Roubo de celular,18,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Praia Do Amapá,Roubo de veículo,6,SEJUSP-AC
+2022,1200401,Rio Branco,Loteamento Praia do Amapá,Violência doméstica contra a mulher,11,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Santa Luzia,Furto,3,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Santa Luzia,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Santa Luzia,Roubo de celular,5,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Santa Luzia,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Loteamento Santa Luzia,Violência doméstica contra a mulher,11,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Santo Afonso,Furto,11,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Santo Afonso,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Santo Afonso,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Santo Afonso,Roubo de celular,25,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Santo Afonso,Roubo de veículo,11,SEJUSP-AC
+2022,1200401,Rio Branco,Loteamento Santo Afonso,Violência doméstica contra a mulher,13,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Santo Antonio,Furto,2,SEJUSP-AC
+2022,1200401,Rio Branco,Loteamento Santo Antonio,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento São José,Furto,3,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento São José,Furto de celular,1,SEJUSP-AC
+2022,1200401,Rio Branco,Loteamento São Sebastião/Sobral,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Vila Maria,Furto,6,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Vila Maria,Roubo de celular,1,SEJUSP-AC
+2022,1200401,Rio Branco,Loteamento Vila Maria,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Village Maciel,Furto,14,SEJUSP-AC
 2022,1200401,Rio Branco,Loteamento Village Maciel,Roubo de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Manoel Julião,Furto,84,SEJUSP-AC
@@ -1000,30 +1404,40 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200401,Rio Branco,Manoel Julião,Furto de veículo,7,SEJUSP-AC
 2022,1200401,Rio Branco,Manoel Julião,Roubo de celular,26,SEJUSP-AC
 2022,1200401,Rio Branco,Manoel Julião,Roubo de veículo,4,SEJUSP-AC
+2022,1200401,Rio Branco,Manoel Julião,Violência doméstica contra a mulher,17,SEJUSP-AC
 2022,1200401,Rio Branco,Mariana,Furto,13,SEJUSP-AC
 2022,1200401,Rio Branco,Mariana,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Mariana,Roubo de celular,3,SEJUSP-AC
+2022,1200401,Rio Branco,Mariana,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200401,Rio Branco,Mascarenhas De Morais,Furto,31,SEJUSP-AC
 2022,1200401,Rio Branco,Mascarenhas De Morais,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Mascarenhas De Morais,Furto de veículo,3,SEJUSP-AC
 2022,1200401,Rio Branco,Mascarenhas De Morais,Roubo de celular,5,SEJUSP-AC
+2022,1200401,Rio Branco,Mascarenhas de Morais,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200401,Rio Branco,Mocinha Magalhães,Furto,21,SEJUSP-AC
 2022,1200401,Rio Branco,Mocinha Magalhães,Furto de celular,6,SEJUSP-AC
+2022,1200401,Rio Branco,Mocinha Magalhães,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Mocinha Magalhães,Roubo de celular,5,SEJUSP-AC
 2022,1200401,Rio Branco,Mocinha Magalhães,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Mocinha Magalhães,Violência doméstica contra a mulher,19,SEJUSP-AC
 2022,1200401,Rio Branco,Montanhês,Furto,30,SEJUSP-AC
 2022,1200401,Rio Branco,Montanhês,Furto de celular,4,SEJUSP-AC
+2022,1200401,Rio Branco,Montanhês,Homicídio doloso,1,SEJUSP-AC
+2022,1200401,Rio Branco,Montanhês,Morte por intervenção policial,1,SEJUSP-AC
 2022,1200401,Rio Branco,Montanhês,Roubo de celular,8,SEJUSP-AC
+2022,1200401,Rio Branco,Montanhês,Violência doméstica contra a mulher,50,SEJUSP-AC
 2022,1200401,Rio Branco,Morada Do Sol,Furto,43,SEJUSP-AC
 2022,1200401,Rio Branco,Morada Do Sol,Furto de celular,9,SEJUSP-AC
 2022,1200401,Rio Branco,Morada Do Sol,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Morada Do Sol,Roubo de celular,13,SEJUSP-AC
 2022,1200401,Rio Branco,Morada Do Sol,Roubo de veículo,3,SEJUSP-AC
+2022,1200401,Rio Branco,Morada do Sol,Violência doméstica contra a mulher,19,SEJUSP-AC
 2022,1200401,Rio Branco,Nova Esperança,Furto,102,SEJUSP-AC
 2022,1200401,Rio Branco,Nova Esperança,Furto de celular,15,SEJUSP-AC
 2022,1200401,Rio Branco,Nova Esperança,Furto de veículo,3,SEJUSP-AC
 2022,1200401,Rio Branco,Nova Esperança,Roubo de celular,12,SEJUSP-AC
 2022,1200401,Rio Branco,Nova Esperança,Roubo de veículo,4,SEJUSP-AC
+2022,1200401,Rio Branco,Nova Esperança,Violência doméstica contra a mulher,27,SEJUSP-AC
 2022,1200401,Rio Branco,Nova Esperança (Fragmento),Furto,4,SEJUSP-AC
 2022,1200401,Rio Branco,Nova Esperança (Fragmento),Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Nova Esperança (Fragmento),Furto de veículo,1,SEJUSP-AC
@@ -1031,17 +1445,23 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200401,Rio Branco,Nova Estação,Furto,46,SEJUSP-AC
 2022,1200401,Rio Branco,Nova Estação,Furto de celular,6,SEJUSP-AC
 2022,1200401,Rio Branco,Nova Estação,Furto de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Nova Estação,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Nova Estação,Roubo de celular,26,SEJUSP-AC
 2022,1200401,Rio Branco,Nova Estação,Roubo de veículo,6,SEJUSP-AC
+2022,1200401,Rio Branco,Nova Estação,Violência doméstica contra a mulher,25,SEJUSP-AC
 2022,1200401,Rio Branco,Novo Calafate,Furto,6,SEJUSP-AC
 2022,1200401,Rio Branco,Novo Calafate,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Novo Calafate,Roubo de celular,2,SEJUSP-AC
+2022,1200401,Rio Branco,Novo Calafate,Violência doméstica contra a mulher,8,SEJUSP-AC
 2022,1200401,Rio Branco,Novo Eldorado,Furto,2,SEJUSP-AC
+2022,1200401,Rio Branco,Novo Eldorado,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200401,Rio Branco,Novo Horizonte,Furto,9,SEJUSP-AC
 2022,1200401,Rio Branco,Novo Horizonte,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Novo Horizonte,Furto de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Novo Horizonte,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Novo Horizonte,Roubo de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Novo Horizonte,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Novo Horizonte,Violência doméstica contra a mulher,12,SEJUSP-AC
 2022,1200401,Rio Branco,Não se aplica,Furto,10,SEJUSP-AC
 2022,1200401,Rio Branco,Não se aplica,Furto de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Não se aplica,Furto de veículo,1,SEJUSP-AC
@@ -1049,69 +1469,92 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200401,Rio Branco,Não se aplica,Roubo de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Oscar Passos,Furto,3,SEJUSP-AC
 2022,1200401,Rio Branco,Oscar Passos,Roubo de celular,2,SEJUSP-AC
+2022,1200401,Rio Branco,Oscar Passos,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200401,Rio Branco,Ouricuri,Furto,16,SEJUSP-AC
 2022,1200401,Rio Branco,Ouricuri,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Ouricuri,Roubo de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Ouricuri,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Ouricuri,Violência doméstica contra a mulher,6,SEJUSP-AC
 2022,1200401,Rio Branco,Palheral,Furto,12,SEJUSP-AC
 2022,1200401,Rio Branco,Palheral,Furto de celular,5,SEJUSP-AC
 2022,1200401,Rio Branco,Palheral,Roubo de celular,6,SEJUSP-AC
+2022,1200401,Rio Branco,Palheral,Violência doméstica contra a mulher,18,SEJUSP-AC
 2022,1200401,Rio Branco,Panorama,Furto,12,SEJUSP-AC
 2022,1200401,Rio Branco,Panorama,Furto de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Panorama,Furto de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Panorama,Violência doméstica contra a mulher,5,SEJUSP-AC
 2022,1200401,Rio Branco,Papoco,Furto,9,SEJUSP-AC
 2022,1200401,Rio Branco,Papoco,Furto de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Papoco,Roubo de celular,4,SEJUSP-AC
+2022,1200401,Rio Branco,Papoco,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200401,Rio Branco,Parque Das Palmeiras,Furto,4,SEJUSP-AC
 2022,1200401,Rio Branco,Parque Das Palmeiras,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Parque Das Palmeiras,Roubo de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Parque Dos Sabiás,Furto,3,SEJUSP-AC
 2022,1200401,Rio Branco,Parque Dos Sabiás,Roubo de celular,5,SEJUSP-AC
+2022,1200401,Rio Branco,Parque das Palmeiras,Violência doméstica contra a mulher,6,SEJUSP-AC
+2022,1200401,Rio Branco,Parque dos Sabiás,Violência doméstica contra a mulher,11,SEJUSP-AC
 2022,1200401,Rio Branco,Paulo C De Oliveira,Furto,7,SEJUSP-AC
 2022,1200401,Rio Branco,Paz,Furto,7,SEJUSP-AC
 2022,1200401,Rio Branco,Paz,Roubo de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Paz,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Paz,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200401,Rio Branco,Pedro Roseno,Furto,14,SEJUSP-AC
 2022,1200401,Rio Branco,Pedro Roseno,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Pedro Roseno,Furto de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Pedro Roseno,Violência doméstica contra a mulher,8,SEJUSP-AC
+2022,1200401,Rio Branco,Petrópolis,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200401,Rio Branco,Pista,Furto,12,SEJUSP-AC
 2022,1200401,Rio Branco,Pista,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Pista,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Pista,Roubo de celular,16,SEJUSP-AC
 2022,1200401,Rio Branco,Pista,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Pista,Violência doméstica contra a mulher,14,SEJUSP-AC
 2022,1200401,Rio Branco,Placas,Furto,52,SEJUSP-AC
 2022,1200401,Rio Branco,Placas,Furto de celular,13,SEJUSP-AC
 2022,1200401,Rio Branco,Placas,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Placas,Roubo de celular,21,SEJUSP-AC
 2022,1200401,Rio Branco,Placas,Roubo de veículo,8,SEJUSP-AC
+2022,1200401,Rio Branco,Placas,Violência doméstica contra a mulher,27,SEJUSP-AC
 2022,1200401,Rio Branco,Plácido De Castro,Furto,15,SEJUSP-AC
 2022,1200401,Rio Branco,Plácido De Castro,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Plácido De Castro,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Plácido De Castro,Roubo de celular,3,SEJUSP-AC
+2022,1200401,Rio Branco,Plácido de Castro,Homicídio doloso,1,SEJUSP-AC
+2022,1200401,Rio Branco,Plácido de Castro,Violência doméstica contra a mulher,9,SEJUSP-AC
 2022,1200401,Rio Branco,Portal Da Amazônia,Furto,44,SEJUSP-AC
 2022,1200401,Rio Branco,Portal Da Amazônia,Furto de celular,8,SEJUSP-AC
 2022,1200401,Rio Branco,Portal Da Amazônia,Furto de veículo,5,SEJUSP-AC
 2022,1200401,Rio Branco,Portal Da Amazônia,Roubo de celular,16,SEJUSP-AC
 2022,1200401,Rio Branco,Portal Da Amazônia,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Portal da Amazônia,Violência doméstica contra a mulher,44,SEJUSP-AC
 2022,1200401,Rio Branco,Preventório,Furto,17,SEJUSP-AC
 2022,1200401,Rio Branco,Preventório,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Preventório,Furto de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Preventório,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Preventório,Roubo de celular,5,SEJUSP-AC
 2022,1200401,Rio Branco,Preventório,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Preventório,Violência doméstica contra a mulher,7,SEJUSP-AC
 2022,1200401,Rio Branco,Quinze,Furto,50,SEJUSP-AC
 2022,1200401,Rio Branco,Quinze,Furto de celular,4,SEJUSP-AC
 2022,1200401,Rio Branco,Quinze,Furto de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Quinze,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Quinze,Roubo de celular,30,SEJUSP-AC
 2022,1200401,Rio Branco,Quinze,Roubo de veículo,9,SEJUSP-AC
+2022,1200401,Rio Branco,Quinze,Violência doméstica contra a mulher,19,SEJUSP-AC
 2022,1200401,Rio Branco,Raimundo Melo,Furto,16,SEJUSP-AC
 2022,1200401,Rio Branco,Raimundo Melo,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Raimundo Melo,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Raimundo Melo,Roubo de celular,9,SEJUSP-AC
 2022,1200401,Rio Branco,Raimundo Melo,Roubo de veículo,3,SEJUSP-AC
+2022,1200401,Rio Branco,Raimundo Melo,Violência doméstica contra a mulher,11,SEJUSP-AC
+2022,1200401,Rio Branco,Ramal Baixa Verde,Violência doméstica contra a mulher,1,SEJUSP-AC
+2022,1200401,Rio Branco,Ramal Caipora,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200401,Rio Branco,Ramal Castanheira,Furto,1,SEJUSP-AC
 2022,1200401,Rio Branco,Ramal Castanheira,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Ramal Castanheira,Roubo de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Ramal Do Gurgel,Roubo de celular,1,SEJUSP-AC
+2022,1200401,Rio Branco,Ramal Garapeira,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200401,Rio Branco,Ramal Mutum,Roubo de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Ramal Palheira,Furto,1,SEJUSP-AC
 2022,1200401,Rio Branco,Ramal Palheira,Furto de celular,1,SEJUSP-AC
@@ -1122,6 +1565,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200401,Rio Branco,Ramal Santa Maria,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Ramal Santa Maria,Roubo de celular,4,SEJUSP-AC
 2022,1200401,Rio Branco,Ramal Santa Maria,Roubo de veículo,5,SEJUSP-AC
+2022,1200401,Rio Branco,Ramal Santa Maria,Violência doméstica contra a mulher,5,SEJUSP-AC
 2022,1200401,Rio Branco,Ramal São Francisco,Roubo de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Ramal Tonhão,Furto,1,SEJUSP-AC
 2022,1200401,Rio Branco,Ramal da Capela,Furto,3,SEJUSP-AC
@@ -1132,122 +1576,172 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200401,Rio Branco,Ramal do Pólo Benfica,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Ramal do Pólo Benfica,Roubo de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Ramal do Pólo Benfica,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Ramal do Pólo Benfica,Violência doméstica contra a mulher,8,SEJUSP-AC
 2022,1200401,Rio Branco,Ramal do Riozinho do Rola,Furto,1,SEJUSP-AC
+2022,1200401,Rio Branco,Ramal-02,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200401,Rio Branco,Recanto Dos Buritís,Furto,25,SEJUSP-AC
 2022,1200401,Rio Branco,Recanto Dos Buritís,Furto de celular,5,SEJUSP-AC
 2022,1200401,Rio Branco,Recanto Dos Buritís,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Recanto Dos Buritís,Roubo de celular,18,SEJUSP-AC
 2022,1200401,Rio Branco,Recanto Dos Buritís,Roubo de veículo,6,SEJUSP-AC
+2022,1200401,Rio Branco,Recanto dos Buritis,Homicídio doloso,1,SEJUSP-AC
+2022,1200401,Rio Branco,Recanto dos Buritís,Violência doméstica contra a mulher,30,SEJUSP-AC
+2022,1200401,Rio Branco,Residencial Calafate - II,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200401,Rio Branco,Residencial Iolanda,Furto,7,SEJUSP-AC
+2022,1200401,Rio Branco,Residencial Iolanda,Violência doméstica contra a mulher,1,SEJUSP-AC
+2022,1200401,Rio Branco,Residencial Macauã,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200401,Rio Branco,Residencial Petrópolis,Furto,4,SEJUSP-AC
 2022,1200401,Rio Branco,Residencial Rosa Linda,Furto,7,SEJUSP-AC
 2022,1200401,Rio Branco,Residencial Rosa Linda,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Residencial Rosa Linda,Roubo de celular,41,SEJUSP-AC
 2022,1200401,Rio Branco,Residencial Rosa Linda,Roubo de veículo,10,SEJUSP-AC
+2022,1200401,Rio Branco,Residencial Rosa Linda,Violência doméstica contra a mulher,14,SEJUSP-AC
 2022,1200401,Rio Branco,Residencial Rosa Linda III,Roubo de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Residencial Rosa Linda III,Roubo de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Residencial Santa Cruz,Furto,1,SEJUSP-AC
+2022,1200401,Rio Branco,Residencial Santa Cruz,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200401,Rio Branco,Rodovia AC-010,Furto,1,SEJUSP-AC
 2022,1200401,Rio Branco,Rodovia AC-010,Roubo de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Rodovia AC-090,Furto,16,SEJUSP-AC
 2022,1200401,Rio Branco,Rodovia AC-090,Furto de celular,1,SEJUSP-AC
+2022,1200401,Rio Branco,Rodovia AC-090,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200401,Rio Branco,Rodovia BR-317,Furto,2,SEJUSP-AC
+2022,1200401,Rio Branco,Rodovia BR-317,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200401,Rio Branco,Rodovia BR-364,Furto,14,SEJUSP-AC
 2022,1200401,Rio Branco,Rodovia BR-364,Furto de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Rodovia BR-364,Roubo de celular,9,SEJUSP-AC
+2022,1200401,Rio Branco,Rodovia BR-364,Violência doméstica contra a mulher,3,SEJUSP-AC
+2022,1200401,Rio Branco,Rosa Linda,Homicídio doloso,6,SEJUSP-AC
 2022,1200401,Rio Branco,Rui Lino,Furto,14,SEJUSP-AC
 2022,1200401,Rio Branco,Rui Lino,Furto de celular,5,SEJUSP-AC
 2022,1200401,Rio Branco,Rui Lino,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Rui Lino,Roubo de celular,14,SEJUSP-AC
 2022,1200401,Rio Branco,Rui Lino,Roubo de veículo,5,SEJUSP-AC
+2022,1200401,Rio Branco,Rui Lino,Violência doméstica contra a mulher,12,SEJUSP-AC
 2022,1200401,Rio Branco,Rui Lino II,Furto,6,SEJUSP-AC
 2022,1200401,Rio Branco,Rui Lino II,Roubo de celular,2,SEJUSP-AC
+2022,1200401,Rio Branco,Rui Lino II,Violência doméstica contra a mulher,8,SEJUSP-AC
 2022,1200401,Rio Branco,Rural,Furto,15,SEJUSP-AC
 2022,1200401,Rio Branco,Rural,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Rural,Roubo de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Rural,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Rural,Violência doméstica contra a mulher,5,SEJUSP-AC
 2022,1200401,Rio Branco,Santa Cecília,Furto,7,SEJUSP-AC
 2022,1200401,Rio Branco,Santa Cecília,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Santa Cecília,Roubo de celular,4,SEJUSP-AC
 2022,1200401,Rio Branco,Santa Cecília,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Santa Cecília,Violência doméstica contra a mulher,6,SEJUSP-AC
 2022,1200401,Rio Branco,Santa Helena,Furto,14,SEJUSP-AC
 2022,1200401,Rio Branco,Santa Helena,Furto de celular,7,SEJUSP-AC
 2022,1200401,Rio Branco,Santa Helena,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Santa Helena,Roubo de celular,4,SEJUSP-AC
 2022,1200401,Rio Branco,Santa Helena,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Santa Helena,Violência doméstica contra a mulher,11,SEJUSP-AC
 2022,1200401,Rio Branco,Santa Inês,Furto,53,SEJUSP-AC
 2022,1200401,Rio Branco,Santa Inês,Furto de celular,8,SEJUSP-AC
 2022,1200401,Rio Branco,Santa Inês,Furto de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Santa Inês,Homicídio doloso,2,SEJUSP-AC
 2022,1200401,Rio Branco,Santa Inês,Roubo de celular,39,SEJUSP-AC
 2022,1200401,Rio Branco,Santa Inês,Roubo de veículo,5,SEJUSP-AC
+2022,1200401,Rio Branco,Santa Inês,Violência doméstica contra a mulher,45,SEJUSP-AC
 2022,1200401,Rio Branco,Santa Quitéria,Furto,17,SEJUSP-AC
 2022,1200401,Rio Branco,Santa Quitéria,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Santa Quitéria,Roubo de celular,9,SEJUSP-AC
+2022,1200401,Rio Branco,Santa Quitéria,Violência doméstica contra a mulher,5,SEJUSP-AC
+2022,1200401,Rio Branco,Santo Afonso,Morte por intervenção policial,2,SEJUSP-AC
 2022,1200401,Rio Branco,Santo Afonso III,Furto,3,SEJUSP-AC
 2022,1200401,Rio Branco,Santo Afonso III,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Santo Afonso III,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Santo Afonso III,Roubo de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Santo Afonso III,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Santo Afonso III,Violência doméstica contra a mulher,1,SEJUSP-AC
+2022,1200401,Rio Branco,Seis de Agosto,Homicídio doloso,2,SEJUSP-AC
 2022,1200401,Rio Branco,Sobral,Furto,92,SEJUSP-AC
 2022,1200401,Rio Branco,Sobral,Furto de celular,18,SEJUSP-AC
 2022,1200401,Rio Branco,Sobral,Furto de veículo,5,SEJUSP-AC
+2022,1200401,Rio Branco,Sobral,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Sobral,Roubo de celular,82,SEJUSP-AC
 2022,1200401,Rio Branco,Sobral,Roubo de veículo,18,SEJUSP-AC
+2022,1200401,Rio Branco,Sobral,Violência doméstica contra a mulher,53,SEJUSP-AC
+2022,1200401,Rio Branco,Sol Nascente,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200401,Rio Branco,São Francisco,Furto,38,SEJUSP-AC
 2022,1200401,Rio Branco,São Francisco,Furto de celular,9,SEJUSP-AC
 2022,1200401,Rio Branco,São Francisco,Furto de veículo,3,SEJUSP-AC
+2022,1200401,Rio Branco,São Francisco,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,São Francisco,Roubo de celular,12,SEJUSP-AC
 2022,1200401,Rio Branco,São Francisco,Roubo de veículo,3,SEJUSP-AC
+2022,1200401,Rio Branco,São Francisco,Violência doméstica contra a mulher,33,SEJUSP-AC
 2022,1200401,Rio Branco,Tancredo Neves,Furto,38,SEJUSP-AC
 2022,1200401,Rio Branco,Tancredo Neves,Furto de celular,12,SEJUSP-AC
 2022,1200401,Rio Branco,Tancredo Neves,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Tancredo Neves,Roubo de celular,12,SEJUSP-AC
 2022,1200401,Rio Branco,Tancredo Neves,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Tancredo Neves,Violência doméstica contra a mulher,35,SEJUSP-AC
 2022,1200401,Rio Branco,Tangará,Furto,41,SEJUSP-AC
 2022,1200401,Rio Branco,Tangará,Furto de celular,9,SEJUSP-AC
 2022,1200401,Rio Branco,Tangará,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Tangará,Roubo de celular,13,SEJUSP-AC
 2022,1200401,Rio Branco,Tangará,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Tangará,Violência doméstica contra a mulher,14,SEJUSP-AC
 2022,1200401,Rio Branco,Taquari,Furto,25,SEJUSP-AC
 2022,1200401,Rio Branco,Taquari,Furto de celular,5,SEJUSP-AC
+2022,1200401,Rio Branco,Taquari,Homicídio doloso,1,SEJUSP-AC
+2022,1200401,Rio Branco,Taquari,Lesão corporal seguida de morte,1,SEJUSP-AC
+2022,1200401,Rio Branco,Taquari,Morte por intervenção policial,1,SEJUSP-AC
 2022,1200401,Rio Branco,Taquari,Roubo de celular,38,SEJUSP-AC
 2022,1200401,Rio Branco,Taquari,Roubo de veículo,4,SEJUSP-AC
+2022,1200401,Rio Branco,Taquari,Roubo seguido de morte (latrocínio),1,SEJUSP-AC
+2022,1200401,Rio Branco,Taquari,Violência doméstica contra a mulher,34,SEJUSP-AC
 2022,1200401,Rio Branco,Trancredo Neves,Furto,1,SEJUSP-AC
 2022,1200401,Rio Branco,Trancredo Neves,Roubo de celular,1,SEJUSP-AC
+2022,1200401,Rio Branco,Trancredo Neves,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200401,Rio Branco,Triângulo,Furto,16,SEJUSP-AC
 2022,1200401,Rio Branco,Triângulo,Furto de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Triângulo,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Triângulo,Roubo de celular,11,SEJUSP-AC
 2022,1200401,Rio Branco,Triângulo,Roubo de veículo,3,SEJUSP-AC
+2022,1200401,Rio Branco,Triângulo,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200401,Rio Branco,Triângulo Novo,Furto,7,SEJUSP-AC
 2022,1200401,Rio Branco,Triângulo Novo,Furto de celular,4,SEJUSP-AC
 2022,1200401,Rio Branco,Triângulo Novo,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Triângulo Novo,Roubo de celular,4,SEJUSP-AC
 2022,1200401,Rio Branco,Triângulo Novo,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Triângulo Novo,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200401,Rio Branco,Triângulo Velho,Furto,34,SEJUSP-AC
 2022,1200401,Rio Branco,Triângulo Velho,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Triângulo Velho,Furto de veículo,3,SEJUSP-AC
+2022,1200401,Rio Branco,Triângulo Velho,Lesão corporal seguida de morte,1,SEJUSP-AC
 2022,1200401,Rio Branco,Triângulo Velho,Roubo de celular,11,SEJUSP-AC
 2022,1200401,Rio Branco,Triângulo Velho,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Triângulo Velho,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200401,Rio Branco,Tucumã,Furto,17,SEJUSP-AC
 2022,1200401,Rio Branco,Tucumã,Furto de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Tucumã,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Tucumã,Roubo de celular,11,SEJUSP-AC
 2022,1200401,Rio Branco,Tucumã,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Tucumã,Violência doméstica contra a mulher,6,SEJUSP-AC
 2022,1200401,Rio Branco,Universitário,Furto,1,SEJUSP-AC
 2022,1200401,Rio Branco,Universitário - I,Furto,22,SEJUSP-AC
 2022,1200401,Rio Branco,Universitário - I,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Universitário - I,Roubo de celular,5,SEJUSP-AC
+2022,1200401,Rio Branco,Universitário - I,Violência doméstica contra a mulher,15,SEJUSP-AC
 2022,1200401,Rio Branco,Universitário - II,Furto,22,SEJUSP-AC
 2022,1200401,Rio Branco,Universitário - II,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Universitário - II,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Universitário - II,Roubo de celular,2,SEJUSP-AC
+2022,1200401,Rio Branco,Universitário - II,Violência doméstica contra a mulher,6,SEJUSP-AC
 2022,1200401,Rio Branco,Universitário - III,Furto,18,SEJUSP-AC
 2022,1200401,Rio Branco,Universitário - III,Furto de celular,4,SEJUSP-AC
+2022,1200401,Rio Branco,Universitário - III,Violência doméstica contra a mulher,10,SEJUSP-AC
 2022,1200401,Rio Branco,Vila Acre,Furto,106,SEJUSP-AC
 2022,1200401,Rio Branco,Vila Acre,Furto de celular,28,SEJUSP-AC
 2022,1200401,Rio Branco,Vila Acre,Furto de veículo,6,SEJUSP-AC
+2022,1200401,Rio Branco,Vila Acre,Homicídio doloso,5,SEJUSP-AC
+2022,1200401,Rio Branco,Vila Acre,Lesão corporal seguida de morte,1,SEJUSP-AC
 2022,1200401,Rio Branco,Vila Acre,Roubo de celular,63,SEJUSP-AC
 2022,1200401,Rio Branco,Vila Acre,Roubo de veículo,19,SEJUSP-AC
+2022,1200401,Rio Branco,Vila Acre,Violência doméstica contra a mulher,102,SEJUSP-AC
+2022,1200401,Rio Branco,Vila Betel,Homicídio doloso,1,SEJUSP-AC
 2022,1200401,Rio Branco,Vila Custódio Freire,Furto,4,SEJUSP-AC
 2022,1200401,Rio Branco,Vila Custódio Freire,Roubo de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Vila Da Amizade,Furto,11,SEJUSP-AC
@@ -1261,193 +1755,283 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200401,Rio Branco,Vila Ivonete,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Vila Ivonete,Roubo de celular,14,SEJUSP-AC
 2022,1200401,Rio Branco,Vila Ivonete,Roubo de veículo,5,SEJUSP-AC
+2022,1200401,Rio Branco,Vila Ivonete,Violência doméstica contra a mulher,21,SEJUSP-AC
 2022,1200401,Rio Branco,Vila Ivonete/Procom/Solar,Furto,19,SEJUSP-AC
 2022,1200401,Rio Branco,Vila Ivonete/Procom/Solar,Furto de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Vila Ivonete/Procom/Solar,Roubo de celular,5,SEJUSP-AC
+2022,1200401,Rio Branco,Vila Ivonete/Procom/Solar,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200401,Rio Branco,Vila Maria,Furto,1,SEJUSP-AC
 2022,1200401,Rio Branco,Vila Nova,Furto,16,SEJUSP-AC
 2022,1200401,Rio Branco,Vila Nova,Furto de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Vila Nova,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Vila Nova,Roubo de celular,8,SEJUSP-AC
 2022,1200401,Rio Branco,Vila Nova,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Vila Nova,Violência doméstica contra a mulher,2,SEJUSP-AC
+2022,1200401,Rio Branco,Vila da Amizade,Violência doméstica contra a mulher,7,SEJUSP-AC
 2022,1200401,Rio Branco,Vilage Tiradentes,Furto,12,SEJUSP-AC
 2022,1200401,Rio Branco,Vilage Tiradentes,Furto de celular,1,SEJUSP-AC
 2022,1200401,Rio Branco,Vilage Tiradentes,Roubo de celular,2,SEJUSP-AC
+2022,1200401,Rio Branco,Vilage Tiradentes,Violência doméstica contra a mulher,5,SEJUSP-AC
 2022,1200401,Rio Branco,Vitória,Furto,54,SEJUSP-AC
 2022,1200401,Rio Branco,Vitória,Furto de celular,8,SEJUSP-AC
 2022,1200401,Rio Branco,Vitória,Furto de veículo,6,SEJUSP-AC
 2022,1200401,Rio Branco,Vitória,Roubo de celular,8,SEJUSP-AC
 2022,1200401,Rio Branco,Vitória,Roubo de veículo,2,SEJUSP-AC
+2022,1200401,Rio Branco,Vitória,Violência doméstica contra a mulher,50,SEJUSP-AC
 2022,1200401,Rio Branco,Volta Seca,Furto,6,SEJUSP-AC
 2022,1200401,Rio Branco,Volta Seca,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Volta Seca,Roubo de celular,1,SEJUSP-AC
+2022,1200401,Rio Branco,Volta Seca,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200401,Rio Branco,Waldemar Maciel,Furto,11,SEJUSP-AC
 2022,1200401,Rio Branco,Waldemar Maciel,Furto de celular,3,SEJUSP-AC
 2022,1200401,Rio Branco,Waldemar Maciel,Furto de veículo,2,SEJUSP-AC
 2022,1200401,Rio Branco,Waldemar Maciel,Roubo de celular,2,SEJUSP-AC
 2022,1200401,Rio Branco,Waldemar Maciel,Roubo de veículo,1,SEJUSP-AC
+2022,1200401,Rio Branco,Waldemar Maciel,Violência doméstica contra a mulher,18,SEJUSP-AC
 2022,1200401,Rio Branco,Wanderlei Dantas,Furto,33,SEJUSP-AC
 2022,1200401,Rio Branco,Wanderlei Dantas,Furto de celular,4,SEJUSP-AC
 2022,1200401,Rio Branco,Wanderlei Dantas,Furto de veículo,1,SEJUSP-AC
 2022,1200401,Rio Branco,Wanderlei Dantas,Roubo de celular,17,SEJUSP-AC
 2022,1200401,Rio Branco,Wanderlei Dantas,Roubo de veículo,3,SEJUSP-AC
+2022,1200401,Rio Branco,Wanderlei Dantas,Violência doméstica contra a mulher,25,SEJUSP-AC
 2022,1200401,Rio Branco,Xavier Maia,Furto,47,SEJUSP-AC
 2022,1200401,Rio Branco,Xavier Maia,Furto de celular,8,SEJUSP-AC
 2022,1200401,Rio Branco,Xavier Maia,Furto de veículo,6,SEJUSP-AC
 2022,1200401,Rio Branco,Xavier Maia,Roubo de celular,14,SEJUSP-AC
 2022,1200401,Rio Branco,Xavier Maia,Roubo de veículo,5,SEJUSP-AC
+2022,1200401,Rio Branco,Xavier Maia,Violência doméstica contra a mulher,17,SEJUSP-AC
 2022,1200401,Rio Branco,Zona Rural,Furto,118,SEJUSP-AC
 2022,1200401,Rio Branco,Zona Rural,Furto de celular,15,SEJUSP-AC
 2022,1200401,Rio Branco,Zona Rural,Furto de veículo,5,SEJUSP-AC
+2022,1200401,Rio Branco,Zona Rural,Homicídio doloso,6,SEJUSP-AC
 2022,1200401,Rio Branco,Zona Rural,Roubo de celular,50,SEJUSP-AC
 2022,1200401,Rio Branco,Zona Rural,Roubo de veículo,27,SEJUSP-AC
+2022,1200401,Rio Branco,Zona Rural,Violência doméstica contra a mulher,51,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Centro,Furto,19,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Centro,Furto de celular,4,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Centro,Furto de veículo,1,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Centro,Roubo de celular,2,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Centro,Roubo de veículo,1,SEJUSP-AC
+2022,1200427,Rodrigues Alves,Centro,Violência doméstica contra a mulher,14,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Dário Pereira,Furto,5,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Dário Pereira,Furto de celular,1,SEJUSP-AC
+2022,1200427,Rodrigues Alves,Dário Pereira,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Manoel Gomes,Furto,1,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Manoel Gomes,Roubo de celular,1,SEJUSP-AC
+2022,1200427,Rodrigues Alves,Manoel Gomes,Violência doméstica contra a mulher,5,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Não de Aplica,Furto,5,SEJUSP-AC
+2022,1200427,Rodrigues Alves,Não de Aplica,Violência doméstica contra a mulher,7,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Ramal 13 de Maio,Furto,2,SEJUSP-AC
+2022,1200427,Rodrigues Alves,Ramal 13 de Maio,Violência doméstica contra a mulher,1,SEJUSP-AC
+2022,1200427,Rodrigues Alves,Ramal Bananeira,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Ramal Morada Nova,Furto,2,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Ramal Nova Cintra,Furto,5,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Ramal Nova Cintra,Furto de veículo,1,SEJUSP-AC
+2022,1200427,Rodrigues Alves,Ramal Nova Cintra,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Ramal São Jerônimo,Furto,1,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Ramal da Agrovila do Muju,Furto,1,SEJUSP-AC
+2022,1200427,Rodrigues Alves,Ramal da Agrovila do Muju,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Ramal da Valquíria,Furto,3,SEJUSP-AC
+2022,1200427,Rodrigues Alves,Ramal do Avaí,Violência doméstica contra a mulher,1,SEJUSP-AC
+2022,1200427,Rodrigues Alves,Ramal do Luzeiro II,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Ramal do Paraná,Furto,4,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Ramal do Paraná,Furto de celular,2,SEJUSP-AC
+2022,1200427,Rodrigues Alves,Ramal do Paraná,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Ramal do Profeta,Furto,1,SEJUSP-AC
+2022,1200427,Rodrigues Alves,Ramal do Profeta,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Ramal do Pucalpa I,Furto,1,SEJUSP-AC
+2022,1200427,Rodrigues Alves,Ramal do Pucalpa II,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200427,Rodrigues Alves,Roberto Leite,Furto,2,SEJUSP-AC
+2022,1200427,Rodrigues Alves,Roberto Leite,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200427,Rodrigues Alves,São Francisco,Furto,2,SEJUSP-AC
 2022,1200427,Rodrigues Alves,São Francisco,Roubo de celular,1,SEJUSP-AC
+2022,1200427,Rodrigues Alves,São Francisco,Violência doméstica contra a mulher,6,SEJUSP-AC
+2022,1200427,Rodrigues Alves,Zona Rural,Homicídio doloso,2,SEJUSP-AC
+2022,1200435,Santa Rosa do Purus,COHAB,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200435,Santa Rosa do Purus,Centro,Furto,8,SEJUSP-AC
 2022,1200435,Santa Rosa do Purus,Centro,Furto de celular,2,SEJUSP-AC
+2022,1200435,Santa Rosa do Purus,Centro,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200435,Santa Rosa do Purus,Cidade Nova,Furto,16,SEJUSP-AC
 2022,1200435,Santa Rosa do Purus,Cidade Nova,Furto de celular,5,SEJUSP-AC
+2022,1200435,Santa Rosa do Purus,Cidade Nova,Violência doméstica contra a mulher,20,SEJUSP-AC
 2022,1200435,Santa Rosa do Purus,Cohab,Furto,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Ana Vieira,Furto,5,SEJUSP-AC
 2022,1200500,Sena Madureira,Ana Vieira,Furto de veículo,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Ana Vieira,Homicídio doloso,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Ana Vieira,Roubo de celular,2,SEJUSP-AC
+2022,1200500,Sena Madureira,Ana Vieira,Violência doméstica contra a mulher,31,SEJUSP-AC
+2022,1200500,Sena Madureira,Bairro Centro,Feminicídio,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Bom Sucesso,Violência doméstica contra a mulher,10,SEJUSP-AC
 2022,1200500,Sena Madureira,Bom sucesso,Furto,6,SEJUSP-AC
 2022,1200500,Sena Madureira,Bom sucesso,Furto de celular,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Bosque,Furto,15,SEJUSP-AC
 2022,1200500,Sena Madureira,Bosque,Furto de celular,4,SEJUSP-AC
 2022,1200500,Sena Madureira,Bosque,Roubo de celular,9,SEJUSP-AC
+2022,1200500,Sena Madureira,Bosque,Violência doméstica contra a mulher,23,SEJUSP-AC
+2022,1200500,Sena Madureira,COHAB,Violência doméstica contra a mulher,6,SEJUSP-AC
 2022,1200500,Sena Madureira,Cafezal,Furto,7,SEJUSP-AC
 2022,1200500,Sena Madureira,Cafezal,Furto de celular,2,SEJUSP-AC
 2022,1200500,Sena Madureira,Cafezal,Roubo de celular,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Cafezal,Roubo de veículo,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Cafezal,Violência doméstica contra a mulher,12,SEJUSP-AC
 2022,1200500,Sena Madureira,Centro,Furto,93,SEJUSP-AC
 2022,1200500,Sena Madureira,Centro,Furto de celular,27,SEJUSP-AC
 2022,1200500,Sena Madureira,Centro,Furto de veículo,4,SEJUSP-AC
+2022,1200500,Sena Madureira,Centro,Homicídio doloso,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Centro,Roubo de celular,31,SEJUSP-AC
+2022,1200500,Sena Madureira,Centro,Violência doméstica contra a mulher,59,SEJUSP-AC
 2022,1200500,Sena Madureira,Cidade Nova,Furto,3,SEJUSP-AC
 2022,1200500,Sena Madureira,Cidade Nova,Furto de celular,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Cidade Nova,Furto de veículo,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Cidade Nova,Homicídio doloso,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Cidade Nova,Violência doméstica contra a mulher,8,SEJUSP-AC
 2022,1200500,Sena Madureira,Cohab,Furto,5,SEJUSP-AC
 2022,1200500,Sena Madureira,Cohab,Furto de celular,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Cohab,Roubo de celular,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Cristo Libertador,Furto,12,SEJUSP-AC
 2022,1200500,Sena Madureira,Cristo Libertador,Furto de celular,9,SEJUSP-AC
 2022,1200500,Sena Madureira,Cristo Libertador,Furto de veículo,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Cristo Libertador,Homicídio doloso,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Cristo Libertador,Roubo de celular,3,SEJUSP-AC
+2022,1200500,Sena Madureira,Cristo Libertador,Violência doméstica contra a mulher,30,SEJUSP-AC
 2022,1200500,Sena Madureira,Csu,Furto,9,SEJUSP-AC
 2022,1200500,Sena Madureira,Csu,Furto de veículo,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Csu,Roubo de celular,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Csu,Violência doméstica contra a mulher,2,SEJUSP-AC
+2022,1200500,Sena Madureira,Da Pista,Homicídio doloso,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Eugenio Augusto Areal,Furto,5,SEJUSP-AC
 2022,1200500,Sena Madureira,Eugenio Augusto Areal,Furto de celular,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Eugenio Augusto Areal,Furto de veículo,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Eugenio Augusto Areal,Roubo de celular,3,SEJUSP-AC
 2022,1200500,Sena Madureira,Eugenio Augusto Areal,Roubo de veículo,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Eugenio Augusto Areal,Violência doméstica contra a mulher,37,SEJUSP-AC
+2022,1200500,Sena Madureira,Florentino Moreno,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200500,Sena Madureira,Jardim Primavera,Furto,10,SEJUSP-AC
 2022,1200500,Sena Madureira,Jardim Primavera,Furto de celular,3,SEJUSP-AC
 2022,1200500,Sena Madureira,Jardim Primavera,Furto de veículo,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Jardim Primavera,Roubo de celular,4,SEJUSP-AC
+2022,1200500,Sena Madureira,Jardim Primavera,Violência doméstica contra a mulher,12,SEJUSP-AC
 2022,1200500,Sena Madureira,Jorge Alves Junior,Furto,6,SEJUSP-AC
 2022,1200500,Sena Madureira,Jorge Alves Junior,Furto de celular,2,SEJUSP-AC
 2022,1200500,Sena Madureira,Jorge Alves Junior,Roubo de celular,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Jorge Alves Junior,Violência doméstica contra a mulher,16,SEJUSP-AC
 2022,1200500,Sena Madureira,José Nogueira Sobrinho,Roubo de celular,2,SEJUSP-AC
+2022,1200500,Sena Madureira,José Nogueira Sobrinho,Violência doméstica contra a mulher,11,SEJUSP-AC
 2022,1200500,Sena Madureira,Linha Seca,Furto,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Mario Lobão,Roubo de celular,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Mario Lobão,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Nenem das Neves,Furto,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Nenem das Neves,Furto de celular,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Nenem das Neves,Violência doméstica contra a mulher,4,SEJUSP-AC
+2022,1200500,Sena Madureira,Neném das Neves,Homicídio doloso,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Niterói,Furto,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Niterói,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200500,Sena Madureira,Não se aplica,Furto,67,SEJUSP-AC
 2022,1200500,Sena Madureira,Não se aplica,Furto de celular,7,SEJUSP-AC
 2022,1200500,Sena Madureira,Não se aplica,Furto de veículo,2,SEJUSP-AC
 2022,1200500,Sena Madureira,Não se aplica,Roubo de celular,7,SEJUSP-AC
 2022,1200500,Sena Madureira,Não se aplica,Roubo de veículo,3,SEJUSP-AC
+2022,1200500,Sena Madureira,Olho Dágua,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Pista,Furto,10,SEJUSP-AC
 2022,1200500,Sena Madureira,Pista,Furto de celular,2,SEJUSP-AC
 2022,1200500,Sena Madureira,Pista,Roubo de celular,2,SEJUSP-AC
+2022,1200500,Sena Madureira,Pista,Violência doméstica contra a mulher,12,SEJUSP-AC
 2022,1200500,Sena Madureira,Raimundo Gomes de Freitas,Furto,2,SEJUSP-AC
+2022,1200500,Sena Madureira,Raimundo Gomes de Freitas,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Ramal 20,Furto,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Ramal Toco Preto,Furto,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Ramal Toco Preto,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Ramal do 15 - Cassirian,Furto,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Ramal do 15 - Cassirian,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Ramal do 25 - Cassirian,Furto,3,SEJUSP-AC
 2022,1200500,Sena Madureira,Ramal do 34,Furto,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Ramal do 45,Furto,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Ramal do Demir,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Ramal do ouro,Furto,3,SEJUSP-AC
+2022,1200500,Sena Madureira,Raul Tabomrini,Homicídio doloso,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Rosa Gonçalves,Furto,5,SEJUSP-AC
 2022,1200500,Sena Madureira,Rosa Gonçalves,Furto de celular,3,SEJUSP-AC
 2022,1200500,Sena Madureira,Rosa Gonçalves,Roubo de celular,2,SEJUSP-AC
+2022,1200500,Sena Madureira,Rosa Gonçalves,Violência doméstica contra a mulher,4,SEJUSP-AC
+2022,1200500,Sena Madureira,Segundo Distrito,Homicídio doloso,2,SEJUSP-AC
 2022,1200500,Sena Madureira,Sena Madureira,Furto,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Sergio Barros,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Setor Central,Furto,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Siqueira Campos,Homicídio doloso,1,SEJUSP-AC
 2022,1200500,Sena Madureira,São Felipe,Furto,5,SEJUSP-AC
+2022,1200500,Sena Madureira,São Felipe,Violência doméstica contra a mulher,8,SEJUSP-AC
 2022,1200500,Sena Madureira,São Francisco,Furto,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Triângulo,Furto,4,SEJUSP-AC
 2022,1200500,Sena Madureira,Triângulo,Roubo de celular,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Triângulo,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200500,Sena Madureira,Vila Militar,Furto,5,SEJUSP-AC
 2022,1200500,Sena Madureira,Vila Militar,Furto de celular,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Vila Militar,Violência doméstica contra a mulher,9,SEJUSP-AC
 2022,1200500,Sena Madureira,Vitória,Furto,6,SEJUSP-AC
 2022,1200500,Sena Madureira,Vitória,Furto de celular,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Vitória,Violência doméstica contra a mulher,43,SEJUSP-AC
 2022,1200500,Sena Madureira,Xiburema,Furto,1,SEJUSP-AC
+2022,1200500,Sena Madureira,Xiburema,Violência doméstica contra a mulher,4,SEJUSP-AC
+2022,1200500,Sena Madureira,Zona Rural,Homicídio doloso,3,SEJUSP-AC
 2022,1200450,Senador Guiomard,18 de Setembro,Furto,4,SEJUSP-AC
 2022,1200450,Senador Guiomard,18 de Setembro,Furto de celular,3,SEJUSP-AC
 2022,1200450,Senador Guiomard,18 de Setembro,Roubo de celular,1,SEJUSP-AC
+2022,1200450,Senador Guiomard,18 de Setembro,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200450,Senador Guiomard,Amoty Pascoal,Furto,1,SEJUSP-AC
 2022,1200450,Senador Guiomard,Amoty Pascoal,Roubo de celular,1,SEJUSP-AC
+2022,1200450,Senador Guiomard,Amoty Pascoal,Violência doméstica contra a mulher,8,SEJUSP-AC
+2022,1200450,Senador Guiomard,COHAB,Violência doméstica contra a mulher,9,SEJUSP-AC
 2022,1200450,Senador Guiomard,Centro,Furto,81,SEJUSP-AC
 2022,1200450,Senador Guiomard,Centro,Furto de celular,20,SEJUSP-AC
 2022,1200450,Senador Guiomard,Centro,Furto de veículo,4,SEJUSP-AC
+2022,1200450,Senador Guiomard,Centro,Morte por intervenção policial,1,SEJUSP-AC
 2022,1200450,Senador Guiomard,Centro,Roubo de celular,23,SEJUSP-AC
 2022,1200450,Senador Guiomard,Centro,Roubo de veículo,6,SEJUSP-AC
+2022,1200450,Senador Guiomard,Centro,Violência doméstica contra a mulher,31,SEJUSP-AC
 2022,1200450,Senador Guiomard,Chico Paulo,Furto,19,SEJUSP-AC
 2022,1200450,Senador Guiomard,Chico Paulo,Furto de celular,2,SEJUSP-AC
 2022,1200450,Senador Guiomard,Chico Paulo,Roubo de celular,4,SEJUSP-AC
 2022,1200450,Senador Guiomard,Chico Paulo,Roubo de veículo,2,SEJUSP-AC
+2022,1200450,Senador Guiomard,Chico Paulo,Violência doméstica contra a mulher,15,SEJUSP-AC
 2022,1200450,Senador Guiomard,Cohab,Furto,10,SEJUSP-AC
 2022,1200450,Senador Guiomard,Cohab,Roubo de celular,2,SEJUSP-AC
 2022,1200450,Senador Guiomard,Cohab,Roubo de veículo,1,SEJUSP-AC
 2022,1200450,Senador Guiomard,Democracia,Furto,4,SEJUSP-AC
 2022,1200450,Senador Guiomard,Democracia,Furto de celular,1,SEJUSP-AC
+2022,1200450,Senador Guiomard,Democracia,Homicídio doloso,2,SEJUSP-AC
 2022,1200450,Senador Guiomard,Democracia,Roubo de celular,2,SEJUSP-AC
 2022,1200450,Senador Guiomard,Democracia,Roubo de veículo,4,SEJUSP-AC
+2022,1200450,Senador Guiomard,Democracia,Violência doméstica contra a mulher,11,SEJUSP-AC
 2022,1200450,Senador Guiomard,Edilo Rodrigues,Furto,4,SEJUSP-AC
 2022,1200450,Senador Guiomard,Edilo Rodrigues,Furto de celular,2,SEJUSP-AC
+2022,1200450,Senador Guiomard,Edilo Rodrigues,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200450,Senador Guiomard,Jardim Botânico,Furto,8,SEJUSP-AC
 2022,1200450,Senador Guiomard,Jardim Botânico,Furto de celular,3,SEJUSP-AC
 2022,1200450,Senador Guiomard,Jardim Botânico,Furto de veículo,1,SEJUSP-AC
+2022,1200450,Senador Guiomard,Jardim Botânico,Violência doméstica contra a mulher,7,SEJUSP-AC
 2022,1200450,Senador Guiomard,João Rodrigues,Roubo de celular,2,SEJUSP-AC
+2022,1200450,Senador Guiomard,João Rodrigues,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200450,Senador Guiomard,Loteamento Huck,Furto,1,SEJUSP-AC
 2022,1200450,Senador Guiomard,Loteamento Huck,Roubo de celular,2,SEJUSP-AC
 2022,1200450,Senador Guiomard,Loteamento Jardim,Furto,4,SEJUSP-AC
 2022,1200450,Senador Guiomard,Loteamento Jardim,Roubo de celular,1,SEJUSP-AC
 2022,1200450,Senador Guiomard,Loteamento Jardim,Roubo de veículo,1,SEJUSP-AC
+2022,1200450,Senador Guiomard,Loteamento Jardim,Violência doméstica contra a mulher,4,SEJUSP-AC
 2022,1200450,Senador Guiomard,Manoel Gomes,Furto,2,SEJUSP-AC
 2022,1200450,Senador Guiomard,Manoel Gomes,Furto de veículo,1,SEJUSP-AC
+2022,1200450,Senador Guiomard,Manoel Gomes,Violência doméstica contra a mulher,1,SEJUSP-AC
+2022,1200450,Senador Guiomard,Manuel Gomes,Homicídio doloso,1,SEJUSP-AC
 2022,1200450,Senador Guiomard,Maria Fernandes,Furto,5,SEJUSP-AC
 2022,1200450,Senador Guiomard,Maria Fernandes,Furto de celular,1,SEJUSP-AC
 2022,1200450,Senador Guiomard,Maria Fernandes,Roubo de celular,1,SEJUSP-AC
+2022,1200450,Senador Guiomard,Maria Fernandes,Violência doméstica contra a mulher,5,SEJUSP-AC
 2022,1200450,Senador Guiomard,Mufambo,Roubo de celular,1,SEJUSP-AC
+2022,1200450,Senador Guiomard,Naire Leite,Homicídio doloso,5,SEJUSP-AC
 2022,1200450,Senador Guiomard,Naire Leite I,Furto,8,SEJUSP-AC
 2022,1200450,Senador Guiomard,Naire Leite I,Furto de celular,1,SEJUSP-AC
 2022,1200450,Senador Guiomard,Naire Leite I,Roubo de celular,2,SEJUSP-AC
+2022,1200450,Senador Guiomard,Naire Leite I,Violência doméstica contra a mulher,9,SEJUSP-AC
+2022,1200450,Senador Guiomard,Naire Leite II,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200450,Senador Guiomard,Não se aplica,Furto,63,SEJUSP-AC
 2022,1200450,Senador Guiomard,Não se aplica,Furto de celular,4,SEJUSP-AC
 2022,1200450,Senador Guiomard,Não se aplica,Furto de veículo,3,SEJUSP-AC
@@ -1455,9 +2039,12 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200450,Senador Guiomard,Não se aplica,Roubo de veículo,20,SEJUSP-AC
 2022,1200450,Senador Guiomard,Ramal Areia Branca (do r. 63),Furto,1,SEJUSP-AC
 2022,1200450,Senador Guiomard,Ramal Horizonte,Furto,1,SEJUSP-AC
+2022,1200450,Senador Guiomard,Ramal Nova Aldeia,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200450,Senador Guiomard,Ramal Progresso (75),Furto,2,SEJUSP-AC
+2022,1200450,Senador Guiomard,Ramal Progresso (75),Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200450,Senador Guiomard,Ramal do 53,Furto,1,SEJUSP-AC
 2022,1200450,Senador Guiomard,Ramal do BEC,Furto,1,SEJUSP-AC
+2022,1200450,Senador Guiomard,Ramal do BEC,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200450,Senador Guiomard,Ramal do Gadelha,Furto,1,SEJUSP-AC
 2022,1200450,Senador Guiomard,Ramal do Gadelha,Furto de celular,1,SEJUSP-AC
 2022,1200450,Senador Guiomard,Ramal do Zé Vaqueiro,Roubo de celular,1,SEJUSP-AC
@@ -1465,63 +2052,97 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200450,Senador Guiomard,São Francisco,Furto,7,SEJUSP-AC
 2022,1200450,Senador Guiomard,São Francisco,Furto de celular,3,SEJUSP-AC
 2022,1200450,Senador Guiomard,São Francisco,Furto de veículo,1,SEJUSP-AC
+2022,1200450,Senador Guiomard,São Francisco,Homicídio doloso,3,SEJUSP-AC
 2022,1200450,Senador Guiomard,São Francisco,Roubo de celular,4,SEJUSP-AC
 2022,1200450,Senador Guiomard,São Francisco,Roubo de veículo,1,SEJUSP-AC
+2022,1200450,Senador Guiomard,São Francisco,Violência doméstica contra a mulher,10,SEJUSP-AC
 2022,1200450,Senador Guiomard,Triunfo,Furto,14,SEJUSP-AC
 2022,1200450,Senador Guiomard,Triunfo,Furto de celular,2,SEJUSP-AC
+2022,1200450,Senador Guiomard,Triunfo,Homicídio doloso,1,SEJUSP-AC
 2022,1200450,Senador Guiomard,Triunfo,Roubo de celular,7,SEJUSP-AC
+2022,1200450,Senador Guiomard,Triunfo,Violência doméstica contra a mulher,16,SEJUSP-AC
+2022,1200450,Senador Guiomard,Zona Rural,Homicídio doloso,1,SEJUSP-AC
 2022,1200609,Tarauacá,Avelino Leal,Furto,13,SEJUSP-AC
 2022,1200609,Tarauacá,Avelino Leal,Furto de celular,3,SEJUSP-AC
 2022,1200609,Tarauacá,Avelino Leal,Furto de veículo,1,SEJUSP-AC
 2022,1200609,Tarauacá,Avelino Leal,Roubo de celular,1,SEJUSP-AC
+2022,1200609,Tarauacá,Avelino Leal,Violência doméstica contra a mulher,23,SEJUSP-AC
 2022,1200609,Tarauacá,Bairro das Flores,Furto,3,SEJUSP-AC
+2022,1200609,Tarauacá,Bairro das Flores,Violência doméstica contra a mulher,3,SEJUSP-AC
+2022,1200609,Tarauacá,COHAB,Violência doméstica contra a mulher,9,SEJUSP-AC
+2022,1200609,Tarauacá,Centro,Feminicídio,1,SEJUSP-AC
 2022,1200609,Tarauacá,Centro,Furto,202,SEJUSP-AC
 2022,1200609,Tarauacá,Centro,Furto de celular,43,SEJUSP-AC
+2022,1200609,Tarauacá,Centro,Homicídio doloso,3,SEJUSP-AC
 2022,1200609,Tarauacá,Centro,Roubo de celular,11,SEJUSP-AC
+2022,1200609,Tarauacá,Centro,Violência doméstica contra a mulher,64,SEJUSP-AC
 2022,1200609,Tarauacá,Cohab,Furto,14,SEJUSP-AC
 2022,1200609,Tarauacá,Cohab,Furto de celular,4,SEJUSP-AC
 2022,1200609,Tarauacá,Comunidade Itamati - Entre os Rios Tarauacá e Murú,Furto,4,SEJUSP-AC
+2022,1200609,Tarauacá,Conquista,Homicídio doloso,1,SEJUSP-AC
 2022,1200609,Tarauacá,Copacabana,Furto,13,SEJUSP-AC
 2022,1200609,Tarauacá,Copacabana,Furto de celular,2,SEJUSP-AC
 2022,1200609,Tarauacá,Copacabana,Roubo de celular,1,SEJUSP-AC
 2022,1200609,Tarauacá,Copacabana,Roubo de veículo,1,SEJUSP-AC
+2022,1200609,Tarauacá,Copacabana,Violência doméstica contra a mulher,26,SEJUSP-AC
 2022,1200609,Tarauacá,Corcovado,Furto,5,SEJUSP-AC
 2022,1200609,Tarauacá,Corcovado,Roubo de celular,2,SEJUSP-AC
+2022,1200609,Tarauacá,Corcovado,Violência doméstica contra a mulher,9,SEJUSP-AC
+2022,1200609,Tarauacá,Esperança,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200609,Tarauacá,Ipepaconha,Furto,5,SEJUSP-AC
 2022,1200609,Tarauacá,Ipepaconha,Furto de celular,3,SEJUSP-AC
 2022,1200609,Tarauacá,Ipepaconha,Roubo de celular,2,SEJUSP-AC
+2022,1200609,Tarauacá,Ipepaconha,Violência doméstica contra a mulher,20,SEJUSP-AC
 2022,1200609,Tarauacá,Não se aplica,Furto,31,SEJUSP-AC
 2022,1200609,Tarauacá,Não se aplica,Furto de veículo,1,SEJUSP-AC
+2022,1200609,Tarauacá,Ramal TA,Violência doméstica contra a mulher,1,SEJUSP-AC
+2022,1200609,Tarauacá,Ramal do Acuraua,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200609,Tarauacá,Senador Pompeu,Furto,52,SEJUSP-AC
 2022,1200609,Tarauacá,Senador Pompeu,Furto de celular,20,SEJUSP-AC
 2022,1200609,Tarauacá,Senador Pompeu,Roubo de celular,12,SEJUSP-AC
+2022,1200609,Tarauacá,Senador Pompeu,Violência doméstica contra a mulher,52,SEJUSP-AC
 2022,1200609,Tarauacá,Triângulo,Furto,20,SEJUSP-AC
 2022,1200609,Tarauacá,Triângulo,Furto de celular,9,SEJUSP-AC
 2022,1200609,Tarauacá,Triângulo,Furto de veículo,1,SEJUSP-AC
+2022,1200609,Tarauacá,Triângulo,Morte por intervenção policial,1,SEJUSP-AC
 2022,1200609,Tarauacá,Triângulo,Roubo de celular,3,SEJUSP-AC
+2022,1200609,Tarauacá,Triângulo,Violência doméstica contra a mulher,47,SEJUSP-AC
+2022,1200609,Tarauacá,Zona Rural,Homicídio doloso,5,SEJUSP-AC
 2022,1200708,Xapuri,Bolívia,Furto,5,SEJUSP-AC
 2022,1200708,Xapuri,Bolívia,Furto de veículo,1,SEJUSP-AC
+2022,1200708,Xapuri,Bolívia,Violência doméstica contra a mulher,8,SEJUSP-AC
 2022,1200708,Xapuri,Cachoeira,Furto,1,SEJUSP-AC
 2022,1200708,Xapuri,Cachoeira,Furto de celular,1,SEJUSP-AC
+2022,1200708,Xapuri,Cachoeira,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200708,Xapuri,Cageacre,Furto,2,SEJUSP-AC
 2022,1200708,Xapuri,Cageacre,Furto de celular,1,SEJUSP-AC
+2022,1200708,Xapuri,Cageacre,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200708,Xapuri,Centro,Furto,35,SEJUSP-AC
 2022,1200708,Xapuri,Centro,Furto de celular,7,SEJUSP-AC
 2022,1200708,Xapuri,Centro,Furto de veículo,1,SEJUSP-AC
+2022,1200708,Xapuri,Centro,Morte por intervenção policial,1,SEJUSP-AC
 2022,1200708,Xapuri,Centro,Roubo de celular,4,SEJUSP-AC
+2022,1200708,Xapuri,Centro,Violência doméstica contra a mulher,28,SEJUSP-AC
 2022,1200708,Xapuri,Cerâmica,Furto,2,SEJUSP-AC
 2022,1200708,Xapuri,Cerâmica,Furto de celular,2,SEJUSP-AC
+2022,1200708,Xapuri,Cerâmica,Violência doméstica contra a mulher,9,SEJUSP-AC
 2022,1200708,Xapuri,Constantino,Furto,5,SEJUSP-AC
 2022,1200708,Xapuri,Constantino,Furto de veículo,1,SEJUSP-AC
+2022,1200708,Xapuri,Constantino,Violência doméstica contra a mulher,8,SEJUSP-AC
 2022,1200708,Xapuri,Estrada da Variante,Furto,2,SEJUSP-AC
+2022,1200708,Xapuri,Estrada da Variante,Violência doméstica contra a mulher,2,SEJUSP-AC
 2022,1200708,Xapuri,Estrada de Petrópolis,Furto,2,SEJUSP-AC
 2022,1200708,Xapuri,Hermínio de Melo,Furto,5,SEJUSP-AC
 2022,1200708,Xapuri,Hermínio de Melo,Furto de celular,2,SEJUSP-AC
+2022,1200708,Xapuri,Hermínio de Melo,Homicídio doloso,1,SEJUSP-AC
+2022,1200708,Xapuri,Hermínio de Melo,Violência doméstica contra a mulher,5,SEJUSP-AC
 2022,1200708,Xapuri,Laranjal,Furto,12,SEJUSP-AC
 2022,1200708,Xapuri,Laranjal,Furto de celular,2,SEJUSP-AC
 2022,1200708,Xapuri,Laranjal,Roubo de celular,1,SEJUSP-AC
+2022,1200708,Xapuri,Laranjal,Violência doméstica contra a mulher,33,SEJUSP-AC
 2022,1200708,Xapuri,Mutirão,Furto,1,SEJUSP-AC
 2022,1200708,Xapuri,Mutirão,Furto de celular,1,SEJUSP-AC
+2022,1200708,Xapuri,Mutirão,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200708,Xapuri,Não se aplica,Furto,14,SEJUSP-AC
 2022,1200708,Xapuri,Não se aplica,Furto de celular,2,SEJUSP-AC
 2022,1200708,Xapuri,Não se aplica,Furto de veículo,1,SEJUSP-AC
@@ -1531,15 +2152,24 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,1200708,Xapuri,Pantanal,Furto de celular,3,SEJUSP-AC
 2022,1200708,Xapuri,Pantanal,Furto de veículo,1,SEJUSP-AC
 2022,1200708,Xapuri,Pantanal,Roubo de celular,2,SEJUSP-AC
+2022,1200708,Xapuri,Pantanal,Violência doméstica contra a mulher,7,SEJUSP-AC
 2022,1200708,Xapuri,Ramal Dois irmão,Furto,2,SEJUSP-AC
 2022,1200708,Xapuri,Ramal Pinheiro Barreto,Furto,1,SEJUSP-AC
 2022,1200708,Xapuri,Ramal Pinheiro Barreto,Furto de veículo,1,SEJUSP-AC
 2022,1200708,Xapuri,Ramal da Maloca,Furto,3,SEJUSP-AC
 2022,1200708,Xapuri,Ramal da Pimenteira,Furto,1,SEJUSP-AC
+2022,1200708,Xapuri,Ramal da Pimenteira,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200708,Xapuri,Ramal do Cachoeira,Furto,1,SEJUSP-AC
 2022,1200708,Xapuri,Ramal do Cachoeira,Furto de veículo,1,SEJUSP-AC
 2022,1200708,Xapuri,Ramal do Cafuba,Furto,1,SEJUSP-AC
 2022,1200708,Xapuri,Ramal do Cimitumba,Furto,2,SEJUSP-AC
+2022,1200708,Xapuri,Ramal do Tabocal,Violência doméstica contra a mulher,1,SEJUSP-AC
+2022,1200708,Xapuri,Ramal do Tupá,Violência doméstica contra a mulher,1,SEJUSP-AC
 2022,1200708,Xapuri,Seringal,Furto,6,SEJUSP-AC
+2022,1200708,Xapuri,Seringal,Violência doméstica contra a mulher,3,SEJUSP-AC
 2022,1200708,Xapuri,Sibéria,Furto,9,SEJUSP-AC
 2022,1200708,Xapuri,Sibéria,Furto de celular,1,SEJUSP-AC
+2022,1200708,Xapuri,Sibéria,Lesão corporal seguida de morte,1,SEJUSP-AC
+2022,1200708,Xapuri,Sibéria,Violência doméstica contra a mulher,17,SEJUSP-AC
+2022,1200708,Xapuri,Zona Rural,Homicídio doloso,1,SEJUSP-AC
+2022,1200708,Xapuri,Zona Rural,Roubo seguido de morte (latrocínio),2,SEJUSP-AC

@@ -2,88 +2,128 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,1200013,Acrelândia,28 de Abril,Furto,1,SEJUSP-AC
 2026,1200013,Acrelândia,28 de Abril,Roubo de celular,1,SEJUSP-AC
 2026,1200013,Acrelândia,28 de Abril,Roubo de veículo,1,SEJUSP-AC
+2026,1200013,Acrelândia,28 de Abril,Violência doméstica contra a mulher,10,SEJUSP-AC
+2026,1200013,Acrelândia,Acrelândia,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200013,Acrelândia,COHAB,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200013,Acrelândia,Cageacre,Furto,1,SEJUSP-AC
 2026,1200013,Acrelândia,Cageacre,Furto de celular,1,SEJUSP-AC
 2026,1200013,Acrelândia,Centro,Furto,77,SEJUSP-AC
 2026,1200013,Acrelândia,Centro,Furto de celular,12,SEJUSP-AC
 2026,1200013,Acrelândia,Centro,Furto de veículo,3,SEJUSP-AC
+2026,1200013,Acrelândia,Centro,Homicídio doloso,1,SEJUSP-AC
 2026,1200013,Acrelândia,Centro,Roubo de celular,2,SEJUSP-AC
 2026,1200013,Acrelândia,Centro,Roubo de veículo,5,SEJUSP-AC
+2026,1200013,Acrelândia,Centro,Violência doméstica contra a mulher,89,SEJUSP-AC
 2026,1200013,Acrelândia,Cohab,Roubo de celular,1,SEJUSP-AC
 2026,1200013,Acrelândia,Loteamento Paraiso,Furto,1,SEJUSP-AC
+2026,1200013,Acrelândia,Loteamento Paraiso,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200013,Acrelândia,Nossa Senhora,Furto,6,SEJUSP-AC
 2026,1200013,Acrelândia,Nossa Senhora,Furto de celular,1,SEJUSP-AC
 2026,1200013,Acrelândia,Nossa Senhora,Furto de veículo,3,SEJUSP-AC
 2026,1200013,Acrelândia,Nossa Senhora,Roubo de celular,1,SEJUSP-AC
 2026,1200013,Acrelândia,Nossa Senhora,Roubo de veículo,2,SEJUSP-AC
+2026,1200013,Acrelândia,Nossa Senhora,Violência doméstica contra a mulher,24,SEJUSP-AC
+2026,1200013,Acrelândia,Redenção,Homicídio doloso,1,SEJUSP-AC
+2026,1200013,Acrelândia,União,Violência doméstica contra a mulher,9,SEJUSP-AC
 2026,1200013,Acrelândia,Vila Redenção,Furto,2,SEJUSP-AC
+2026,1200013,Acrelândia,Zona Rural,Homicídio doloso,2,SEJUSP-AC
 2026,1200054,Assis Brasil,Bela Vista,Furto,7,SEJUSP-AC
 2026,1200054,Assis Brasil,Bela Vista,Furto de celular,1,SEJUSP-AC
 2026,1200054,Assis Brasil,Bela Vista,Furto de veículo,1,SEJUSP-AC
+2026,1200054,Assis Brasil,Bela Vista,Homicídio doloso,1,SEJUSP-AC
 2026,1200054,Assis Brasil,Bela Vista,Roubo de veículo,1,SEJUSP-AC
+2026,1200054,Assis Brasil,Bela Vista,Violência doméstica contra a mulher,19,SEJUSP-AC
 2026,1200054,Assis Brasil,Cascata,Furto,20,SEJUSP-AC
 2026,1200054,Assis Brasil,Cascata,Furto de celular,7,SEJUSP-AC
 2026,1200054,Assis Brasil,Cascata,Furto de veículo,1,SEJUSP-AC
 2026,1200054,Assis Brasil,Cascata,Roubo de celular,1,SEJUSP-AC
+2026,1200054,Assis Brasil,Cascata,Violência doméstica contra a mulher,8,SEJUSP-AC
 2026,1200054,Assis Brasil,Centro,Furto,50,SEJUSP-AC
 2026,1200054,Assis Brasil,Centro,Furto de celular,21,SEJUSP-AC
 2026,1200054,Assis Brasil,Centro,Furto de veículo,2,SEJUSP-AC
 2026,1200054,Assis Brasil,Centro,Roubo de celular,4,SEJUSP-AC
 2026,1200054,Assis Brasil,Centro,Roubo de veículo,1,SEJUSP-AC
+2026,1200054,Assis Brasil,Centro,Violência doméstica contra a mulher,14,SEJUSP-AC
 2026,1200054,Assis Brasil,Cidade Nova,Furto,3,SEJUSP-AC
 2026,1200054,Assis Brasil,Cidade Nova,Furto de celular,2,SEJUSP-AC
+2026,1200054,Assis Brasil,Cidade Nova,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200054,Assis Brasil,Invasão do KM 02,Furto,11,SEJUSP-AC
 2026,1200054,Assis Brasil,Invasão do KM 02,Furto de celular,3,SEJUSP-AC
 2026,1200054,Assis Brasil,Invasão do KM 02,Furto de veículo,3,SEJUSP-AC
 2026,1200054,Assis Brasil,Invasão do KM 02,Roubo de veículo,1,SEJUSP-AC
+2026,1200054,Assis Brasil,Invasão do KM 02,Violência doméstica contra a mulher,16,SEJUSP-AC
 2026,1200054,Assis Brasil,Plácido De Castro,Furto,3,SEJUSP-AC
 2026,1200054,Assis Brasil,Plácido De Castro,Furto de celular,1,SEJUSP-AC
+2026,1200054,Assis Brasil,Plácido de Castro,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200054,Assis Brasil,Ramal 87 no KM 23,Furto,2,SEJUSP-AC
 2026,1200054,Assis Brasil,Ramal 87 no KM 23,Furto de celular,1,SEJUSP-AC
 2026,1200054,Assis Brasil,Ramal São Francisco,Furto,2,SEJUSP-AC
+2026,1200054,Assis Brasil,Ramal da Bacia,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200054,Assis Brasil,Ramal da Fronteira,Furto,1,SEJUSP-AC
 2026,1200054,Assis Brasil,Ramal da Preguiça no KM 17,Furto,1,SEJUSP-AC
+2026,1200054,Assis Brasil,Ramal da Preguiça no KM 17,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200054,Assis Brasil,Ramal do 88 no KM 22,Furto,1,SEJUSP-AC
 2026,1200054,Assis Brasil,Ramal do 88 no KM 22,Furto de celular,1,SEJUSP-AC
+2026,1200054,Assis Brasil,Ramal do 88 no KM 22,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200054,Assis Brasil,Ramal do Bom Jardim,Furto,1,SEJUSP-AC
 2026,1200054,Assis Brasil,Ramal do Erecê,Furto,1,SEJUSP-AC
 2026,1200054,Assis Brasil,Ramal do Humaitá,Furto,1,SEJUSP-AC
 2026,1200054,Assis Brasil,Ramal do Icuriâ,Furto,2,SEJUSP-AC
+2026,1200054,Assis Brasil,Ramal do Icuriâ,Violência doméstica contra a mulher,3,SEJUSP-AC
+2026,1200054,Assis Brasil,Ramal do KM 07,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200054,Assis Brasil,Ramal do Retiro,Furto,1,SEJUSP-AC
+2026,1200054,Assis Brasil,Ramal do Sol a Sol no KM 18,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200054,Assis Brasil,Zona Rural,Homicídio doloso,1,SEJUSP-AC
 2026,1200104,Brasiléia,Alberto Castro,Furto,8,SEJUSP-AC
 2026,1200104,Brasiléia,Alberto Castro,Furto de celular,1,SEJUSP-AC
 2026,1200104,Brasiléia,Alberto Castro,Roubo de celular,2,SEJUSP-AC
 2026,1200104,Brasiléia,Alberto Castro,Roubo de veículo,1,SEJUSP-AC
+2026,1200104,Brasiléia,Alberto Castro,Violência doméstica contra a mulher,29,SEJUSP-AC
 2026,1200104,Brasiléia,Beira Rio,Furto,2,SEJUSP-AC
+2026,1200104,Brasiléia,Beira Rio,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200104,Brasiléia,Centro,Feminicídio,1,SEJUSP-AC
 2026,1200104,Brasiléia,Centro,Furto,58,SEJUSP-AC
 2026,1200104,Brasiléia,Centro,Furto de celular,13,SEJUSP-AC
 2026,1200104,Brasiléia,Centro,Furto de veículo,10,SEJUSP-AC
+2026,1200104,Brasiléia,Centro,Homicídio doloso,1,SEJUSP-AC
 2026,1200104,Brasiléia,Centro,Roubo de celular,3,SEJUSP-AC
+2026,1200104,Brasiléia,Centro,Violência doméstica contra a mulher,47,SEJUSP-AC
 2026,1200104,Brasiléia,Eldorado,Furto,21,SEJUSP-AC
 2026,1200104,Brasiléia,Eldorado,Furto de celular,1,SEJUSP-AC
 2026,1200104,Brasiléia,Eldorado,Furto de veículo,3,SEJUSP-AC
+2026,1200104,Brasiléia,Eldorado,Homicídio doloso,1,SEJUSP-AC
 2026,1200104,Brasiléia,Eldorado,Roubo de celular,1,SEJUSP-AC
+2026,1200104,Brasiléia,Eldorado,Violência doméstica contra a mulher,27,SEJUSP-AC
 2026,1200104,Brasiléia,Ferreira Silva,Furto,14,SEJUSP-AC
 2026,1200104,Brasiléia,Ferreira Silva,Furto de celular,2,SEJUSP-AC
 2026,1200104,Brasiléia,Ferreira Silva,Furto de veículo,1,SEJUSP-AC
 2026,1200104,Brasiléia,Ferreira Silva,Roubo de veículo,1,SEJUSP-AC
+2026,1200104,Brasiléia,Ferreira Silva,Violência doméstica contra a mulher,13,SEJUSP-AC
 2026,1200104,Brasiléia,Francisco José Moreira,Furto,2,SEJUSP-AC
 2026,1200104,Brasiléia,Francisco José Moreira,Furto de celular,1,SEJUSP-AC
 2026,1200104,Brasiléia,Francisco José Moreira,Roubo de veículo,1,SEJUSP-AC
+2026,1200104,Brasiléia,Francisco José Moreira,Violência doméstica contra a mulher,24,SEJUSP-AC
+2026,1200104,Brasiléia,Francisco José Peixoto,Homicídio doloso,1,SEJUSP-AC
 2026,1200104,Brasiléia,José Braúna,Furto,2,SEJUSP-AC
 2026,1200104,Brasiléia,José Braúna,Furto de celular,2,SEJUSP-AC
+2026,1200104,Brasiléia,José Braúna,Violência doméstica contra a mulher,9,SEJUSP-AC
+2026,1200104,Brasiléia,José Peixoto,Violência doméstica contra a mulher,14,SEJUSP-AC
 2026,1200104,Brasiléia,José Peixoto (Atrás do Hospital Wyldy Viana,Furto,3,SEJUSP-AC
 2026,1200104,Brasiléia,José Peixoto (Atrás do Hospital Wyldy Viana,Furto de celular,2,SEJUSP-AC
 2026,1200104,Brasiléia,José Peixoto (Atrás do Hospital Wyldy Viana,Furto de veículo,1,SEJUSP-AC
 2026,1200104,Brasiléia,Leonardo Barbosa,Furto,2,SEJUSP-AC
 2026,1200104,Brasiléia,Leonardo Barbosa,Furto de veículo,1,SEJUSP-AC
+2026,1200104,Brasiléia,Leonardo Barbosa,Homicídio doloso,3,SEJUSP-AC
 2026,1200104,Brasiléia,Leonardo Barbosa,Roubo de celular,3,SEJUSP-AC
 2026,1200104,Brasiléia,Leonardo Barbosa,Roubo de veículo,2,SEJUSP-AC
+2026,1200104,Brasiléia,Leonardo Barbosa,Violência doméstica contra a mulher,16,SEJUSP-AC
 2026,1200104,Brasiléia,Marcos Galvão I,Furto,3,SEJUSP-AC
 2026,1200104,Brasiléia,Marcos Galvão I,Roubo de veículo,1,SEJUSP-AC
+2026,1200104,Brasiléia,Marcos Galvão I,Violência doméstica contra a mulher,10,SEJUSP-AC
 2026,1200104,Brasiléia,Marcos Galvão II,Furto,7,SEJUSP-AC
 2026,1200104,Brasiléia,Marcos Galvão II,Furto de celular,2,SEJUSP-AC
 2026,1200104,Brasiléia,Marcos Galvão II,Roubo de veículo,1,SEJUSP-AC
+2026,1200104,Brasiléia,Marcos galvão II,Violência doméstica contra a mulher,12,SEJUSP-AC
 2026,1200104,Brasiléia,Não se aplica,Furto,27,SEJUSP-AC
 2026,1200104,Brasiléia,Não se aplica,Furto de celular,3,SEJUSP-AC
 2026,1200104,Brasiléia,Não se aplica,Furto de veículo,6,SEJUSP-AC
@@ -91,90 +131,142 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,1200104,Brasiléia,Não se aplica,Roubo de veículo,1,SEJUSP-AC
 2026,1200104,Brasiléia,Raimundo Chaar,Furto,10,SEJUSP-AC
 2026,1200104,Brasiléia,Raimundo Chaar,Roubo de celular,1,SEJUSP-AC
+2026,1200104,Brasiléia,Raimundo Chaar,Violência doméstica contra a mulher,12,SEJUSP-AC
+2026,1200104,Brasiléia,Ramal 18,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200104,Brasiléia,Ramal 19,Furto,1,SEJUSP-AC
 2026,1200104,Brasiléia,Ramal 19,Roubo de veículo,1,SEJUSP-AC
+2026,1200104,Brasiléia,Ramal 19,Violência doméstica contra a mulher,7,SEJUSP-AC
 2026,1200104,Brasiléia,Ramal 59,Furto,3,SEJUSP-AC
 2026,1200104,Brasiléia,Ramal 59,Furto de celular,1,SEJUSP-AC
 2026,1200104,Brasiléia,Ramal 59,Furto de veículo,1,SEJUSP-AC
+2026,1200104,Brasiléia,Ramal 59,Violência doméstica contra a mulher,6,SEJUSP-AC
+2026,1200104,Brasiléia,Ramal 67,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200104,Brasiléia,Ramal 75,Furto,1,SEJUSP-AC
+2026,1200104,Brasiléia,Ramal 75,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200104,Brasiléia,Ramal do 10,Furto,1,SEJUSP-AC
+2026,1200104,Brasiléia,Ramal do 10,Violência doméstica contra a mulher,3,SEJUSP-AC
+2026,1200104,Brasiléia,Ramal do 26,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200104,Brasiléia,Ramal do 5,Furto,1,SEJUSP-AC
+2026,1200104,Brasiléia,Ramal do 5,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200104,Brasiléia,Residencial Jatobá,Furto,1,SEJUSP-AC
+2026,1200104,Brasiléia,Residencial Jatobá,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200104,Brasiléia,Samaúma,Homicídio doloso,1,SEJUSP-AC
 2026,1200104,Brasiléia,Sumaúma,Furto,5,SEJUSP-AC
 2026,1200104,Brasiléia,Sumaúma,Furto de celular,1,SEJUSP-AC
 2026,1200104,Brasiléia,Sumaúma,Furto de veículo,1,SEJUSP-AC
+2026,1200104,Brasiléia,Sumaúma,Violência doméstica contra a mulher,5,SEJUSP-AC
 2026,1200104,Brasiléia,Três Botequins,Furto,7,SEJUSP-AC
 2026,1200104,Brasiléia,Três Botequins,Furto de celular,2,SEJUSP-AC
+2026,1200104,Brasiléia,Três Botequins,Violência doméstica contra a mulher,16,SEJUSP-AC
+2026,1200104,Brasiléia,Zona Rural,Morte por intervenção policial,1,SEJUSP-AC
 2026,1200138,Bujari,Assentamento Walterace,Furto,4,SEJUSP-AC
 2026,1200138,Bujari,Assentamento Walterace,Furto de veículo,1,SEJUSP-AC
+2026,1200138,Bujari,Assentamento Walterace,Violência doméstica contra a mulher,7,SEJUSP-AC
+2026,1200138,Bujari,COHAB,Violência doméstica contra a mulher,5,SEJUSP-AC
 2026,1200138,Bujari,Centro,Furto,48,SEJUSP-AC
 2026,1200138,Bujari,Centro,Furto de celular,8,SEJUSP-AC
 2026,1200138,Bujari,Centro,Furto de veículo,2,SEJUSP-AC
+2026,1200138,Bujari,Centro,Homicídio doloso,1,SEJUSP-AC
+2026,1200138,Bujari,Centro,Lesão corporal seguida de morte,1,SEJUSP-AC
 2026,1200138,Bujari,Centro,Roubo de celular,3,SEJUSP-AC
 2026,1200138,Bujari,Centro,Roubo de veículo,1,SEJUSP-AC
+2026,1200138,Bujari,Centro,Violência doméstica contra a mulher,59,SEJUSP-AC
 2026,1200138,Bujari,Loteamento Maia,Furto,1,SEJUSP-AC
 2026,1200138,Bujari,Loteamento Maia,Furto de veículo,1,SEJUSP-AC
+2026,1200138,Bujari,Loteamento Maia,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200138,Bujari,Loteamento Manoel Leão,Furto,7,SEJUSP-AC
+2026,1200138,Bujari,Loteamento Manoel Leão,Violência doméstica contra a mulher,24,SEJUSP-AC
+2026,1200138,Bujari,Polo Antônio de Holanda,Homicídio doloso,1,SEJUSP-AC
 2026,1200138,Bujari,Ramal Abi bi Cure,Furto,1,SEJUSP-AC
 2026,1200138,Bujari,Ramal Abi bi Cure,Furto de celular,1,SEJUSP-AC
 2026,1200138,Bujari,Ramal Bujari -Taboquinha,Roubo de celular,1,SEJUSP-AC
+2026,1200138,Bujari,Ramal Copaíba,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200138,Bujari,Ramal Espinhara,Furto,5,SEJUSP-AC
 2026,1200138,Bujari,Ramal Espinhara,Furto de veículo,1,SEJUSP-AC
+2026,1200138,Bujari,Ramal Espinhara,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200138,Bujari,Ramal Jorge Viana do Pólo Dom Moacir,Roubo de celular,1,SEJUSP-AC
+2026,1200138,Bujari,Ramal Jorge Viana do Pólo Dom Moacir,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200138,Bujari,Ramal Linha Nova,Furto,6,SEJUSP-AC
 2026,1200138,Bujari,Ramal Linha Nova,Furto de celular,1,SEJUSP-AC
+2026,1200138,Bujari,Ramal Linha Nova,Violência doméstica contra a mulher,5,SEJUSP-AC
 2026,1200138,Bujari,Ramal Pólo Antonio de Holanda,Furto,3,SEJUSP-AC
 2026,1200138,Bujari,Ramal Pólo Antonio de Holanda,Furto de veículo,1,SEJUSP-AC
+2026,1200138,Bujari,Ramal Pólo Antonio de Holanda,Violência doméstica contra a mulher,4,SEJUSP-AC
 2026,1200138,Bujari,Ramal da Brama,Furto,1,SEJUSP-AC
+2026,1200138,Bujari,Ramal da Brama,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200138,Bujari,Ramal do Cézar Messias,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200138,Bujari,Ramal do Fumaça,Furto,1,SEJUSP-AC
 2026,1200138,Bujari,Ramal do Ouro Só o Final,Furto,1,SEJUSP-AC
+2026,1200138,Bujari,Ramal do Ouro Só o Final,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200138,Bujari,Ramal do Pólo Dom Moacir I,Furto,1,SEJUSP-AC
 2026,1200138,Bujari,Ramal do Pólo Dom Moacir I,Roubo de celular,1,SEJUSP-AC
+2026,1200138,Bujari,Ramal do Pólo Dom Moacir I,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200138,Bujari,Ramal do Seringueiro,Furto,2,SEJUSP-AC
 2026,1200138,Bujari,Residencial Açaí,Furto,3,SEJUSP-AC
 2026,1200138,Bujari,Residencial Açaí,Furto de veículo,1,SEJUSP-AC
+2026,1200138,Bujari,Residencial Açaí,Violência doméstica contra a mulher,3,SEJUSP-AC
+2026,1200138,Bujari,Zona Rural,Homicídio doloso,3,SEJUSP-AC
+2026,1200138,Bujari,Zona Rural,Morte por intervenção policial,1,SEJUSP-AC
 2026,1200138,Bujari,segundo distrito,Furto,3,SEJUSP-AC
 2026,1200138,Bujari,segundo distrito,Furto de celular,1,SEJUSP-AC
 2026,1200138,Bujari,segundo distrito,Furto de veículo,1,SEJUSP-AC
 2026,1200179,Capixaba,Centro,Furto,29,SEJUSP-AC
 2026,1200179,Capixaba,Centro,Furto de celular,3,SEJUSP-AC
 2026,1200179,Capixaba,Centro,Furto de veículo,3,SEJUSP-AC
+2026,1200179,Capixaba,Centro,Homicídio doloso,1,SEJUSP-AC
 2026,1200179,Capixaba,Centro,Roubo de celular,2,SEJUSP-AC
+2026,1200179,Capixaba,Centro,Violência doméstica contra a mulher,30,SEJUSP-AC
 2026,1200179,Capixaba,Conquista,Furto,6,SEJUSP-AC
 2026,1200179,Capixaba,Conquista,Furto de celular,2,SEJUSP-AC
 2026,1200179,Capixaba,Conquista,Furto de veículo,1,SEJUSP-AC
+2026,1200179,Capixaba,Conquista,Violência doméstica contra a mulher,9,SEJUSP-AC
 2026,1200179,Capixaba,Paraiso,Furto,1,SEJUSP-AC
+2026,1200179,Capixaba,Paraiso,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200179,Capixaba,Quixadá,Furto,10,SEJUSP-AC
 2026,1200179,Capixaba,Quixadá,Furto de celular,1,SEJUSP-AC
 2026,1200179,Capixaba,Quixadá,Furto de veículo,3,SEJUSP-AC
+2026,1200179,Capixaba,Quixadá,Violência doméstica contra a mulher,16,SEJUSP-AC
+2026,1200179,Capixaba,Zona Rural,Homicídio doloso,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Aabb,Furto,9,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Aabb,Furto de celular,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Aabb,Roubo de celular,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Aabb,Roubo de veículo,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Aabb,Violência doméstica contra a mulher,7,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Aeroporto Velho,Furto,32,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Aeroporto Velho,Furto de celular,6,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Aeroporto Velho,Furto de veículo,4,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Aeroporto Velho,Roubo de celular,6,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Aeroporto Velho,Roubo de veículo,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Aeroporto Velho,Violência doméstica contra a mulher,43,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Alumínio,Furto,5,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Alumínio,Furto de celular,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Alumínio,Violência doméstica contra a mulher,9,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Arthur Maia,Furto,3,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Arthur Maia,Furto de celular,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Arthur Maia,Furto de veículo,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Arthur Maia,Roubo de celular,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Arthur Maia,Roubo de veículo,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Arthur Maia,Violência doméstica contra a mulher,10,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Baixa,Furto,15,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Baixa,Furto de celular,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Baixa,Roubo de celular,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Baixa,Roubo de veículo,3,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Baixa,Violência doméstica contra a mulher,16,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Boca da Alemanha,Furto,8,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Boca da Alemanha,Furto de celular,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Boca da Alemanha,Violência doméstica contra a mulher,20,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,COHAB,Violência doméstica contra a mulher,35,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Centrinho,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Centro,Furto,228,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Centro,Furto de celular,39,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Centro,Furto de veículo,9,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Centro,Homicídio doloso,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Centro,Morte por intervenção policial,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Centro,Roubo de celular,26,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Centro,Roubo de veículo,4,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Centro,Violência doméstica contra a mulher,25,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Cobal,Furto,3,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Cobal,Violência doméstica contra a mulher,9,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Cohab,Furto,21,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Cohab,Furto de celular,8,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Cohab,Roubo de celular,9,SEJUSP-AC
@@ -183,247 +275,367 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,1200203,Cruzeiro do Sul,Colégio,Furto de celular,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Colégio,Furto de veículo,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Colégio,Roubo de veículo,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Colégio,Violência doméstica contra a mulher,11,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Conjunto Buriti,Violência doméstica contra a mulher,4,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Conjunto Cumarú,Furto,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Conjunto Cumarú,Furto de celular,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Conjunto Cumarú,Roubo de celular,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Conjunto Cumarú,Roubo de veículo,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Conjunto Cumarú,Violência doméstica contra a mulher,4,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Conjunto Mâncio Lima,Violência doméstica contra a mulher,3,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Conjunto Paraíso,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Conjunto São Salvador,Furto de veículo,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Cruzeirinho,Furto,5,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Cruzeirinho,Furto de celular,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Cruzeirinho,Furto de veículo,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Cruzeirinho,Roubo de celular,3,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Cruzeirinho,Violência doméstica contra a mulher,33,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Cruzeirão,Furto,19,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Cruzeirão,Furto de celular,6,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Cruzeirão,Furto de veículo,6,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Cruzeirão,Roubo de celular,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Cruzeirão,Roubo de veículo,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Cruzeirão,Violência doméstica contra a mulher,26,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Deracre,Furto,5,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Deracre,Furto de celular,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Deracre,Roubo de celular,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Deracre,Violência doméstica contra a mulher,11,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Divisor,Furto,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Divisor,Roubo de celular,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Divisor,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Escola Técnica,Furto,16,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Escola Técnica,Furto de celular,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Escola Técnica,Furto de veículo,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Escola Técnica,Roubo de celular,5,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Escola Técnica,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Floresta,Furto,32,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Floresta,Furto de celular,10,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Floresta,Furto de veículo,3,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Floresta,Roubo de celular,5,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Floresta,Violência doméstica contra a mulher,18,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Formoso,Furto,10,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Formoso,Furto de celular,3,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Formoso,Furto de veículo,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Formoso,Roubo de celular,4,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Formoso,Roubo de veículo,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Formoso,Violência doméstica contra a mulher,25,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Igarapé preto/Aeroporto,Furto,17,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Igarapé preto/Aeroporto,Furto de celular,5,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Igarapé preto/Aeroporto,Furto de veículo,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Igarapé preto/Aeroporto,Roubo de celular,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Igarapé preto/Aeroporto,Violência doméstica contra a mulher,12,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,João Alves,Furto,37,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,João Alves,Furto de celular,8,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,João Alves,Furto de veículo,7,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,João Alves,Roubo de celular,18,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,João Alves,Roubo de veículo,3,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,João Alves,Violência doméstica contra a mulher,50,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Lagoa,Furto,6,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Lagoa,Furto de celular,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Lagoa,Roubo de celular,2,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Lagoa,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Lagoinha,Furto,2,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Lagoinha,Violência doméstica contra a mulher,16,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Manoel Terças,Furto,5,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Manoel Terças,Furto de celular,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Manoel Terças,Furto de veículo,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Manoel Terças,Roubo de celular,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Manoel Terças,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Miritizal,Furto,14,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Miritizal,Furto de celular,4,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Miritizal,Roubo de celular,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Miritizal,Roubo de veículo,8,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Miritizal,Violência doméstica contra a mulher,41,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Morro da Glória,Furto,13,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Morro da Glória,Furto de celular,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Morro da Glória,Roubo de celular,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Morro da Glória,Violência doméstica contra a mulher,7,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Nossa Senhora das Graças,Furto,6,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Nossa Senhora das Graças,Violência doméstica contra a mulher,16,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Não se aplica,Furto,33,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Não se aplica,Furto de celular,5,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Não se aplica,Furto de veículo,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Não se aplica,Roubo de celular,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Pentencostes,Violência doméstica contra a mulher,4,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Ramal 02,Furto,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Ramal 02,Violência doméstica contra a mulher,6,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Ramal 03,Violência doméstica contra a mulher,5,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Ramal 04,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Ramal 05,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Ramal da Buritirana,Furto,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Ramal da Buritirana,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Ramal dos Carobas,Furto,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Ramal dos Paulinos,Furto,2,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Ramal dos Paulinos,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Remanso,Furto,21,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Remanso,Furto de celular,5,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Remanso,Furto de veículo,5,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Remanso,Homicídio doloso,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Remanso,Roubo de celular,4,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Remanso,Roubo de veículo,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Remanso,Violência doméstica contra a mulher,46,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Saboeiro,Furto,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Saboeiro,Furto de celular,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Saboeiro,Furto de veículo,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Saboeiro,Roubo de celular,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Saboeiro,Roubo de veículo,5,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Saboeiro,Violência doméstica contra a mulher,15,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Santa Luzia,Furto,3,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Santa Luzia,Furto de celular,2,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Santa Luzia,Violência doméstica contra a mulher,6,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Santa Terezinha,Furto,3,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Santa Terezinha,Furto de veículo,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Santa Terezinha,Violência doméstica contra a mulher,13,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,São Francisco,Furto,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,São Francisco,Furto de veículo,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,São Francisco,Roubo de celular,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,São Francisco,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,São José,Furto,13,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,São José,Furto de celular,3,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,São José,Furto de veículo,3,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,São José,Roubo de celular,4,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,São José,Roubo de veículo,4,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,São José,Violência doméstica contra a mulher,42,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Telégrafo,Furto,8,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Telégrafo,Furto de celular,3,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Telégrafo,Furto de veículo,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Telégrafo,Roubo de celular,3,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Telégrafo,Roubo de veículo,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Telégrafo,Violência doméstica contra a mulher,38,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Tiro ao Alvo,Furto,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Tiro ao Alvo,Furto de celular,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Tiro ao Alvo,Furto de veículo,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Tiro ao Alvo,Roubo de veículo,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Tiro ao Alvo,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Vila Lagoinha,Homicídio doloso,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Vila Rica,Furto,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Vila Rica,Furto de celular,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Vila Rica,Violência doméstica contra a mulher,4,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Vinte e Cinco de Agosto,Furto,21,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Vinte e Cinco de Agosto,Furto de celular,4,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Vinte e Cinco de Agosto,Furto de veículo,3,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Vinte e Cinco de Agosto,Roubo de celular,5,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Vinte e Cinco de Agosto,Roubo de veículo,2,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Vinte e Cinco de Agosto,Violência doméstica contra a mulher,18,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Várzea,Furto,4,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Várzea,Homicídio doloso,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Várzea,Roubo de celular,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Várzea,Violência doméstica contra a mulher,23,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Zona Rural,Furto,21,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Zona Rural,Furto de celular,1,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Zona Rural,Furto de veículo,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Zona Rural,Homicídio doloso,2,SEJUSP-AC
 2026,1200203,Cruzeiro do Sul,Zona Rural,Roubo de celular,1,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Zona Rural,Violência doméstica contra a mulher,35,SEJUSP-AC
+2026,1200203,Cruzeiro do Sul,Zona Rurual,Feminicídio,1,SEJUSP-AC
 2026,1200252,Epitaciolândia,Aeroporto,Furto,31,SEJUSP-AC
 2026,1200252,Epitaciolândia,Aeroporto,Furto de celular,8,SEJUSP-AC
 2026,1200252,Epitaciolândia,Aeroporto,Furto de veículo,10,SEJUSP-AC
+2026,1200252,Epitaciolândia,Aeroporto,Violência doméstica contra a mulher,31,SEJUSP-AC
 2026,1200252,Epitaciolândia,Beira Rio,Furto,3,SEJUSP-AC
+2026,1200252,Epitaciolândia,Beira Rio,Violência doméstica contra a mulher,14,SEJUSP-AC
 2026,1200252,Epitaciolândia,Centro,Furto,70,SEJUSP-AC
 2026,1200252,Epitaciolândia,Centro,Furto de celular,11,SEJUSP-AC
 2026,1200252,Epitaciolândia,Centro,Furto de veículo,17,SEJUSP-AC
+2026,1200252,Epitaciolândia,Centro,Homicídio doloso,1,SEJUSP-AC
 2026,1200252,Epitaciolândia,Centro,Roubo de veículo,1,SEJUSP-AC
+2026,1200252,Epitaciolândia,Centro,Violência doméstica contra a mulher,22,SEJUSP-AC
+2026,1200252,Epitaciolândia,J. C. Mesquita,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200252,Epitaciolândia,J. C. Mesquita (Atrás da Lubri Pneus),Furto,13,SEJUSP-AC
 2026,1200252,Epitaciolândia,J. C. Mesquita (Atrás da Lubri Pneus),Furto de veículo,4,SEJUSP-AC
 2026,1200252,Epitaciolândia,José Hassem,Furto,33,SEJUSP-AC
 2026,1200252,Epitaciolândia,José Hassem,Furto de celular,9,SEJUSP-AC
 2026,1200252,Epitaciolândia,José Hassem,Furto de veículo,10,SEJUSP-AC
+2026,1200252,Epitaciolândia,José Hassem,Homicídio doloso,3,SEJUSP-AC
+2026,1200252,Epitaciolândia,José Hassem,Violência doméstica contra a mulher,21,SEJUSP-AC
 2026,1200252,Epitaciolândia,Liberdade,Furto,35,SEJUSP-AC
 2026,1200252,Epitaciolândia,Liberdade,Furto de celular,9,SEJUSP-AC
 2026,1200252,Epitaciolândia,Liberdade,Furto de veículo,7,SEJUSP-AC
+2026,1200252,Epitaciolândia,Liberdade,Homicídio doloso,2,SEJUSP-AC
 2026,1200252,Epitaciolândia,Liberdade,Roubo de celular,1,SEJUSP-AC
+2026,1200252,Epitaciolândia,Liberdade,Violência doméstica contra a mulher,34,SEJUSP-AC
 2026,1200252,Epitaciolândia,Lírios dos Vales (Buraco do Tatú e Loteamento Gloria),Furto,4,SEJUSP-AC
 2026,1200252,Epitaciolândia,Lírios dos Vales (Buraco do Tatú e Loteamento Gloria),Furto de veículo,1,SEJUSP-AC
+2026,1200252,Epitaciolândia,Lírios dos Vales (Buraco do Tatú e Loteamento Gloria),Violência doméstica contra a mulher,4,SEJUSP-AC
 2026,1200252,Epitaciolândia,Não se aplica,Furto,31,SEJUSP-AC
 2026,1200252,Epitaciolândia,Não se aplica,Furto de celular,4,SEJUSP-AC
 2026,1200252,Epitaciolândia,Não se aplica,Furto de veículo,4,SEJUSP-AC
 2026,1200252,Epitaciolândia,Não se aplica,Roubo de celular,1,SEJUSP-AC
 2026,1200252,Epitaciolândia,Não se aplica,Roubo de veículo,1,SEJUSP-AC
 2026,1200252,Epitaciolândia,Por do Sol,Furto,3,SEJUSP-AC
+2026,1200252,Epitaciolândia,Por do Sol,Violência doméstica contra a mulher,5,SEJUSP-AC
 2026,1200252,Epitaciolândia,Ramal Fontenele,Furto,8,SEJUSP-AC
 2026,1200252,Epitaciolândia,Ramal Fontenele,Furto de celular,2,SEJUSP-AC
 2026,1200252,Epitaciolândia,Ramal Fontenele,Furto de veículo,1,SEJUSP-AC
+2026,1200252,Epitaciolândia,Ramal Fontenele,Violência doméstica contra a mulher,4,SEJUSP-AC
+2026,1200252,Epitaciolândia,Ramal do Km 32,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200252,Epitaciolândia,Satel,Furto,26,SEJUSP-AC
 2026,1200252,Epitaciolândia,Satel,Furto de celular,4,SEJUSP-AC
 2026,1200252,Epitaciolândia,Satel,Furto de veículo,12,SEJUSP-AC
 2026,1200252,Epitaciolândia,Satel,Roubo de celular,2,SEJUSP-AC
 2026,1200252,Epitaciolândia,Satel,Roubo de veículo,2,SEJUSP-AC
+2026,1200252,Epitaciolândia,Satel,Violência doméstica contra a mulher,17,SEJUSP-AC
 2026,1200302,Feijó,2º Distrito,Furto,1,SEJUSP-AC
+2026,1200302,Feijó,2º Distrito,Violência doméstica contra a mulher,7,SEJUSP-AC
 2026,1200302,Feijó,Aristides,Furto,2,SEJUSP-AC
+2026,1200302,Feijó,Aristides,Violência doméstica contra a mulher,4,SEJUSP-AC
+2026,1200302,Feijó,Bairro Vitória,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200302,Feijó,Bairro do Hospital,Violência doméstica contra a mulher,3,SEJUSP-AC
+2026,1200302,Feijó,Bairro do Terminal,Violência doméstica contra a mulher,6,SEJUSP-AC
 2026,1200302,Feijó,Bairro do terminal,Furto,3,SEJUSP-AC
 2026,1200302,Feijó,Bairro do terminal,Furto de celular,1,SEJUSP-AC
 2026,1200302,Feijó,Bela Vista,Furto,7,SEJUSP-AC
 2026,1200302,Feijó,Bela Vista,Furto de celular,3,SEJUSP-AC
+2026,1200302,Feijó,Bela Vista,Violência doméstica contra a mulher,34,SEJUSP-AC
+2026,1200302,Feijó,COHAB,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200302,Feijó,Centro,Furto,62,SEJUSP-AC
 2026,1200302,Feijó,Centro,Furto de celular,19,SEJUSP-AC
 2026,1200302,Feijó,Centro,Furto de veículo,2,SEJUSP-AC
 2026,1200302,Feijó,Centro,Roubo de celular,3,SEJUSP-AC
+2026,1200302,Feijó,Centro,Violência doméstica contra a mulher,47,SEJUSP-AC
 2026,1200302,Feijó,Cidade Nova,Furto,12,SEJUSP-AC
 2026,1200302,Feijó,Cidade Nova,Furto de celular,2,SEJUSP-AC
+2026,1200302,Feijó,Cidade Nova,Violência doméstica contra a mulher,6,SEJUSP-AC
 2026,1200302,Feijó,Cohab,Roubo de celular,1,SEJUSP-AC
 2026,1200302,Feijó,Conquista,Furto,3,SEJUSP-AC
 2026,1200302,Feijó,Conquista,Furto de celular,2,SEJUSP-AC
+2026,1200302,Feijó,Conquista,Violência doméstica contra a mulher,41,SEJUSP-AC
 2026,1200302,Feijó,Eletroacre,Furto,3,SEJUSP-AC
 2026,1200302,Feijó,Eletroacre,Furto de celular,1,SEJUSP-AC
 2026,1200302,Feijó,Esperança,Furto,7,SEJUSP-AC
 2026,1200302,Feijó,Esperança,Furto de celular,1,SEJUSP-AC
 2026,1200302,Feijó,Esperança,Roubo de celular,3,SEJUSP-AC
+2026,1200302,Feijó,Esperança,Violência doméstica contra a mulher,40,SEJUSP-AC
+2026,1200302,Feijó,Esperança 1,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200302,Feijó,Genir Nunes,Furto,2,SEJUSP-AC
 2026,1200302,Feijó,Genir Nunes,Roubo de celular,3,SEJUSP-AC
 2026,1200302,Feijó,Genir Nunes,Roubo de veículo,1,SEJUSP-AC
+2026,1200302,Feijó,Genir Nunes,Violência doméstica contra a mulher,24,SEJUSP-AC
 2026,1200302,Feijó,Loteamentos Pelé Campos,Furto,2,SEJUSP-AC
+2026,1200302,Feijó,Loteamentos Pelé Campos,Violência doméstica contra a mulher,5,SEJUSP-AC
 2026,1200302,Feijó,Nair Araújo,Furto,5,SEJUSP-AC
+2026,1200302,Feijó,Nair Araújo,Violência doméstica contra a mulher,14,SEJUSP-AC
 2026,1200302,Feijó,Não se aplica,Furto,48,SEJUSP-AC
 2026,1200302,Feijó,Não se aplica,Furto de celular,6,SEJUSP-AC
 2026,1200302,Feijó,Não se aplica,Furto de veículo,2,SEJUSP-AC
 2026,1200302,Feijó,Não se aplica,Roubo de celular,1,SEJUSP-AC
+2026,1200302,Feijó,Polo Agroflorestal,Violência doméstica contra a mulher,3,SEJUSP-AC
+2026,1200302,Feijó,Projeto Envira,Violência doméstica contra a mulher,3,SEJUSP-AC
+2026,1200302,Feijó,Ramal Assis Vasconcelos,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200302,Feijó,Ramal dos Pintos,Furto,1,SEJUSP-AC
+2026,1200302,Feijó,Segundo Distrito,Violência doméstica contra a mulher,8,SEJUSP-AC
+2026,1200302,Feijó,Seis de Agosto,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200302,Feijó,Zenaide Paiva,Furto,5,SEJUSP-AC
 2026,1200302,Feijó,Zenaide Paiva,Furto de celular,1,SEJUSP-AC
+2026,1200302,Feijó,Zenaide Paiva,Violência doméstica contra a mulher,31,SEJUSP-AC
+2026,1200302,Feijó,Zona Rural,Homicídio doloso,3,SEJUSP-AC
 2026,1200302,Feijó,segundo distrito,Furto,7,SEJUSP-AC
 2026,1200302,Feijó,segundo distrito,Furto de celular,3,SEJUSP-AC
 2026,1200328,Jordão,Centro,Furto,39,SEJUSP-AC
 2026,1200328,Jordão,Centro,Furto de celular,4,SEJUSP-AC
+2026,1200328,Jordão,Centro,Violência doméstica contra a mulher,34,SEJUSP-AC
 2026,1200328,Jordão,Kaxinawá,Furto,8,SEJUSP-AC
 2026,1200328,Jordão,Kaxinawá,Furto de celular,2,SEJUSP-AC
+2026,1200328,Jordão,Kaxinawá,Violência doméstica contra a mulher,5,SEJUSP-AC
 2026,1200328,Jordão,Lindolfo Mateus,Furto,7,SEJUSP-AC
+2026,1200328,Jordão,Lindolfo Mateus,Violência doméstica contra a mulher,11,SEJUSP-AC
 2026,1200344,Manoel Urbano,Antonio Dias,Furto,2,SEJUSP-AC
 2026,1200344,Manoel Urbano,Antonio Dias,Furto de celular,2,SEJUSP-AC
+2026,1200344,Manoel Urbano,Antonio Dias,Violência doméstica contra a mulher,11,SEJUSP-AC
 2026,1200344,Manoel Urbano,Aníbal Saraiva,Roubo de celular,3,SEJUSP-AC
+2026,1200344,Manoel Urbano,Aníbal Saraiva,Violência doméstica contra a mulher,6,SEJUSP-AC
 2026,1200344,Manoel Urbano,Baixada da Galinha,Furto,2,SEJUSP-AC
 2026,1200344,Manoel Urbano,Baixada da Galinha,Furto de celular,1,SEJUSP-AC
 2026,1200344,Manoel Urbano,Baixada da Galinha,Furto de veículo,1,SEJUSP-AC
+2026,1200344,Manoel Urbano,Baixada da Galinha,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200344,Manoel Urbano,Centro,Furto,18,SEJUSP-AC
 2026,1200344,Manoel Urbano,Centro,Furto de celular,9,SEJUSP-AC
 2026,1200344,Manoel Urbano,Centro,Roubo de celular,2,SEJUSP-AC
 2026,1200344,Manoel Urbano,Centro,Roubo de veículo,1,SEJUSP-AC
+2026,1200344,Manoel Urbano,Centro,Violência doméstica contra a mulher,20,SEJUSP-AC
 2026,1200344,Manoel Urbano,Chagas de Castro,Furto,2,SEJUSP-AC
 2026,1200344,Manoel Urbano,Chagas de Castro,Furto de celular,1,SEJUSP-AC
+2026,1200344,Manoel Urbano,Chagas de Castro,Homicídio doloso,1,SEJUSP-AC
+2026,1200344,Manoel Urbano,Chagas de Castro,Violência doméstica contra a mulher,8,SEJUSP-AC
 2026,1200344,Manoel Urbano,Elshaday,Furto,4,SEJUSP-AC
 2026,1200344,Manoel Urbano,Elshaday,Furto de celular,1,SEJUSP-AC
+2026,1200344,Manoel Urbano,Elshaday,Violência doméstica contra a mulher,10,SEJUSP-AC
 2026,1200344,Manoel Urbano,Luizão,Furto,1,SEJUSP-AC
+2026,1200344,Manoel Urbano,Luizão,Violência doméstica contra a mulher,7,SEJUSP-AC
 2026,1200344,Manoel Urbano,Pista,Furto,2,SEJUSP-AC
+2026,1200344,Manoel Urbano,Pista,Violência doméstica contra a mulher,13,SEJUSP-AC
 2026,1200344,Manoel Urbano,São Francisco,Furto,9,SEJUSP-AC
 2026,1200344,Manoel Urbano,São Francisco,Furto de celular,3,SEJUSP-AC
 2026,1200344,Manoel Urbano,São Francisco,Roubo de veículo,1,SEJUSP-AC
+2026,1200344,Manoel Urbano,São Francisco,Violência doméstica contra a mulher,22,SEJUSP-AC
 2026,1200344,Manoel Urbano,São José,Furto,3,SEJUSP-AC
 2026,1200344,Manoel Urbano,São José,Furto de celular,1,SEJUSP-AC
 2026,1200344,Manoel Urbano,São José,Furto de veículo,1,SEJUSP-AC
+2026,1200344,Manoel Urbano,São José,Violência doméstica contra a mulher,9,SEJUSP-AC
 2026,1200344,Manoel Urbano,Triângulo,Furto,3,SEJUSP-AC
+2026,1200344,Manoel Urbano,Triângulo,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200344,Manoel Urbano,Zona Rural,Feminicídio,1,SEJUSP-AC
+2026,1200344,Manoel Urbano,Zona Rural,Homicídio doloso,1,SEJUSP-AC
 2026,1200351,Marechal Thaumaturgo,Centro,Furto,22,SEJUSP-AC
 2026,1200351,Marechal Thaumaturgo,Centro,Furto de celular,3,SEJUSP-AC
+2026,1200351,Marechal Thaumaturgo,Centro,Homicídio doloso,1,SEJUSP-AC
 2026,1200351,Marechal Thaumaturgo,Centro,Roubo de celular,1,SEJUSP-AC
+2026,1200351,Marechal Thaumaturgo,Centro,Violência doméstica contra a mulher,22,SEJUSP-AC
+2026,1200351,Marechal Thaumaturgo,Marechal Thaumaturgo,Violência doméstica contra a mulher,2,SEJUSP-AC
+2026,1200351,Marechal Thaumaturgo,Mutirão,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200351,Marechal Thaumaturgo,Não se aplica,Furto,23,SEJUSP-AC
 2026,1200351,Marechal Thaumaturgo,Não se aplica,Roubo de celular,1,SEJUSP-AC
 2026,1200351,Marechal Thaumaturgo,Poerinha,Furto,1,SEJUSP-AC
+2026,1200351,Marechal Thaumaturgo,Poerinha,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200351,Marechal Thaumaturgo,Ramal da Aparição,Furto,1,SEJUSP-AC
+2026,1200351,Marechal Thaumaturgo,Ramal da Aparição,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200351,Marechal Thaumaturgo,Ramal da Olaria,Furto,2,SEJUSP-AC
 2026,1200351,Marechal Thaumaturgo,Ramal da Olaria,Furto de celular,1,SEJUSP-AC
+2026,1200351,Marechal Thaumaturgo,Ramal da Olaria,Violência doméstica contra a mulher,7,SEJUSP-AC
 2026,1200351,Marechal Thaumaturgo,Serraria,Furto,6,SEJUSP-AC
 2026,1200351,Marechal Thaumaturgo,Serraria,Furto de celular,1,SEJUSP-AC
 2026,1200351,Marechal Thaumaturgo,Serraria,Roubo de celular,1,SEJUSP-AC
+2026,1200351,Marechal Thaumaturgo,Serraria,Violência doméstica contra a mulher,7,SEJUSP-AC
 2026,1200351,Marechal Thaumaturgo,União,Furto,5,SEJUSP-AC
+2026,1200351,Marechal Thaumaturgo,União,Violência doméstica contra a mulher,4,SEJUSP-AC
 2026,1200336,Mâncio Lima,Bandeirante,Furto,3,SEJUSP-AC
 2026,1200336,Mâncio Lima,Bandeirante,Furto de celular,1,SEJUSP-AC
 2026,1200336,Mâncio Lima,Bandeirante,Furto de veículo,1,SEJUSP-AC
 2026,1200336,Mâncio Lima,Bandeirante,Roubo de celular,1,SEJUSP-AC
+2026,1200336,Mâncio Lima,Bandeirante,Violência doméstica contra a mulher,5,SEJUSP-AC
+2026,1200336,Mâncio Lima,Bethania,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200336,Mâncio Lima,Centro,Furto,30,SEJUSP-AC
 2026,1200336,Mâncio Lima,Centro,Furto de celular,4,SEJUSP-AC
 2026,1200336,Mâncio Lima,Centro,Furto de veículo,1,SEJUSP-AC
 2026,1200336,Mâncio Lima,Centro,Roubo de celular,5,SEJUSP-AC
 2026,1200336,Mâncio Lima,Centro,Roubo de veículo,1,SEJUSP-AC
+2026,1200336,Mâncio Lima,Centro,Violência doméstica contra a mulher,28,SEJUSP-AC
 2026,1200336,Mâncio Lima,Cobal,Furto,5,SEJUSP-AC
 2026,1200336,Mâncio Lima,Cobal,Furto de veículo,1,SEJUSP-AC
 2026,1200336,Mâncio Lima,Cobal,Roubo de celular,1,SEJUSP-AC
+2026,1200336,Mâncio Lima,Cobal,Violência doméstica contra a mulher,14,SEJUSP-AC
 2026,1200336,Mâncio Lima,Comunidade Indígena Barão,Furto,1,SEJUSP-AC
+2026,1200336,Mâncio Lima,Comunidade Indígena Barão,Violência doméstica contra a mulher,4,SEJUSP-AC
+2026,1200336,Mâncio Lima,Comunidade Malloca,Homicídio doloso,1,SEJUSP-AC
 2026,1200336,Mâncio Lima,Comunidade Paraná Pentecoste,Furto,1,SEJUSP-AC
 2026,1200336,Mâncio Lima,Comunidade Paraná Pentecoste,Furto de veículo,1,SEJUSP-AC
+2026,1200336,Mâncio Lima,Comunidade Paraná Pentecoste,Violência doméstica contra a mulher,4,SEJUSP-AC
 2026,1200336,Mâncio Lima,Comunidade Pé da Terra,Furto,1,SEJUSP-AC
+2026,1200336,Mâncio Lima,Comunidade Pé da Terra,Homicídio doloso,1,SEJUSP-AC
+2026,1200336,Mâncio Lima,Comunidade Pé da Terra,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200336,Mâncio Lima,Comunidade Santo Antônio,Roubo de celular,1,SEJUSP-AC
+2026,1200336,Mâncio Lima,Comunidade Santo Antônio,Violência doméstica contra a mulher,5,SEJUSP-AC
+2026,1200336,Mâncio Lima,Comunidade Virgínios,Violência doméstica contra a mulher,4,SEJUSP-AC
 2026,1200336,Mâncio Lima,Guarani,Furto,2,SEJUSP-AC
 2026,1200336,Mâncio Lima,Guarani,Furto de veículo,1,SEJUSP-AC
 2026,1200336,Mâncio Lima,Guarani,Roubo de celular,2,SEJUSP-AC
 2026,1200336,Mâncio Lima,Guarani,Roubo de veículo,2,SEJUSP-AC
+2026,1200336,Mâncio Lima,Guarani,Violência doméstica contra a mulher,18,SEJUSP-AC
 2026,1200336,Mâncio Lima,Iracema,Furto,1,SEJUSP-AC
 2026,1200336,Mâncio Lima,Iracema,Roubo de celular,1,SEJUSP-AC
+2026,1200336,Mâncio Lima,Iracema,Violência doméstica contra a mulher,6,SEJUSP-AC
 2026,1200336,Mâncio Lima,José Martins,Furto,4,SEJUSP-AC
+2026,1200336,Mâncio Lima,José Martins,Violência doméstica contra a mulher,14,SEJUSP-AC
 2026,1200336,Mâncio Lima,Não se aplica,Furto,17,SEJUSP-AC
 2026,1200336,Mâncio Lima,Não se aplica,Furto de celular,1,SEJUSP-AC
 2026,1200336,Mâncio Lima,Não se aplica,Roubo de celular,1,SEJUSP-AC
@@ -432,57 +644,88 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,1200336,Mâncio Lima,São Francisco,Furto de celular,3,SEJUSP-AC
 2026,1200336,Mâncio Lima,São Francisco,Roubo de celular,2,SEJUSP-AC
 2026,1200336,Mâncio Lima,São Francisco,Roubo de veículo,1,SEJUSP-AC
+2026,1200336,Mâncio Lima,São Francisco,Violência doméstica contra a mulher,34,SEJUSP-AC
 2026,1200336,Mâncio Lima,São Vidal,Furto,10,SEJUSP-AC
 2026,1200336,Mâncio Lima,São Vidal,Furto de veículo,1,SEJUSP-AC
+2026,1200336,Mâncio Lima,São Vidal,Homicídio doloso,2,SEJUSP-AC
 2026,1200336,Mâncio Lima,São Vidal,Roubo de celular,2,SEJUSP-AC
 2026,1200336,Mâncio Lima,São Vidal,Roubo de veículo,1,SEJUSP-AC
+2026,1200336,Mâncio Lima,São Vidal,Violência doméstica contra a mulher,32,SEJUSP-AC
+2026,1200336,Mâncio Lima,Zona Rural,Homicídio doloso,3,SEJUSP-AC
 2026,1200385,Plácido de Castro,Cageacre,Furto,2,SEJUSP-AC
 2026,1200385,Plácido de Castro,Cageacre,Furto de celular,1,SEJUSP-AC
 2026,1200385,Plácido de Castro,Cageacre,Roubo de celular,1,SEJUSP-AC
+2026,1200385,Plácido de Castro,Cageacre,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200385,Plácido de Castro,Centro,Furto,52,SEJUSP-AC
 2026,1200385,Plácido de Castro,Centro,Furto de celular,7,SEJUSP-AC
 2026,1200385,Plácido de Castro,Centro,Furto de veículo,2,SEJUSP-AC
 2026,1200385,Plácido de Castro,Centro,Roubo de celular,3,SEJUSP-AC
 2026,1200385,Plácido de Castro,Centro,Roubo de veículo,5,SEJUSP-AC
+2026,1200385,Plácido de Castro,Centro,Violência doméstica contra a mulher,52,SEJUSP-AC
 2026,1200385,Plácido de Castro,Conj. Antonio Ramiro,Roubo de celular,1,SEJUSP-AC
+2026,1200385,Plácido de Castro,Conj. Antonio Ramiro,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200385,Plácido de Castro,Conjunto Mutirão,Furto,6,SEJUSP-AC
 2026,1200385,Plácido de Castro,Conjunto Mutirão,Furto de celular,3,SEJUSP-AC
+2026,1200385,Plácido de Castro,Conjunto Mutirão,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200385,Plácido de Castro,Frei Peregrino,Furto,2,SEJUSP-AC
 2026,1200385,Plácido de Castro,Frei Peregrino,Furto de veículo,1,SEJUSP-AC
+2026,1200385,Plácido de Castro,Frei Peregrino,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200385,Plácido de Castro,João Moreira Maia,Furto,3,SEJUSP-AC
 2026,1200385,Plácido de Castro,João Moreira Maia,Furto de celular,2,SEJUSP-AC
+2026,1200385,Plácido de Castro,João Moreira Maia,Violência doméstica contra a mulher,2,SEJUSP-AC
+2026,1200385,Plácido de Castro,Manchete,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200385,Plácido de Castro,Olaria,Furto,10,SEJUSP-AC
 2026,1200385,Plácido de Castro,Olaria,Furto de celular,2,SEJUSP-AC
 2026,1200385,Plácido de Castro,Olaria,Furto de veículo,1,SEJUSP-AC
 2026,1200385,Plácido de Castro,Olaria,Roubo de celular,3,SEJUSP-AC
 2026,1200385,Plácido de Castro,Olaria,Roubo de veículo,2,SEJUSP-AC
+2026,1200385,Plácido de Castro,Olaria,Violência doméstica contra a mulher,16,SEJUSP-AC
+2026,1200385,Plácido de Castro,Rapirrâ - I,Violência doméstica contra a mulher,7,SEJUSP-AC
 2026,1200385,Plácido de Castro,Rapirrâ - II,Furto,1,SEJUSP-AC
 2026,1200385,Plácido de Castro,Serraria,Furto,6,SEJUSP-AC
 2026,1200385,Plácido de Castro,Serraria,Furto de veículo,2,SEJUSP-AC
+2026,1200385,Plácido de Castro,Serraria,Morte por intervenção policial,2,SEJUSP-AC
 2026,1200385,Plácido de Castro,Serraria,Roubo de celular,1,SEJUSP-AC
+2026,1200385,Plácido de Castro,Serraria,Violência doméstica contra a mulher,7,SEJUSP-AC
 2026,1200385,Plácido de Castro,São Cristovão,Furto,1,SEJUSP-AC
 2026,1200385,Plácido de Castro,São Cristovão,Furto de celular,1,SEJUSP-AC
 2026,1200385,Plácido de Castro,São Cristovão,Roubo de celular,1,SEJUSP-AC
+2026,1200385,Plácido de Castro,São Cristovão,Violência doméstica contra a mulher,6,SEJUSP-AC
 2026,1200385,Plácido de Castro,Thaumaturgo,Furto,6,SEJUSP-AC
 2026,1200385,Plácido de Castro,Thaumaturgo,Furto de celular,5,SEJUSP-AC
 2026,1200385,Plácido de Castro,Thaumaturgo,Roubo de veículo,2,SEJUSP-AC
+2026,1200385,Plácido de Castro,Thaumaturgo,Violência doméstica contra a mulher,8,SEJUSP-AC
 2026,1200385,Plácido de Castro,manchete,Furto,4,SEJUSP-AC
 2026,1200807,Porto Acre,Centro,Furto,9,SEJUSP-AC
 2026,1200807,Porto Acre,Centro,Furto de celular,1,SEJUSP-AC
+2026,1200807,Porto Acre,Centro,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200807,Porto Acre,Livramento,Furto,3,SEJUSP-AC
+2026,1200807,Porto Acre,Livramento,Homicídio doloso,1,SEJUSP-AC
+2026,1200807,Porto Acre,Livramento,Violência doméstica contra a mulher,8,SEJUSP-AC
 2026,1200807,Porto Acre,Loteamento Estrela Dalva,Furto,1,SEJUSP-AC
 2026,1200807,Porto Acre,Loteamento Estrela Dalva,Roubo de celular,1,SEJUSP-AC
+2026,1200807,Porto Acre,Loteamento Jardim,Violência doméstica contra a mulher,2,SEJUSP-AC
+2026,1200807,Porto Acre,Loteamento da Vaquejada,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200807,Porto Acre,Nova Porto Acre,Furto,1,SEJUSP-AC
+2026,1200807,Porto Acre,Nova Porto Acre,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200807,Porto Acre,Ramal Linha 02,Furto,2,SEJUSP-AC
 2026,1200807,Porto Acre,Ramal Linha 02,Furto de celular,1,SEJUSP-AC
 2026,1200807,Porto Acre,Ramal Linha 09,Furto,1,SEJUSP-AC
 2026,1200807,Porto Acre,Ramal Linha 10,Roubo de celular,1,SEJUSP-AC
 2026,1200807,Porto Acre,Ramal Linha 10,Roubo de veículo,1,SEJUSP-AC
+2026,1200807,Porto Acre,Ramal Linha 11,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200807,Porto Acre,Ramal Pirapora,Violência doméstica contra a mulher,2,SEJUSP-AC
+2026,1200807,Porto Acre,Ramal Seringueiro,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200807,Porto Acre,Ramal do Açaí,Furto,1,SEJUSP-AC
+2026,1200807,Porto Acre,Ramal do Açaí,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200807,Porto Acre,Ramal do Bujari,Furto,1,SEJUSP-AC
 2026,1200807,Porto Acre,Ramal do Castanheira,Furto,1,SEJUSP-AC
+2026,1200807,Porto Acre,Ramal dos Paulistas,Violência doméstica contra a mulher,3,SEJUSP-AC
+2026,1200807,Porto Acre,Ramal polo Hélio Pimenta,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200807,Porto Acre,Ulisses Guimarães,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200807,Porto Acre,Vila Caquetá,Furto,8,SEJUSP-AC
 2026,1200807,Porto Acre,Vila Caquetá,Furto de celular,1,SEJUSP-AC
+2026,1200807,Porto Acre,Vila Caquetá,Violência doméstica contra a mulher,17,SEJUSP-AC
 2026,1200807,Porto Acre,Vila Do V,Furto,16,SEJUSP-AC
 2026,1200807,Porto Acre,Vila Do V,Furto de veículo,2,SEJUSP-AC
 2026,1200807,Porto Acre,Vila Do V,Roubo de celular,3,SEJUSP-AC
@@ -491,90 +734,130 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,1200807,Porto Acre,Vila do Incra,Furto de celular,1,SEJUSP-AC
 2026,1200807,Porto Acre,Vila do Incra,Furto de veículo,1,SEJUSP-AC
 2026,1200807,Porto Acre,Vila do Incra,Roubo de celular,1,SEJUSP-AC
+2026,1200807,Porto Acre,Vila do Incra,Violência doméstica contra a mulher,25,SEJUSP-AC
+2026,1200807,Porto Acre,Vila do V,Homicídio doloso,2,SEJUSP-AC
+2026,1200807,Porto Acre,Vila do V,Roubo seguido de morte (latrocínio),1,SEJUSP-AC
+2026,1200807,Porto Acre,Vila do V,Violência doméstica contra a mulher,11,SEJUSP-AC
+2026,1200807,Porto Acre,Zona Rural,Homicídio doloso,1,SEJUSP-AC
+2026,1200807,Porto Acre,vila Pia,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200393,Porto Walter,2º Distrito,Furto,2,SEJUSP-AC
+2026,1200393,Porto Walter,2º Distrito,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200393,Porto Walter,Centro,Furto,13,SEJUSP-AC
+2026,1200393,Porto Walter,Centro,Violência doméstica contra a mulher,7,SEJUSP-AC
+2026,1200393,Porto Walter,Comunidade Iguarapé,Homicídio doloso,1,SEJUSP-AC
 2026,1200393,Porto Walter,Cristo Rei,Furto,2,SEJUSP-AC
 2026,1200393,Porto Walter,Cristo Rei,Furto de celular,1,SEJUSP-AC
+2026,1200393,Porto Walter,Cristo Rei,Homicídio doloso,1,SEJUSP-AC
+2026,1200393,Porto Walter,Cristo Rei,Violência doméstica contra a mulher,11,SEJUSP-AC
 2026,1200393,Porto Walter,Floresta,Furto,2,SEJUSP-AC
+2026,1200393,Porto Walter,Floresta,Violência doméstica contra a mulher,11,SEJUSP-AC
 2026,1200393,Porto Walter,Maloca,Furto,1,SEJUSP-AC
+2026,1200393,Porto Walter,Maloca,Violência doméstica contra a mulher,9,SEJUSP-AC
+2026,1200393,Porto Walter,Pista Velha,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200393,Porto Walter,Portelinha,Furto de veículo,1,SEJUSP-AC
+2026,1200393,Porto Walter,Portelinha,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200393,Porto Walter,Restinga,Furto,1,SEJUSP-AC
+2026,1200393,Porto Walter,Restinga,Violência doméstica contra a mulher,4,SEJUSP-AC
 2026,1200393,Porto Walter,Santa Luzia,Furto,1,SEJUSP-AC
+2026,1200393,Porto Walter,Santa Luzia,Violência doméstica contra a mulher,6,SEJUSP-AC
 2026,1200393,Porto Walter,Várzea,Furto,1,SEJUSP-AC
+2026,1200401,Rio Branco,06 de Agosto,Homicídio doloso,1,SEJUSP-AC
 2026,1200401,Rio Branco,2º Distrito,Furto,19,SEJUSP-AC
 2026,1200401,Rio Branco,2º Distrito,Furto de celular,8,SEJUSP-AC
 2026,1200401,Rio Branco,2º Distrito,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,2º Distrito,Roubo de celular,7,SEJUSP-AC
+2026,1200401,Rio Branco,2º Distrito,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200401,Rio Branco,6 De Agosto,Furto,100,SEJUSP-AC
 2026,1200401,Rio Branco,6 De Agosto,Furto de celular,20,SEJUSP-AC
 2026,1200401,Rio Branco,6 De Agosto,Furto de veículo,8,SEJUSP-AC
 2026,1200401,Rio Branco,6 De Agosto,Roubo de celular,31,SEJUSP-AC
 2026,1200401,Rio Branco,6 De Agosto,Roubo de veículo,10,SEJUSP-AC
+2026,1200401,Rio Branco,6 de Agosto,Violência doméstica contra a mulher,32,SEJUSP-AC
 2026,1200401,Rio Branco,7º Bec,Furto,23,SEJUSP-AC
 2026,1200401,Rio Branco,7º Bec,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,7º Bec,Roubo de celular,2,SEJUSP-AC
+2026,1200401,Rio Branco,7º Bec,Violência doméstica contra a mulher,4,SEJUSP-AC
 2026,1200401,Rio Branco,Abraão Alab,Furto,37,SEJUSP-AC
 2026,1200401,Rio Branco,Abraão Alab,Furto de celular,7,SEJUSP-AC
 2026,1200401,Rio Branco,Abraão Alab,Furto de veículo,4,SEJUSP-AC
 2026,1200401,Rio Branco,Abraão Alab,Roubo de celular,12,SEJUSP-AC
 2026,1200401,Rio Branco,Abraão Alab,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Abraão Alab,Violência doméstica contra a mulher,15,SEJUSP-AC
 2026,1200401,Rio Branco,Adalberto Aragão,Furto,4,SEJUSP-AC
 2026,1200401,Rio Branco,Adalberto Aragão,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Adalberto Aragão,Roubo de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Adalberto Aragão,Violência doméstica contra a mulher,13,SEJUSP-AC
 2026,1200401,Rio Branco,Adalberto Sena,Furto,13,SEJUSP-AC
 2026,1200401,Rio Branco,Adalberto Sena,Furto de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Adalberto Sena,Furto de veículo,3,SEJUSP-AC
 2026,1200401,Rio Branco,Adalberto Sena,Roubo de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Adalberto Sena,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Adalberto Sena,Violência doméstica contra a mulher,18,SEJUSP-AC
 2026,1200401,Rio Branco,Aeroporto Velho,Furto,34,SEJUSP-AC
 2026,1200401,Rio Branco,Aeroporto Velho,Furto de celular,7,SEJUSP-AC
 2026,1200401,Rio Branco,Aeroporto Velho,Furto de veículo,3,SEJUSP-AC
 2026,1200401,Rio Branco,Aeroporto Velho,Roubo de celular,4,SEJUSP-AC
 2026,1200401,Rio Branco,Aeroporto Velho,Roubo de veículo,3,SEJUSP-AC
+2026,1200401,Rio Branco,Aeroporto Velho,Violência doméstica contra a mulher,38,SEJUSP-AC
 2026,1200401,Rio Branco,Alberto Sampaio,Furto,8,SEJUSP-AC
 2026,1200401,Rio Branco,Alberto Sampaio,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Alberto Sampaio,Roubo de celular,4,SEJUSP-AC
+2026,1200401,Rio Branco,Alberto Sampaio,Violência doméstica contra a mulher,6,SEJUSP-AC
 2026,1200401,Rio Branco,Alto Alegre,Furto,31,SEJUSP-AC
 2026,1200401,Rio Branco,Alto Alegre,Furto de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Alto Alegre,Furto de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Alto Alegre,Morte por intervenção policial,1,SEJUSP-AC
 2026,1200401,Rio Branco,Alto Alegre,Roubo de celular,7,SEJUSP-AC
 2026,1200401,Rio Branco,Alto Alegre,Roubo de veículo,6,SEJUSP-AC
+2026,1200401,Rio Branco,Alto Alegre,Violência doméstica contra a mulher,39,SEJUSP-AC
 2026,1200401,Rio Branco,Amapá,Furto,27,SEJUSP-AC
 2026,1200401,Rio Branco,Amapá,Furto de celular,6,SEJUSP-AC
 2026,1200401,Rio Branco,Amapá,Furto de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Amapá,Homicídio doloso,1,SEJUSP-AC
+2026,1200401,Rio Branco,Amapá,Morte por intervenção policial,1,SEJUSP-AC
 2026,1200401,Rio Branco,Amapá,Roubo de celular,14,SEJUSP-AC
 2026,1200401,Rio Branco,Amapá,Roubo de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Amapá,Violência doméstica contra a mulher,14,SEJUSP-AC
 2026,1200401,Rio Branco,Apolônio Sales,Furto,12,SEJUSP-AC
 2026,1200401,Rio Branco,Apolônio Sales,Furto de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Apolônio Sales,Furto de veículo,2,SEJUSP-AC
 2026,1200401,Rio Branco,Apolônio Sales,Roubo de celular,11,SEJUSP-AC
 2026,1200401,Rio Branco,Apolônio Sales,Roubo de veículo,4,SEJUSP-AC
+2026,1200401,Rio Branco,Apolônio Sales,Violência doméstica contra a mulher,31,SEJUSP-AC
 2026,1200401,Rio Branco,Areal,Furto,42,SEJUSP-AC
 2026,1200401,Rio Branco,Areal,Furto de celular,8,SEJUSP-AC
 2026,1200401,Rio Branco,Areal,Furto de veículo,5,SEJUSP-AC
+2026,1200401,Rio Branco,Areal,Homicídio doloso,1,SEJUSP-AC
 2026,1200401,Rio Branco,Areal,Roubo de celular,21,SEJUSP-AC
 2026,1200401,Rio Branco,Areal,Roubo de veículo,7,SEJUSP-AC
+2026,1200401,Rio Branco,Areal,Violência doméstica contra a mulher,22,SEJUSP-AC
 2026,1200401,Rio Branco,Aroeira,Furto,3,SEJUSP-AC
 2026,1200401,Rio Branco,Aroeira,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Aroeira,Furto de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Aroeira,Violência doméstica contra a mulher,7,SEJUSP-AC
 2026,1200401,Rio Branco,Aviário,Furto,61,SEJUSP-AC
 2026,1200401,Rio Branco,Aviário,Furto de celular,11,SEJUSP-AC
 2026,1200401,Rio Branco,Aviário,Furto de veículo,6,SEJUSP-AC
 2026,1200401,Rio Branco,Aviário,Roubo de celular,14,SEJUSP-AC
 2026,1200401,Rio Branco,Aviário,Roubo de veículo,6,SEJUSP-AC
+2026,1200401,Rio Branco,Aviário,Violência doméstica contra a mulher,17,SEJUSP-AC
 2026,1200401,Rio Branco,Ayrton Senna,Furto,24,SEJUSP-AC
 2026,1200401,Rio Branco,Ayrton Senna,Furto de celular,5,SEJUSP-AC
 2026,1200401,Rio Branco,Ayrton Senna,Furto de veículo,5,SEJUSP-AC
 2026,1200401,Rio Branco,Ayrton Senna,Roubo de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Ayrton Senna,Roubo de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Ayrton Senna,Violência doméstica contra a mulher,64,SEJUSP-AC
 2026,1200401,Rio Branco,Bahia Nova,Furto,10,SEJUSP-AC
 2026,1200401,Rio Branco,Bahia Nova,Furto de celular,5,SEJUSP-AC
 2026,1200401,Rio Branco,Bahia Nova,Furto de veículo,2,SEJUSP-AC
 2026,1200401,Rio Branco,Bahia Nova,Roubo de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Bahia Nova,Violência doméstica contra a mulher,34,SEJUSP-AC
 2026,1200401,Rio Branco,Bahia Velha,Furto,12,SEJUSP-AC
 2026,1200401,Rio Branco,Bahia Velha,Furto de celular,4,SEJUSP-AC
 2026,1200401,Rio Branco,Bahia Velha,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Bahia Velha,Roubo de celular,3,SEJUSP-AC
+2026,1200401,Rio Branco,Bahia Velha,Violência doméstica contra a mulher,22,SEJUSP-AC
+2026,1200401,Rio Branco,Bairro Nao Encontrado,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Bairro Santa Helena,Furto,3,SEJUSP-AC
 2026,1200401,Rio Branco,Bairro Santa Helena,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Baixa Da Cadeia Velha,Roubo de celular,1,SEJUSP-AC
@@ -582,58 +865,79 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,1200401,Rio Branco,Baixa Da Colina,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Baixa Da Habitasa,Furto,3,SEJUSP-AC
 2026,1200401,Rio Branco,Baixa Da Habitasa,Roubo de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Baixa da Cadeia Velha,Violência doméstica contra a mulher,9,SEJUSP-AC
+2026,1200401,Rio Branco,Baixa da Colina,Violência doméstica contra a mulher,14,SEJUSP-AC
+2026,1200401,Rio Branco,Baixa da Habitasa,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200401,Rio Branco,Base,Furto,20,SEJUSP-AC
 2026,1200401,Rio Branco,Base,Furto de celular,7,SEJUSP-AC
 2026,1200401,Rio Branco,Base,Furto de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Base,Homicídio doloso,2,SEJUSP-AC
 2026,1200401,Rio Branco,Base,Roubo de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Base,Roubo de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Base,Violência doméstica contra a mulher,23,SEJUSP-AC
 2026,1200401,Rio Branco,Bela Vista,Furto,23,SEJUSP-AC
 2026,1200401,Rio Branco,Bela Vista,Furto de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Bela Vista,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Bela Vista,Roubo de celular,9,SEJUSP-AC
 2026,1200401,Rio Branco,Bela Vista,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Bela Vista,Violência doméstica contra a mulher,17,SEJUSP-AC
 2026,1200401,Rio Branco,Belo Jardim,Furto,2,SEJUSP-AC
+2026,1200401,Rio Branco,Belo Jardim 2,Homicídio doloso,1,SEJUSP-AC
 2026,1200401,Rio Branco,Belo Jardim I,Furto,36,SEJUSP-AC
 2026,1200401,Rio Branco,Belo Jardim I,Furto de celular,7,SEJUSP-AC
 2026,1200401,Rio Branco,Belo Jardim I,Furto de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Belo Jardim I,Homicídio doloso,6,SEJUSP-AC
 2026,1200401,Rio Branco,Belo Jardim I,Roubo de celular,37,SEJUSP-AC
 2026,1200401,Rio Branco,Belo Jardim I,Roubo de veículo,25,SEJUSP-AC
+2026,1200401,Rio Branco,Belo Jardim I,Violência doméstica contra a mulher,87,SEJUSP-AC
 2026,1200401,Rio Branco,Belo Jardim II,Furto,22,SEJUSP-AC
 2026,1200401,Rio Branco,Belo Jardim II,Furto de celular,4,SEJUSP-AC
+2026,1200401,Rio Branco,Belo Jardim II,Homicídio doloso,3,SEJUSP-AC
 2026,1200401,Rio Branco,Belo Jardim II,Roubo de celular,14,SEJUSP-AC
 2026,1200401,Rio Branco,Belo Jardim II,Roubo de veículo,11,SEJUSP-AC
+2026,1200401,Rio Branco,Belo Jardim II,Violência doméstica contra a mulher,38,SEJUSP-AC
 2026,1200401,Rio Branco,Benfica,Furto,8,SEJUSP-AC
 2026,1200401,Rio Branco,Benfica,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Benfica,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Benfica,Roubo de celular,5,SEJUSP-AC
 2026,1200401,Rio Branco,Benfica,Roubo de veículo,4,SEJUSP-AC
+2026,1200401,Rio Branco,Benfica,Violência doméstica contra a mulher,35,SEJUSP-AC
 2026,1200401,Rio Branco,Boa Esperança,Furto,3,SEJUSP-AC
+2026,1200401,Rio Branco,Boa Esperança,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Boa União,Furto,19,SEJUSP-AC
 2026,1200401,Rio Branco,Boa União,Furto de celular,6,SEJUSP-AC
 2026,1200401,Rio Branco,Boa União,Furto de veículo,4,SEJUSP-AC
 2026,1200401,Rio Branco,Boa União,Roubo de celular,6,SEJUSP-AC
 2026,1200401,Rio Branco,Boa União,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Boa União,Violência doméstica contra a mulher,35,SEJUSP-AC
 2026,1200401,Rio Branco,Boa Vista,Furto,5,SEJUSP-AC
 2026,1200401,Rio Branco,Boa Vista,Furto de celular,2,SEJUSP-AC
+2026,1200401,Rio Branco,Boa Vista,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200401,Rio Branco,Bosque,Furto,317,SEJUSP-AC
 2026,1200401,Rio Branco,Bosque,Furto de celular,54,SEJUSP-AC
 2026,1200401,Rio Branco,Bosque,Furto de veículo,19,SEJUSP-AC
 2026,1200401,Rio Branco,Bosque,Roubo de celular,79,SEJUSP-AC
 2026,1200401,Rio Branco,Bosque,Roubo de veículo,16,SEJUSP-AC
+2026,1200401,Rio Branco,Bosque,Violência doméstica contra a mulher,94,SEJUSP-AC
 2026,1200401,Rio Branco,Cadeia Velha,Furto,78,SEJUSP-AC
 2026,1200401,Rio Branco,Cadeia Velha,Furto de celular,10,SEJUSP-AC
 2026,1200401,Rio Branco,Cadeia Velha,Furto de veículo,3,SEJUSP-AC
+2026,1200401,Rio Branco,Cadeia Velha,Homicídio doloso,2,SEJUSP-AC
 2026,1200401,Rio Branco,Cadeia Velha,Roubo de celular,9,SEJUSP-AC
 2026,1200401,Rio Branco,Cadeia Velha,Roubo de veículo,4,SEJUSP-AC
+2026,1200401,Rio Branco,Cadeia Velha,Violência doméstica contra a mulher,30,SEJUSP-AC
 2026,1200401,Rio Branco,Caladinho,Furto,2,SEJUSP-AC
 2026,1200401,Rio Branco,Caladinho,Furto de veículo,2,SEJUSP-AC
 2026,1200401,Rio Branco,Caladinho,Roubo de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Caladinho,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Caladinho,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Calafate,Furto,36,SEJUSP-AC
 2026,1200401,Rio Branco,Calafate,Furto de celular,12,SEJUSP-AC
 2026,1200401,Rio Branco,Calafate,Furto de veículo,7,SEJUSP-AC
+2026,1200401,Rio Branco,Calafate,Homicídio doloso,1,SEJUSP-AC
 2026,1200401,Rio Branco,Calafate,Roubo de celular,16,SEJUSP-AC
 2026,1200401,Rio Branco,Calafate,Roubo de veículo,4,SEJUSP-AC
+2026,1200401,Rio Branco,Calafate,Violência doméstica contra a mulher,61,SEJUSP-AC
 2026,1200401,Rio Branco,Campus Da Univers.Fed. Do Acre,Furto,2,SEJUSP-AC
 2026,1200401,Rio Branco,Campus Da Univers.Fed. Do Acre,Roubo de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Canaã,Furto,24,SEJUSP-AC
@@ -641,36 +945,47 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,1200401,Rio Branco,Canaã,Furto de veículo,4,SEJUSP-AC
 2026,1200401,Rio Branco,Canaã,Roubo de celular,29,SEJUSP-AC
 2026,1200401,Rio Branco,Canaã,Roubo de veículo,17,SEJUSP-AC
+2026,1200401,Rio Branco,Canaã,Violência doméstica contra a mulher,34,SEJUSP-AC
 2026,1200401,Rio Branco,Capoeira,Furto,32,SEJUSP-AC
 2026,1200401,Rio Branco,Capoeira,Furto de celular,6,SEJUSP-AC
 2026,1200401,Rio Branco,Capoeira,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Capoeira,Roubo de celular,5,SEJUSP-AC
 2026,1200401,Rio Branco,Capoeira,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Capoeira,Violência doméstica contra a mulher,8,SEJUSP-AC
 2026,1200401,Rio Branco,Casa Nova,Furto,2,SEJUSP-AC
+2026,1200401,Rio Branco,Casa Nova,Homicídio doloso,1,SEJUSP-AC
+2026,1200401,Rio Branco,Casa Nova,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200401,Rio Branco,Castelo Branco,Furto,17,SEJUSP-AC
 2026,1200401,Rio Branco,Castelo Branco,Furto de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Castelo Branco,Furto de veículo,2,SEJUSP-AC
 2026,1200401,Rio Branco,Castelo Branco,Roubo de celular,4,SEJUSP-AC
 2026,1200401,Rio Branco,Castelo Branco,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Castelo Branco,Violência doméstica contra a mulher,14,SEJUSP-AC
 2026,1200401,Rio Branco,Centro,Furto,424,SEJUSP-AC
 2026,1200401,Rio Branco,Centro,Furto de celular,105,SEJUSP-AC
 2026,1200401,Rio Branco,Centro,Furto de veículo,26,SEJUSP-AC
+2026,1200401,Rio Branco,Centro,Homicídio doloso,4,SEJUSP-AC
 2026,1200401,Rio Branco,Centro,Roubo de celular,88,SEJUSP-AC
 2026,1200401,Rio Branco,Centro,Roubo de veículo,7,SEJUSP-AC
+2026,1200401,Rio Branco,Centro,Violência doméstica contra a mulher,45,SEJUSP-AC
 2026,1200401,Rio Branco,Cerâmica,Furto,27,SEJUSP-AC
 2026,1200401,Rio Branco,Cerâmica,Furto de celular,6,SEJUSP-AC
 2026,1200401,Rio Branco,Cerâmica,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Cerâmica,Roubo de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Cerâmica,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Cerâmica,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200401,Rio Branco,Chico Mendes,Furto,20,SEJUSP-AC
 2026,1200401,Rio Branco,Chico Mendes,Furto de celular,6,SEJUSP-AC
 2026,1200401,Rio Branco,Chico Mendes,Furto de veículo,4,SEJUSP-AC
+2026,1200401,Rio Branco,Chico Mendes,Homicídio doloso,1,SEJUSP-AC
 2026,1200401,Rio Branco,Chico Mendes,Roubo de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Chico Mendes,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Chico Mendes,Violência doméstica contra a mulher,54,SEJUSP-AC
 2026,1200401,Rio Branco,Chácara Ipê,Furto,12,SEJUSP-AC
 2026,1200401,Rio Branco,Chácara Ipê,Furto de celular,5,SEJUSP-AC
 2026,1200401,Rio Branco,Chácara Ipê,Roubo de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Chácara Ipê,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Chácara Ipê,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200401,Rio Branco,Cidade Do Povo,Furto,43,SEJUSP-AC
 2026,1200401,Rio Branco,Cidade Do Povo,Furto de celular,6,SEJUSP-AC
 2026,1200401,Rio Branco,Cidade Do Povo,Furto de veículo,4,SEJUSP-AC
@@ -679,106 +994,139 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,1200401,Rio Branco,Cidade Nova,Furto,13,SEJUSP-AC
 2026,1200401,Rio Branco,Cidade Nova,Furto de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Cidade Nova,Furto de veículo,5,SEJUSP-AC
+2026,1200401,Rio Branco,Cidade Nova,Homicídio doloso,3,SEJUSP-AC
 2026,1200401,Rio Branco,Cidade Nova,Roubo de celular,14,SEJUSP-AC
 2026,1200401,Rio Branco,Cidade Nova,Roubo de veículo,4,SEJUSP-AC
+2026,1200401,Rio Branco,Cidade Nova,Violência doméstica contra a mulher,42,SEJUSP-AC
+2026,1200401,Rio Branco,Cidade do Povo,Homicídio doloso,7,SEJUSP-AC
+2026,1200401,Rio Branco,Cidade do Povo,Violência doméstica contra a mulher,78,SEJUSP-AC
 2026,1200401,Rio Branco,Comara,Furto,7,SEJUSP-AC
 2026,1200401,Rio Branco,Comara,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Comara,Furto de veículo,2,SEJUSP-AC
 2026,1200401,Rio Branco,Comara,Roubo de celular,6,SEJUSP-AC
 2026,1200401,Rio Branco,Comara,Roubo de veículo,4,SEJUSP-AC
+2026,1200401,Rio Branco,Comara,Violência doméstica contra a mulher,8,SEJUSP-AC
 2026,1200401,Rio Branco,Conj.Esperança III,Furto,3,SEJUSP-AC
 2026,1200401,Rio Branco,Conj.Esperança III,Roubo de celular,2,SEJUSP-AC
+2026,1200401,Rio Branco,Conj.Esperança III,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200401,Rio Branco,Conjunto Bela Vista,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Conjunto Rui Lino,Furto,4,SEJUSP-AC
+2026,1200401,Rio Branco,Conjunto Rui Lino,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Conjunto Tucumã,Furto,14,SEJUSP-AC
 2026,1200401,Rio Branco,Conjunto Tucumã,Furto de celular,4,SEJUSP-AC
 2026,1200401,Rio Branco,Conjunto Tucumã,Roubo de celular,2,SEJUSP-AC
+2026,1200401,Rio Branco,Conquista,Feminicídio,1,SEJUSP-AC
 2026,1200401,Rio Branco,Conquista,Furto,33,SEJUSP-AC
 2026,1200401,Rio Branco,Conquista,Furto de celular,10,SEJUSP-AC
 2026,1200401,Rio Branco,Conquista,Furto de veículo,4,SEJUSP-AC
 2026,1200401,Rio Branco,Conquista,Roubo de celular,16,SEJUSP-AC
 2026,1200401,Rio Branco,Conquista,Roubo de veículo,6,SEJUSP-AC
+2026,1200401,Rio Branco,Conquista,Violência doméstica contra a mulher,73,SEJUSP-AC
 2026,1200401,Rio Branco,Corrente,Furto,6,SEJUSP-AC
 2026,1200401,Rio Branco,Corrente,Furto de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Corrente,Roubo de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Corrente,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Corrente,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200401,Rio Branco,Custodio Freire,Furto,8,SEJUSP-AC
 2026,1200401,Rio Branco,Custodio Freire,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Custodio Freire,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Custodio Freire,Roubo de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Custodio Freire,Roubo de veículo,3,SEJUSP-AC
+2026,1200401,Rio Branco,Custodio Freire,Violência doméstica contra a mulher,5,SEJUSP-AC
 2026,1200401,Rio Branco,Da Paz,Furto,16,SEJUSP-AC
 2026,1200401,Rio Branco,Da Paz,Furto de celular,6,SEJUSP-AC
 2026,1200401,Rio Branco,Da Paz,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Da Paz,Roubo de celular,6,SEJUSP-AC
 2026,1200401,Rio Branco,Da Paz,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Da Paz,Violência doméstica contra a mulher,33,SEJUSP-AC
 2026,1200401,Rio Branco,Defesa Civil,Furto,14,SEJUSP-AC
 2026,1200401,Rio Branco,Defesa Civil,Furto de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Defesa Civil,Roubo de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Defesa Civil,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Defesa Civil,Violência doméstica contra a mulher,20,SEJUSP-AC
 2026,1200401,Rio Branco,Distrito Industrial I,Furto,44,SEJUSP-AC
 2026,1200401,Rio Branco,Distrito Industrial I,Furto de celular,16,SEJUSP-AC
 2026,1200401,Rio Branco,Distrito Industrial I,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Distrito Industrial I,Roubo de celular,11,SEJUSP-AC
 2026,1200401,Rio Branco,Distrito Industrial I,Roubo de veículo,4,SEJUSP-AC
+2026,1200401,Rio Branco,Distrito Industrial I,Violência doméstica contra a mulher,21,SEJUSP-AC
 2026,1200401,Rio Branco,Distrito Industrial II,Furto,5,SEJUSP-AC
 2026,1200401,Rio Branco,Distrito Industrial II,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Distrito Industrial II,Roubo de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Distrito Industrial II,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Distrito Industrial II,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200401,Rio Branco,Doca Furtado,Furto,14,SEJUSP-AC
 2026,1200401,Rio Branco,Doca Furtado,Furto de celular,5,SEJUSP-AC
 2026,1200401,Rio Branco,Doca Furtado,Furto de veículo,2,SEJUSP-AC
 2026,1200401,Rio Branco,Doca Furtado,Roubo de celular,2,SEJUSP-AC
+2026,1200401,Rio Branco,Doca Furtado,Violência doméstica contra a mulher,7,SEJUSP-AC
 2026,1200401,Rio Branco,Dom Giocondo,Furto,43,SEJUSP-AC
 2026,1200401,Rio Branco,Dom Giocondo,Furto de celular,9,SEJUSP-AC
 2026,1200401,Rio Branco,Dom Giocondo,Furto de veículo,2,SEJUSP-AC
 2026,1200401,Rio Branco,Dom Giocondo,Roubo de celular,13,SEJUSP-AC
 2026,1200401,Rio Branco,Dom Giocondo,Roubo de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Dom Giocondo,Violência doméstica contra a mulher,6,SEJUSP-AC
 2026,1200401,Rio Branco,Dos Engenheiros,Furto,1,SEJUSP-AC
+2026,1200401,Rio Branco,Dos Engenheiros,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200401,Rio Branco,Dá Glória,Morte por intervenção policial,1,SEJUSP-AC
+2026,1200401,Rio Branco,El Dourado,Homicídio doloso,2,SEJUSP-AC
 2026,1200401,Rio Branco,Eldorado,Furto,23,SEJUSP-AC
 2026,1200401,Rio Branco,Eldorado,Furto de celular,8,SEJUSP-AC
 2026,1200401,Rio Branco,Eldorado,Furto de veículo,3,SEJUSP-AC
 2026,1200401,Rio Branco,Eldorado,Roubo de celular,4,SEJUSP-AC
 2026,1200401,Rio Branco,Eldorado,Roubo de veículo,6,SEJUSP-AC
+2026,1200401,Rio Branco,Eldorado,Violência doméstica contra a mulher,50,SEJUSP-AC
 2026,1200401,Rio Branco,Esperança,Furto,30,SEJUSP-AC
 2026,1200401,Rio Branco,Esperança,Furto de celular,9,SEJUSP-AC
 2026,1200401,Rio Branco,Esperança,Furto de veículo,5,SEJUSP-AC
+2026,1200401,Rio Branco,Esperança,Homicídio doloso,1,SEJUSP-AC
 2026,1200401,Rio Branco,Esperança,Roubo de celular,12,SEJUSP-AC
 2026,1200401,Rio Branco,Esperança,Roubo de veículo,4,SEJUSP-AC
+2026,1200401,Rio Branco,Esperança,Violência doméstica contra a mulher,42,SEJUSP-AC
 2026,1200401,Rio Branco,Estação Experimental,Furto,86,SEJUSP-AC
 2026,1200401,Rio Branco,Estação Experimental,Furto de celular,15,SEJUSP-AC
 2026,1200401,Rio Branco,Estação Experimental,Furto de veículo,6,SEJUSP-AC
 2026,1200401,Rio Branco,Estação Experimental,Roubo de celular,15,SEJUSP-AC
 2026,1200401,Rio Branco,Estação Experimental,Roubo de veículo,4,SEJUSP-AC
+2026,1200401,Rio Branco,Estação Experimental,Violência doméstica contra a mulher,41,SEJUSP-AC
 2026,1200401,Rio Branco,Flor De Maio,Furto,9,SEJUSP-AC
+2026,1200401,Rio Branco,Flor de Maio,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200401,Rio Branco,Floresta,Furto,61,SEJUSP-AC
 2026,1200401,Rio Branco,Floresta,Furto de celular,9,SEJUSP-AC
 2026,1200401,Rio Branco,Floresta,Furto de veículo,4,SEJUSP-AC
 2026,1200401,Rio Branco,Floresta,Roubo de celular,15,SEJUSP-AC
 2026,1200401,Rio Branco,Floresta,Roubo de veículo,8,SEJUSP-AC
+2026,1200401,Rio Branco,Floresta,Violência doméstica contra a mulher,46,SEJUSP-AC
 2026,1200401,Rio Branco,Floresta Sul,Furto,117,SEJUSP-AC
 2026,1200401,Rio Branco,Floresta Sul,Furto de celular,20,SEJUSP-AC
 2026,1200401,Rio Branco,Floresta Sul,Furto de veículo,17,SEJUSP-AC
 2026,1200401,Rio Branco,Floresta Sul,Roubo de celular,14,SEJUSP-AC
 2026,1200401,Rio Branco,Floresta Sul,Roubo de veículo,7,SEJUSP-AC
+2026,1200401,Rio Branco,Floresta Sul,Violência doméstica contra a mulher,54,SEJUSP-AC
 2026,1200401,Rio Branco,Geraldo Fleming,Furto,3,SEJUSP-AC
 2026,1200401,Rio Branco,Geraldo Fleming,Roubo de celular,5,SEJUSP-AC
 2026,1200401,Rio Branco,Geraldo Fleming,Roubo de veículo,3,SEJUSP-AC
+2026,1200401,Rio Branco,Geraldo Fleming,Violência doméstica contra a mulher,6,SEJUSP-AC
 2026,1200401,Rio Branco,Glória,Furto,15,SEJUSP-AC
 2026,1200401,Rio Branco,Glória,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Glória,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Glória,Roubo de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Glória,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Glória,Violência doméstica contra a mulher,15,SEJUSP-AC
 2026,1200401,Rio Branco,Guiomard Santos,Furto,8,SEJUSP-AC
 2026,1200401,Rio Branco,Guiomard Santos,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Guiomard Santos,Roubo de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Guiomard Santos,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Guiomard Santos,Violência doméstica contra a mulher,5,SEJUSP-AC
 2026,1200401,Rio Branco,Habitar Brasil,Furto,2,SEJUSP-AC
 2026,1200401,Rio Branco,Habitar Brasil,Furto de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Habitar Brasil,Violência doméstica contra a mulher,8,SEJUSP-AC
 2026,1200401,Rio Branco,Habitasa,Furto,23,SEJUSP-AC
 2026,1200401,Rio Branco,Habitasa,Furto de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Habitasa,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Habitasa,Roubo de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Habitasa,Roubo de veículo,4,SEJUSP-AC
+2026,1200401,Rio Branco,Habitasa,Violência doméstica contra a mulher,16,SEJUSP-AC
 2026,1200401,Rio Branco,Horto Florestal,Furto,5,SEJUSP-AC
 2026,1200401,Rio Branco,Horto Florestal,Furto de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Horto Florestal,Roubo de celular,1,SEJUSP-AC
@@ -787,31 +1135,38 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,1200401,Rio Branco,Ilson Ribeiro,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Ilson Ribeiro,Roubo de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Ilson Ribeiro,Roubo de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Ilson Ribeiro,Violência doméstica contra a mulher,26,SEJUSP-AC
 2026,1200401,Rio Branco,Ipase,Furto,29,SEJUSP-AC
 2026,1200401,Rio Branco,Ipase,Furto de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Ipase,Furto de veículo,3,SEJUSP-AC
 2026,1200401,Rio Branco,Ipase,Roubo de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Ipase,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200401,Rio Branco,Irineu Serra,Furto,8,SEJUSP-AC
 2026,1200401,Rio Branco,Irineu Serra,Furto de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Irineu Serra,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Irineu Serra,Roubo de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Irineu Serra,Violência doméstica contra a mulher,5,SEJUSP-AC
 2026,1200401,Rio Branco,Isaura Parente,Furto,80,SEJUSP-AC
 2026,1200401,Rio Branco,Isaura Parente,Furto de celular,6,SEJUSP-AC
 2026,1200401,Rio Branco,Isaura Parente,Furto de veículo,8,SEJUSP-AC
 2026,1200401,Rio Branco,Isaura Parente,Roubo de celular,4,SEJUSP-AC
 2026,1200401,Rio Branco,Isaura Parente,Roubo de veículo,4,SEJUSP-AC
+2026,1200401,Rio Branco,Isaura Parente,Violência doméstica contra a mulher,22,SEJUSP-AC
 2026,1200401,Rio Branco,Ivete Vargas,Furto,56,SEJUSP-AC
 2026,1200401,Rio Branco,Ivete Vargas,Furto de celular,10,SEJUSP-AC
 2026,1200401,Rio Branco,Ivete Vargas,Furto de veículo,4,SEJUSP-AC
 2026,1200401,Rio Branco,Ivete Vargas,Roubo de celular,7,SEJUSP-AC
 2026,1200401,Rio Branco,Ivete Vargas,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Ivete Vargas,Violência doméstica contra a mulher,21,SEJUSP-AC
 2026,1200401,Rio Branco,Jarbas Passarinho,Furto,3,SEJUSP-AC
 2026,1200401,Rio Branco,Jarbas Passarinho,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Jarbas Passarinho,Roubo de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Jarbas Passarinho,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Jarbas Passarinho,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim América,Furto,6,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim América,Roubo de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim América,Roubo de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Jardim América,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim Brasil,Furto,1,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim De Alah,Furto,40,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim De Alah,Furto de celular,3,SEJUSP-AC
@@ -821,86 +1176,113 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,1200401,Rio Branco,Jardim Europa,Furto de veículo,2,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim Europa,Roubo de celular,4,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim Europa,Roubo de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Jardim Europa,Violência doméstica contra a mulher,12,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim Manoel Julião,Furto,13,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim Manoel Julião,Furto de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Jardim Manoel Julião,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim Nazle,Furto,15,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim Nazle,Furto de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim Nazle,Furto de veículo,2,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim Nazle,Roubo de celular,5,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim Nazle,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Jardim Nazle,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim Primavera,Furto,31,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim Primavera,Furto de celular,18,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim Primavera,Furto de veículo,3,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim Primavera,Roubo de celular,4,SEJUSP-AC
+2026,1200401,Rio Branco,Jardim Primavera,Violência doméstica contra a mulher,18,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim São Francisco,Furto,1,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim São Francisco,Roubo de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Jardim São Francisco,Violência doméstica contra a mulher,15,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim Tropical,Furto,11,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim Tropical,Furto de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Jardim Tropical,Roubo de celular,6,SEJUSP-AC
+2026,1200401,Rio Branco,Jardim Tropical,Violência doméstica contra a mulher,7,SEJUSP-AC
+2026,1200401,Rio Branco,Jardim de Alah,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200401,Rio Branco,Jequitibá,Furto,5,SEJUSP-AC
 2026,1200401,Rio Branco,Jequitibá,Furto de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Jequitibá,Furto de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Jequitibá,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200401,Rio Branco,Joafra,Furto,2,SEJUSP-AC
 2026,1200401,Rio Branco,Joafra,Furto de celular,3,SEJUSP-AC
+2026,1200401,Rio Branco,Joafra,Homicídio doloso,1,SEJUSP-AC
 2026,1200401,Rio Branco,Joafra,Roubo de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Joafra,Violência doméstica contra a mulher,15,SEJUSP-AC
 2026,1200401,Rio Branco,Jorge Lavocat,Furto,9,SEJUSP-AC
 2026,1200401,Rio Branco,Jorge Lavocat,Furto de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Jorge Lavocat,Furto de veículo,2,SEJUSP-AC
 2026,1200401,Rio Branco,Jorge Lavocat,Roubo de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Jorge Lavocat,Violência doméstica contra a mulher,44,SEJUSP-AC
 2026,1200401,Rio Branco,José Augusto,Furto,9,SEJUSP-AC
 2026,1200401,Rio Branco,José Augusto,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,José Augusto,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,José Augusto,Roubo de celular,4,SEJUSP-AC
+2026,1200401,Rio Branco,José Augusto,Violência doméstica contra a mulher,4,SEJUSP-AC
 2026,1200401,Rio Branco,João Eduardo I,Furto,28,SEJUSP-AC
 2026,1200401,Rio Branco,João Eduardo I,Furto de celular,9,SEJUSP-AC
 2026,1200401,Rio Branco,João Eduardo I,Furto de veículo,3,SEJUSP-AC
 2026,1200401,Rio Branco,João Eduardo I,Roubo de celular,6,SEJUSP-AC
 2026,1200401,Rio Branco,João Eduardo I,Roubo de veículo,3,SEJUSP-AC
+2026,1200401,Rio Branco,João Eduardo I,Violência doméstica contra a mulher,40,SEJUSP-AC
 2026,1200401,Rio Branco,João Eduardo II,Furto,19,SEJUSP-AC
 2026,1200401,Rio Branco,João Eduardo II,Furto de celular,9,SEJUSP-AC
 2026,1200401,Rio Branco,João Eduardo II,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,João Eduardo II,Roubo de celular,5,SEJUSP-AC
+2026,1200401,Rio Branco,João Eduardo II,Violência doméstica contra a mulher,25,SEJUSP-AC
 2026,1200401,Rio Branco,João Paulo II,Furto,4,SEJUSP-AC
 2026,1200401,Rio Branco,João Paulo II,Furto de veículo,2,SEJUSP-AC
 2026,1200401,Rio Branco,João Paulo II,Roubo de celular,2,SEJUSP-AC
+2026,1200401,Rio Branco,João Paulo II,Violência doméstica contra a mulher,33,SEJUSP-AC
 2026,1200401,Rio Branco,LBA Vila Betel,Furto,25,SEJUSP-AC
 2026,1200401,Rio Branco,LBA Vila Betel,Furto de celular,5,SEJUSP-AC
 2026,1200401,Rio Branco,LBA Vila Betel,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,LBA Vila Betel,Roubo de celular,9,SEJUSP-AC
 2026,1200401,Rio Branco,LBA Vila Betel,Roubo de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,LBA Vila Betel,Violência doméstica contra a mulher,45,SEJUSP-AC
 2026,1200401,Rio Branco,Laélia Alcântara,Furto,1,SEJUSP-AC
 2026,1200401,Rio Branco,Laélia Alcântara,Roubo de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Laélia Alcântara,Violência doméstica contra a mulher,11,SEJUSP-AC
+2026,1200401,Rio Branco,Lba Vila Betel,Homicídio doloso,1,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Bom Sucesso,Furto,10,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Bom Sucesso,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Bom Sucesso,Furto de veículo,2,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Bom Sucesso,Roubo de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Bom Sucesso,Roubo de veículo,3,SEJUSP-AC
+2026,1200401,Rio Branco,Loteamento Bom Sucesso,Violência doméstica contra a mulher,9,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Isaura Parente,Furto,2,SEJUSP-AC
+2026,1200401,Rio Branco,Loteamento Isaura Parente,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Jaguar,Furto,1,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Jaguar,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Loteamento Jaguar,Violência doméstica contra a mulher,12,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Joafra,Furto,3,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Joafra,Furto de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Novo Horizonte,Furto,4,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Novo Horizonte,Roubo de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Loteamento Novo Horizonte,Violência doméstica contra a mulher,7,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Praia Do Amapá,Furto,32,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Praia Do Amapá,Furto de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Praia Do Amapá,Furto de veículo,2,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Praia Do Amapá,Roubo de celular,10,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Praia Do Amapá,Roubo de veículo,4,SEJUSP-AC
+2026,1200401,Rio Branco,Loteamento Praia do Amapá,Violência doméstica contra a mulher,23,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Santa Luzia,Furto,8,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Santa Luzia,Furto de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Santa Luzia,Furto de veículo,2,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Santa Luzia,Roubo de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Santa Luzia,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Loteamento Santa Luzia,Violência doméstica contra a mulher,23,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Santo Afonso,Furto,18,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Santo Afonso,Furto de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Santo Afonso,Furto de veículo,4,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Santo Afonso,Roubo de celular,7,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Santo Afonso,Roubo de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Loteamento Santo Afonso,Violência doméstica contra a mulher,12,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Santo Antonio,Furto,1,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Santo Antonio,Furto de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Loteamento Santo Antonio,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Vila Maria,Roubo de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Vila Maria,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Loteamento Vila Maria,Violência doméstica contra a mulher,4,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Village Maciel,Furto,11,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Village Maciel,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Loteamento Village Maciel,Roubo de celular,1,SEJUSP-AC
@@ -909,47 +1291,60 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,1200401,Rio Branco,Manoel Julião,Furto de veículo,5,SEJUSP-AC
 2026,1200401,Rio Branco,Manoel Julião,Roubo de celular,11,SEJUSP-AC
 2026,1200401,Rio Branco,Manoel Julião,Roubo de veículo,4,SEJUSP-AC
+2026,1200401,Rio Branco,Manoel Julião,Violência doméstica contra a mulher,34,SEJUSP-AC
 2026,1200401,Rio Branco,Mariana,Furto,8,SEJUSP-AC
 2026,1200401,Rio Branco,Mariana,Furto de celular,2,SEJUSP-AC
+2026,1200401,Rio Branco,Mariana,Violência doméstica contra a mulher,7,SEJUSP-AC
 2026,1200401,Rio Branco,Mascarenhas De Morais,Furto,18,SEJUSP-AC
 2026,1200401,Rio Branco,Mascarenhas De Morais,Furto de celular,4,SEJUSP-AC
 2026,1200401,Rio Branco,Mascarenhas De Morais,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Mascarenhas De Morais,Roubo de celular,6,SEJUSP-AC
+2026,1200401,Rio Branco,Mascarenhas de Morais,Violência doméstica contra a mulher,8,SEJUSP-AC
 2026,1200401,Rio Branco,Mocinha Magalhães,Furto,13,SEJUSP-AC
 2026,1200401,Rio Branco,Mocinha Magalhães,Furto de celular,7,SEJUSP-AC
 2026,1200401,Rio Branco,Mocinha Magalhães,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Mocinha Magalhães,Roubo de celular,4,SEJUSP-AC
 2026,1200401,Rio Branco,Mocinha Magalhães,Roubo de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Mocinha Magalhães,Violência doméstica contra a mulher,49,SEJUSP-AC
 2026,1200401,Rio Branco,Montanhês,Furto,26,SEJUSP-AC
 2026,1200401,Rio Branco,Montanhês,Furto de celular,8,SEJUSP-AC
 2026,1200401,Rio Branco,Montanhês,Furto de veículo,3,SEJUSP-AC
 2026,1200401,Rio Branco,Montanhês,Roubo de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Montanhês,Roubo de veículo,3,SEJUSP-AC
+2026,1200401,Rio Branco,Montanhês,Violência doméstica contra a mulher,69,SEJUSP-AC
 2026,1200401,Rio Branco,Morada Do Sol,Furto,33,SEJUSP-AC
 2026,1200401,Rio Branco,Morada Do Sol,Furto de celular,4,SEJUSP-AC
 2026,1200401,Rio Branco,Morada Do Sol,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Morada Do Sol,Roubo de celular,10,SEJUSP-AC
 2026,1200401,Rio Branco,Morada Do Sol,Roubo de veículo,5,SEJUSP-AC
+2026,1200401,Rio Branco,Morada do Sol,Violência doméstica contra a mulher,29,SEJUSP-AC
 2026,1200401,Rio Branco,Nova Esperança,Furto,75,SEJUSP-AC
 2026,1200401,Rio Branco,Nova Esperança,Furto de celular,10,SEJUSP-AC
 2026,1200401,Rio Branco,Nova Esperança,Furto de veículo,4,SEJUSP-AC
 2026,1200401,Rio Branco,Nova Esperança,Roubo de celular,13,SEJUSP-AC
 2026,1200401,Rio Branco,Nova Esperança,Roubo de veículo,6,SEJUSP-AC
+2026,1200401,Rio Branco,Nova Esperança,Violência doméstica contra a mulher,47,SEJUSP-AC
+2026,1200401,Rio Branco,Nova Esperança (Fragmento),Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Nova Estação,Furto,18,SEJUSP-AC
 2026,1200401,Rio Branco,Nova Estação,Furto de celular,7,SEJUSP-AC
 2026,1200401,Rio Branco,Nova Estação,Furto de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Nova Estação,Morte por intervenção policial,1,SEJUSP-AC
 2026,1200401,Rio Branco,Nova Estação,Roubo de celular,5,SEJUSP-AC
 2026,1200401,Rio Branco,Nova Estação,Roubo de veículo,9,SEJUSP-AC
+2026,1200401,Rio Branco,Nova Estação,Violência doméstica contra a mulher,27,SEJUSP-AC
 2026,1200401,Rio Branco,Novo Calafate,Furto,7,SEJUSP-AC
 2026,1200401,Rio Branco,Novo Calafate,Furto de celular,2,SEJUSP-AC
+2026,1200401,Rio Branco,Novo Calafate,Violência doméstica contra a mulher,14,SEJUSP-AC
 2026,1200401,Rio Branco,Novo Eldorado,Furto,3,SEJUSP-AC
 2026,1200401,Rio Branco,Novo Eldorado,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Novo Eldorado,Roubo de celular,2,SEJUSP-AC
+2026,1200401,Rio Branco,Novo Eldorado,Violência doméstica contra a mulher,4,SEJUSP-AC
 2026,1200401,Rio Branco,Novo Horizonte,Furto,14,SEJUSP-AC
 2026,1200401,Rio Branco,Novo Horizonte,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Novo Horizonte,Furto de veículo,2,SEJUSP-AC
 2026,1200401,Rio Branco,Novo Horizonte,Roubo de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Novo Horizonte,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Novo Horizonte,Violência doméstica contra a mulher,25,SEJUSP-AC
 2026,1200401,Rio Branco,Não se aplica,Furto,28,SEJUSP-AC
 2026,1200401,Rio Branco,Não se aplica,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Não se aplica,Furto de veículo,4,SEJUSP-AC
@@ -960,21 +1355,27 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,1200401,Rio Branco,Oscar Passos,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Oscar Passos,Roubo de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Oscar Passos,Roubo de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Oscar Passos,Violência doméstica contra a mulher,9,SEJUSP-AC
 2026,1200401,Rio Branco,Ouricuri,Furto,10,SEJUSP-AC
 2026,1200401,Rio Branco,Ouricuri,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Ouricuri,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Ouricuri,Roubo de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Ouricuri,Violência doméstica contra a mulher,16,SEJUSP-AC
 2026,1200401,Rio Branco,Palheral,Furto,15,SEJUSP-AC
 2026,1200401,Rio Branco,Palheral,Furto de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Palheral,Furto de veículo,3,SEJUSP-AC
 2026,1200401,Rio Branco,Palheral,Roubo de celular,3,SEJUSP-AC
+2026,1200401,Rio Branco,Palheral,Violência doméstica contra a mulher,21,SEJUSP-AC
 2026,1200401,Rio Branco,Panorama,Furto,3,SEJUSP-AC
+2026,1200401,Rio Branco,Panorama,Homicídio doloso,1,SEJUSP-AC
 2026,1200401,Rio Branco,Panorama,Roubo de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Panorama,Roubo de veículo,3,SEJUSP-AC
+2026,1200401,Rio Branco,Panorama,Violência doméstica contra a mulher,7,SEJUSP-AC
 2026,1200401,Rio Branco,Papoco,Furto,13,SEJUSP-AC
 2026,1200401,Rio Branco,Papoco,Furto de celular,5,SEJUSP-AC
 2026,1200401,Rio Branco,Papoco,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Papoco,Roubo de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Papoco,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Parque Das Palmeiras,Furto,3,SEJUSP-AC
 2026,1200401,Rio Branco,Parque Das Palmeiras,Roubo de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Parque Das Palmeiras,Roubo de veículo,1,SEJUSP-AC
@@ -983,150 +1384,212 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,1200401,Rio Branco,Parque Dos Sabiás,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Parque Dos Sabiás,Roubo de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Parque Dos Sabiás,Roubo de veículo,3,SEJUSP-AC
+2026,1200401,Rio Branco,Parque das Palmeiras,Violência doméstica contra a mulher,10,SEJUSP-AC
+2026,1200401,Rio Branco,Parque dos Sabiás,Violência doméstica contra a mulher,17,SEJUSP-AC
 2026,1200401,Rio Branco,Paulo C De Oliveira,Furto,4,SEJUSP-AC
+2026,1200401,Rio Branco,Paulo C de Oliveira,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200401,Rio Branco,Paz,Furto,1,SEJUSP-AC
 2026,1200401,Rio Branco,Paz,Furto de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Paz,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Pedro Roseno,Furto,9,SEJUSP-AC
 2026,1200401,Rio Branco,Pedro Roseno,Furto de celular,4,SEJUSP-AC
 2026,1200401,Rio Branco,Pedro Roseno,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Pedro Roseno,Roubo de celular,2,SEJUSP-AC
+2026,1200401,Rio Branco,Pedro Roseno,Violência doméstica contra a mulher,4,SEJUSP-AC
 2026,1200401,Rio Branco,Petrópolis,Furto,3,SEJUSP-AC
 2026,1200401,Rio Branco,Pista,Furto,21,SEJUSP-AC
 2026,1200401,Rio Branco,Pista,Furto de celular,6,SEJUSP-AC
 2026,1200401,Rio Branco,Pista,Furto de veículo,2,SEJUSP-AC
 2026,1200401,Rio Branco,Pista,Roubo de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Pista,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Pista,Violência doméstica contra a mulher,18,SEJUSP-AC
 2026,1200401,Rio Branco,Placas,Furto,38,SEJUSP-AC
 2026,1200401,Rio Branco,Placas,Furto de celular,8,SEJUSP-AC
 2026,1200401,Rio Branco,Placas,Furto de veículo,5,SEJUSP-AC
 2026,1200401,Rio Branco,Placas,Roubo de celular,4,SEJUSP-AC
 2026,1200401,Rio Branco,Placas,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Placas,Violência doméstica contra a mulher,32,SEJUSP-AC
 2026,1200401,Rio Branco,Plácido De Castro,Furto,12,SEJUSP-AC
 2026,1200401,Rio Branco,Plácido De Castro,Furto de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Plácido De Castro,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Plácido De Castro,Roubo de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Plácido De Castro,Roubo de veículo,3,SEJUSP-AC
+2026,1200401,Rio Branco,Plácido de Castro,Homicídio doloso,1,SEJUSP-AC
+2026,1200401,Rio Branco,Plácido de Castro,Violência doméstica contra a mulher,35,SEJUSP-AC
 2026,1200401,Rio Branco,Portal Da Amazônia,Furto,33,SEJUSP-AC
 2026,1200401,Rio Branco,Portal Da Amazônia,Furto de celular,4,SEJUSP-AC
 2026,1200401,Rio Branco,Portal Da Amazônia,Roubo de celular,4,SEJUSP-AC
 2026,1200401,Rio Branco,Portal Da Amazônia,Roubo de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Portal da Amazônia,Violência doméstica contra a mulher,50,SEJUSP-AC
+2026,1200401,Rio Branco,Praia do Amapá,Morte por intervenção policial,1,SEJUSP-AC
 2026,1200401,Rio Branco,Preventório,Furto,25,SEJUSP-AC
 2026,1200401,Rio Branco,Preventório,Furto de celular,4,SEJUSP-AC
 2026,1200401,Rio Branco,Preventório,Furto de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Preventório,Homicídio doloso,1,SEJUSP-AC
 2026,1200401,Rio Branco,Preventório,Roubo de celular,12,SEJUSP-AC
 2026,1200401,Rio Branco,Preventório,Roubo de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Preventório,Violência doméstica contra a mulher,11,SEJUSP-AC
 2026,1200401,Rio Branco,Quinze,Furto,22,SEJUSP-AC
 2026,1200401,Rio Branco,Quinze,Furto de celular,6,SEJUSP-AC
 2026,1200401,Rio Branco,Quinze,Furto de veículo,4,SEJUSP-AC
+2026,1200401,Rio Branco,Quinze,Homicídio doloso,1,SEJUSP-AC
 2026,1200401,Rio Branco,Quinze,Roubo de celular,13,SEJUSP-AC
 2026,1200401,Rio Branco,Quinze,Roubo de veículo,4,SEJUSP-AC
+2026,1200401,Rio Branco,Quinze,Violência doméstica contra a mulher,30,SEJUSP-AC
 2026,1200401,Rio Branco,Raimundo Melo,Furto,12,SEJUSP-AC
 2026,1200401,Rio Branco,Raimundo Melo,Furto de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Raimundo Melo,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Raimundo Melo,Roubo de celular,6,SEJUSP-AC
 2026,1200401,Rio Branco,Raimundo Melo,Roubo de veículo,5,SEJUSP-AC
+2026,1200401,Rio Branco,Raimundo Melo,Violência doméstica contra a mulher,17,SEJUSP-AC
+2026,1200401,Rio Branco,Ramal 2 Irmãos,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Ramal Baixa Verde,Furto,1,SEJUSP-AC
 2026,1200401,Rio Branco,Ramal Baixa Verde,Roubo de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Ramal Baixa Verde,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Ramal Baixa Verde,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Ramal Barro Alto,Furto,1,SEJUSP-AC
+2026,1200401,Rio Branco,Ramal Bela Vista,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Ramal Castanheira,Furto,1,SEJUSP-AC
 2026,1200401,Rio Branco,Ramal Castanheira,Roubo de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Ramal Castanheira,Violência doméstica contra a mulher,4,SEJUSP-AC
+2026,1200401,Rio Branco,Ramal Garapeira,Violência doméstica contra a mulher,3,SEJUSP-AC
+2026,1200401,Rio Branco,Ramal José,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200401,Rio Branco,Ramal Limoeiro,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Ramal Mariana,Furto,1,SEJUSP-AC
 2026,1200401,Rio Branco,Ramal Mutum,Furto,1,SEJUSP-AC
 2026,1200401,Rio Branco,Ramal Piçarreira,Furto,1,SEJUSP-AC
+2026,1200401,Rio Branco,Ramal Piçarreira,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Ramal Santa Maria,Furto,3,SEJUSP-AC
 2026,1200401,Rio Branco,Ramal Santa Maria,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Ramal Santa Maria,Roubo de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Ramal Santa Maria,Roubo de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Ramal Santa Maria,Violência doméstica contra a mulher,8,SEJUSP-AC
+2026,1200401,Rio Branco,Ramal São Francisco,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Ramal da Liberdade,Furto,2,SEJUSP-AC
+2026,1200401,Rio Branco,Ramal da Liberdade,Violência doméstica contra a mulher,2,SEJUSP-AC
+2026,1200401,Rio Branco,Ramal do Joca,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Ramal do Pólo Benfica,Furto,10,SEJUSP-AC
 2026,1200401,Rio Branco,Ramal do Pólo Benfica,Furto de veículo,3,SEJUSP-AC
 2026,1200401,Rio Branco,Ramal do Pólo Benfica,Roubo de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Ramal do Pólo Benfica,Roubo de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Ramal do Pólo Benfica,Violência doméstica contra a mulher,24,SEJUSP-AC
 2026,1200401,Rio Branco,Ramal do Riozinho do Rola,Furto,1,SEJUSP-AC
 2026,1200401,Rio Branco,Ramal do Saracura,Furto,1,SEJUSP-AC
+2026,1200401,Rio Branco,Ramal do Tratorista,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200401,Rio Branco,Ramal-01,Violência doméstica contra a mulher,2,SEJUSP-AC
+2026,1200401,Rio Branco,Ramal-03,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Recanto Dos Buritís,Furto,3,SEJUSP-AC
 2026,1200401,Rio Branco,Recanto Dos Buritís,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Recanto Dos Buritís,Roubo de celular,8,SEJUSP-AC
 2026,1200401,Rio Branco,Recanto Dos Buritís,Roubo de veículo,3,SEJUSP-AC
+2026,1200401,Rio Branco,Recanto dos Buritis,Homicídio doloso,1,SEJUSP-AC
+2026,1200401,Rio Branco,Recanto dos Buritís,Violência doméstica contra a mulher,32,SEJUSP-AC
 2026,1200401,Rio Branco,Residencial Calafate - I,Furto,1,SEJUSP-AC
+2026,1200401,Rio Branco,Residencial Calafate - II,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Residencial Iolanda,Furto,2,SEJUSP-AC
 2026,1200401,Rio Branco,Residencial Iolanda,Roubo de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Residencial Iolanda,Roubo de veículo,3,SEJUSP-AC
+2026,1200401,Rio Branco,Residencial Iolanda,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200401,Rio Branco,Residencial Macauã,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Residencial Petrópolis,Furto,2,SEJUSP-AC
 2026,1200401,Rio Branco,Residencial Rosa Linda,Furto,10,SEJUSP-AC
 2026,1200401,Rio Branco,Residencial Rosa Linda,Furto de celular,5,SEJUSP-AC
 2026,1200401,Rio Branco,Residencial Rosa Linda,Roubo de celular,7,SEJUSP-AC
 2026,1200401,Rio Branco,Residencial Rosa Linda,Roubo de veículo,5,SEJUSP-AC
+2026,1200401,Rio Branco,Residencial Rosa Linda,Violência doméstica contra a mulher,25,SEJUSP-AC
 2026,1200401,Rio Branco,Residencial Rosa Linda III,Roubo de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Residencial Rosa Linda III,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Residencial Rosa Linda III,Violência doméstica contra a mulher,2,SEJUSP-AC
+2026,1200401,Rio Branco,Rio Branco,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200401,Rio Branco,Rodovia AC-010,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Rodovia AC-090,Furto,15,SEJUSP-AC
 2026,1200401,Rio Branco,Rodovia AC-090,Roubo de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Rodovia BR-317,Furto,1,SEJUSP-AC
 2026,1200401,Rio Branco,Rodovia BR-364,Furto,2,SEJUSP-AC
 2026,1200401,Rio Branco,Rodovia BR-364,Roubo de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Rodovia BR-364,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Rodovia BR-364,Violência doméstica contra a mulher,2,SEJUSP-AC
+2026,1200401,Rio Branco,Rosa Linda,Homicídio doloso,4,SEJUSP-AC
 2026,1200401,Rio Branco,Rui Lino,Furto,14,SEJUSP-AC
 2026,1200401,Rio Branco,Rui Lino,Furto de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Rui Lino,Furto de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Rui Lino,Homicídio doloso,1,SEJUSP-AC
 2026,1200401,Rio Branco,Rui Lino,Roubo de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Rui Lino,Roubo de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Rui Lino,Violência doméstica contra a mulher,30,SEJUSP-AC
 2026,1200401,Rio Branco,Rui Lino II,Furto,4,SEJUSP-AC
 2026,1200401,Rio Branco,Rui Lino II,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Rui Lino II,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Rui Lino II,Roubo de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Rui Lino II,Violência doméstica contra a mulher,5,SEJUSP-AC
 2026,1200401,Rio Branco,Rural,Furto,12,SEJUSP-AC
 2026,1200401,Rio Branco,Rural,Furto de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Rural,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Rural,Roubo de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Rural,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Rural,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Santa Cecília,Furto,2,SEJUSP-AC
+2026,1200401,Rio Branco,Santa Cecília,Homicídio doloso,1,SEJUSP-AC
 2026,1200401,Rio Branco,Santa Cecília,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Santa Cecília,Violência doméstica contra a mulher,4,SEJUSP-AC
 2026,1200401,Rio Branco,Santa Helena,Furto,54,SEJUSP-AC
 2026,1200401,Rio Branco,Santa Helena,Furto de celular,25,SEJUSP-AC
 2026,1200401,Rio Branco,Santa Helena,Furto de veículo,4,SEJUSP-AC
 2026,1200401,Rio Branco,Santa Helena,Roubo de celular,4,SEJUSP-AC
 2026,1200401,Rio Branco,Santa Helena,Roubo de veículo,3,SEJUSP-AC
+2026,1200401,Rio Branco,Santa Helena,Violência doméstica contra a mulher,16,SEJUSP-AC
 2026,1200401,Rio Branco,Santa Inês,Furto,37,SEJUSP-AC
 2026,1200401,Rio Branco,Santa Inês,Furto de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Santa Inês,Furto de veículo,5,SEJUSP-AC
 2026,1200401,Rio Branco,Santa Inês,Roubo de celular,13,SEJUSP-AC
 2026,1200401,Rio Branco,Santa Inês,Roubo de veículo,8,SEJUSP-AC
+2026,1200401,Rio Branco,Santa Inês,Violência doméstica contra a mulher,51,SEJUSP-AC
 2026,1200401,Rio Branco,Santa Quitéria,Furto,8,SEJUSP-AC
 2026,1200401,Rio Branco,Santa Quitéria,Furto de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Santa Quitéria,Roubo de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Santa Quitéria,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Santa Quitéria,Violência doméstica contra a mulher,5,SEJUSP-AC
 2026,1200401,Rio Branco,Santa Terezinha,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Santa Terezinha,Roubo de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Santa Terezinha,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Santa Terezinha,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Santo Afonso III,Furto,1,SEJUSP-AC
 2026,1200401,Rio Branco,Santo Afonso III,Furto de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Santo Afonso III,Roubo de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Santo Afonso III,Violência doméstica contra a mulher,5,SEJUSP-AC
 2026,1200401,Rio Branco,Sobral,Furto,67,SEJUSP-AC
 2026,1200401,Rio Branco,Sobral,Furto de celular,16,SEJUSP-AC
 2026,1200401,Rio Branco,Sobral,Furto de veículo,3,SEJUSP-AC
 2026,1200401,Rio Branco,Sobral,Roubo de celular,31,SEJUSP-AC
 2026,1200401,Rio Branco,Sobral,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Sobral,Violência doméstica contra a mulher,65,SEJUSP-AC
 2026,1200401,Rio Branco,São Francisco,Furto,27,SEJUSP-AC
 2026,1200401,Rio Branco,São Francisco,Furto de celular,10,SEJUSP-AC
 2026,1200401,Rio Branco,São Francisco,Furto de veículo,3,SEJUSP-AC
 2026,1200401,Rio Branco,São Francisco,Roubo de celular,10,SEJUSP-AC
 2026,1200401,Rio Branco,São Francisco,Roubo de veículo,6,SEJUSP-AC
+2026,1200401,Rio Branco,São Francisco,Violência doméstica contra a mulher,48,SEJUSP-AC
+2026,1200401,Rio Branco,São Miguel,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Tancredo Neves,Furto,37,SEJUSP-AC
 2026,1200401,Rio Branco,Tancredo Neves,Furto de celular,18,SEJUSP-AC
 2026,1200401,Rio Branco,Tancredo Neves,Furto de veículo,6,SEJUSP-AC
+2026,1200401,Rio Branco,Tancredo Neves,Lesão corporal seguida de morte,1,SEJUSP-AC
 2026,1200401,Rio Branco,Tancredo Neves,Roubo de celular,5,SEJUSP-AC
 2026,1200401,Rio Branco,Tancredo Neves,Roubo de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Tancredo Neves,Violência doméstica contra a mulher,58,SEJUSP-AC
 2026,1200401,Rio Branco,Tangará,Furto,34,SEJUSP-AC
 2026,1200401,Rio Branco,Tangará,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Tangará,Furto de veículo,2,SEJUSP-AC
 2026,1200401,Rio Branco,Tangará,Roubo de celular,9,SEJUSP-AC
 2026,1200401,Rio Branco,Tangará,Roubo de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Tangará,Violência doméstica contra a mulher,17,SEJUSP-AC
 2026,1200401,Rio Branco,Taquari,Furto,15,SEJUSP-AC
 2026,1200401,Rio Branco,Taquari,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Taquari,Furto de veículo,5,SEJUSP-AC
+2026,1200401,Rio Branco,Taquari,Homicídio doloso,3,SEJUSP-AC
 2026,1200401,Rio Branco,Taquari,Roubo de celular,20,SEJUSP-AC
 2026,1200401,Rio Branco,Taquari,Roubo de veículo,6,SEJUSP-AC
+2026,1200401,Rio Branco,Taquari,Violência doméstica contra a mulher,47,SEJUSP-AC
 2026,1200401,Rio Branco,Trancredo Neves,Furto,1,SEJUSP-AC
 2026,1200401,Rio Branco,Trancredo Neves,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Triângulo,Furto,11,SEJUSP-AC
@@ -1134,35 +1597,45 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,1200401,Rio Branco,Triângulo,Furto de veículo,4,SEJUSP-AC
 2026,1200401,Rio Branco,Triângulo,Roubo de celular,13,SEJUSP-AC
 2026,1200401,Rio Branco,Triângulo,Roubo de veículo,7,SEJUSP-AC
+2026,1200401,Rio Branco,Triângulo,Violência doméstica contra a mulher,8,SEJUSP-AC
 2026,1200401,Rio Branco,Triângulo Novo,Furto,4,SEJUSP-AC
 2026,1200401,Rio Branco,Triângulo Novo,Roubo de celular,4,SEJUSP-AC
 2026,1200401,Rio Branco,Triângulo Novo,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Triângulo Novo,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200401,Rio Branco,Triângulo Velho,Furto,26,SEJUSP-AC
 2026,1200401,Rio Branco,Triângulo Velho,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Triângulo Velho,Furto de veículo,2,SEJUSP-AC
 2026,1200401,Rio Branco,Triângulo Velho,Roubo de celular,4,SEJUSP-AC
 2026,1200401,Rio Branco,Triângulo Velho,Roubo de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Triângulo Velho,Violência doméstica contra a mulher,9,SEJUSP-AC
 2026,1200401,Rio Branco,Tucumã,Furto,46,SEJUSP-AC
 2026,1200401,Rio Branco,Tucumã,Furto de celular,16,SEJUSP-AC
 2026,1200401,Rio Branco,Tucumã,Furto de veículo,6,SEJUSP-AC
 2026,1200401,Rio Branco,Tucumã,Roubo de celular,5,SEJUSP-AC
 2026,1200401,Rio Branco,Tucumã,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Tucumã,Violência doméstica contra a mulher,26,SEJUSP-AC
 2026,1200401,Rio Branco,Universitário - I,Furto,4,SEJUSP-AC
 2026,1200401,Rio Branco,Universitário - I,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Universitário - I,Roubo de celular,2,SEJUSP-AC
+2026,1200401,Rio Branco,Universitário - I,Violência doméstica contra a mulher,24,SEJUSP-AC
 2026,1200401,Rio Branco,Universitário - II,Furto,2,SEJUSP-AC
 2026,1200401,Rio Branco,Universitário - II,Furto de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Universitário - II,Violência doméstica contra a mulher,8,SEJUSP-AC
 2026,1200401,Rio Branco,Universitário - III,Furto,10,SEJUSP-AC
 2026,1200401,Rio Branco,Universitário - III,Furto de celular,5,SEJUSP-AC
+2026,1200401,Rio Branco,Universitário - III,Violência doméstica contra a mulher,18,SEJUSP-AC
 2026,1200401,Rio Branco,Vila Acre,Furto,81,SEJUSP-AC
 2026,1200401,Rio Branco,Vila Acre,Furto de celular,20,SEJUSP-AC
 2026,1200401,Rio Branco,Vila Acre,Furto de veículo,13,SEJUSP-AC
+2026,1200401,Rio Branco,Vila Acre,Homicídio doloso,1,SEJUSP-AC
 2026,1200401,Rio Branco,Vila Acre,Roubo de celular,15,SEJUSP-AC
 2026,1200401,Rio Branco,Vila Acre,Roubo de veículo,5,SEJUSP-AC
+2026,1200401,Rio Branco,Vila Acre,Violência doméstica contra a mulher,144,SEJUSP-AC
 2026,1200401,Rio Branco,Vila Custódio Freire,Furto,5,SEJUSP-AC
 2026,1200401,Rio Branco,Vila Custódio Freire,Furto de celular,3,SEJUSP-AC
 2026,1200401,Rio Branco,Vila Custódio Freire,Furto de veículo,1,SEJUSP-AC
 2026,1200401,Rio Branco,Vila Custódio Freire,Roubo de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Vila Custódio Freire,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Vila Da Amizade,Furto,17,SEJUSP-AC
 2026,1200401,Rio Branco,Vila Da Amizade,Furto de celular,1,SEJUSP-AC
 2026,1200401,Rio Branco,Vila Do Dner,Furto,3,SEJUSP-AC
@@ -1174,110 +1647,166 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,1200401,Rio Branco,Vila Ivonete,Furto de veículo,2,SEJUSP-AC
 2026,1200401,Rio Branco,Vila Ivonete,Roubo de celular,21,SEJUSP-AC
 2026,1200401,Rio Branco,Vila Ivonete,Roubo de veículo,7,SEJUSP-AC
+2026,1200401,Rio Branco,Vila Ivonete,Violência doméstica contra a mulher,10,SEJUSP-AC
 2026,1200401,Rio Branco,Vila Maria,Furto,2,SEJUSP-AC
 2026,1200401,Rio Branco,Vila Maria,Furto de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Vila Maria,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200401,Rio Branco,Vila Nova,Furto,8,SEJUSP-AC
 2026,1200401,Rio Branco,Vila Nova,Furto de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Vila Nova,Violência doméstica contra a mulher,10,SEJUSP-AC
+2026,1200401,Rio Branco,Vila da Amizade,Violência doméstica contra a mulher,5,SEJUSP-AC
+2026,1200401,Rio Branco,Vila do Dner,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200401,Rio Branco,Vilage Tiradentes,Furto,7,SEJUSP-AC
 2026,1200401,Rio Branco,Vilage Tiradentes,Furto de veículo,2,SEJUSP-AC
 2026,1200401,Rio Branco,Vilage Tiradentes,Roubo de celular,2,SEJUSP-AC
 2026,1200401,Rio Branco,Vilage Tiradentes,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Vilage Tiradentes,Violência doméstica contra a mulher,7,SEJUSP-AC
 2026,1200401,Rio Branco,Vitória,Furto,38,SEJUSP-AC
 2026,1200401,Rio Branco,Vitória,Furto de celular,7,SEJUSP-AC
 2026,1200401,Rio Branco,Vitória,Furto de veículo,4,SEJUSP-AC
+2026,1200401,Rio Branco,Vitória,Homicídio doloso,1,SEJUSP-AC
 2026,1200401,Rio Branco,Vitória,Roubo de celular,9,SEJUSP-AC
 2026,1200401,Rio Branco,Vitória,Roubo de veículo,3,SEJUSP-AC
+2026,1200401,Rio Branco,Vitória,Roubo seguido de morte (latrocínio),1,SEJUSP-AC
+2026,1200401,Rio Branco,Vitória,Violência doméstica contra a mulher,84,SEJUSP-AC
 2026,1200401,Rio Branco,Volta Seca,Furto,8,SEJUSP-AC
 2026,1200401,Rio Branco,Volta Seca,Furto de veículo,4,SEJUSP-AC
 2026,1200401,Rio Branco,Volta Seca,Roubo de celular,2,SEJUSP-AC
+2026,1200401,Rio Branco,Volta Seca,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200401,Rio Branco,Waldemar Maciel,Furto,11,SEJUSP-AC
 2026,1200401,Rio Branco,Waldemar Maciel,Furto de veículo,2,SEJUSP-AC
+2026,1200401,Rio Branco,Waldemar Maciel,Homicídio doloso,1,SEJUSP-AC
 2026,1200401,Rio Branco,Waldemar Maciel,Roubo de celular,1,SEJUSP-AC
+2026,1200401,Rio Branco,Waldemar Maciel,Violência doméstica contra a mulher,26,SEJUSP-AC
 2026,1200401,Rio Branco,Wanderlei Dantas,Furto,46,SEJUSP-AC
 2026,1200401,Rio Branco,Wanderlei Dantas,Furto de celular,6,SEJUSP-AC
 2026,1200401,Rio Branco,Wanderlei Dantas,Furto de veículo,7,SEJUSP-AC
 2026,1200401,Rio Branco,Wanderlei Dantas,Roubo de celular,6,SEJUSP-AC
 2026,1200401,Rio Branco,Wanderlei Dantas,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Wanderlei Dantas,Violência doméstica contra a mulher,27,SEJUSP-AC
 2026,1200401,Rio Branco,Xavier Maia,Furto,18,SEJUSP-AC
 2026,1200401,Rio Branco,Xavier Maia,Furto de celular,7,SEJUSP-AC
 2026,1200401,Rio Branco,Xavier Maia,Roubo de celular,6,SEJUSP-AC
 2026,1200401,Rio Branco,Xavier Maia,Roubo de veículo,1,SEJUSP-AC
+2026,1200401,Rio Branco,Xavier Maia,Violência doméstica contra a mulher,24,SEJUSP-AC
+2026,1200401,Rio Branco,Zona Rural,Feminicídio,2,SEJUSP-AC
 2026,1200401,Rio Branco,Zona Rural,Furto,83,SEJUSP-AC
 2026,1200401,Rio Branco,Zona Rural,Furto de celular,13,SEJUSP-AC
 2026,1200401,Rio Branco,Zona Rural,Furto de veículo,9,SEJUSP-AC
+2026,1200401,Rio Branco,Zona Rural,Homicídio doloso,3,SEJUSP-AC
 2026,1200401,Rio Branco,Zona Rural,Roubo de celular,14,SEJUSP-AC
 2026,1200401,Rio Branco,Zona Rural,Roubo de veículo,9,SEJUSP-AC
+2026,1200401,Rio Branco,Zona Rural,Violência doméstica contra a mulher,48,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Centro,Furto,23,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Centro,Furto de celular,4,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Centro,Roubo de celular,3,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Centro,Roubo de veículo,1,SEJUSP-AC
+2026,1200427,Rodrigues Alves,Centro,Violência doméstica contra a mulher,18,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Dário Pereira,Furto,6,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Dário Pereira,Furto de celular,2,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Dário Pereira,Roubo de celular,1,SEJUSP-AC
+2026,1200427,Rodrigues Alves,Dário Pereira,Violência doméstica contra a mulher,9,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Manoel Gomes,Furto,2,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Manoel Gomes,Furto de celular,1,SEJUSP-AC
+2026,1200427,Rodrigues Alves,Manoel Gomes,Violência doméstica contra a mulher,9,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Não de Aplica,Furto,9,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Não de Aplica,Furto de celular,3,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Não de Aplica,Roubo de celular,1,SEJUSP-AC
+2026,1200427,Rodrigues Alves,Não de Aplica,Violência doméstica contra a mulher,10,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Ramal 13 de Maio,Roubo de veículo,1,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Ramal Bananeira,Furto,2,SEJUSP-AC
+2026,1200427,Rodrigues Alves,Ramal Bananeira,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Ramal Nova Cintra,Furto,2,SEJUSP-AC
+2026,1200427,Rodrigues Alves,Ramal Nova Cintra,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200427,Rodrigues Alves,Ramal Torre da Lua,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200427,Rodrigues Alves,Ramal da Bahia,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Ramal do Paraná,Furto,1,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Ramal do Paraná,Furto de celular,1,SEJUSP-AC
+2026,1200427,Rodrigues Alves,Ramal do Paraná,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Ramal do Profeta,Furto,2,SEJUSP-AC
+2026,1200427,Rodrigues Alves,Ramal do Profeta,Violência doméstica contra a mulher,3,SEJUSP-AC
+2026,1200427,Rodrigues Alves,Ramal do Pucalpa II,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Ramal do Pucalpa III,Furto,1,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Roberto Leite,Furto,3,SEJUSP-AC
 2026,1200427,Rodrigues Alves,Roberto Leite,Roubo de celular,1,SEJUSP-AC
+2026,1200427,Rodrigues Alves,Roberto Leite,Violência doméstica contra a mulher,4,SEJUSP-AC
 2026,1200427,Rodrigues Alves,São Francisco,Furto,6,SEJUSP-AC
 2026,1200427,Rodrigues Alves,São Francisco,Furto de celular,4,SEJUSP-AC
 2026,1200427,Rodrigues Alves,São Francisco,Roubo de celular,3,SEJUSP-AC
+2026,1200427,Rodrigues Alves,São Francisco,Violência doméstica contra a mulher,9,SEJUSP-AC
+2026,1200427,Rodrigues Alves,Zona Rural,Homicídio doloso,1,SEJUSP-AC
+2026,1200435,Santa Rosa do Purus,COHAB,Violência doméstica contra a mulher,4,SEJUSP-AC
 2026,1200435,Santa Rosa do Purus,Centro,Furto,8,SEJUSP-AC
 2026,1200435,Santa Rosa do Purus,Centro,Furto de celular,4,SEJUSP-AC
+2026,1200435,Santa Rosa do Purus,Centro,Homicídio doloso,1,SEJUSP-AC
+2026,1200435,Santa Rosa do Purus,Centro,Violência doméstica contra a mulher,13,SEJUSP-AC
 2026,1200435,Santa Rosa do Purus,Cidade Nova,Furto,2,SEJUSP-AC
 2026,1200435,Santa Rosa do Purus,Cidade Nova,Furto de celular,1,SEJUSP-AC
+2026,1200435,Santa Rosa do Purus,Cidade Nova,Violência doméstica contra a mulher,14,SEJUSP-AC
 2026,1200435,Santa Rosa do Purus,Cohab,Furto,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Ana Vieira,Furto,10,SEJUSP-AC
 2026,1200500,Sena Madureira,Ana Vieira,Furto de veículo,4,SEJUSP-AC
 2026,1200500,Sena Madureira,Ana Vieira,Roubo de celular,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Ana Vieira,Roubo de veículo,1,SEJUSP-AC
+2026,1200500,Sena Madureira,Ana Vieira,Roubo seguido de morte (latrocínio),1,SEJUSP-AC
+2026,1200500,Sena Madureira,Ana Vieira,Violência doméstica contra a mulher,48,SEJUSP-AC
+2026,1200500,Sena Madureira,Bom Sucesso,Violência doméstica contra a mulher,13,SEJUSP-AC
 2026,1200500,Sena Madureira,Bom sucesso,Furto,3,SEJUSP-AC
 2026,1200500,Sena Madureira,Bosque,Furto,8,SEJUSP-AC
 2026,1200500,Sena Madureira,Bosque,Furto de celular,2,SEJUSP-AC
+2026,1200500,Sena Madureira,Bosque,Violência doméstica contra a mulher,25,SEJUSP-AC
+2026,1200500,Sena Madureira,COHAB,Violência doméstica contra a mulher,8,SEJUSP-AC
 2026,1200500,Sena Madureira,Cafezal,Furto,5,SEJUSP-AC
 2026,1200500,Sena Madureira,Cafezal,Furto de celular,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Cafezal,Furto de veículo,1,SEJUSP-AC
+2026,1200500,Sena Madureira,Cafezal,Violência doméstica contra a mulher,13,SEJUSP-AC
 2026,1200500,Sena Madureira,Centro,Furto,84,SEJUSP-AC
 2026,1200500,Sena Madureira,Centro,Furto de celular,17,SEJUSP-AC
 2026,1200500,Sena Madureira,Centro,Furto de veículo,6,SEJUSP-AC
+2026,1200500,Sena Madureira,Centro,Homicídio doloso,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Centro,Roubo de celular,6,SEJUSP-AC
 2026,1200500,Sena Madureira,Centro,Roubo de veículo,1,SEJUSP-AC
+2026,1200500,Sena Madureira,Centro,Violência doméstica contra a mulher,74,SEJUSP-AC
 2026,1200500,Sena Madureira,Cidade Nova,Furto,5,SEJUSP-AC
 2026,1200500,Sena Madureira,Cidade Nova,Furto de veículo,1,SEJUSP-AC
+2026,1200500,Sena Madureira,Cidade Nova,Violência doméstica contra a mulher,8,SEJUSP-AC
 2026,1200500,Sena Madureira,Cohab,Furto,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Cristo Libertador,Furto,16,SEJUSP-AC
 2026,1200500,Sena Madureira,Cristo Libertador,Furto de celular,7,SEJUSP-AC
 2026,1200500,Sena Madureira,Cristo Libertador,Furto de veículo,2,SEJUSP-AC
+2026,1200500,Sena Madureira,Cristo Libertador,Violência doméstica contra a mulher,52,SEJUSP-AC
 2026,1200500,Sena Madureira,Csu,Furto,2,SEJUSP-AC
 2026,1200500,Sena Madureira,Csu,Furto de celular,2,SEJUSP-AC
 2026,1200500,Sena Madureira,Csu,Roubo de celular,1,SEJUSP-AC
+2026,1200500,Sena Madureira,Csu,Violência doméstica contra a mulher,9,SEJUSP-AC
 2026,1200500,Sena Madureira,Eugenio Augusto Areal,Furto,18,SEJUSP-AC
 2026,1200500,Sena Madureira,Eugenio Augusto Areal,Furto de celular,5,SEJUSP-AC
 2026,1200500,Sena Madureira,Eugenio Augusto Areal,Furto de veículo,2,SEJUSP-AC
+2026,1200500,Sena Madureira,Eugenio Augusto Areal,Violência doméstica contra a mulher,59,SEJUSP-AC
 2026,1200500,Sena Madureira,Florentino Moreno,Furto,1,SEJUSP-AC
+2026,1200500,Sena Madureira,Florentino Moreno,Violência doméstica contra a mulher,5,SEJUSP-AC
 2026,1200500,Sena Madureira,Jacamim,Roubo de celular,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Jacamim,Roubo de veículo,1,SEJUSP-AC
+2026,1200500,Sena Madureira,Jacamim,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Jardim Primavera,Furto,17,SEJUSP-AC
 2026,1200500,Sena Madureira,Jardim Primavera,Furto de celular,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Jardim Primavera,Furto de veículo,1,SEJUSP-AC
+2026,1200500,Sena Madureira,Jardim Primavera,Violência doméstica contra a mulher,30,SEJUSP-AC
 2026,1200500,Sena Madureira,Jorge Alves Junior,Furto,5,SEJUSP-AC
 2026,1200500,Sena Madureira,Jorge Alves Junior,Furto de celular,3,SEJUSP-AC
 2026,1200500,Sena Madureira,Jorge Alves Junior,Furto de veículo,2,SEJUSP-AC
+2026,1200500,Sena Madureira,Jorge Alves Junior,Violência doméstica contra a mulher,14,SEJUSP-AC
+2026,1200500,Sena Madureira,José Nogueira Sobrinho,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200500,Sena Madureira,Linha Seca,Furto,2,SEJUSP-AC
 2026,1200500,Sena Madureira,Mario Lobão,Furto,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Mario Lobão,Furto de veículo,1,SEJUSP-AC
+2026,1200500,Sena Madureira,Mario Lobão,Violência doméstica contra a mulher,6,SEJUSP-AC
 2026,1200500,Sena Madureira,Nenem das Neves,Furto,6,SEJUSP-AC
 2026,1200500,Sena Madureira,Nenem das Neves,Furto de celular,2,SEJUSP-AC
+2026,1200500,Sena Madureira,Nenem das Neves,Violência doméstica contra a mulher,5,SEJUSP-AC
+2026,1200500,Sena Madureira,Neném das Neves,Homicídio doloso,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Niterói,Furto,1,SEJUSP-AC
+2026,1200500,Sena Madureira,Niterói,Violência doméstica contra a mulher,7,SEJUSP-AC
 2026,1200500,Sena Madureira,Não se aplica,Furto,70,SEJUSP-AC
 2026,1200500,Sena Madureira,Não se aplica,Furto de celular,6,SEJUSP-AC
 2026,1200500,Sena Madureira,Não se aplica,Furto de veículo,6,SEJUSP-AC
@@ -1287,6 +1816,8 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,1200500,Sena Madureira,Pista,Furto de celular,4,SEJUSP-AC
 2026,1200500,Sena Madureira,Pista,Furto de veículo,2,SEJUSP-AC
 2026,1200500,Sena Madureira,Pista,Roubo de celular,3,SEJUSP-AC
+2026,1200500,Sena Madureira,Pista,Violência doméstica contra a mulher,25,SEJUSP-AC
+2026,1200500,Sena Madureira,Praia Redonda,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Ramal 20,Furto,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Ramal 20,Furto de veículo,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Ramal Toco Preto,Furto,1,SEJUSP-AC
@@ -1294,156 +1825,233 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,1200500,Sena Madureira,Ramal do 12,Furto,2,SEJUSP-AC
 2026,1200500,Sena Madureira,Ramal do 15 - Cassirian,Furto,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Ramal do 16,Furto,3,SEJUSP-AC
+2026,1200500,Sena Madureira,Ramal do 16,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Ramal do 17 - Cassirian,Furto,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Ramal do 20,Furto,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Ramal do 25 - Cassirian,Furto,2,SEJUSP-AC
+2026,1200500,Sena Madureira,Ramal do 25 - Cassirian,Violência doméstica contra a mulher,2,SEJUSP-AC
+2026,1200500,Sena Madureira,Ramal do 45,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200500,Sena Madureira,Ramal do Demir,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200500,Sena Madureira,Ramal do Ouro,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Ramal do ouro,Furto,2,SEJUSP-AC
 2026,1200500,Sena Madureira,Ramal do ouro,Furto de celular,1,SEJUSP-AC
+2026,1200500,Sena Madureira,Ramal dos Terçados,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Rosa Gonçalves,Furto,1,SEJUSP-AC
+2026,1200500,Sena Madureira,Rosa Gonçalves,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200500,Sena Madureira,São Felipe,Furto,4,SEJUSP-AC
+2026,1200500,Sena Madureira,São Felipe,Violência doméstica contra a mulher,4,SEJUSP-AC
 2026,1200500,Sena Madureira,São Francisco,Roubo de celular,1,SEJUSP-AC
+2026,1200500,Sena Madureira,São Francisco,Violência doméstica contra a mulher,6,SEJUSP-AC
 2026,1200500,Sena Madureira,Taboca,Furto,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Triângulo,Furto,3,SEJUSP-AC
 2026,1200500,Sena Madureira,Triângulo,Furto de celular,1,SEJUSP-AC
+2026,1200500,Sena Madureira,Triângulo,Violência doméstica contra a mulher,8,SEJUSP-AC
 2026,1200500,Sena Madureira,Vila Militar,Furto,2,SEJUSP-AC
 2026,1200500,Sena Madureira,Vila Militar,Furto de celular,2,SEJUSP-AC
 2026,1200500,Sena Madureira,Vila Militar,Roubo de celular,1,SEJUSP-AC
+2026,1200500,Sena Madureira,Vila Militar,Violência doméstica contra a mulher,13,SEJUSP-AC
 2026,1200500,Sena Madureira,Vitória,Furto,12,SEJUSP-AC
 2026,1200500,Sena Madureira,Vitória,Furto de celular,4,SEJUSP-AC
+2026,1200500,Sena Madureira,Vitória,Homicídio doloso,1,SEJUSP-AC
 2026,1200500,Sena Madureira,Vitória,Roubo de veículo,2,SEJUSP-AC
+2026,1200500,Sena Madureira,Vitória,Violência doméstica contra a mulher,60,SEJUSP-AC
 2026,1200500,Sena Madureira,Xiburema,Furto,5,SEJUSP-AC
+2026,1200500,Sena Madureira,Xiburema,Violência doméstica contra a mulher,2,SEJUSP-AC
+2026,1200500,Sena Madureira,Zona Rural,Homicídio doloso,1,SEJUSP-AC
 2026,1200450,Senador Guiomard,18 de Setembro,Furto,3,SEJUSP-AC
 2026,1200450,Senador Guiomard,18 de Setembro,Furto de celular,2,SEJUSP-AC
+2026,1200450,Senador Guiomard,18 de Setembro,Violência doméstica contra a mulher,4,SEJUSP-AC
 2026,1200450,Senador Guiomard,Amoty Pascoal,Furto,2,SEJUSP-AC
 2026,1200450,Senador Guiomard,Amoty Pascoal,Furto de celular,1,SEJUSP-AC
+2026,1200450,Senador Guiomard,Amoty Pascoal,Violência doméstica contra a mulher,6,SEJUSP-AC
+2026,1200450,Senador Guiomard,COHAB,Violência doméstica contra a mulher,7,SEJUSP-AC
 2026,1200450,Senador Guiomard,Centro,Furto,47,SEJUSP-AC
 2026,1200450,Senador Guiomard,Centro,Furto de celular,11,SEJUSP-AC
 2026,1200450,Senador Guiomard,Centro,Furto de veículo,3,SEJUSP-AC
 2026,1200450,Senador Guiomard,Centro,Roubo de celular,4,SEJUSP-AC
 2026,1200450,Senador Guiomard,Centro,Roubo de veículo,2,SEJUSP-AC
+2026,1200450,Senador Guiomard,Centro,Violência doméstica contra a mulher,34,SEJUSP-AC
 2026,1200450,Senador Guiomard,Chico Paulo,Furto,9,SEJUSP-AC
 2026,1200450,Senador Guiomard,Chico Paulo,Furto de celular,7,SEJUSP-AC
 2026,1200450,Senador Guiomard,Chico Paulo,Roubo de celular,1,SEJUSP-AC
+2026,1200450,Senador Guiomard,Chico Paulo,Violência doméstica contra a mulher,51,SEJUSP-AC
 2026,1200450,Senador Guiomard,Cohab,Furto,5,SEJUSP-AC
 2026,1200450,Senador Guiomard,Cohab,Furto de celular,2,SEJUSP-AC
 2026,1200450,Senador Guiomard,Democracia,Furto,6,SEJUSP-AC
 2026,1200450,Senador Guiomard,Democracia,Furto de veículo,1,SEJUSP-AC
 2026,1200450,Senador Guiomard,Democracia,Roubo de celular,2,SEJUSP-AC
+2026,1200450,Senador Guiomard,Democracia,Violência doméstica contra a mulher,7,SEJUSP-AC
 2026,1200450,Senador Guiomard,Edilo Rodrigues,Furto,1,SEJUSP-AC
 2026,1200450,Senador Guiomard,Edilo Rodrigues,Furto de veículo,1,SEJUSP-AC
+2026,1200450,Senador Guiomard,Edilo Rodrigues,Violência doméstica contra a mulher,6,SEJUSP-AC
 2026,1200450,Senador Guiomard,Jardim Botânico,Furto,5,SEJUSP-AC
+2026,1200450,Senador Guiomard,Jardim Botânico,Violência doméstica contra a mulher,7,SEJUSP-AC
 2026,1200450,Senador Guiomard,João Rodrigues,Furto,4,SEJUSP-AC
 2026,1200450,Senador Guiomard,João Rodrigues,Furto de celular,1,SEJUSP-AC
 2026,1200450,Senador Guiomard,João Rodrigues,Roubo de celular,1,SEJUSP-AC
+2026,1200450,Senador Guiomard,João Rodrigues,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200450,Senador Guiomard,Loteamento Huck,Furto,2,SEJUSP-AC
+2026,1200450,Senador Guiomard,Loteamento Huck,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200450,Senador Guiomard,Loteamento Jardim,Furto,2,SEJUSP-AC
 2026,1200450,Senador Guiomard,Loteamento Jardim,Furto de celular,1,SEJUSP-AC
+2026,1200450,Senador Guiomard,Loteamento Jardim,Violência doméstica contra a mulher,6,SEJUSP-AC
 2026,1200450,Senador Guiomard,Loteamento Primavera,Furto,1,SEJUSP-AC
+2026,1200450,Senador Guiomard,Loteamento Primavera,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200450,Senador Guiomard,Maria Fernandes,Furto,4,SEJUSP-AC
 2026,1200450,Senador Guiomard,Maria Fernandes,Furto de veículo,1,SEJUSP-AC
+2026,1200450,Senador Guiomard,Maria Fernandes,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200450,Senador Guiomard,Mufambo,Furto,2,SEJUSP-AC
+2026,1200450,Senador Guiomard,Mufambo,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200450,Senador Guiomard,Naire Leite I,Furto,5,SEJUSP-AC
 2026,1200450,Senador Guiomard,Naire Leite I,Furto de celular,2,SEJUSP-AC
+2026,1200450,Senador Guiomard,Naire Leite I,Violência doméstica contra a mulher,21,SEJUSP-AC
 2026,1200450,Senador Guiomard,Naire Leite II,Furto,1,SEJUSP-AC
+2026,1200450,Senador Guiomard,Naire Leite II,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200450,Senador Guiomard,Não se aplica,Furto,26,SEJUSP-AC
 2026,1200450,Senador Guiomard,Não se aplica,Furto de celular,4,SEJUSP-AC
 2026,1200450,Senador Guiomard,Não se aplica,Furto de veículo,4,SEJUSP-AC
 2026,1200450,Senador Guiomard,Não se aplica,Roubo de celular,1,SEJUSP-AC
 2026,1200450,Senador Guiomard,Não se aplica,Roubo de veículo,1,SEJUSP-AC
 2026,1200450,Senador Guiomard,Ramal Eletrônico,Furto,1,SEJUSP-AC
+2026,1200450,Senador Guiomard,Ramal Nova Aldeia,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200450,Senador Guiomard,Ramal Petrolina 2,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200450,Senador Guiomard,Ramal Santa Maria,Furto,1,SEJUSP-AC
 2026,1200450,Senador Guiomard,Ramal do BEC,Furto,1,SEJUSP-AC
 2026,1200450,Senador Guiomard,Ramal do L,Roubo de celular,1,SEJUSP-AC
+2026,1200450,Senador Guiomard,Ramal do L,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200450,Senador Guiomard,Ramal do Zé Vaqueiro,Furto,1,SEJUSP-AC
 2026,1200450,Senador Guiomard,São Francisco,Furto,6,SEJUSP-AC
 2026,1200450,Senador Guiomard,São Francisco,Furto de celular,4,SEJUSP-AC
+2026,1200450,Senador Guiomard,São Francisco,Violência doméstica contra a mulher,18,SEJUSP-AC
 2026,1200450,Senador Guiomard,Triunfo,Furto,8,SEJUSP-AC
 2026,1200450,Senador Guiomard,Triunfo,Furto de celular,1,SEJUSP-AC
 2026,1200450,Senador Guiomard,Triunfo,Furto de veículo,2,SEJUSP-AC
+2026,1200450,Senador Guiomard,Triunfo,Violência doméstica contra a mulher,11,SEJUSP-AC
+2026,1200450,Senador Guiomard,Zona Rural,Homicídio doloso,2,SEJUSP-AC
 2026,1200609,Tarauacá,Avelino Leal,Furto,10,SEJUSP-AC
 2026,1200609,Tarauacá,Avelino Leal,Furto de veículo,1,SEJUSP-AC
 2026,1200609,Tarauacá,Avelino Leal,Roubo de celular,3,SEJUSP-AC
+2026,1200609,Tarauacá,Avelino Leal,Violência doméstica contra a mulher,36,SEJUSP-AC
 2026,1200609,Tarauacá,Bairro das Flores,Furto,1,SEJUSP-AC
+2026,1200609,Tarauacá,Bairro das Flores,Violência doméstica contra a mulher,3,SEJUSP-AC
+2026,1200609,Tarauacá,COHAB,Violência doméstica contra a mulher,3,SEJUSP-AC
 2026,1200609,Tarauacá,Centro,Furto,183,SEJUSP-AC
 2026,1200609,Tarauacá,Centro,Furto de celular,32,SEJUSP-AC
 2026,1200609,Tarauacá,Centro,Furto de veículo,3,SEJUSP-AC
 2026,1200609,Tarauacá,Centro,Roubo de celular,25,SEJUSP-AC
+2026,1200609,Tarauacá,Centro,Violência doméstica contra a mulher,95,SEJUSP-AC
 2026,1200609,Tarauacá,Cohab,Furto,5,SEJUSP-AC
 2026,1200609,Tarauacá,Cohab,Furto de celular,1,SEJUSP-AC
 2026,1200609,Tarauacá,Comunidade Itamati - Entre os Rios Tarauacá e Murú,Furto,2,SEJUSP-AC
+2026,1200609,Tarauacá,Comunidade Novo Destino Alto Juruá,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200609,Tarauacá,Copacabana,Furto,8,SEJUSP-AC
 2026,1200609,Tarauacá,Copacabana,Furto de celular,3,SEJUSP-AC
 2026,1200609,Tarauacá,Copacabana,Furto de veículo,1,SEJUSP-AC
 2026,1200609,Tarauacá,Copacabana,Roubo de celular,4,SEJUSP-AC
 2026,1200609,Tarauacá,Copacabana,Roubo de veículo,1,SEJUSP-AC
+2026,1200609,Tarauacá,Copacabana,Violência doméstica contra a mulher,26,SEJUSP-AC
 2026,1200609,Tarauacá,Corcovado,Furto,5,SEJUSP-AC
 2026,1200609,Tarauacá,Corcovado,Roubo de celular,2,SEJUSP-AC
+2026,1200609,Tarauacá,Corcovado,Violência doméstica contra a mulher,16,SEJUSP-AC
 2026,1200609,Tarauacá,Esperança,Furto,2,SEJUSP-AC
+2026,1200609,Tarauacá,Esperança,Violência doméstica contra a mulher,6,SEJUSP-AC
 2026,1200609,Tarauacá,Ipepaconha,Furto,7,SEJUSP-AC
 2026,1200609,Tarauacá,Ipepaconha,Roubo de celular,6,SEJUSP-AC
+2026,1200609,Tarauacá,Ipepaconha,Violência doméstica contra a mulher,37,SEJUSP-AC
 2026,1200609,Tarauacá,Não se aplica,Furto,84,SEJUSP-AC
 2026,1200609,Tarauacá,Não se aplica,Furto de celular,8,SEJUSP-AC
 2026,1200609,Tarauacá,Não se aplica,Furto de veículo,1,SEJUSP-AC
 2026,1200609,Tarauacá,Não se aplica,Roubo de celular,4,SEJUSP-AC
+2026,1200609,Tarauacá,Ramal Rio Pardo,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200609,Tarauacá,Ramal do Acuraua,Furto,1,SEJUSP-AC
 2026,1200609,Tarauacá,Senador Pompeu,Furto,57,SEJUSP-AC
 2026,1200609,Tarauacá,Senador Pompeu,Furto de celular,21,SEJUSP-AC
 2026,1200609,Tarauacá,Senador Pompeu,Furto de veículo,5,SEJUSP-AC
 2026,1200609,Tarauacá,Senador Pompeu,Roubo de celular,10,SEJUSP-AC
 2026,1200609,Tarauacá,Senador Pompeu,Roubo de veículo,1,SEJUSP-AC
+2026,1200609,Tarauacá,Senador Pompeu,Violência doméstica contra a mulher,101,SEJUSP-AC
 2026,1200609,Tarauacá,Triângulo,Furto,23,SEJUSP-AC
 2026,1200609,Tarauacá,Triângulo,Furto de celular,9,SEJUSP-AC
 2026,1200609,Tarauacá,Triângulo,Roubo de celular,1,SEJUSP-AC
 2026,1200609,Tarauacá,Triângulo,Roubo de veículo,1,SEJUSP-AC
+2026,1200609,Tarauacá,Triângulo,Violência doméstica contra a mulher,53,SEJUSP-AC
+2026,1200609,Tarauacá,Vila Seabra,Homicídio doloso,1,SEJUSP-AC
+2026,1200609,Tarauacá,Zona Rural,Homicídio doloso,2,SEJUSP-AC
 2026,1200708,Xapuri,AC-485 (Estrada da Borracha),Furto,1,SEJUSP-AC
+2026,1200708,Xapuri,Assentamento Tupã,Homicídio doloso,1,SEJUSP-AC
 2026,1200708,Xapuri,Bolívia,Furto,3,SEJUSP-AC
 2026,1200708,Xapuri,Bolívia,Furto de celular,1,SEJUSP-AC
+2026,1200708,Xapuri,Bolívia,Violência doméstica contra a mulher,8,SEJUSP-AC
 2026,1200708,Xapuri,Cageacre,Furto,4,SEJUSP-AC
 2026,1200708,Xapuri,Cageacre,Furto de veículo,3,SEJUSP-AC
 2026,1200708,Xapuri,Cageacre,Roubo de celular,1,SEJUSP-AC
+2026,1200708,Xapuri,Cageacre,Violência doméstica contra a mulher,10,SEJUSP-AC
 2026,1200708,Xapuri,Centro,Furto,44,SEJUSP-AC
 2026,1200708,Xapuri,Centro,Furto de celular,11,SEJUSP-AC
 2026,1200708,Xapuri,Centro,Furto de veículo,11,SEJUSP-AC
 2026,1200708,Xapuri,Centro,Roubo de celular,1,SEJUSP-AC
+2026,1200708,Xapuri,Centro,Violência doméstica contra a mulher,25,SEJUSP-AC
 2026,1200708,Xapuri,Cerâmica,Furto,8,SEJUSP-AC
 2026,1200708,Xapuri,Cerâmica,Furto de celular,2,SEJUSP-AC
 2026,1200708,Xapuri,Cerâmica,Furto de veículo,1,SEJUSP-AC
+2026,1200708,Xapuri,Cerâmica,Homicídio doloso,1,SEJUSP-AC
 2026,1200708,Xapuri,Cerâmica,Roubo de celular,1,SEJUSP-AC
+2026,1200708,Xapuri,Cerâmica,Violência doméstica contra a mulher,9,SEJUSP-AC
 2026,1200708,Xapuri,Constantino,Furto,12,SEJUSP-AC
 2026,1200708,Xapuri,Constantino,Furto de celular,1,SEJUSP-AC
+2026,1200708,Xapuri,Constantino,Violência doméstica contra a mulher,12,SEJUSP-AC
 2026,1200708,Xapuri,Estrada da Borracha,Furto,4,SEJUSP-AC
 2026,1200708,Xapuri,Estrada da Borracha,Furto de veículo,1,SEJUSP-AC
+2026,1200708,Xapuri,Estrada da Borracha,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200708,Xapuri,Estrada da Variante,Furto,3,SEJUSP-AC
 2026,1200708,Xapuri,Estrada da Variante,Furto de veículo,1,SEJUSP-AC
 2026,1200708,Xapuri,Estrada de Petrópolis,Furto,2,SEJUSP-AC
 2026,1200708,Xapuri,Hermínio de Melo,Furto,10,SEJUSP-AC
 2026,1200708,Xapuri,Hermínio de Melo,Furto de celular,1,SEJUSP-AC
 2026,1200708,Xapuri,Hermínio de Melo,Furto de veículo,6,SEJUSP-AC
+2026,1200708,Xapuri,Hermínio de Melo,Violência doméstica contra a mulher,15,SEJUSP-AC
 2026,1200708,Xapuri,Laranjal,Furto,21,SEJUSP-AC
 2026,1200708,Xapuri,Laranjal,Furto de celular,3,SEJUSP-AC
 2026,1200708,Xapuri,Laranjal,Furto de veículo,6,SEJUSP-AC
+2026,1200708,Xapuri,Laranjal,Violência doméstica contra a mulher,38,SEJUSP-AC
 2026,1200708,Xapuri,Mutirão,Furto,7,SEJUSP-AC
 2026,1200708,Xapuri,Mutirão,Furto de celular,1,SEJUSP-AC
 2026,1200708,Xapuri,Mutirão,Furto de veículo,4,SEJUSP-AC
+2026,1200708,Xapuri,Mutirão,Violência doméstica contra a mulher,6,SEJUSP-AC
 2026,1200708,Xapuri,Não se aplica,Furto,3,SEJUSP-AC
 2026,1200708,Xapuri,Não se aplica,Furto de celular,3,SEJUSP-AC
 2026,1200708,Xapuri,Pantanal,Furto,16,SEJUSP-AC
 2026,1200708,Xapuri,Pantanal,Furto de celular,1,SEJUSP-AC
 2026,1200708,Xapuri,Pantanal,Furto de veículo,5,SEJUSP-AC
+2026,1200708,Xapuri,Pantanal,Violência doméstica contra a mulher,23,SEJUSP-AC
+2026,1200708,Xapuri,Ramal Cachoeira,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200708,Xapuri,Ramal Dois Irmãos,Furto,1,SEJUSP-AC
+2026,1200708,Xapuri,Ramal Dois Irmãos,Violência doméstica contra a mulher,2,SEJUSP-AC
 2026,1200708,Xapuri,Ramal Equador,Furto,1,SEJUSP-AC
 2026,1200708,Xapuri,Ramal Equador,Furto de veículo,1,SEJUSP-AC
+2026,1200708,Xapuri,Ramal Equador,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200708,Xapuri,Ramal Novo Catete,Furto,1,SEJUSP-AC
+2026,1200708,Xapuri,Ramal Novo Catete,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200708,Xapuri,Ramal Pinheiro Barreto,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200708,Xapuri,Ramal São João do Guarani,Furto,2,SEJUSP-AC
+2026,1200708,Xapuri,Ramal da Maloca,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200708,Xapuri,Ramal da Pimenteira,Furto,1,SEJUSP-AC
 2026,1200708,Xapuri,Ramal do Bosque,Furto,1,SEJUSP-AC
 2026,1200708,Xapuri,Ramal do Bosque,Furto de veículo,1,SEJUSP-AC
 2026,1200708,Xapuri,Ramal do Cachoeira,Furto,1,SEJUSP-AC
+2026,1200708,Xapuri,Ramal do Cachoeira,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200708,Xapuri,Ramal do Cafuba,Violência doméstica contra a mulher,1,SEJUSP-AC
+2026,1200708,Xapuri,Ramal do Polo,Violência doméstica contra a mulher,5,SEJUSP-AC
+2026,1200708,Xapuri,Ramal do Tabocal,Violência doméstica contra a mulher,1,SEJUSP-AC
 2026,1200708,Xapuri,Ramal do Tupá,Furto,1,SEJUSP-AC
 2026,1200708,Xapuri,Ramal do Tupá,Furto de celular,1,SEJUSP-AC
 2026,1200708,Xapuri,Seringal,Furto,5,SEJUSP-AC
 2026,1200708,Xapuri,Seringal,Furto de veículo,1,SEJUSP-AC
+2026,1200708,Xapuri,Seringal,Violência doméstica contra a mulher,4,SEJUSP-AC
 2026,1200708,Xapuri,Sibéria,Furto,16,SEJUSP-AC
 2026,1200708,Xapuri,Sibéria,Furto de celular,4,SEJUSP-AC
 2026,1200708,Xapuri,Sibéria,Furto de veículo,6,SEJUSP-AC
+2026,1200708,Xapuri,Sibéria,Homicídio doloso,2,SEJUSP-AC
 2026,1200708,Xapuri,Sibéria,Roubo de veículo,1,SEJUSP-AC
+2026,1200708,Xapuri,Sibéria,Violência doméstica contra a mulher,21,SEJUSP-AC
+2026,1200708,Xapuri,Zona Rural,Feminicídio,1,SEJUSP-AC
