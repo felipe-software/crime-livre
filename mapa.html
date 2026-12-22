@@ -188,12 +188,33 @@ function legendaFaixas(cortes, cores, valores, formata, inteiro) {
   });
 }
 
-const CAMADAS_BRASIL = ["Roubos por cidade", "Roubo seguido de morte por cidade", "Roubo de veículo por estado"];
+const FONTE_SAUDE = "http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sim/cnv/ext10br.def";
+const FONTE_DO_MJ = ["Ministério da Justiça", FONTE_VEICULOS];
+const crimePorCidade = (crime, fonte = FONTE_DO_MJ, aviso = "") => ({ titulo: `${crime} por cidade`, vista: () => vistaCrimePorCidade(crime, fonte, aviso) });
+const crimePorEstado = crime => ({ titulo: `${crime} por estado`, vista: () => vistaCrimePorEstado(crime) });
+const CAMADAS_BRASIL = [
+  { titulo: "Roubos por cidade", vista: () => vistaCidades() },
+  { titulo: "Roubo seguido de morte por cidade", vista: () => vistaCidades() },
+  { titulo: "Roubo de veículo por estado", vista: () => vistaVeiculos() },
+  crimePorCidade("Homicídio doloso"),
+  crimePorCidade("Feminicídio"),
+  crimePorCidade("Tentativa de homicídio"),
+  crimePorCidade("Tentativa de feminicídio"),
+  crimePorCidade("Mortes por agressão (saúde)", ["DATASUS/SIM", FONTE_SAUDE], "Vem dos atestados de óbito. Conta a morte onde ela aconteceu, por isso cidade com hospital grande pode ter número mais alto."),
+  crimePorEstado("Estupro"),
+  crimePorEstado("Estupro de vulnerável"),
+  crimePorEstado("Furto de veículo"),
+  crimePorEstado("Roubo de carga"),
+  crimePorEstado("Tráfico de drogas"),
+  crimePorEstado("Morte por intervenção policial"),
+];
 
 const camadaDePontos = uf => catalogo[uf].camadas.find(c => c.tipo === "pontos" && !c.titulo.startsWith("Roubo seguido"));
 const temPontos = (uf, id) => Boolean(camadaDePontos(uf)) && [id, ""].includes(camadaDePontos(uf).so_cidade);
-const camadaDeRoubo = uf => catalogo[uf].camadas.find(c => !c.titulo.startsWith("Roubo seguido") && (c.tipo === "pontos" || c.contornos !== "cisp"));
-const mesesNacionais = a => catalogo.SP.camadas.at(-1).anos[a]?.meses;
+const primeiroRoubo = c => !c.outro && !c.titulo.startsWith("Roubo seguido") && (c.tipo === "pontos" || c.contornos !== "cisp");
+const camadaDeRoubo = uf => catalogo[uf].camadas.find(c => c.principal) || catalogo[uf].camadas.find(primeiroRoubo);
+const camadaDeMorte = uf => catalogo[uf].camadas.find(c => c.tipo === "areas" && c.titulo.startsWith("Roubo seguido"));
+const mesesNacionais = a => camadaDeMorte("SP").anos[a]?.meses;
 
 async function vistaCidades() {
   const { contornos, roubos, mortes, cobertura, juntas } = await carrega("brasil/cidades.json.gz");
@@ -203,7 +224,7 @@ async function vistaCidades() {
   for (const porAno of Object.values(contagens)) for (const a of Object.keys(porAno)) anosCom[a] = true;
   const anos = escolheAnos(anosCom);
   const publicado = uf => cobertura[uf] && (anos.length > 1 || anos[0] in camadaDeRoubo(uf).anos);
-  const temDado = ({ id, uf }) => deMorte || (publicado(uf) && ["tudo", id].includes(cobertura[uf]));
+  const temDado = ({ id, uf }) => deMorte || (publicado(uf) && (cobertura[uf] === "tudo" || cobertura[uf].includes(id)));
   const porEstado = {};
   const feicoes = contornos.map(f => {
     const { id, uf } = f.properties, valor = somaAnos(contagens[id], anos);
@@ -234,7 +255,7 @@ async function vistaCidades() {
         else linhas.push(`Nenhuma fonte pública com roubos desta cidade${anos.length > 1 ? "" : ` em ${anos[0]}`}.`);
         if (juntas.includes(id)) linhas.push("Esta cidade divide delegacia com a vizinha: parte dos roubos só aparece no mapa por delegacia.");
       }
-      const anosMorte = escolheAnos(catalogo[uf].camadas.at(-1).anos);
+      const anosMorte = escolheAnos(camadaDeMorte(uf).anos);
       linhas.push(`Roubo seguido de morte: ${milhar(somaAnos(mortes[id], anosMorte))} (${textoAnos(anosMorte, mesesNacionais)})`);
       el.append(cria("strong", `${nome}, ${uf}`), ...linhas.map(l => cria("small", l)));
       if (!deMorte && temPontos(uf, id)) {
@@ -279,10 +300,79 @@ async function vistaVeiculos() {
   };
 }
 
+const linkDoEstado = parametros => {
+  const abrir = cria("a", "Abrir o mapa do estado");
+  abrir.href = "?" + new URLSearchParams(parametros);
+  return abrir;
+};
+
+async function vistaCrimePorCidade(crime, [fonte, url], aviso) {
+  const [{ contornos }, { cidades }] = await Promise.all([carrega("brasil/cidades.json.gz"), carrega("brasil/crimes.json.gz")]);
+  const contagens = cidades[crime];
+  const anosCom = Object.fromEntries(Object.values(contagens).flatMap(porAno => Object.keys(porAno)).map(a => [a, true]));
+  const anos = escolheAnos(anosCom);
+  const porEstado = {};
+  const feicoes = contornos.map(f => {
+    const { id, uf } = f.properties, valor = somaAnos(contagens[id], anos);
+    porEstado[uf] = (porEstado[uf] || 0) + valor;
+    return { ...f, properties: { ...f.properties, valor } };
+  });
+  const valores = feicoes.map(f => f.properties.valor);
+  const cortes = faixas(valores), { cores, expressao } = corDaFaixa(cortes);
+  const quando = textoAnos(anos, mesesNacionais);
+  return {
+    anos: opcoesDeAno(anosCom, mesesNacionais), ano: anos.length > 1 ? TODOS : anos[0],
+    titulo: `${crime} no Brasil`,
+    resumo: [["strong", `${milhar(soma(valores))} vítimas em ${milhar(valores.filter(Boolean).length)} cidades, ${quando}`], ["", ". Fonte: "], ["a", fonte, url], ["", ". "], ["a", "Ver todas as fontes", "index.html"]],
+    aviso,
+    legendas: [[...legendaFaixas(cortes, cores, valores, milhar, true), ["", "sem cor: nenhum"]]],
+    linhaFina: true, areas: { cor: expressao, dados: colecao(feicoes) },
+    lugares: Object.entries(porEstado).sort((a, b) => b[1] - a[1]).map(([uf, n]) => [uf, `${catalogo[uf].nome}: ${milhar(n)}`]),
+    rotuloLugar: "Total por estado",
+    aoTocar: f => {
+      const { uf, nome, valor } = f.properties, el = cria("div", "");
+      el.append(cria("strong", `${nome}, ${uf}`), cria("small", `${milhar(valor)} ${valor === 1 ? "vítima" : "vítimas"}, ${quando}`), linkDoEstado({ uf, cidade: nome }));
+      return el;
+    },
+  };
+}
+
+async function vistaCrimePorEstado(crime) {
+  const [brasil, { estados }] = await Promise.all([carrega("brasil/estados.json.gz"), carrega("brasil/crimes.json.gz")]);
+  const porAno = estados[crime], anos = escolheAnos(porAno);
+  const ufs = Object.keys(brasil.populacao);
+  const anosDe = uf => anos.filter(a => uf in porAno[a]);
+  const contagem = Object.fromEntries(ufs.map(uf => [uf, soma(anosDe(uf).map(a => porAno[a][uf]))]));
+  const valor = uf => {
+    const tempo = soma(anosDe(uf).map(a => (mesesNacionais(a)?.[1] || 12) / 12));
+    return tempo ? contagem[uf] / tempo / brasil.populacao[uf] * 1e5 : 0;
+  };
+  const valores = ufs.map(valor);
+  const cortes = faixas(valores), { cores, expressao } = corDaFaixa(cortes);
+  const quando = textoAnos(anos, mesesNacionais);
+  const semDado = uf => !anosDe(uf).length;
+  return {
+    anos: opcoesDeAno(porAno, mesesNacionais), ano: anos.length > 1 ? TODOS : anos[0],
+    titulo: `${crime} no Brasil`,
+    resumo: [["strong", `${milhar(soma(Object.values(contagem)))} registros, ${quando}`], ["", ". A cor mostra a média por ano a cada 100 mil habitantes. Fonte: "], ["a", ...FONTE_DO_MJ], ["", ". "], ["a", "Ver todas as fontes", "index.html"]],
+    aviso: "Na base nacional este dado só vem por estado.",
+    legendas: [[...legendaFaixas(cortes, cores, valores, taxa, false), ...(ufs.some(semDado) ? [[SEM_DADO, "sem dado"]] : [])]],
+    areas: { cor: expressao, dados: colecao(brasil.contornos.map(f => ({ ...f, properties: { id: f.properties.id, nome: catalogo[f.properties.id].nome, valor: valor(f.properties.id), vazio: semDado(f.properties.id) } }))) },
+    lugares: ufs.sort((a, b) => valor(b) - valor(a)).map(uf => [uf, `${catalogo[uf].nome}: ${semDado(uf) ? "sem dado" : taxa(valor(uf))}`]),
+    rotuloLugar: "Taxa por estado",
+    aoTocar: f => {
+      const uf = f.properties.id, el = cria("div", "");
+      const numeros = semDado(uf) ? ["A fonte não traz dado deste estado."] : [`${taxa(valor(uf))} por ano a cada 100 mil habitantes`, `${milhar(contagem[uf])} registros, ${quando}`];
+      el.append(cria("strong", f.properties.nome), ...numeros.map(n => cria("small", n)), linkDoEstado({ uf }));
+      return el;
+    },
+  };
+}
+
 async function vistaBrasil() {
   if (!CAMADAS_BRASIL[atual.camada]) atual.camada = 0;
-  const base = await (atual.camada === 2 ? vistaVeiculos : vistaCidades)();
-  return { ...base, camadas: CAMADAS_BRASIL.map((nome, i) => [i, nome]), limites: new mapboxgl.LngLatBounds([-74, -34], [-34, 5.5]) };
+  const base = await CAMADAS_BRASIL[atual.camada].vista();
+  return { ...base, camadas: CAMADAS_BRASIL.map(({ titulo }, i) => [i, titulo]), limites: new mapboxgl.LngLatBounds([-74, -34], [-34, 5.5]) };
 }
 
 function fraseFonte(camada) {
@@ -290,7 +380,8 @@ function fraseFonte(camada) {
 }
 
 async function vistaAreas(estado, camada, anos) {
-  const { contornos, camadas } = await carrega(`${atual.uf}/areas.json.gz`);
+  const { contornos, camadas: basicas } = await carrega(`${atual.uf}/areas.json.gz`);
+  const { camadas } = camada.arquivo ? await carrega(`${atual.uf}/${camada.arquivo}.json.gz`) : { camadas: basicas };
   const { anos: porAno, juntas } = camadas[camada.posicao];
   const areas = contornos[camada.contornos];
   const contagem = {};
@@ -300,11 +391,11 @@ async function vistaAreas(estado, camada, anos) {
   const cortes = faixas(valores), { cores, expressao } = corDaFaixa(cortes);
   const { total, sem_local: perdidos } = somaConta(camada, anos);
   const quando = textoAnos(anos, a => camada.anos[a].meses);
-  const vitimas = camada.titulo.startsWith("Roubo seguido");
+  const vitimas = camada.vitimas || camada.titulo.startsWith("Roubo seguido");
   const unidade = n => vitimas ? (n === 1 ? "vítima" : "vítimas") : (n === 1 ? "registro" : "registros");
   const nivel = { municipios: "total por município", cisp: "total por área de delegacia", ra: "total por Região Administrativa" }[camada.contornos];
   const lugares = areas.map((f, i) => [f.properties.nome, valores[i], semDado(f.properties.id)]).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-  const comPontos = !vitimas && camadaDePontos(atual.uf);
+  const comPontos = !vitimas && !camada.outro && camadaDePontos(atual.uf);
   const algumSemDado = lugares.some(([, , falta]) => falta);
   return {
     resumo: [["strong", `${milhar(total)} ${unidade(total)}, ${quando}`], ["", `. Precisão: ${nivel}${perdidos ? `; ${milhar(perdidos)} sem lugar no mapa` : ""}.`], ...fraseFonte(camada)],
@@ -680,7 +771,7 @@ async function vistaEstado() {
   const camada = estado.camadas[atual.camada];
   const anos = escolheAnos(camada.anos);
   const base = await (camada.tipo === "pontos" ? vistaPontos : vistaAreas)(estado, camada, anos);
-  const semPontos = atual.camada === 0 && estado.falta ? `${estado.falta} Aqui só há a base do governo federal.` : "";
+  const semPontos = atual.camada === 0 && estado.falta ? `${estado.falta} Os outros crimes estão em Dados.` : "";
   return {
     ...base, ano: anos.length > 1 ? TODOS : anos[0], titulo: `${camada.titulo}: ${estado.nome}`,
     anos: opcoesDeAno(camada.anos, a => camada.anos[a].meses),
