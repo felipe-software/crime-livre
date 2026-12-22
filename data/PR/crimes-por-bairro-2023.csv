@@ -16977,11 +16977,14 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Abatia,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Abraches,Furto,1,SESP-PR
 2023,4106902,Curitiba,Abranches,Ameaça,111,SESP-PR
+2023,4106902,Curitiba,Abranches,Descumprimento de medida protetiva,10,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Abranches,Estelionato,252,SESP-PR
 2023,4106902,Curitiba,Abranches,Estupro,3,SESP-PR
 2023,4106902,Curitiba,Abranches,Furto,366,SESP-PR
+2023,4106902,Curitiba,Abranches,Importunação sexual,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Abranches,Lesão corporal,39,SESP-PR
 2023,4106902,Curitiba,Abranches,Tráfico de drogas,6,SESP-PR
+2023,4106902,Curitiba,Abranches,Vandalismo e pichação,6,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Abranches,Violência doméstica (lesão corporal),21,SESP-PR
 2023,4106902,Curitiba,Agua Verde,Ameaça,278,SESP-PR
 2023,4106902,Curitiba,Agua Verde,Estelionato,1505,SESP-PR
@@ -17000,6 +17003,9 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Ahu,Furto,261,SESP-PR
 2023,4106902,Curitiba,Ahu,Lesão corporal,11,SESP-PR
 2023,4106902,Curitiba,Ahu,Violência doméstica (lesão corporal),7,SESP-PR
+2023,4106902,Curitiba,Ahú,Descumprimento de medida protetiva,2,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Ahú,Furto de fios e cabos,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Ahú,Vandalismo e pichação,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Alto Boqueirao,Ameaça,374,SESP-PR
 2023,4106902,Curitiba,Alto Boqueirao,Estelionato,772,SESP-PR
 2023,4106902,Curitiba,Alto Boqueirao,Estupro,2,SESP-PR
@@ -17008,6 +17014,10 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Alto Boqueirao,Lesão corporal,112,SESP-PR
 2023,4106902,Curitiba,Alto Boqueirao,Tráfico de drogas,29,SESP-PR
 2023,4106902,Curitiba,Alto Boqueirao,Violência doméstica (lesão corporal),63,SESP-PR
+2023,4106902,Curitiba,Alto Boqueirão,Descumprimento de medida protetiva,21,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Alto Boqueirão,Furto de fios e cabos,8,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Alto Boqueirão,Importunação sexual,2,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Alto Boqueirão,Vandalismo e pichação,12,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Alto Da Gloria,Ameaça,50,SESP-PR
 2023,4106902,Curitiba,Alto Da Gloria,Estelionato,408,SESP-PR
 2023,4106902,Curitiba,Alto Da Gloria,Estupro,1,SESP-PR
@@ -17029,76 +17039,109 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Alto Da Xv,Furto,2,SESP-PR
 2023,4106902,Curitiba,Alto Da Xv,Lesão corporal,2,SESP-PR
 2023,4106902,Curitiba,Alto Sao Francisco,Estelionato,1,SESP-PR
+2023,4106902,Curitiba,Alto da Glória,Descumprimento de medida protetiva,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Alto da Glória,Furto de fios e cabos,2,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Alto da Glória,Vandalismo e pichação,24,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Alto da Rua XV,Descumprimento de medida protetiva,2,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Alto da Rua XV,Furto de fios e cabos,12,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Alto da Rua XV,Vandalismo e pichação,6,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Areas Rurais,Furto,1,SESP-PR
 2023,4106902,Curitiba,Aristocrata,Furto,1,SESP-PR
 2023,4106902,Curitiba,Atuba,Ameaça,114,SESP-PR
+2023,4106902,Curitiba,Atuba,Descumprimento de medida protetiva,14,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Atuba,Estelionato,268,SESP-PR
 2023,4106902,Curitiba,Atuba,Estupro,1,SESP-PR
 2023,4106902,Curitiba,Atuba,Estupro de vulnerável,5,SESP-PR
 2023,4106902,Curitiba,Atuba,Furto,183,SESP-PR
+2023,4106902,Curitiba,Atuba,Furto de fios e cabos,23,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Atuba,Lesão corporal,43,SESP-PR
 2023,4106902,Curitiba,Atuba,Tráfico de drogas,24,SESP-PR
+2023,4106902,Curitiba,Atuba,Vandalismo e pichação,3,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Atuba,Violência doméstica (lesão corporal),20,SESP-PR
 2023,4106902,Curitiba,Augusta,Ameaça,23,SESP-PR
+2023,4106902,Curitiba,Augusta,Descumprimento de medida protetiva,9,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Augusta,Estelionato,71,SESP-PR
 2023,4106902,Curitiba,Augusta,Estupro,3,SESP-PR
 2023,4106902,Curitiba,Augusta,Estupro de vulnerável,2,SESP-PR
 2023,4106902,Curitiba,Augusta,Furto,45,SESP-PR
 2023,4106902,Curitiba,Augusta,Lesão corporal,12,SESP-PR
 2023,4106902,Curitiba,Augusta,Tráfico de drogas,2,SESP-PR
+2023,4106902,Curitiba,Augusta,Vandalismo e pichação,5,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Augusta,Violência doméstica (lesão corporal),5,SESP-PR
 2023,4106902,Curitiba,Bacacheri,Ameaça,169,SESP-PR
+2023,4106902,Curitiba,Bacacheri,Descumprimento de medida protetiva,7,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Bacacheri,Estelionato,709,SESP-PR
 2023,4106902,Curitiba,Bacacheri,Estupro,1,SESP-PR
 2023,4106902,Curitiba,Bacacheri,Estupro de vulnerável,3,SESP-PR
 2023,4106902,Curitiba,Bacacheri,Furto,567,SESP-PR
+2023,4106902,Curitiba,Bacacheri,Furto de fios e cabos,3,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Bacacheri,Importunação sexual,2,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Bacacheri,Lesão corporal,44,SESP-PR
 2023,4106902,Curitiba,Bacacheri,Tráfico de drogas,7,SESP-PR
+2023,4106902,Curitiba,Bacacheri,Vandalismo e pichação,19,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Bacacheri,Violência doméstica (lesão corporal),12,SESP-PR
 2023,4106902,Curitiba,Bairro Alto,Ameaça,413,SESP-PR
+2023,4106902,Curitiba,Bairro Alto,Descumprimento de medida protetiva,26,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Bairro Alto,Estelionato,900,SESP-PR
 2023,4106902,Curitiba,Bairro Alto,Estupro,7,SESP-PR
 2023,4106902,Curitiba,Bairro Alto,Estupro de vulnerável,11,SESP-PR
 2023,4106902,Curitiba,Bairro Alto,Furto,524,SESP-PR
+2023,4106902,Curitiba,Bairro Alto,Furto de fios e cabos,8,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Bairro Alto,Lesão corporal,131,SESP-PR
 2023,4106902,Curitiba,Bairro Alto,Tráfico de drogas,35,SESP-PR
+2023,4106902,Curitiba,Bairro Alto,Vandalismo e pichação,11,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Bairro Alto,Violência doméstica (lesão corporal),59,SESP-PR
 2023,4106902,Curitiba,Bairro Cic,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Bairro Sao Francisco,Furto,1,SESP-PR
 2023,4106902,Curitiba,Barigui,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Barigui,Furto,1,SESP-PR
 2023,4106902,Curitiba,Barreirinha,Ameaça,149,SESP-PR
+2023,4106902,Curitiba,Barreirinha,Descumprimento de medida protetiva,9,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Barreirinha,Estelionato,333,SESP-PR
 2023,4106902,Curitiba,Barreirinha,Estupro,2,SESP-PR
 2023,4106902,Curitiba,Barreirinha,Estupro de vulnerável,3,SESP-PR
 2023,4106902,Curitiba,Barreirinha,Furto,289,SESP-PR
+2023,4106902,Curitiba,Barreirinha,Furto de fios e cabos,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Barreirinha,Importunação sexual,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Barreirinha,Lesão corporal,48,SESP-PR
 2023,4106902,Curitiba,Barreirinha,Tráfico de drogas,3,SESP-PR
+2023,4106902,Curitiba,Barreirinha,Vandalismo e pichação,2,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Barreirinha,Violência doméstica (lesão corporal),25,SESP-PR
 2023,4106902,Curitiba,Batel,Ameaça,123,SESP-PR
+2023,4106902,Curitiba,Batel,Descumprimento de medida protetiva,2,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Batel,Estelionato,684,SESP-PR
 2023,4106902,Curitiba,Batel,Estupro,3,SESP-PR
 2023,4106902,Curitiba,Batel,Estupro de vulnerável,2,SESP-PR
 2023,4106902,Curitiba,Batel,Extorsão mediante sequestro,1,SESP-PR
 2023,4106902,Curitiba,Batel,Furto,1422,SESP-PR
+2023,4106902,Curitiba,Batel,Furto de fios e cabos,5,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Batel,Lesão corporal,102,SESP-PR
 2023,4106902,Curitiba,Batel,Tráfico de drogas,1,SESP-PR
+2023,4106902,Curitiba,Batel,Vandalismo e pichação,12,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Batel,Violência doméstica (lesão corporal),7,SESP-PR
 2023,4106902,Curitiba,Bigorrilho,Ameaça,91,SESP-PR
+2023,4106902,Curitiba,Bigorrilho,Descumprimento de medida protetiva,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Bigorrilho,Estelionato,775,SESP-PR
 2023,4106902,Curitiba,Bigorrilho,Estupro,6,SESP-PR
 2023,4106902,Curitiba,Bigorrilho,Estupro de vulnerável,3,SESP-PR
 2023,4106902,Curitiba,Bigorrilho,Furto,946,SESP-PR
+2023,4106902,Curitiba,Bigorrilho,Furto de fios e cabos,29,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Bigorrilho,Importunação sexual,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Bigorrilho,Lesão corporal,47,SESP-PR
+2023,4106902,Curitiba,Bigorrilho,Vandalismo e pichação,8,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Bigorrilho,Violência doméstica (lesão corporal),8,SESP-PR
 2023,4106902,Curitiba,Bigorrlho,Furto,1,SESP-PR
 2023,4106902,Curitiba,Boa Vista,Ameaça,176,SESP-PR
+2023,4106902,Curitiba,Boa Vista,Descumprimento de medida protetiva,6,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Boa Vista,Estelionato,704,SESP-PR
 2023,4106902,Curitiba,Boa Vista,Estupro,3,SESP-PR
 2023,4106902,Curitiba,Boa Vista,Estupro de vulnerável,6,SESP-PR
 2023,4106902,Curitiba,Boa Vista,Furto,560,SESP-PR
+2023,4106902,Curitiba,Boa Vista,Furto de fios e cabos,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Boa Vista,Importunação sexual,2,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Boa Vista,Lesão corporal,67,SESP-PR
 2023,4106902,Curitiba,Boa Vista,Tráfico de drogas,8,SESP-PR
+2023,4106902,Curitiba,Boa Vista,Vandalismo e pichação,14,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Boa Vista,Violência doméstica (lesão corporal),30,SESP-PR
 2023,4106902,Curitiba,Bom Retiro,Ameaça,44,SESP-PR
 2023,4106902,Curitiba,Bom Retiro,Estelionato,159,SESP-PR
@@ -17117,36 +17160,52 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Boqueirao,Lesão corporal,229,SESP-PR
 2023,4106902,Curitiba,Boqueirao,Tráfico de drogas,62,SESP-PR
 2023,4106902,Curitiba,Boqueirao,Violência doméstica (lesão corporal),101,SESP-PR
+2023,4106902,Curitiba,Boqueirão,Descumprimento de medida protetiva,27,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Boqueirão,Furto de fios e cabos,36,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Boqueirão,Importunação sexual,4,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Boqueirão,Vandalismo e pichação,28,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Butiatuvinha,Ameaça,94,SESP-PR
+2023,4106902,Curitiba,Butiatuvinha,Descumprimento de medida protetiva,2,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Butiatuvinha,Estelionato,172,SESP-PR
 2023,4106902,Curitiba,Butiatuvinha,Estupro,1,SESP-PR
 2023,4106902,Curitiba,Butiatuvinha,Estupro de vulnerável,2,SESP-PR
 2023,4106902,Curitiba,Butiatuvinha,Furto,91,SESP-PR
+2023,4106902,Curitiba,Butiatuvinha,Furto de fios e cabos,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Butiatuvinha,Lesão corporal,25,SESP-PR
 2023,4106902,Curitiba,Butiatuvinha,Tráfico de drogas,7,SESP-PR
+2023,4106902,Curitiba,Butiatuvinha,Vandalismo e pichação,2,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Butiatuvinha,Violência doméstica (lesão corporal),12,SESP-PR
 2023,4106902,Curitiba,Cabral,Ameaça,85,SESP-PR
+2023,4106902,Curitiba,Cabral,Descumprimento de medida protetiva,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Cabral,Estelionato,427,SESP-PR
 2023,4106902,Curitiba,Cabral,Estupro,13,SESP-PR
 2023,4106902,Curitiba,Cabral,Estupro de vulnerável,1,SESP-PR
 2023,4106902,Curitiba,Cabral,Furto,426,SESP-PR
+2023,4106902,Curitiba,Cabral,Importunação sexual,9,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Cabral,Lesão corporal,25,SESP-PR
+2023,4106902,Curitiba,Cabral,Vandalismo e pichação,9,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Cabral,Violência doméstica (lesão corporal),8,SESP-PR
 2023,4106902,Curitiba,Cachoeira,Ameaça,87,SESP-PR
+2023,4106902,Curitiba,Cachoeira,Descumprimento de medida protetiva,8,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Cachoeira,Estelionato,146,SESP-PR
 2023,4106902,Curitiba,Cachoeira,Estupro,2,SESP-PR
 2023,4106902,Curitiba,Cachoeira,Estupro de vulnerável,2,SESP-PR
 2023,4106902,Curitiba,Cachoeira,Furto,58,SESP-PR
+2023,4106902,Curitiba,Cachoeira,Furto de fios e cabos,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Cachoeira,Lesão corporal,32,SESP-PR
 2023,4106902,Curitiba,Cachoeira,Violência doméstica (lesão corporal),16,SESP-PR
 2023,4106902,Curitiba,Cajuru,Ameaça,828,SESP-PR
+2023,4106902,Curitiba,Cajuru,Descumprimento de medida protetiva,53,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Cajuru,Estelionato,1603,SESP-PR
 2023,4106902,Curitiba,Cajuru,Estupro,10,SESP-PR
 2023,4106902,Curitiba,Cajuru,Estupro de vulnerável,59,SESP-PR
 2023,4106902,Curitiba,Cajuru,Extorsão mediante sequestro,2,SESP-PR
 2023,4106902,Curitiba,Cajuru,Furto,1562,SESP-PR
+2023,4106902,Curitiba,Cajuru,Furto de fios e cabos,33,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Cajuru,Importunação sexual,4,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Cajuru,Lesão corporal,297,SESP-PR
 2023,4106902,Curitiba,Cajuru,Tráfico de drogas,190,SESP-PR
+2023,4106902,Curitiba,Cajuru,Vandalismo e pichação,17,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Cajuru,Violência doméstica (lesão corporal),156,SESP-PR
 2023,4106902,Curitiba,Campina Do Siqueira,Ameaça,41,SESP-PR
 2023,4106902,Curitiba,Campina Do Siqueira,Estelionato,156,SESP-PR
@@ -17156,13 +17215,20 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Campina Do Siqueira,Lesão corporal,24,SESP-PR
 2023,4106902,Curitiba,Campina Do Siqueira,Tráfico de drogas,2,SESP-PR
 2023,4106902,Curitiba,Campina Do Siqueira,Violência doméstica (lesão corporal),1,SESP-PR
+2023,4106902,Curitiba,Campina do Siqueira,Descumprimento de medida protetiva,3,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Campina do Siqueira,Furto de fios e cabos,5,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Campina do Siqueira,Importunação sexual,2,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Campina do Siqueira,Vandalismo e pichação,4,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Campo Comprido,Ameaça,267,SESP-PR
+2023,4106902,Curitiba,Campo Comprido,Descumprimento de medida protetiva,4,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Campo Comprido,Estelionato,845,SESP-PR
 2023,4106902,Curitiba,Campo Comprido,Estupro,4,SESP-PR
 2023,4106902,Curitiba,Campo Comprido,Estupro de vulnerável,8,SESP-PR
 2023,4106902,Curitiba,Campo Comprido,Furto,505,SESP-PR
+2023,4106902,Curitiba,Campo Comprido,Furto de fios e cabos,6,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Campo Comprido,Lesão corporal,84,SESP-PR
 2023,4106902,Curitiba,Campo Comprido,Tráfico de drogas,11,SESP-PR
+2023,4106902,Curitiba,Campo Comprido,Vandalismo e pichação,2,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Campo Comprido,Violência doméstica (lesão corporal),55,SESP-PR
 2023,4106902,Curitiba,Campo De Santana,Ameaça,333,SESP-PR
 2023,4106902,Curitiba,Campo De Santana,Estelionato,496,SESP-PR
@@ -17179,6 +17245,10 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Campo Pequeno,Violência doméstica (lesão corporal),1,SESP-PR
 2023,4106902,Curitiba,Campo Santana,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Campo Santana,Furto,1,SESP-PR
+2023,4106902,Curitiba,Campo de Santana,Descumprimento de medida protetiva,38,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Campo de Santana,Furto de fios e cabos,2,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Campo de Santana,Importunação sexual,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Campo de Santana,Vandalismo e pichação,8,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Capao,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Capao Da Imbuia,Ameaça,170,SESP-PR
 2023,4106902,Curitiba,Capao Da Imbuia,Estelionato,482,SESP-PR
@@ -17196,7 +17266,16 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Capao Raso,Lesão corporal,98,SESP-PR
 2023,4106902,Curitiba,Capao Raso,Tráfico de drogas,10,SESP-PR
 2023,4106902,Curitiba,Capao Raso,Violência doméstica (lesão corporal),45,SESP-PR
+2023,4106902,Curitiba,Capão Raso,Descumprimento de medida protetiva,11,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Capão Raso,Furto de fios e cabos,7,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Capão Raso,Importunação sexual,15,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Capão Raso,Vandalismo e pichação,10,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Capão da Imbuia,Descumprimento de medida protetiva,9,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Capão da Imbuia,Furto de fios e cabos,4,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Capão da Imbuia,Importunação sexual,6,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Capão da Imbuia,Vandalismo e pichação,10,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Cascatinha,Ameaça,15,SESP-PR
+2023,4106902,Curitiba,Cascatinha,Descumprimento de medida protetiva,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Cascatinha,Estelionato,57,SESP-PR
 2023,4106902,Curitiba,Cascatinha,Furto,17,SESP-PR
 2023,4106902,Curitiba,Cascatinha,Lesão corporal,9,SESP-PR
@@ -17210,13 +17289,17 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Caximba,Violência doméstica (lesão corporal),4,SESP-PR
 2023,4106902,Curitiba,Central,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Centro,Ameaça,853,SESP-PR
+2023,4106902,Curitiba,Centro,Descumprimento de medida protetiva,19,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Centro,Estelionato,3014,SESP-PR
 2023,4106902,Curitiba,Centro,Estupro,26,SESP-PR
 2023,4106902,Curitiba,Centro,Estupro de vulnerável,19,SESP-PR
 2023,4106902,Curitiba,Centro,Extorsão mediante sequestro,3,SESP-PR
 2023,4106902,Curitiba,Centro,Furto,7059,SESP-PR
+2023,4106902,Curitiba,Centro,Furto de fios e cabos,54,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Centro,Importunação sexual,12,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Centro,Lesão corporal,368,SESP-PR
 2023,4106902,Curitiba,Centro,Tráfico de drogas,200,SESP-PR
+2023,4106902,Curitiba,Centro,Vandalismo e pichação,99,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Centro,Violência doméstica (lesão corporal),53,SESP-PR
 2023,4106902,Curitiba,Centro Civico,Ameaça,65,SESP-PR
 2023,4106902,Curitiba,Centro Civico,Estelionato,387,SESP-PR
@@ -17225,14 +17308,22 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Centro Civico,Tráfico de drogas,2,SESP-PR
 2023,4106902,Curitiba,Centro Civico,Violência doméstica (lesão corporal),7,SESP-PR
 2023,4106902,Curitiba,Centro Curitiba,Furto,1,SESP-PR
+2023,4106902,Curitiba,Centro Cívico,Descumprimento de medida protetiva,6,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Centro Cívico,Furto de fios e cabos,2,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Centro Cívico,Importunação sexual,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Centro Cívico,Vandalismo e pichação,11,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Centto,Furto,1,SESP-PR
 2023,4106902,Curitiba,Cic,Estelionato,4,SESP-PR
 2023,4106902,Curitiba,Cic,Furto,3,SESP-PR
 2023,4106902,Curitiba,Cidade Industrial,Ameaça,5,SESP-PR
+2023,4106902,Curitiba,Cidade Industrial,Descumprimento de medida protetiva,95,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Cidade Industrial,Estelionato,4,SESP-PR
 2023,4106902,Curitiba,Cidade Industrial,Furto,4,SESP-PR
+2023,4106902,Curitiba,Cidade Industrial,Furto de fios e cabos,32,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Cidade Industrial,Importunação sexual,7,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Cidade Industrial,Lesão corporal,2,SESP-PR
 2023,4106902,Curitiba,Cidade Industrial,Tráfico de drogas,1,SESP-PR
+2023,4106902,Curitiba,Cidade Industrial,Vandalismo e pichação,20,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Cidade Industrial,Violência doméstica (lesão corporal),2,SESP-PR
 2023,4106902,Curitiba,Cidade Industrial De Curitiba,Ameaça,1488,SESP-PR
 2023,4106902,Curitiba,Cidade Industrial De Curitiba,Estelionato,2663,SESP-PR
@@ -17247,47 +17338,65 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Colombo,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Costeira,Furto,1,SESP-PR
 2023,4106902,Curitiba,Cristo Rei,Ameaça,84,SESP-PR
+2023,4106902,Curitiba,Cristo Rei,Descumprimento de medida protetiva,2,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Cristo Rei,Estelionato,540,SESP-PR
 2023,4106902,Curitiba,Cristo Rei,Estupro,2,SESP-PR
 2023,4106902,Curitiba,Cristo Rei,Estupro de vulnerável,1,SESP-PR
 2023,4106902,Curitiba,Cristo Rei,Furto,705,SESP-PR
+2023,4106902,Curitiba,Cristo Rei,Furto de fios e cabos,10,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Cristo Rei,Importunação sexual,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Cristo Rei,Lesão corporal,41,SESP-PR
 2023,4106902,Curitiba,Cristo Rei,Tráfico de drogas,4,SESP-PR
+2023,4106902,Curitiba,Cristo Rei,Vandalismo e pichação,2,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Cristo Rei,Violência doméstica (lesão corporal),5,SESP-PR
 2023,4106902,Curitiba,Curitiba,Furto,1,SESP-PR
 2023,4106902,Curitiba,Ecoville,Furto,1,SESP-PR
 2023,4106902,Curitiba,Emiliano Perneta,Furto,1,SESP-PR
 2023,4106902,Curitiba,Fanny,Ameaça,75,SESP-PR
+2023,4106902,Curitiba,Fanny,Descumprimento de medida protetiva,8,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Fanny,Estelionato,265,SESP-PR
 2023,4106902,Curitiba,Fanny,Estupro,1,SESP-PR
 2023,4106902,Curitiba,Fanny,Estupro de vulnerável,3,SESP-PR
 2023,4106902,Curitiba,Fanny,Furto,459,SESP-PR
+2023,4106902,Curitiba,Fanny,Furto de fios e cabos,6,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Fanny,Lesão corporal,27,SESP-PR
 2023,4106902,Curitiba,Fanny,Tráfico de drogas,3,SESP-PR
+2023,4106902,Curitiba,Fanny,Vandalismo e pichação,2,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Fanny,Violência doméstica (lesão corporal),6,SESP-PR
 2023,4106902,Curitiba,Fazendinha,Ameaça,243,SESP-PR
+2023,4106902,Curitiba,Fazendinha,Descumprimento de medida protetiva,11,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Fazendinha,Estelionato,617,SESP-PR
 2023,4106902,Curitiba,Fazendinha,Estupro,5,SESP-PR
 2023,4106902,Curitiba,Fazendinha,Estupro de vulnerável,8,SESP-PR
 2023,4106902,Curitiba,Fazendinha,Furto,501,SESP-PR
+2023,4106902,Curitiba,Fazendinha,Furto de fios e cabos,6,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Fazendinha,Importunação sexual,3,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Fazendinha,Lesão corporal,86,SESP-PR
 2023,4106902,Curitiba,Fazendinha,Tráfico de drogas,19,SESP-PR
+2023,4106902,Curitiba,Fazendinha,Vandalismo e pichação,13,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Fazendinha,Violência doméstica (lesão corporal),42,SESP-PR
 2023,4106902,Curitiba,Ferraria,Furto,1,SESP-PR
 2023,4106902,Curitiba,Ganchinho,Ameaça,167,SESP-PR
+2023,4106902,Curitiba,Ganchinho,Descumprimento de medida protetiva,9,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Ganchinho,Estelionato,152,SESP-PR
 2023,4106902,Curitiba,Ganchinho,Estupro,2,SESP-PR
 2023,4106902,Curitiba,Ganchinho,Estupro de vulnerável,6,SESP-PR
 2023,4106902,Curitiba,Ganchinho,Furto,165,SESP-PR
+2023,4106902,Curitiba,Ganchinho,Furto de fios e cabos,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Ganchinho,Importunação sexual,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Ganchinho,Lesão corporal,49,SESP-PR
 2023,4106902,Curitiba,Ganchinho,Tráfico de drogas,12,SESP-PR
+2023,4106902,Curitiba,Ganchinho,Vandalismo e pichação,2,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Ganchinho,Violência doméstica (lesão corporal),45,SESP-PR
 2023,4106902,Curitiba,Graciosa De Baixo,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Guabirotuba,Ameaça,81,SESP-PR
+2023,4106902,Curitiba,Guabirotuba,Descumprimento de medida protetiva,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Guabirotuba,Estelionato,267,SESP-PR
 2023,4106902,Curitiba,Guabirotuba,Furto,363,SESP-PR
+2023,4106902,Curitiba,Guabirotuba,Furto de fios e cabos,8,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Guabirotuba,Lesão corporal,34,SESP-PR
 2023,4106902,Curitiba,Guabirotuba,Tráfico de drogas,4,SESP-PR
+2023,4106902,Curitiba,Guabirotuba,Vandalismo e pichação,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Guabirotuba,Violência doméstica (lesão corporal),12,SESP-PR
 2023,4106902,Curitiba,Guaira,Ameaça,109,SESP-PR
 2023,4106902,Curitiba,Guaira,Estelionato,316,SESP-PR
@@ -17299,19 +17408,30 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Guaira,Violência doméstica (lesão corporal),25,SESP-PR
 2023,4106902,Curitiba,Guarituba,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Guatupe,Estelionato,1,SESP-PR
+2023,4106902,Curitiba,Guaíra,Descumprimento de medida protetiva,16,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Guaíra,Furto de fios e cabos,18,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Guaíra,Importunação sexual,2,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Guaíra,Vandalismo e pichação,3,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Hauer,Ameaça,192,SESP-PR
+2023,4106902,Curitiba,Hauer,Descumprimento de medida protetiva,4,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Hauer,Estelionato,520,SESP-PR
 2023,4106902,Curitiba,Hauer,Estupro,3,SESP-PR
 2023,4106902,Curitiba,Hauer,Estupro de vulnerável,4,SESP-PR
 2023,4106902,Curitiba,Hauer,Furto,1684,SESP-PR
+2023,4106902,Curitiba,Hauer,Furto de fios e cabos,30,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Hauer,Importunação sexual,5,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Hauer,Lesão corporal,80,SESP-PR
 2023,4106902,Curitiba,Hauer,Tráfico de drogas,4,SESP-PR
+2023,4106902,Curitiba,Hauer,Vandalismo e pichação,11,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Hauer,Violência doméstica (lesão corporal),20,SESP-PR
 2023,4106902,Curitiba,Hugo Lange,Ameaça,27,SESP-PR
+2023,4106902,Curitiba,Hugo Lange,Descumprimento de medida protetiva,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Hugo Lange,Estelionato,133,SESP-PR
 2023,4106902,Curitiba,Hugo Lange,Extorsão mediante sequestro,2,SESP-PR
 2023,4106902,Curitiba,Hugo Lange,Furto,216,SESP-PR
+2023,4106902,Curitiba,Hugo Lange,Furto de fios e cabos,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Hugo Lange,Lesão corporal,10,SESP-PR
+2023,4106902,Curitiba,Hugo Lange,Vandalismo e pichação,2,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Hugo Lange,Violência doméstica (lesão corporal),2,SESP-PR
 2023,4106902,Curitiba,Itaboa,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Jardim Botanico,Ameaça,78,SESP-PR
@@ -17322,6 +17442,9 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Jardim Botanico,Lesão corporal,41,SESP-PR
 2023,4106902,Curitiba,Jardim Botanico,Tráfico de drogas,3,SESP-PR
 2023,4106902,Curitiba,Jardim Botanico,Violência doméstica (lesão corporal),8,SESP-PR
+2023,4106902,Curitiba,Jardim Botânico,Furto de fios e cabos,26,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Jardim Botânico,Importunação sexual,3,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Jardim Botânico,Vandalismo e pichação,17,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Jardim Claudia,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Jardim Das Americas,Ameaça,114,SESP-PR
 2023,4106902,Curitiba,Jardim Das Americas,Estelionato,377,SESP-PR
@@ -17334,11 +17457,16 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Jardim Guairaca,Furto,1,SESP-PR
 2023,4106902,Curitiba,Jardim Marambaia,Furto,1,SESP-PR
 2023,4106902,Curitiba,Jardim Social,Ameaça,36,SESP-PR
+2023,4106902,Curitiba,Jardim Social,Descumprimento de medida protetiva,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Jardim Social,Estelionato,152,SESP-PR
 2023,4106902,Curitiba,Jardim Social,Estupro,2,SESP-PR
 2023,4106902,Curitiba,Jardim Social,Furto,173,SESP-PR
 2023,4106902,Curitiba,Jardim Social,Lesão corporal,6,SESP-PR
 2023,4106902,Curitiba,Jardim Social,Violência doméstica (lesão corporal),4,SESP-PR
+2023,4106902,Curitiba,Jardim das Américas,Descumprimento de medida protetiva,6,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Jardim das Américas,Furto de fios e cabos,5,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Jardim das Américas,Importunação sexual,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Jardim das Américas,Vandalismo e pichação,6,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Juveve,Ameaça,52,SESP-PR
 2023,4106902,Curitiba,Juveve,Estelionato,361,SESP-PR
 2023,4106902,Curitiba,Juveve,Estupro de vulnerável,1,SESP-PR
@@ -17346,6 +17474,9 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Juveve,Lesão corporal,25,SESP-PR
 2023,4106902,Curitiba,Juveve,Tráfico de drogas,1,SESP-PR
 2023,4106902,Curitiba,Juveve,Violência doméstica (lesão corporal),10,SESP-PR
+2023,4106902,Curitiba,Juvevê,Descumprimento de medida protetiva,4,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Juvevê,Furto de fios e cabos,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Juvevê,Vandalismo e pichação,2,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Lamenha Grande,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Lamenha Pequena,Ameaça,12,SESP-PR
 2023,4106902,Curitiba,Lamenha Pequena,Estelionato,18,SESP-PR
@@ -17360,6 +17491,9 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Lindoia,Lesão corporal,24,SESP-PR
 2023,4106902,Curitiba,Lindoia,Tráfico de drogas,6,SESP-PR
 2023,4106902,Curitiba,Lindoia,Violência doméstica (lesão corporal),18,SESP-PR
+2023,4106902,Curitiba,Lindóia,Descumprimento de medida protetiva,3,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Lindóia,Furto de fios e cabos,6,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Lindóia,Vandalismo e pichação,3,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Linndoia,Furto,1,SESP-PR
 2023,4106902,Curitiba,Maria Antonieta,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Maua,Estelionato,1,SESP-PR
@@ -17371,6 +17505,9 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Merces,Lesão corporal,41,SESP-PR
 2023,4106902,Curitiba,Merces,Violência doméstica (lesão corporal),6,SESP-PR
 2023,4106902,Curitiba,Mercurio,Furto,2,SESP-PR
+2023,4106902,Curitiba,Mercês,Descumprimento de medida protetiva,6,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Mercês,Furto de fios e cabos,7,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Mercês,Vandalismo e pichação,8,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Monza,Ameaça,1,SESP-PR
 2023,4106902,Curitiba,Mossungue,Ameaça,91,SESP-PR
 2023,4106902,Curitiba,Mossungue,Estelionato,372,SESP-PR
@@ -17381,54 +17518,72 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Mossungue,Tráfico de drogas,1,SESP-PR
 2023,4106902,Curitiba,Mossungue,Violência doméstica (lesão corporal),5,SESP-PR
 2023,4106902,Curitiba,Mossungue Gra Nico 113,Furto,1,SESP-PR
+2023,4106902,Curitiba,Mossunguê,Descumprimento de medida protetiva,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Mossunguê,Vandalismo e pichação,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Nacoes I,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Nao Sei,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Novo Mundo,Ameaça,337,SESP-PR
+2023,4106902,Curitiba,Novo Mundo,Descumprimento de medida protetiva,33,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Novo Mundo,Estelionato,934,SESP-PR
 2023,4106902,Curitiba,Novo Mundo,Estupro,9,SESP-PR
 2023,4106902,Curitiba,Novo Mundo,Estupro de vulnerável,14,SESP-PR
 2023,4106902,Curitiba,Novo Mundo,Extorsão mediante sequestro,1,SESP-PR
 2023,4106902,Curitiba,Novo Mundo,Furto,885,SESP-PR
+2023,4106902,Curitiba,Novo Mundo,Furto de fios e cabos,10,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Novo Mundo,Importunação sexual,6,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Novo Mundo,Lesão corporal,136,SESP-PR
 2023,4106902,Curitiba,Novo Mundo,Tráfico de drogas,33,SESP-PR
+2023,4106902,Curitiba,Novo Mundo,Vandalismo e pichação,7,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Novo Mundo,Violência doméstica (lesão corporal),59,SESP-PR
 2023,4106902,Curitiba,Orleans,Ameaça,58,SESP-PR
+2023,4106902,Curitiba,Orleans,Descumprimento de medida protetiva,8,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Orleans,Estelionato,140,SESP-PR
 2023,4106902,Curitiba,Orleans,Estupro,1,SESP-PR
 2023,4106902,Curitiba,Orleans,Estupro de vulnerável,1,SESP-PR
 2023,4106902,Curitiba,Orleans,Furto,106,SESP-PR
 2023,4106902,Curitiba,Orleans,Lesão corporal,23,SESP-PR
 2023,4106902,Curitiba,Orleans,Tráfico de drogas,2,SESP-PR
+2023,4106902,Curitiba,Orleans,Vandalismo e pichação,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Orleans,Violência doméstica (lesão corporal),10,SESP-PR
 2023,4106902,Curitiba,Osternak,Furto,1,SESP-PR
 2023,4106902,Curitiba,Parolin,Ameaça,105,SESP-PR
+2023,4106902,Curitiba,Parolin,Descumprimento de medida protetiva,6,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Parolin,Estelionato,237,SESP-PR
 2023,4106902,Curitiba,Parolin,Estupro,1,SESP-PR
 2023,4106902,Curitiba,Parolin,Estupro de vulnerável,5,SESP-PR
 2023,4106902,Curitiba,Parolin,Furto,800,SESP-PR
+2023,4106902,Curitiba,Parolin,Furto de fios e cabos,22,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Parolin,Lesão corporal,48,SESP-PR
 2023,4106902,Curitiba,Parolin,Tráfico de drogas,75,SESP-PR
+2023,4106902,Curitiba,Parolin,Vandalismo e pichação,6,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Parolin,Violência doméstica (lesão corporal),25,SESP-PR
 2023,4106902,Curitiba,Parque Da Fonte,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Parque Sao Jorge,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Pilarzinho,Ameaça,212,SESP-PR
+2023,4106902,Curitiba,Pilarzinho,Descumprimento de medida protetiva,7,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Pilarzinho,Estelionato,472,SESP-PR
 2023,4106902,Curitiba,Pilarzinho,Estupro,2,SESP-PR
 2023,4106902,Curitiba,Pilarzinho,Estupro de vulnerável,9,SESP-PR
 2023,4106902,Curitiba,Pilarzinho,Extorsão mediante sequestro,1,SESP-PR
 2023,4106902,Curitiba,Pilarzinho,Furto,378,SESP-PR
+2023,4106902,Curitiba,Pilarzinho,Furto de fios e cabos,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Pilarzinho,Lesão corporal,78,SESP-PR
 2023,4106902,Curitiba,Pilarzinho,Tráfico de drogas,35,SESP-PR
+2023,4106902,Curitiba,Pilarzinho,Vandalismo e pichação,5,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Pilarzinho,Violência doméstica (lesão corporal),33,SESP-PR
 2023,4106902,Curitiba,Pineville,Furto,1,SESP-PR
 2023,4106902,Curitiba,Pinhais,Furto,1,SESP-PR
 2023,4106902,Curitiba,Pinheirinho,Ameaça,525,SESP-PR
+2023,4106902,Curitiba,Pinheirinho,Descumprimento de medida protetiva,35,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Pinheirinho,Estelionato,1121,SESP-PR
 2023,4106902,Curitiba,Pinheirinho,Estupro,6,SESP-PR
 2023,4106902,Curitiba,Pinheirinho,Estupro de vulnerável,27,SESP-PR
 2023,4106902,Curitiba,Pinheirinho,Furto,1395,SESP-PR
+2023,4106902,Curitiba,Pinheirinho,Furto de fios e cabos,18,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Pinheirinho,Importunação sexual,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Pinheirinho,Lesão corporal,161,SESP-PR
 2023,4106902,Curitiba,Pinheirinho,Tráfico de drogas,26,SESP-PR
+2023,4106902,Curitiba,Pinheirinho,Vandalismo e pichação,12,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Pinheirinho,Violência doméstica (lesão corporal),108,SESP-PR
 2023,4106902,Curitiba,Planta Almirante Tamandare,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Planta Palmital Alto Da Ribeira,Estelionato,1,SESP-PR
@@ -17440,13 +17595,21 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Portao,Lesão corporal,102,SESP-PR
 2023,4106902,Curitiba,Portao,Tráfico de drogas,8,SESP-PR
 2023,4106902,Curitiba,Portao,Violência doméstica (lesão corporal),46,SESP-PR
+2023,4106902,Curitiba,Portão,Descumprimento de medida protetiva,16,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Portão,Furto de fios e cabos,14,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Portão,Importunação sexual,3,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Portão,Vandalismo e pichação,8,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Prado Velho,Ameaça,84,SESP-PR
+2023,4106902,Curitiba,Prado Velho,Descumprimento de medida protetiva,3,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Prado Velho,Estelionato,132,SESP-PR
 2023,4106902,Curitiba,Prado Velho,Estupro,1,SESP-PR
 2023,4106902,Curitiba,Prado Velho,Estupro de vulnerável,3,SESP-PR
 2023,4106902,Curitiba,Prado Velho,Furto,398,SESP-PR
+2023,4106902,Curitiba,Prado Velho,Furto de fios e cabos,20,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Prado Velho,Importunação sexual,2,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Prado Velho,Lesão corporal,43,SESP-PR
 2023,4106902,Curitiba,Prado Velho,Tráfico de drogas,70,SESP-PR
+2023,4106902,Curitiba,Prado Velho,Vandalismo e pichação,7,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Prado Velho,Violência doméstica (lesão corporal),13,SESP-PR
 2023,4106902,Curitiba,Reboucas,Ameaça,224,SESP-PR
 2023,4106902,Curitiba,Reboucas,Estelionato,732,SESP-PR
@@ -17457,10 +17620,15 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Reboucas,Lesão corporal,129,SESP-PR
 2023,4106902,Curitiba,Reboucas,Tráfico de drogas,48,SESP-PR
 2023,4106902,Curitiba,Reboucas,Violência doméstica (lesão corporal),12,SESP-PR
+2023,4106902,Curitiba,Rebouças,Descumprimento de medida protetiva,3,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Rebouças,Furto de fios e cabos,58,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Rebouças,Importunação sexual,4,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Rebouças,Vandalismo e pichação,21,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Retiro,Furto,1,SESP-PR
 2023,4106902,Curitiba,Riviera,Ameaça,2,SESP-PR
 2023,4106902,Curitiba,Riviera,Estelionato,7,SESP-PR
 2023,4106902,Curitiba,Riviera,Furto,3,SESP-PR
+2023,4106902,Curitiba,Riviera,Furto de fios e cabos,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Rodeiozinho,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Rodovia,Furto,1,SESP-PR
 2023,4106902,Curitiba,Sabara,Violência doméstica (lesão corporal),1,SESP-PR
@@ -17472,13 +17640,20 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Santa Candida,Lesão corporal,131,SESP-PR
 2023,4106902,Curitiba,Santa Candida,Tráfico de drogas,17,SESP-PR
 2023,4106902,Curitiba,Santa Candida,Violência doméstica (lesão corporal),74,SESP-PR
+2023,4106902,Curitiba,Santa Cândida,Descumprimento de medida protetiva,20,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Santa Cândida,Furto de fios e cabos,7,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Santa Cândida,Vandalismo e pichação,7,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Santa Felicidade,Ameaça,306,SESP-PR
+2023,4106902,Curitiba,Santa Felicidade,Descumprimento de medida protetiva,12,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Santa Felicidade,Estelionato,872,SESP-PR
 2023,4106902,Curitiba,Santa Felicidade,Estupro,5,SESP-PR
 2023,4106902,Curitiba,Santa Felicidade,Estupro de vulnerável,13,SESP-PR
 2023,4106902,Curitiba,Santa Felicidade,Furto,525,SESP-PR
+2023,4106902,Curitiba,Santa Felicidade,Furto de fios e cabos,2,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Santa Felicidade,Importunação sexual,3,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Santa Felicidade,Lesão corporal,108,SESP-PR
 2023,4106902,Curitiba,Santa Felicidade,Tráfico de drogas,6,SESP-PR
+2023,4106902,Curitiba,Santa Felicidade,Vandalismo e pichação,6,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Santa Felicidade,Violência doméstica (lesão corporal),32,SESP-PR
 2023,4106902,Curitiba,Santa Quiteria,Ameaça,128,SESP-PR
 2023,4106902,Curitiba,Santa Quiteria,Estelionato,281,SESP-PR
@@ -17487,6 +17662,9 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Santa Quiteria,Lesão corporal,36,SESP-PR
 2023,4106902,Curitiba,Santa Quiteria,Tráfico de drogas,5,SESP-PR
 2023,4106902,Curitiba,Santa Quiteria,Violência doméstica (lesão corporal),19,SESP-PR
+2023,4106902,Curitiba,Santa Quitéria,Descumprimento de medida protetiva,25,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Santa Quitéria,Furto de fios e cabos,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Santa Quitéria,Importunação sexual,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Santo Inacio,Ameaça,41,SESP-PR
 2023,4106902,Curitiba,Santo Inacio,Estelionato,182,SESP-PR
 2023,4106902,Curitiba,Santo Inacio,Estupro,2,SESP-PR
@@ -17494,6 +17672,10 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Santo Inacio,Furto,131,SESP-PR
 2023,4106902,Curitiba,Santo Inacio,Lesão corporal,16,SESP-PR
 2023,4106902,Curitiba,Santo Inacio,Violência doméstica (lesão corporal),3,SESP-PR
+2023,4106902,Curitiba,Santo Inácio,Descumprimento de medida protetiva,2,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Santo Inácio,Furto de fios e cabos,2,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Santo Inácio,Importunação sexual,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Santo Inácio,Vandalismo e pichação,3,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Sao Bras,Furto,1,SESP-PR
 2023,4106902,Curitiba,Sao Braz,Ameaça,208,SESP-PR
 2023,4106902,Curitiba,Sao Braz,Estelionato,419,SESP-PR
@@ -17536,6 +17718,10 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Seminario,Estupro de vulnerável,2,SESP-PR
 2023,4106902,Curitiba,Seminario,Furto,258,SESP-PR
 2023,4106902,Curitiba,Seminario,Lesão corporal,15,SESP-PR
+2023,4106902,Curitiba,Seminário,Descumprimento de medida protetiva,3,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Seminário,Furto de fios e cabos,5,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Seminário,Importunação sexual,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Seminário,Vandalismo e pichação,2,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Silvia Jardim,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Sitio Cercado,Ameaça,1218,SESP-PR
 2023,4106902,Curitiba,Sitio Cercado,Estelionato,1745,SESP-PR
@@ -17548,12 +17734,35 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Sitio Cercado,Violência doméstica (lesão corporal),294,SESP-PR
 2023,4106902,Curitiba,Sitio Sercado,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Sta Candida,Furto,1,SESP-PR
+2023,4106902,Curitiba,São Braz,Descumprimento de medida protetiva,15,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,São Braz,Furto de fios e cabos,2,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,São Braz,Importunação sexual,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,São Braz,Vandalismo e pichação,3,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,São Francisco,Descumprimento de medida protetiva,6,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,São Francisco,Furto de fios e cabos,7,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,São Francisco,Importunação sexual,3,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,São Francisco,Vandalismo e pichação,70,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,São João,Importunação sexual,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,São João,Vandalismo e pichação,3,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,São Lourenço,Descumprimento de medida protetiva,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,São Lourenço,Importunação sexual,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,São Lourenço,Vandalismo e pichação,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,São Miguel,Descumprimento de medida protetiva,16,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,São Miguel,Furto de fios e cabos,3,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,São Miguel,Importunação sexual,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,São Miguel,Vandalismo e pichação,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Sítio Cercado,Descumprimento de medida protetiva,81,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Sítio Cercado,Furto de fios e cabos,9,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Sítio Cercado,Importunação sexual,2,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Sítio Cercado,Vandalismo e pichação,20,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Taboao,Ameaça,19,SESP-PR
 2023,4106902,Curitiba,Taboao,Estelionato,39,SESP-PR
 2023,4106902,Curitiba,Taboao,Estupro de vulnerável,1,SESP-PR
 2023,4106902,Curitiba,Taboao,Furto,44,SESP-PR
 2023,4106902,Curitiba,Taboao,Lesão corporal,7,SESP-PR
 2023,4106902,Curitiba,Taboao,Violência doméstica (lesão corporal),1,SESP-PR
+2023,4106902,Curitiba,Taboão,Importunação sexual,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Taboão,Vandalismo e pichação,2,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Taruma,Ameaça,80,SESP-PR
 2023,4106902,Curitiba,Taruma,Estelionato,266,SESP-PR
 2023,4106902,Curitiba,Taruma,Estupro,4,SESP-PR
@@ -17562,31 +17771,45 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Taruma,Lesão corporal,36,SESP-PR
 2023,4106902,Curitiba,Taruma,Tráfico de drogas,5,SESP-PR
 2023,4106902,Curitiba,Taruma,Violência doméstica (lesão corporal),8,SESP-PR
+2023,4106902,Curitiba,Tarumã,Descumprimento de medida protetiva,3,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Tarumã,Furto de fios e cabos,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Tarumã,Vandalismo e pichação,4,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Tatuquara,Ameaça,719,SESP-PR
+2023,4106902,Curitiba,Tatuquara,Descumprimento de medida protetiva,49,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Tatuquara,Estelionato,814,SESP-PR
 2023,4106902,Curitiba,Tatuquara,Estupro,11,SESP-PR
 2023,4106902,Curitiba,Tatuquara,Estupro de vulnerável,42,SESP-PR
 2023,4106902,Curitiba,Tatuquara,Furto,951,SESP-PR
+2023,4106902,Curitiba,Tatuquara,Furto de fios e cabos,5,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Tatuquara,Lesão corporal,267,SESP-PR
 2023,4106902,Curitiba,Tatuquara,Tráfico de drogas,81,SESP-PR
+2023,4106902,Curitiba,Tatuquara,Vandalismo e pichação,14,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Tatuquara,Violência doméstica (lesão corporal),169,SESP-PR
 2023,4106902,Curitiba,Tatuquara/ Vitoria Regia,Furto,1,SESP-PR
 2023,4106902,Curitiba,Tingui,Ameaça,79,SESP-PR
+2023,4106902,Curitiba,Tingui,Descumprimento de medida protetiva,3,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Tingui,Estelionato,276,SESP-PR
 2023,4106902,Curitiba,Tingui,Estupro de vulnerável,3,SESP-PR
 2023,4106902,Curitiba,Tingui,Extorsão mediante sequestro,1,SESP-PR
 2023,4106902,Curitiba,Tingui,Furto,186,SESP-PR
+2023,4106902,Curitiba,Tingui,Furto de fios e cabos,2,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Tingui,Importunação sexual,2,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Tingui,Lesão corporal,40,SESP-PR
 2023,4106902,Curitiba,Tingui,Tráfico de drogas,9,SESP-PR
+2023,4106902,Curitiba,Tingui,Vandalismo e pichação,4,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Tingui,Violência doméstica (lesão corporal),15,SESP-PR
 2023,4106902,Curitiba,Tranqueira,Furto,1,SESP-PR
 2023,4106902,Curitiba,Uberaba,Ameaça,586,SESP-PR
+2023,4106902,Curitiba,Uberaba,Descumprimento de medida protetiva,37,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Uberaba,Estelionato,1129,SESP-PR
 2023,4106902,Curitiba,Uberaba,Estupro,12,SESP-PR
 2023,4106902,Curitiba,Uberaba,Estupro de vulnerável,21,SESP-PR
 2023,4106902,Curitiba,Uberaba,Furto,1044,SESP-PR
+2023,4106902,Curitiba,Uberaba,Furto de fios e cabos,9,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Uberaba,Importunação sexual,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Uberaba,Lesão corporal,205,SESP-PR
 2023,4106902,Curitiba,Uberaba,Tráfico de drogas,52,SESP-PR
+2023,4106902,Curitiba,Uberaba,Vandalismo e pichação,6,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Uberaba,Violência doméstica (lesão corporal),88,SESP-PR
 2023,4106902,Curitiba,Umbara,Ameaça,231,SESP-PR
 2023,4106902,Curitiba,Umbara,Estelionato,304,SESP-PR
@@ -17596,6 +17819,9 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Umbara,Lesão corporal,77,SESP-PR
 2023,4106902,Curitiba,Umbara,Tráfico de drogas,19,SESP-PR
 2023,4106902,Curitiba,Umbara,Violência doméstica (lesão corporal),42,SESP-PR
+2023,4106902,Curitiba,Umbará,Descumprimento de medida protetiva,14,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Umbará,Furto de fios e cabos,1,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Umbará,Vandalismo e pichação,2,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Vargem Grande,Estelionato,2,SESP-PR
 2023,4106902,Curitiba,Vargem Grande,Furto,2,SESP-PR
 2023,4106902,Curitiba,Vila Amelia,Estelionato,2,SESP-PR
@@ -17603,30 +17829,44 @@ ano,codigo,area,bairro,crime,total,fonte
 2023,4106902,Curitiba,Vila Guaira,Furto,1,SESP-PR
 2023,4106902,Curitiba,Vila Isabel,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Vila Izabel,Ameaça,73,SESP-PR
+2023,4106902,Curitiba,Vila Izabel,Descumprimento de medida protetiva,2,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Vila Izabel,Estelionato,445,SESP-PR
 2023,4106902,Curitiba,Vila Izabel,Furto,438,SESP-PR
+2023,4106902,Curitiba,Vila Izabel,Furto de fios e cabos,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Vila Izabel,Lesão corporal,16,SESP-PR
+2023,4106902,Curitiba,Vila Izabel,Vandalismo e pichação,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Vila Izabel,Violência doméstica (lesão corporal),3,SESP-PR
 2023,4106902,Curitiba,Vista Alegre,Ameaça,80,SESP-PR
+2023,4106902,Curitiba,Vista Alegre,Descumprimento de medida protetiva,3,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Vista Alegre,Estelionato,206,SESP-PR
 2023,4106902,Curitiba,Vista Alegre,Estupro de vulnerável,1,SESP-PR
 2023,4106902,Curitiba,Vista Alegre,Furto,139,SESP-PR
+2023,4106902,Curitiba,Vista Alegre,Furto de fios e cabos,1,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Vista Alegre,Lesão corporal,17,SESP-PR
 2023,4106902,Curitiba,Vista Alegre,Tráfico de drogas,2,SESP-PR
+2023,4106902,Curitiba,Vista Alegre,Vandalismo e pichação,2,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Vista Alegre,Violência doméstica (lesão corporal),6,SESP-PR
 2023,4106902,Curitiba,Vitoria Regia,Estelionato,1,SESP-PR
 2023,4106902,Curitiba,Vitoria Regia,Tráfico de drogas,1,SESP-PR
 2023,4106902,Curitiba,Weissopolis,Ameaça,1,SESP-PR
 2023,4106902,Curitiba,Weissopolis,Furto,3,SESP-PR
 2023,4106902,Curitiba,Xaxim,Ameaça,417,SESP-PR
+2023,4106902,Curitiba,Xaxim,Descumprimento de medida protetiva,22,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Xaxim,Estelionato,1040,SESP-PR
 2023,4106902,Curitiba,Xaxim,Estupro,5,SESP-PR
 2023,4106902,Curitiba,Xaxim,Estupro de vulnerável,15,SESP-PR
 2023,4106902,Curitiba,Xaxim,Extorsão mediante sequestro,2,SESP-PR
 2023,4106902,Curitiba,Xaxim,Furto,952,SESP-PR
+2023,4106902,Curitiba,Xaxim,Furto de fios e cabos,13,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Xaxim,Importunação sexual,3,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Xaxim,Lesão corporal,109,SESP-PR
 2023,4106902,Curitiba,Xaxim,Tráfico de drogas,14,SESP-PR
+2023,4106902,Curitiba,Xaxim,Vandalismo e pichação,4,Guarda Municipal de Curitiba
 2023,4106902,Curitiba,Xaxim,Violência doméstica (lesão corporal),87,SESP-PR
+2023,4106902,Curitiba,Água Verde,Descumprimento de medida protetiva,10,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Água Verde,Furto de fios e cabos,43,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Água Verde,Importunação sexual,3,Guarda Municipal de Curitiba
+2023,4106902,Curitiba,Água Verde,Vandalismo e pichação,12,Guarda Municipal de Curitiba
 2023,4107009,Curiúva,Alecrim,Ameaça,2,SESP-PR
 2023,4107009,Curiúva,Alecrim,Estelionato,2,SESP-PR
 2023,4107009,Curiúva,Alecrim,Furto,3,SESP-PR

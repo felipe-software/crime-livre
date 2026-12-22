@@ -12846,12 +12846,14 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106852,Cruzmaltina,Vila Rural,Estelionato,1,SESP-PR
 2025,4106852,Cruzmaltina,Vila Rural,Furto,1,SESP-PR
 2025,4106902,Curitiba,Abranches,Ameaça,70,SESP-PR
+2025,4106902,Curitiba,Abranches,Descumprimento de medida protetiva,9,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Abranches,Estelionato,294,SESP-PR
 2025,4106902,Curitiba,Abranches,Estupro,2,SESP-PR
 2025,4106902,Curitiba,Abranches,Extorsão mediante sequestro,1,SESP-PR
 2025,4106902,Curitiba,Abranches,Furto,784,SESP-PR
 2025,4106902,Curitiba,Abranches,Lesão corporal,26,SESP-PR
 2025,4106902,Curitiba,Abranches,Tráfico de drogas,6,SESP-PR
+2025,4106902,Curitiba,Abranches,Vandalismo e pichação,2,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Abranches,Violência doméstica (lesão corporal),16,SESP-PR
 2025,4106902,Curitiba,Afonso Pena,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Agua Verde,Ameaça,241,SESP-PR
@@ -12870,6 +12872,9 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Ahu,Furto,218,SESP-PR
 2025,4106902,Curitiba,Ahu,Lesão corporal,11,SESP-PR
 2025,4106902,Curitiba,Ahu,Violência doméstica (lesão corporal),2,SESP-PR
+2025,4106902,Curitiba,Ahú,Descumprimento de medida protetiva,1,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Ahú,Furto de fios e cabos,2,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Ahú,Vandalismo e pichação,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Alto Boqueirao,Ameaça,289,SESP-PR
 2025,4106902,Curitiba,Alto Boqueirao,Estelionato,912,SESP-PR
 2025,4106902,Curitiba,Alto Boqueirao,Estupro,9,SESP-PR
@@ -12879,6 +12884,10 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Alto Boqueirao,Lesão corporal,108,SESP-PR
 2025,4106902,Curitiba,Alto Boqueirao,Tráfico de drogas,44,SESP-PR
 2025,4106902,Curitiba,Alto Boqueirao,Violência doméstica (lesão corporal),55,SESP-PR
+2025,4106902,Curitiba,Alto Boqueirão,Descumprimento de medida protetiva,23,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Alto Boqueirão,Furto de fios e cabos,4,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Alto Boqueirão,Importunação sexual,1,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Alto Boqueirão,Vandalismo e pichação,11,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Alto Da 15,Furto,1,SESP-PR
 2025,4106902,Curitiba,Alto Da Gloria,Ameaça,36,SESP-PR
 2025,4106902,Curitiba,Alto Da Gloria,Estelionato,308,SESP-PR
@@ -12896,84 +12905,119 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Alto Da Rua Xv,Lesão corporal,31,SESP-PR
 2025,4106902,Curitiba,Alto Da Rua Xv,Tráfico de drogas,5,SESP-PR
 2025,4106902,Curitiba,Alto Taruma,Estelionato,1,SESP-PR
+2025,4106902,Curitiba,Alto da Glória,Descumprimento de medida protetiva,3,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Alto da Glória,Furto de fios e cabos,10,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Alto da Glória,Importunação sexual,1,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Alto da Glória,Vandalismo e pichação,7,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Alto da Rua XV,Furto de fios e cabos,34,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Alto da Rua XV,Vandalismo e pichação,3,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Arapua,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Assentamento 16 De Maio,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Atuba,Ameaça,77,SESP-PR
+2025,4106902,Curitiba,Atuba,Descumprimento de medida protetiva,7,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Atuba,Estelionato,323,SESP-PR
 2025,4106902,Curitiba,Atuba,Estupro,1,SESP-PR
 2025,4106902,Curitiba,Atuba,Estupro de vulnerável,3,SESP-PR
 2025,4106902,Curitiba,Atuba,Furto,230,SESP-PR
+2025,4106902,Curitiba,Atuba,Furto de fios e cabos,20,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Atuba,Importunação sexual,2,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Atuba,Lesão corporal,29,SESP-PR
 2025,4106902,Curitiba,Atuba,Tráfico de drogas,3,SESP-PR
+2025,4106902,Curitiba,Atuba,Vandalismo e pichação,3,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Atuba,Violência doméstica (lesão corporal),13,SESP-PR
 2025,4106902,Curitiba,Augusta,Ameaça,14,SESP-PR
+2025,4106902,Curitiba,Augusta,Descumprimento de medida protetiva,4,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Augusta,Estelionato,93,SESP-PR
 2025,4106902,Curitiba,Augusta,Estupro,2,SESP-PR
 2025,4106902,Curitiba,Augusta,Estupro de vulnerável,2,SESP-PR
 2025,4106902,Curitiba,Augusta,Furto,22,SESP-PR
+2025,4106902,Curitiba,Augusta,Furto de fios e cabos,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Augusta,Lesão corporal,7,SESP-PR
 2025,4106902,Curitiba,Augusta,Tráfico de drogas,1,SESP-PR
+2025,4106902,Curitiba,Augusta,Vandalismo e pichação,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Augusta,Violência doméstica (lesão corporal),7,SESP-PR
 2025,4106902,Curitiba,Aviacao,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Aviacao,Furto,1,SESP-PR
 2025,4106902,Curitiba,Bacacheri,Ameaça,123,SESP-PR
+2025,4106902,Curitiba,Bacacheri,Descumprimento de medida protetiva,3,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Bacacheri,Estelionato,755,SESP-PR
 2025,4106902,Curitiba,Bacacheri,Estupro,1,SESP-PR
 2025,4106902,Curitiba,Bacacheri,Estupro de vulnerável,6,SESP-PR
 2025,4106902,Curitiba,Bacacheri,Furto,474,SESP-PR
+2025,4106902,Curitiba,Bacacheri,Furto de fios e cabos,10,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Bacacheri,Lesão corporal,54,SESP-PR
 2025,4106902,Curitiba,Bacacheri,Tráfico de drogas,3,SESP-PR
+2025,4106902,Curitiba,Bacacheri,Vandalismo e pichação,8,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Bacacheri,Violência doméstica (lesão corporal),11,SESP-PR
 2025,4106902,Curitiba,Bairro Alto,Ameaça,297,SESP-PR
+2025,4106902,Curitiba,Bairro Alto,Descumprimento de medida protetiva,11,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Bairro Alto,Estelionato,995,SESP-PR
 2025,4106902,Curitiba,Bairro Alto,Estupro,7,SESP-PR
 2025,4106902,Curitiba,Bairro Alto,Estupro de vulnerável,12,SESP-PR
 2025,4106902,Curitiba,Bairro Alto,Extorsão mediante sequestro,1,SESP-PR
 2025,4106902,Curitiba,Bairro Alto,Furto,452,SESP-PR
+2025,4106902,Curitiba,Bairro Alto,Furto de fios e cabos,4,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Bairro Alto,Lesão corporal,100,SESP-PR
 2025,4106902,Curitiba,Bairro Alto,Tráfico de drogas,11,SESP-PR
+2025,4106902,Curitiba,Bairro Alto,Vandalismo e pichação,4,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Bairro Alto,Violência doméstica (lesão corporal),63,SESP-PR
 2025,4106902,Curitiba,Bairro Novo,Furto,1,SESP-PR
 2025,4106902,Curitiba,Barreirinha,Ameaça,101,SESP-PR
+2025,4106902,Curitiba,Barreirinha,Descumprimento de medida protetiva,15,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Barreirinha,Estelionato,338,SESP-PR
 2025,4106902,Curitiba,Barreirinha,Estupro,3,SESP-PR
 2025,4106902,Curitiba,Barreirinha,Estupro de vulnerável,3,SESP-PR
 2025,4106902,Curitiba,Barreirinha,Furto,183,SESP-PR
+2025,4106902,Curitiba,Barreirinha,Furto de fios e cabos,3,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Barreirinha,Importunação sexual,2,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Barreirinha,Lesão corporal,39,SESP-PR
 2025,4106902,Curitiba,Barreirinha,Tráfico de drogas,5,SESP-PR
+2025,4106902,Curitiba,Barreirinha,Vandalismo e pichação,4,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Barreirinha,Violência doméstica (lesão corporal),23,SESP-PR
 2025,4106902,Curitiba,Batel,Ameaça,142,SESP-PR
+2025,4106902,Curitiba,Batel,Descumprimento de medida protetiva,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Batel,Estelionato,767,SESP-PR
 2025,4106902,Curitiba,Batel,Estupro,3,SESP-PR
 2025,4106902,Curitiba,Batel,Estupro de vulnerável,2,SESP-PR
 2025,4106902,Curitiba,Batel,Furto,1451,SESP-PR
+2025,4106902,Curitiba,Batel,Furto de fios e cabos,28,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Batel,Lesão corporal,85,SESP-PR
 2025,4106902,Curitiba,Batel,Tráfico de drogas,4,SESP-PR
+2025,4106902,Curitiba,Batel,Vandalismo e pichação,3,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Batel,Violência doméstica (lesão corporal),5,SESP-PR
 2025,4106902,Curitiba,Bem Viver,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Bigorrilho,Ameaça,107,SESP-PR
+2025,4106902,Curitiba,Bigorrilho,Descumprimento de medida protetiva,4,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Bigorrilho,Estelionato,853,SESP-PR
 2025,4106902,Curitiba,Bigorrilho,Estupro,3,SESP-PR
 2025,4106902,Curitiba,Bigorrilho,Estupro de vulnerável,3,SESP-PR
 2025,4106902,Curitiba,Bigorrilho,Extorsão mediante sequestro,1,SESP-PR
 2025,4106902,Curitiba,Bigorrilho,Furto,774,SESP-PR
+2025,4106902,Curitiba,Bigorrilho,Furto de fios e cabos,24,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Bigorrilho,Lesão corporal,36,SESP-PR
+2025,4106902,Curitiba,Bigorrilho,Vandalismo e pichação,35,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Bigorrilho,Violência doméstica (lesão corporal),8,SESP-PR
 2025,4106902,Curitiba,Boa Vista,Ameaça,146,SESP-PR
+2025,4106902,Curitiba,Boa Vista,Descumprimento de medida protetiva,10,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Boa Vista,Estelionato,715,SESP-PR
 2025,4106902,Curitiba,Boa Vista,Estupro de vulnerável,3,SESP-PR
 2025,4106902,Curitiba,Boa Vista,Extorsão mediante sequestro,1,SESP-PR
 2025,4106902,Curitiba,Boa Vista,Furto,449,SESP-PR
+2025,4106902,Curitiba,Boa Vista,Furto de fios e cabos,6,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Boa Vista,Lesão corporal,55,SESP-PR
 2025,4106902,Curitiba,Boa Vista,Tráfico de drogas,9,SESP-PR
+2025,4106902,Curitiba,Boa Vista,Vandalismo e pichação,5,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Boa Vista,Violência doméstica (lesão corporal),24,SESP-PR
 2025,4106902,Curitiba,Bom Retiro,Ameaça,35,SESP-PR
+2025,4106902,Curitiba,Bom Retiro,Descumprimento de medida protetiva,3,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Bom Retiro,Estelionato,195,SESP-PR
 2025,4106902,Curitiba,Bom Retiro,Estupro,3,SESP-PR
 2025,4106902,Curitiba,Bom Retiro,Estupro de vulnerável,3,SESP-PR
 2025,4106902,Curitiba,Bom Retiro,Furto,230,SESP-PR
+2025,4106902,Curitiba,Bom Retiro,Furto de fios e cabos,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Bom Retiro,Lesão corporal,13,SESP-PR
 2025,4106902,Curitiba,Bom Retiro,Tráfico de drogas,3,SESP-PR
+2025,4106902,Curitiba,Bom Retiro,Vandalismo e pichação,2,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Bom Retiro,Violência doméstica (lesão corporal),4,SESP-PR
 2025,4106902,Curitiba,Bonfim,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Boqueirao,Ameaça,489,SESP-PR
@@ -12986,37 +13030,55 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Boqueirao,Tráfico de drogas,50,SESP-PR
 2025,4106902,Curitiba,Boqueirao,Violência doméstica (lesão corporal),69,SESP-PR
 2025,4106902,Curitiba,"Boqueirao, Curitiba Pr",Estelionato,1,SESP-PR
+2025,4106902,Curitiba,Boqueirão,Descumprimento de medida protetiva,16,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Boqueirão,Furto de fios e cabos,38,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Boqueirão,Importunação sexual,3,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Boqueirão,Vandalismo e pichação,29,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Borda Do Campo,Estelionato,2,SESP-PR
 2025,4106902,Curitiba,Butiatuvinha,Ameaça,59,SESP-PR
 2025,4106902,Curitiba,Butiatuvinha,Estelionato,188,SESP-PR
 2025,4106902,Curitiba,Butiatuvinha,Estupro de vulnerável,2,SESP-PR
 2025,4106902,Curitiba,Butiatuvinha,Furto,152,SESP-PR
+2025,4106902,Curitiba,Butiatuvinha,Furto de fios e cabos,3,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Butiatuvinha,Lesão corporal,33,SESP-PR
 2025,4106902,Curitiba,Butiatuvinha,Tráfico de drogas,2,SESP-PR
+2025,4106902,Curitiba,Butiatuvinha,Vandalismo e pichação,2,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Butiatuvinha,Violência doméstica (lesão corporal),12,SESP-PR
 2025,4106902,Curitiba,Cabral,Ameaça,70,SESP-PR
+2025,4106902,Curitiba,Cabral,Descumprimento de medida protetiva,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Cabral,Estelionato,485,SESP-PR
 2025,4106902,Curitiba,Cabral,Estupro,2,SESP-PR
 2025,4106902,Curitiba,Cabral,Estupro de vulnerável,3,SESP-PR
 2025,4106902,Curitiba,Cabral,Furto,413,SESP-PR
+2025,4106902,Curitiba,Cabral,Furto de fios e cabos,9,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Cabral,Importunação sexual,6,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Cabral,Lesão corporal,26,SESP-PR
 2025,4106902,Curitiba,Cabral,Tráfico de drogas,1,SESP-PR
+2025,4106902,Curitiba,Cabral,Vandalismo e pichação,13,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Cabral,Violência doméstica (lesão corporal),6,SESP-PR
 2025,4106902,Curitiba,Cachoeira,Ameaça,63,SESP-PR
+2025,4106902,Curitiba,Cachoeira,Descumprimento de medida protetiva,4,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Cachoeira,Estelionato,147,SESP-PR
 2025,4106902,Curitiba,Cachoeira,Estupro,3,SESP-PR
 2025,4106902,Curitiba,Cachoeira,Estupro de vulnerável,2,SESP-PR
 2025,4106902,Curitiba,Cachoeira,Furto,69,SESP-PR
+2025,4106902,Curitiba,Cachoeira,Furto de fios e cabos,1,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Cachoeira,Importunação sexual,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Cachoeira,Lesão corporal,19,SESP-PR
 2025,4106902,Curitiba,Cachoeira,Tráfico de drogas,2,SESP-PR
+2025,4106902,Curitiba,Cachoeira,Vandalismo e pichação,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Cachoeira,Violência doméstica (lesão corporal),18,SESP-PR
 2025,4106902,Curitiba,Cajuru,Ameaça,605,SESP-PR
+2025,4106902,Curitiba,Cajuru,Descumprimento de medida protetiva,45,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Cajuru,Estelionato,1735,SESP-PR
 2025,4106902,Curitiba,Cajuru,Estupro,16,SESP-PR
 2025,4106902,Curitiba,Cajuru,Estupro de vulnerável,35,SESP-PR
 2025,4106902,Curitiba,Cajuru,Furto,1479,SESP-PR
+2025,4106902,Curitiba,Cajuru,Furto de fios e cabos,80,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Cajuru,Importunação sexual,5,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Cajuru,Lesão corporal,239,SESP-PR
 2025,4106902,Curitiba,Cajuru,Tráfico de drogas,112,SESP-PR
+2025,4106902,Curitiba,Cajuru,Vandalismo e pichação,9,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Cajuru,Violência doméstica (lesão corporal),131,SESP-PR
 2025,4106902,Curitiba,Campina Do Arruda,Estelionato,2,SESP-PR
 2025,4106902,Curitiba,Campina Do Siqueira,Ameaça,28,SESP-PR
@@ -13027,14 +13089,20 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Campina Do Siqueira,Lesão corporal,16,SESP-PR
 2025,4106902,Curitiba,Campina Do Siqueira,Tráfico de drogas,6,SESP-PR
 2025,4106902,Curitiba,Campina Do Siqueira,Violência doméstica (lesão corporal),8,SESP-PR
+2025,4106902,Curitiba,Campina do Siqueira,Furto de fios e cabos,8,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Campina do Siqueira,Importunação sexual,2,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Campina do Siqueira,Vandalismo e pichação,2,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Campo Comprido,Ameaça,162,SESP-PR
+2025,4106902,Curitiba,Campo Comprido,Descumprimento de medida protetiva,2,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Campo Comprido,Estelionato,903,SESP-PR
 2025,4106902,Curitiba,Campo Comprido,Estupro,7,SESP-PR
 2025,4106902,Curitiba,Campo Comprido,Estupro de vulnerável,7,SESP-PR
 2025,4106902,Curitiba,Campo Comprido,Extorsão mediante sequestro,1,SESP-PR
 2025,4106902,Curitiba,Campo Comprido,Furto,518,SESP-PR
+2025,4106902,Curitiba,Campo Comprido,Furto de fios e cabos,5,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Campo Comprido,Lesão corporal,78,SESP-PR
 2025,4106902,Curitiba,Campo Comprido,Tráfico de drogas,16,SESP-PR
+2025,4106902,Curitiba,Campo Comprido,Vandalismo e pichação,5,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Campo Comprido,Violência doméstica (lesão corporal),29,SESP-PR
 2025,4106902,Curitiba,Campo De Santana,Ameaça,225,SESP-PR
 2025,4106902,Curitiba,Campo De Santana,Estelionato,513,SESP-PR
@@ -13047,6 +13115,9 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Campo De Santana,Violência doméstica (lesão corporal),95,SESP-PR
 2025,4106902,Curitiba,Campo Do Santana,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Campo Pequeno,Estelionato,1,SESP-PR
+2025,4106902,Curitiba,Campo de Santana,Descumprimento de medida protetiva,26,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Campo de Santana,Furto de fios e cabos,3,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Campo de Santana,Vandalismo e pichação,5,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Capao Da Imbuia,Ameaça,110,SESP-PR
 2025,4106902,Curitiba,Capao Da Imbuia,Estelionato,506,SESP-PR
 2025,4106902,Curitiba,Capao Da Imbuia,Estupro,2,SESP-PR
@@ -13063,6 +13134,14 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Capao Raso,Lesão corporal,90,SESP-PR
 2025,4106902,Curitiba,Capao Raso,Tráfico de drogas,19,SESP-PR
 2025,4106902,Curitiba,Capao Raso,Violência doméstica (lesão corporal),36,SESP-PR
+2025,4106902,Curitiba,Capão Raso,Descumprimento de medida protetiva,15,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Capão Raso,Furto de fios e cabos,9,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Capão Raso,Importunação sexual,8,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Capão Raso,Vandalismo e pichação,11,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Capão da Imbuia,Descumprimento de medida protetiva,8,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Capão da Imbuia,Furto de fios e cabos,14,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Capão da Imbuia,Importunação sexual,3,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Capão da Imbuia,Vandalismo e pichação,6,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Casas Da Ferrovia (Conjunto Ferroviario),Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Cascatinha,Ameaça,15,SESP-PR
 2025,4106902,Curitiba,Cascatinha,Estelionato,47,SESP-PR
@@ -13071,21 +13150,27 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Cascatinha,Tráfico de drogas,1,SESP-PR
 2025,4106902,Curitiba,Cascatinha,Violência doméstica (lesão corporal),2,SESP-PR
 2025,4106902,Curitiba,Caximba,Ameaça,28,SESP-PR
+2025,4106902,Curitiba,Caximba,Descumprimento de medida protetiva,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Caximba,Estelionato,45,SESP-PR
 2025,4106902,Curitiba,Caximba,Estupro,1,SESP-PR
 2025,4106902,Curitiba,Caximba,Estupro de vulnerável,9,SESP-PR
 2025,4106902,Curitiba,Caximba,Furto,27,SESP-PR
 2025,4106902,Curitiba,Caximba,Lesão corporal,10,SESP-PR
 2025,4106902,Curitiba,Caximba,Tráfico de drogas,14,SESP-PR
+2025,4106902,Curitiba,Caximba,Vandalismo e pichação,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Caximba,Violência doméstica (lesão corporal),13,SESP-PR
 2025,4106902,Curitiba,Centro,Ameaça,608,SESP-PR
+2025,4106902,Curitiba,Centro,Descumprimento de medida protetiva,15,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Centro,Estelionato,3518,SESP-PR
 2025,4106902,Curitiba,Centro,Estupro,33,SESP-PR
 2025,4106902,Curitiba,Centro,Estupro de vulnerável,19,SESP-PR
 2025,4106902,Curitiba,Centro,Extorsão mediante sequestro,1,SESP-PR
 2025,4106902,Curitiba,Centro,Furto,7794,SESP-PR
+2025,4106902,Curitiba,Centro,Furto de fios e cabos,203,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Centro,Importunação sexual,13,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Centro,Lesão corporal,354,SESP-PR
 2025,4106902,Curitiba,Centro,Tráfico de drogas,212,SESP-PR
+2025,4106902,Curitiba,Centro,Vandalismo e pichação,84,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Centro,Violência doméstica (lesão corporal),69,SESP-PR
 2025,4106902,Curitiba,Centro Civico,Ameaça,50,SESP-PR
 2025,4106902,Curitiba,Centro Civico,Estelionato,480,SESP-PR
@@ -13094,10 +13179,18 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Centro Civico,Furto,470,SESP-PR
 2025,4106902,Curitiba,Centro Civico,Lesão corporal,18,SESP-PR
 2025,4106902,Curitiba,Centro Civico,Violência doméstica (lesão corporal),1,SESP-PR
+2025,4106902,Curitiba,Centro Cívico,Descumprimento de medida protetiva,4,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Centro Cívico,Furto de fios e cabos,17,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Centro Cívico,Importunação sexual,1,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Centro Cívico,Vandalismo e pichação,8,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Cercadinho,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Cic,Furto,1,SESP-PR
+2025,4106902,Curitiba,Cidade Industrial,Descumprimento de medida protetiva,55,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Cidade Industrial,Furto de fios e cabos,29,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Cidade Industrial,Importunação sexual,2,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Cidade Industrial,Lesão corporal,2,SESP-PR
 2025,4106902,Curitiba,Cidade Industrial,Tráfico de drogas,1,SESP-PR
+2025,4106902,Curitiba,Cidade Industrial,Vandalismo e pichação,26,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Cidade Industrial,Violência doméstica (lesão corporal),1,SESP-PR
 2025,4106902,Curitiba,Cidade Industrial De Curitiba,Ameaça,1075,SESP-PR
 2025,4106902,Curitiba,Cidade Industrial De Curitiba,Estelionato,2957,SESP-PR
@@ -13115,11 +13208,15 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Colonia Rio Grande,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Contenda,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Cristo Rei,Ameaça,80,SESP-PR
+2025,4106902,Curitiba,Cristo Rei,Descumprimento de medida protetiva,3,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Cristo Rei,Estelionato,568,SESP-PR
 2025,4106902,Curitiba,Cristo Rei,Estupro de vulnerável,2,SESP-PR
 2025,4106902,Curitiba,Cristo Rei,Furto,888,SESP-PR
+2025,4106902,Curitiba,Cristo Rei,Furto de fios e cabos,13,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Cristo Rei,Importunação sexual,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Cristo Rei,Lesão corporal,35,SESP-PR
 2025,4106902,Curitiba,Cristo Rei,Tráfico de drogas,3,SESP-PR
+2025,4106902,Curitiba,Cristo Rei,Vandalismo e pichação,5,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Cristo Rei,Violência doméstica (lesão corporal),6,SESP-PR
 2025,4106902,Curitiba,Em Itapejara,Furto,1,SESP-PR
 2025,4106902,Curitiba,Emiliano Perneta,Estelionato,1,SESP-PR
@@ -13127,35 +13224,49 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Estancia Pinhais,Estelionato,5,SESP-PR
 2025,4106902,Curitiba,Estancia Pinhais,Furto,1,SESP-PR
 2025,4106902,Curitiba,Fanny,Ameaça,68,SESP-PR
+2025,4106902,Curitiba,Fanny,Descumprimento de medida protetiva,3,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Fanny,Estelionato,270,SESP-PR
 2025,4106902,Curitiba,Fanny,Estupro,4,SESP-PR
 2025,4106902,Curitiba,Fanny,Estupro de vulnerável,2,SESP-PR
 2025,4106902,Curitiba,Fanny,Furto,288,SESP-PR
+2025,4106902,Curitiba,Fanny,Furto de fios e cabos,9,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Fanny,Importunação sexual,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Fanny,Lesão corporal,36,SESP-PR
 2025,4106902,Curitiba,Fanny,Tráfico de drogas,1,SESP-PR
+2025,4106902,Curitiba,Fanny,Vandalismo e pichação,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Fanny,Violência doméstica (lesão corporal),6,SESP-PR
 2025,4106902,Curitiba,Fazendinha,Ameaça,200,SESP-PR
+2025,4106902,Curitiba,Fazendinha,Descumprimento de medida protetiva,16,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Fazendinha,Estelionato,676,SESP-PR
 2025,4106902,Curitiba,Fazendinha,Estupro,1,SESP-PR
 2025,4106902,Curitiba,Fazendinha,Estupro de vulnerável,2,SESP-PR
 2025,4106902,Curitiba,Fazendinha,Furto,454,SESP-PR
+2025,4106902,Curitiba,Fazendinha,Furto de fios e cabos,4,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Fazendinha,Importunação sexual,3,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Fazendinha,Lesão corporal,76,SESP-PR
 2025,4106902,Curitiba,Fazendinha,Tráfico de drogas,6,SESP-PR
+2025,4106902,Curitiba,Fazendinha,Vandalismo e pichação,7,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Fazendinha,Violência doméstica (lesão corporal),37,SESP-PR
 2025,4106902,Curitiba,Ganchinho,Ameaça,112,SESP-PR
+2025,4106902,Curitiba,Ganchinho,Descumprimento de medida protetiva,11,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Ganchinho,Estelionato,188,SESP-PR
 2025,4106902,Curitiba,Ganchinho,Estupro,1,SESP-PR
 2025,4106902,Curitiba,Ganchinho,Estupro de vulnerável,7,SESP-PR
 2025,4106902,Curitiba,Ganchinho,Furto,136,SESP-PR
+2025,4106902,Curitiba,Ganchinho,Furto de fios e cabos,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Ganchinho,Lesão corporal,45,SESP-PR
 2025,4106902,Curitiba,Ganchinho,Tráfico de drogas,19,SESP-PR
+2025,4106902,Curitiba,Ganchinho,Vandalismo e pichação,3,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Ganchinho,Violência doméstica (lesão corporal),29,SESP-PR
 2025,4106902,Curitiba,Guabirotuba,Ameaça,59,SESP-PR
+2025,4106902,Curitiba,Guabirotuba,Descumprimento de medida protetiva,10,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Guabirotuba,Estelionato,276,SESP-PR
 2025,4106902,Curitiba,Guabirotuba,Estupro,2,SESP-PR
 2025,4106902,Curitiba,Guabirotuba,Furto,369,SESP-PR
+2025,4106902,Curitiba,Guabirotuba,Furto de fios e cabos,10,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Guabirotuba,Lesão corporal,25,SESP-PR
 2025,4106902,Curitiba,Guabirotuba,Tráfico de drogas,6,SESP-PR
+2025,4106902,Curitiba,Guabirotuba,Vandalismo e pichação,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Guabirotuba,Violência doméstica (lesão corporal),13,SESP-PR
 2025,4106902,Curitiba,Guaira,Ameaça,92,SESP-PR
 2025,4106902,Curitiba,Guaira,Estelionato,304,SESP-PR
@@ -13164,21 +13275,31 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Guaira,Lesão corporal,40,SESP-PR
 2025,4106902,Curitiba,Guaira,Tráfico de drogas,16,SESP-PR
 2025,4106902,Curitiba,Guaira,Violência doméstica (lesão corporal),15,SESP-PR
+2025,4106902,Curitiba,Guaíra,Descumprimento de medida protetiva,22,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Guaíra,Furto de fios e cabos,44,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Guaíra,Importunação sexual,2,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Guaíra,Vandalismo e pichação,5,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Hauer,Ameaça,182,SESP-PR
+2025,4106902,Curitiba,Hauer,Descumprimento de medida protetiva,5,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Hauer,Estelionato,634,SESP-PR
 2025,4106902,Curitiba,Hauer,Estupro,2,SESP-PR
 2025,4106902,Curitiba,Hauer,Estupro de vulnerável,7,SESP-PR
 2025,4106902,Curitiba,Hauer,Extorsão mediante sequestro,1,SESP-PR
 2025,4106902,Curitiba,Hauer,Furto,944,SESP-PR
+2025,4106902,Curitiba,Hauer,Furto de fios e cabos,59,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Hauer,Importunação sexual,2,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Hauer,Lesão corporal,57,SESP-PR
 2025,4106902,Curitiba,Hauer,Tráfico de drogas,12,SESP-PR
+2025,4106902,Curitiba,Hauer,Vandalismo e pichação,7,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Hauer,Violência doméstica (lesão corporal),14,SESP-PR
 2025,4106902,Curitiba,Hugo Lange,Ameaça,20,SESP-PR
 2025,4106902,Curitiba,Hugo Lange,Estelionato,142,SESP-PR
 2025,4106902,Curitiba,Hugo Lange,Estupro,1,SESP-PR
 2025,4106902,Curitiba,Hugo Lange,Furto,240,SESP-PR
+2025,4106902,Curitiba,Hugo Lange,Furto de fios e cabos,7,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Hugo Lange,Lesão corporal,12,SESP-PR
 2025,4106902,Curitiba,Hugo Lange,Tráfico de drogas,1,SESP-PR
+2025,4106902,Curitiba,Hugo Lange,Vandalismo e pichação,2,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Hugo Lange,Violência doméstica (lesão corporal),1,SESP-PR
 2025,4106902,Curitiba,Interior,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Itapejara D Oeste,Estelionato,1,SESP-PR
@@ -13194,6 +13315,10 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Jardim Botanico,Lesão corporal,38,SESP-PR
 2025,4106902,Curitiba,Jardim Botanico,Tráfico de drogas,17,SESP-PR
 2025,4106902,Curitiba,Jardim Botanico,Violência doméstica (lesão corporal),4,SESP-PR
+2025,4106902,Curitiba,Jardim Botânico,Descumprimento de medida protetiva,4,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Jardim Botânico,Furto de fios e cabos,107,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Jardim Botânico,Importunação sexual,7,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Jardim Botânico,Vandalismo e pichação,15,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Jardim Claudia,Estelionato,2,SESP-PR
 2025,4106902,Curitiba,Jardim Das Americas,Ameaça,82,SESP-PR
 2025,4106902,Curitiba,Jardim Das Americas,Estelionato,478,SESP-PR
@@ -13209,8 +13334,13 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Jardim Social,Estupro,1,SESP-PR
 2025,4106902,Curitiba,Jardim Social,Estupro de vulnerável,1,SESP-PR
 2025,4106902,Curitiba,Jardim Social,Furto,167,SESP-PR
+2025,4106902,Curitiba,Jardim Social,Furto de fios e cabos,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Jardim Social,Lesão corporal,3,SESP-PR
+2025,4106902,Curitiba,Jardim Social,Vandalismo e pichação,2,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Jardim Social,Violência doméstica (lesão corporal),2,SESP-PR
+2025,4106902,Curitiba,Jardim das Américas,Descumprimento de medida protetiva,1,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Jardim das Américas,Furto de fios e cabos,32,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Jardim das Américas,Vandalismo e pichação,7,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Jd Botanico,Furto,1,SESP-PR
 2025,4106902,Curitiba,Juveve,Ameaça,40,SESP-PR
 2025,4106902,Curitiba,Juveve,Estelionato,402,SESP-PR
@@ -13220,6 +13350,8 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Juveve,Lesão corporal,18,SESP-PR
 2025,4106902,Curitiba,Juveve,Tráfico de drogas,2,SESP-PR
 2025,4106902,Curitiba,Juveve,Violência doméstica (lesão corporal),2,SESP-PR
+2025,4106902,Curitiba,Juvevê,Furto de fios e cabos,1,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Juvevê,Vandalismo e pichação,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Lamenha Grande,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Lamenha Pequena,Ameaça,3,SESP-PR
 2025,4106902,Curitiba,Lamenha Pequena,Estelionato,35,SESP-PR
@@ -13234,6 +13366,8 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Lindoia,Lesão corporal,20,SESP-PR
 2025,4106902,Curitiba,Lindoia,Tráfico de drogas,2,SESP-PR
 2025,4106902,Curitiba,Lindoia,Violência doméstica (lesão corporal),10,SESP-PR
+2025,4106902,Curitiba,Lindóia,Descumprimento de medida protetiva,4,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Lindóia,Furto de fios e cabos,8,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Maracana,Furto,1,SESP-PR
 2025,4106902,Curitiba,Merces,Ameaça,100,SESP-PR
 2025,4106902,Curitiba,Merces,Estelionato,458,SESP-PR
@@ -13243,6 +13377,9 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Merces,Lesão corporal,36,SESP-PR
 2025,4106902,Curitiba,Merces,Tráfico de drogas,3,SESP-PR
 2025,4106902,Curitiba,Merces,Violência doméstica (lesão corporal),6,SESP-PR
+2025,4106902,Curitiba,Mercês,Descumprimento de medida protetiva,3,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Mercês,Furto de fios e cabos,16,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Mercês,Vandalismo e pichação,16,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Mossungue,Ameaça,59,SESP-PR
 2025,4106902,Curitiba,Mossungue,Estelionato,351,SESP-PR
 2025,4106902,Curitiba,Mossungue,Estupro de vulnerável,2,SESP-PR
@@ -13250,51 +13387,72 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Mossungue,Lesão corporal,19,SESP-PR
 2025,4106902,Curitiba,Mossungue,Tráfico de drogas,8,SESP-PR
 2025,4106902,Curitiba,Mossungue,Violência doméstica (lesão corporal),7,SESP-PR
+2025,4106902,Curitiba,Mossunguê,Descumprimento de medida protetiva,2,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Mossunguê,Furto de fios e cabos,3,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Mossunguê,Vandalismo e pichação,4,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Murici Urbano,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Novo Mundo,Ameaça,267,SESP-PR
+2025,4106902,Curitiba,Novo Mundo,Descumprimento de medida protetiva,19,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Novo Mundo,Estelionato,1012,SESP-PR
 2025,4106902,Curitiba,Novo Mundo,Estupro,4,SESP-PR
 2025,4106902,Curitiba,Novo Mundo,Estupro de vulnerável,13,SESP-PR
 2025,4106902,Curitiba,Novo Mundo,Extorsão mediante sequestro,2,SESP-PR
 2025,4106902,Curitiba,Novo Mundo,Furto,774,SESP-PR
+2025,4106902,Curitiba,Novo Mundo,Furto de fios e cabos,12,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Novo Mundo,Importunação sexual,4,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Novo Mundo,Lesão corporal,126,SESP-PR
 2025,4106902,Curitiba,Novo Mundo,Tráfico de drogas,41,SESP-PR
+2025,4106902,Curitiba,Novo Mundo,Vandalismo e pichação,7,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Novo Mundo,Violência doméstica (lesão corporal),45,SESP-PR
 2025,4106902,Curitiba,Orleans,Ameaça,37,SESP-PR
+2025,4106902,Curitiba,Orleans,Descumprimento de medida protetiva,3,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Orleans,Estelionato,155,SESP-PR
 2025,4106902,Curitiba,Orleans,Estupro de vulnerável,1,SESP-PR
 2025,4106902,Curitiba,Orleans,Furto,86,SESP-PR
+2025,4106902,Curitiba,Orleans,Furto de fios e cabos,1,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Orleans,Importunação sexual,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Orleans,Lesão corporal,11,SESP-PR
 2025,4106902,Curitiba,Orleans,Tráfico de drogas,6,SESP-PR
 2025,4106902,Curitiba,Orleans,Violência doméstica (lesão corporal),8,SESP-PR
 2025,4106902,Curitiba,Ouro Fino,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Parolin,Ameaça,86,SESP-PR
+2025,4106902,Curitiba,Parolin,Descumprimento de medida protetiva,5,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Parolin,Estelionato,323,SESP-PR
 2025,4106902,Curitiba,Parolin,Estupro,4,SESP-PR
 2025,4106902,Curitiba,Parolin,Estupro de vulnerável,2,SESP-PR
 2025,4106902,Curitiba,Parolin,Furto,596,SESP-PR
+2025,4106902,Curitiba,Parolin,Furto de fios e cabos,43,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Parolin,Importunação sexual,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Parolin,Lesão corporal,51,SESP-PR
 2025,4106902,Curitiba,Parolin,Tráfico de drogas,110,SESP-PR
+2025,4106902,Curitiba,Parolin,Vandalismo e pichação,9,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Parolin,Violência doméstica (lesão corporal),19,SESP-PR
 2025,4106902,Curitiba,Parque Das Nascentes,Furto,1,SESP-PR
 2025,4106902,Curitiba,Pedro Moro,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Pilarzinho,Ameaça,174,SESP-PR
+2025,4106902,Curitiba,Pilarzinho,Descumprimento de medida protetiva,11,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Pilarzinho,Estelionato,514,SESP-PR
 2025,4106902,Curitiba,Pilarzinho,Estupro,3,SESP-PR
 2025,4106902,Curitiba,Pilarzinho,Estupro de vulnerável,3,SESP-PR
 2025,4106902,Curitiba,Pilarzinho,Furto,287,SESP-PR
+2025,4106902,Curitiba,Pilarzinho,Furto de fios e cabos,3,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Pilarzinho,Lesão corporal,65,SESP-PR
 2025,4106902,Curitiba,Pilarzinho,Tráfico de drogas,36,SESP-PR
+2025,4106902,Curitiba,Pilarzinho,Vandalismo e pichação,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Pilarzinho,Violência doméstica (lesão corporal),27,SESP-PR
 2025,4106902,Curitiba,Pineville,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Pinheirinho,Ameaça,340,SESP-PR
+2025,4106902,Curitiba,Pinheirinho,Descumprimento de medida protetiva,23,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Pinheirinho,Estelionato,1097,SESP-PR
 2025,4106902,Curitiba,Pinheirinho,Estupro,2,SESP-PR
 2025,4106902,Curitiba,Pinheirinho,Estupro de vulnerável,17,SESP-PR
 2025,4106902,Curitiba,Pinheirinho,Extorsão mediante sequestro,1,SESP-PR
 2025,4106902,Curitiba,Pinheirinho,Furto,1210,SESP-PR
+2025,4106902,Curitiba,Pinheirinho,Furto de fios e cabos,17,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Pinheirinho,Importunação sexual,2,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Pinheirinho,Lesão corporal,139,SESP-PR
 2025,4106902,Curitiba,Pinheirinho,Tráfico de drogas,30,SESP-PR
+2025,4106902,Curitiba,Pinheirinho,Vandalismo e pichação,14,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Pinheirinho,Violência doméstica (lesão corporal),79,SESP-PR
 2025,4106902,Curitiba,Pinherinho,Furto,1,SESP-PR
 2025,4106902,Curitiba,Portao,Ameaça,256,SESP-PR
@@ -13305,12 +13463,19 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Portao,Lesão corporal,113,SESP-PR
 2025,4106902,Curitiba,Portao,Tráfico de drogas,4,SESP-PR
 2025,4106902,Curitiba,Portao,Violência doméstica (lesão corporal),27,SESP-PR
+2025,4106902,Curitiba,Portão,Descumprimento de medida protetiva,17,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Portão,Furto de fios e cabos,26,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Portão,Importunação sexual,6,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Portão,Vandalismo e pichação,15,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Prado Velho,Ameaça,54,SESP-PR
+2025,4106902,Curitiba,Prado Velho,Descumprimento de medida protetiva,3,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Prado Velho,Estelionato,176,SESP-PR
 2025,4106902,Curitiba,Prado Velho,Estupro de vulnerável,3,SESP-PR
 2025,4106902,Curitiba,Prado Velho,Furto,364,SESP-PR
+2025,4106902,Curitiba,Prado Velho,Furto de fios e cabos,68,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Prado Velho,Lesão corporal,34,SESP-PR
 2025,4106902,Curitiba,Prado Velho,Tráfico de drogas,84,SESP-PR
+2025,4106902,Curitiba,Prado Velho,Vandalismo e pichação,14,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Prado Velho,Violência doméstica (lesão corporal),16,SESP-PR
 2025,4106902,Curitiba,Quissisana,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Reboucas,Ameaça,190,SESP-PR
@@ -13321,6 +13486,10 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Reboucas,Lesão corporal,90,SESP-PR
 2025,4106902,Curitiba,Reboucas,Tráfico de drogas,173,SESP-PR
 2025,4106902,Curitiba,Reboucas,Violência doméstica (lesão corporal),19,SESP-PR
+2025,4106902,Curitiba,Rebouças,Descumprimento de medida protetiva,4,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Rebouças,Furto de fios e cabos,212,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Rebouças,Importunação sexual,4,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Rebouças,Vandalismo e pichação,14,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Restinga Seca,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Rio Pequeno,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Riviera,Ameaça,1,SESP-PR
@@ -13337,13 +13506,20 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Santa Candida,Lesão corporal,91,SESP-PR
 2025,4106902,Curitiba,Santa Candida,Tráfico de drogas,37,SESP-PR
 2025,4106902,Curitiba,Santa Candida,Violência doméstica (lesão corporal),38,SESP-PR
+2025,4106902,Curitiba,Santa Cândida,Descumprimento de medida protetiva,12,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Santa Cândida,Furto de fios e cabos,8,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Santa Cândida,Vandalismo e pichação,9,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Santa Felicidade,Ameaça,213,SESP-PR
+2025,4106902,Curitiba,Santa Felicidade,Descumprimento de medida protetiva,12,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Santa Felicidade,Estelionato,867,SESP-PR
 2025,4106902,Curitiba,Santa Felicidade,Estupro,7,SESP-PR
 2025,4106902,Curitiba,Santa Felicidade,Estupro de vulnerável,5,SESP-PR
 2025,4106902,Curitiba,Santa Felicidade,Furto,457,SESP-PR
+2025,4106902,Curitiba,Santa Felicidade,Furto de fios e cabos,5,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Santa Felicidade,Importunação sexual,4,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Santa Felicidade,Lesão corporal,114,SESP-PR
 2025,4106902,Curitiba,Santa Felicidade,Tráfico de drogas,12,SESP-PR
+2025,4106902,Curitiba,Santa Felicidade,Vandalismo e pichação,7,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Santa Felicidade,Violência doméstica (lesão corporal),29,SESP-PR
 2025,4106902,Curitiba,Santa Quiteria,Ameaça,112,SESP-PR
 2025,4106902,Curitiba,Santa Quiteria,Estelionato,333,SESP-PR
@@ -13353,6 +13529,9 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Santa Quiteria,Lesão corporal,42,SESP-PR
 2025,4106902,Curitiba,Santa Quiteria,Tráfico de drogas,4,SESP-PR
 2025,4106902,Curitiba,Santa Quiteria,Violência doméstica (lesão corporal),16,SESP-PR
+2025,4106902,Curitiba,Santa Quitéria,Descumprimento de medida protetiva,3,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Santa Quitéria,Furto de fios e cabos,2,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Santa Quitéria,Vandalismo e pichação,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Santo Inacio,Ameaça,25,SESP-PR
 2025,4106902,Curitiba,Santo Inacio,Estelionato,174,SESP-PR
 2025,4106902,Curitiba,Santo Inacio,Estupro,1,SESP-PR
@@ -13360,6 +13539,9 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Santo Inacio,Furto,120,SESP-PR
 2025,4106902,Curitiba,Santo Inacio,Lesão corporal,11,SESP-PR
 2025,4106902,Curitiba,Santo Inacio,Violência doméstica (lesão corporal),4,SESP-PR
+2025,4106902,Curitiba,Santo Inácio,Descumprimento de medida protetiva,1,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Santo Inácio,Importunação sexual,1,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Santo Inácio,Vandalismo e pichação,6,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Sao Braz,Ameaça,146,SESP-PR
 2025,4106902,Curitiba,Sao Braz,Estelionato,451,SESP-PR
 2025,4106902,Curitiba,Sao Braz,Estupro,4,SESP-PR
@@ -13404,6 +13586,9 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Seminario,Furto,194,SESP-PR
 2025,4106902,Curitiba,Seminario,Lesão corporal,26,SESP-PR
 2025,4106902,Curitiba,Seminario,Violência doméstica (lesão corporal),6,SESP-PR
+2025,4106902,Curitiba,Seminário,Descumprimento de medida protetiva,2,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Seminário,Furto de fios e cabos,7,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Seminário,Vandalismo e pichação,3,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Sitio Cercado,Ameaça,759,SESP-PR
 2025,4106902,Curitiba,Sitio Cercado,Estelionato,1845,SESP-PR
 2025,4106902,Curitiba,Sitio Cercado,Estupro,6,SESP-PR
@@ -13413,12 +13598,34 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Sitio Cercado,Lesão corporal,273,SESP-PR
 2025,4106902,Curitiba,Sitio Cercado,Tráfico de drogas,97,SESP-PR
 2025,4106902,Curitiba,Sitio Cercado,Violência doméstica (lesão corporal),199,SESP-PR
+2025,4106902,Curitiba,São Braz,Descumprimento de medida protetiva,11,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,São Braz,Furto de fios e cabos,2,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,São Braz,Vandalismo e pichação,4,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,São Francisco,Descumprimento de medida protetiva,4,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,São Francisco,Furto de fios e cabos,23,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,São Francisco,Vandalismo e pichação,50,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,São João,Descumprimento de medida protetiva,5,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,São João,Importunação sexual,1,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,São João,Vandalismo e pichação,2,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,São Lourenço,Descumprimento de medida protetiva,2,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,São Lourenço,Furto de fios e cabos,2,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,São Lourenço,Vandalismo e pichação,6,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,São Miguel,Descumprimento de medida protetiva,8,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,São Miguel,Furto de fios e cabos,1,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,São Miguel,Vandalismo e pichação,6,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Sítio Cercado,Descumprimento de medida protetiva,61,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Sítio Cercado,Furto de fios e cabos,20,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Sítio Cercado,Importunação sexual,2,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Sítio Cercado,Vandalismo e pichação,25,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Taboao,Ameaça,7,SESP-PR
 2025,4106902,Curitiba,Taboao,Estelionato,46,SESP-PR
 2025,4106902,Curitiba,Taboao,Estupro de vulnerável,1,SESP-PR
 2025,4106902,Curitiba,Taboao,Furto,36,SESP-PR
 2025,4106902,Curitiba,Taboao,Lesão corporal,5,SESP-PR
 2025,4106902,Curitiba,Taboao,Violência doméstica (lesão corporal),4,SESP-PR
+2025,4106902,Curitiba,Taboão,Descumprimento de medida protetiva,1,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Taboão,Furto de fios e cabos,3,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Taboão,Importunação sexual,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Taruma,Ameaça,62,SESP-PR
 2025,4106902,Curitiba,Taruma,Estelionato,306,SESP-PR
 2025,4106902,Curitiba,Taruma,Estupro,2,SESP-PR
@@ -13427,31 +13634,47 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Taruma,Lesão corporal,41,SESP-PR
 2025,4106902,Curitiba,Taruma,Tráfico de drogas,6,SESP-PR
 2025,4106902,Curitiba,Taruma,Violência doméstica (lesão corporal),2,SESP-PR
+2025,4106902,Curitiba,Tarumã,Descumprimento de medida protetiva,7,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Tarumã,Furto de fios e cabos,4,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Tarumã,Importunação sexual,1,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Tarumã,Vandalismo e pichação,3,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Tatuguara,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Tatuquara,Ameaça,532,SESP-PR
+2025,4106902,Curitiba,Tatuquara,Descumprimento de medida protetiva,41,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Tatuquara,Estelionato,943,SESP-PR
 2025,4106902,Curitiba,Tatuquara,Estupro,8,SESP-PR
 2025,4106902,Curitiba,Tatuquara,Estupro de vulnerável,33,SESP-PR
 2025,4106902,Curitiba,Tatuquara,Extorsão mediante sequestro,3,SESP-PR
 2025,4106902,Curitiba,Tatuquara,Furto,809,SESP-PR
+2025,4106902,Curitiba,Tatuquara,Furto de fios e cabos,15,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Tatuquara,Importunação sexual,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Tatuquara,Lesão corporal,206,SESP-PR
 2025,4106902,Curitiba,Tatuquara,Tráfico de drogas,85,SESP-PR
+2025,4106902,Curitiba,Tatuquara,Vandalismo e pichação,16,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Tatuquara,Violência doméstica (lesão corporal),207,SESP-PR
 2025,4106902,Curitiba,Tingui,Ameaça,65,SESP-PR
+2025,4106902,Curitiba,Tingui,Descumprimento de medida protetiva,3,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Tingui,Estelionato,308,SESP-PR
 2025,4106902,Curitiba,Tingui,Estupro de vulnerável,2,SESP-PR
 2025,4106902,Curitiba,Tingui,Furto,151,SESP-PR
+2025,4106902,Curitiba,Tingui,Furto de fios e cabos,4,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Tingui,Importunação sexual,4,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Tingui,Lesão corporal,32,SESP-PR
 2025,4106902,Curitiba,Tingui,Tráfico de drogas,1,SESP-PR
+2025,4106902,Curitiba,Tingui,Vandalismo e pichação,5,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Tingui,Violência doméstica (lesão corporal),8,SESP-PR
 2025,4106902,Curitiba,Tranqueira,Furto,1,SESP-PR
 2025,4106902,Curitiba,Uberaba,Ameaça,440,SESP-PR
+2025,4106902,Curitiba,Uberaba,Descumprimento de medida protetiva,31,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Uberaba,Estelionato,1369,SESP-PR
 2025,4106902,Curitiba,Uberaba,Estupro,4,SESP-PR
 2025,4106902,Curitiba,Uberaba,Estupro de vulnerável,25,SESP-PR
 2025,4106902,Curitiba,Uberaba,Furto,1000,SESP-PR
+2025,4106902,Curitiba,Uberaba,Furto de fios e cabos,9,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Uberaba,Importunação sexual,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Uberaba,Lesão corporal,164,SESP-PR
 2025,4106902,Curitiba,Uberaba,Tráfico de drogas,49,SESP-PR
+2025,4106902,Curitiba,Uberaba,Vandalismo e pichação,14,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Uberaba,Violência doméstica (lesão corporal),106,SESP-PR
 2025,4106902,Curitiba,Umbara,Ameaça,113,SESP-PR
 2025,4106902,Curitiba,Umbara,Estelionato,393,SESP-PR
@@ -13461,38 +13684,55 @@ ano,codigo,area,bairro,crime,total,fonte
 2025,4106902,Curitiba,Umbara,Lesão corporal,55,SESP-PR
 2025,4106902,Curitiba,Umbara,Tráfico de drogas,9,SESP-PR
 2025,4106902,Curitiba,Umbara,Violência doméstica (lesão corporal),33,SESP-PR
+2025,4106902,Curitiba,Umbará,Descumprimento de medida protetiva,9,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Umbará,Furto de fios e cabos,4,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Umbará,Importunação sexual,1,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Umbará,Vandalismo e pichação,6,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Vargem Grande,Estelionato,3,SESP-PR
 2025,4106902,Curitiba,Vargem Grande,Furto,2,SESP-PR
 2025,4106902,Curitiba,Vila Ipanema,Furto,1,SESP-PR
 2025,4106902,Curitiba,Vila Izabel,Ameaça,70,SESP-PR
+2025,4106902,Curitiba,Vila Izabel,Descumprimento de medida protetiva,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Vila Izabel,Estelionato,489,SESP-PR
 2025,4106902,Curitiba,Vila Izabel,Estupro,1,SESP-PR
 2025,4106902,Curitiba,Vila Izabel,Estupro de vulnerável,3,SESP-PR
 2025,4106902,Curitiba,Vila Izabel,Furto,335,SESP-PR
+2025,4106902,Curitiba,Vila Izabel,Furto de fios e cabos,5,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Vila Izabel,Lesão corporal,28,SESP-PR
 2025,4106902,Curitiba,Vila Izabel,Tráfico de drogas,2,SESP-PR
+2025,4106902,Curitiba,Vila Izabel,Vandalismo e pichação,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Vila Izabel,Violência doméstica (lesão corporal),3,SESP-PR
 2025,4106902,Curitiba,Vista Alegre,Ameaça,57,SESP-PR
+2025,4106902,Curitiba,Vista Alegre,Descumprimento de medida protetiva,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Vista Alegre,Estelionato,198,SESP-PR
 2025,4106902,Curitiba,Vista Alegre,Estupro de vulnerável,1,SESP-PR
 2025,4106902,Curitiba,Vista Alegre,Furto,128,SESP-PR
+2025,4106902,Curitiba,Vista Alegre,Furto de fios e cabos,1,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Vista Alegre,Lesão corporal,18,SESP-PR
 2025,4106902,Curitiba,Vista Alegre,Tráfico de drogas,2,SESP-PR
+2025,4106902,Curitiba,Vista Alegre,Vandalismo e pichação,2,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Vista Alegre,Violência doméstica (lesão corporal),6,SESP-PR
 2025,4106902,Curitiba,Weissopolis,Estelionato,4,SESP-PR
 2025,4106902,Curitiba,Weissopolis,Furto,1,SESP-PR
 2025,4106902,Curitiba,Xaxim,Ameaça,306,SESP-PR
+2025,4106902,Curitiba,Xaxim,Descumprimento de medida protetiva,14,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Xaxim,Estelionato,1190,SESP-PR
 2025,4106902,Curitiba,Xaxim,Estupro,4,SESP-PR
 2025,4106902,Curitiba,Xaxim,Estupro de vulnerável,11,SESP-PR
 2025,4106902,Curitiba,Xaxim,Extorsão mediante sequestro,2,SESP-PR
 2025,4106902,Curitiba,Xaxim,Furto,769,SESP-PR
+2025,4106902,Curitiba,Xaxim,Furto de fios e cabos,14,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Xaxim,Lesão corporal,108,SESP-PR
 2025,4106902,Curitiba,Xaxim,Tráfico de drogas,16,SESP-PR
+2025,4106902,Curitiba,Xaxim,Vandalismo e pichação,7,Guarda Municipal de Curitiba
 2025,4106902,Curitiba,Xaxim,Violência doméstica (lesão corporal),42,SESP-PR
 2025,4106902,Curitiba,Zona Riral,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Zona Rural,Estelionato,1,SESP-PR
 2025,4106902,Curitiba,Zona Sete,Estelionato,1,SESP-PR
+2025,4106902,Curitiba,Água Verde,Descumprimento de medida protetiva,8,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Água Verde,Furto de fios e cabos,47,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Água Verde,Importunação sexual,1,Guarda Municipal de Curitiba
+2025,4106902,Curitiba,Água Verde,Vandalismo e pichação,10,Guarda Municipal de Curitiba
 2025,4107009,Curiúva,Alecrim,Ameaça,1,SESP-PR
 2025,4107009,Curiúva,Alecrim,Estelionato,3,SESP-PR
 2025,4107009,Curiúva,Alecrim,Lesão corporal,1,SESP-PR
