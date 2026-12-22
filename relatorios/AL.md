@@ -15,7 +15,7 @@ Fonte: [SSP-AL / NEAC, microdados de mortes violentas](https://dados.al.gov.br/)
 
 - 578 casos de roubo seguido de morte de 2012 a setembro de 2026, com cidade e bairro.
 - Não há dado de roubo comum no portal. O estado não publica os outros roubos por local.
-- [Abrir no mapa](http://localhost:3000/?uf=AL): roubo seguido de morte, por bairro (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
+- [Abrir no mapa](https://crime.felipe.software/?uf=AL): roubo seguido de morte, por bairro (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
 - **Outras opções no mapa:** homicídio doloso (2015 a 2026); feminicídio (2015 a 2026); mortes violentas (CVLI) (2012 a 2026); tentativa de homicídio (2015 a 2026); tentativa de feminicídio (2018 a 2026); lesão corporal seguida de morte (2015 a 2026); mortes por agressão (saúde) (1996 a 2025). Fontes e avisos em [data/AL](../data/AL/README.md).
 
 ## Processos

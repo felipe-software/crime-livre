@@ -16,7 +16,7 @@ Fonte: [SSP-GO, estatísticas](https://goias.gov.br/seguranca/estatisticas/)
 - PDFs anuais com totais do estado por mês e tipo de roubo, de 2018 a 2025.
 - Por município só existe o total de crimes contra o patrimônio, que junta roubo, furto e outros, em 2011, 2012, 2015 e 2017. A forma de contar mudou de um ano para outro: não compare os anos.
 - A API do portal de dados abertos do estado recusou o acesso.
-- [Abrir no mapa](http://localhost:3000/?uf=GO): roubo seguido de morte (latrocínio) (2019 a 2026).
+- [Abrir no mapa](https://crime.felipe.software/?uf=GO): roubo seguido de morte (latrocínio) (2019 a 2026).
 - **Outras opções no mapa:** homicídio doloso (2012 a 2026); feminicídio (2016 a 2026); tentativa de homicídio (2016 a 2026); tentativa de feminicídio (2016 a 2026); lesão corporal seguida de morte (2016 a 2026); mortes por agressão (saúde) (1996 a 2025); crimes sexuais (2011, 2012, 2015 e 2017); crimes contra a pessoa (2011, 2012, 2015 e 2017); crimes contra o patrimônio (2011, 2012, 2015 e 2017); tráfico de drogas (2011, 2012, 2015 e 2017). Fontes e avisos em [data/GO](../data/GO/README.md).
 
 ## Processos

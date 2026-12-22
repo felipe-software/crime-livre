@@ -1,38 +1,38 @@
 # Relatórios por estado: roubo
 
-[Abrir o mapa do Brasil](http://localhost:3000). [Boa Vista e Roraima](http://localhost:3000/?uf=RR&cidade=Boa%20Vista).
+[Abrir o mapa do Brasil](https://crime.felipe.software). [Boa Vista e Roraima](https://crime.felipe.software/?uf=RR&cidade=Boa%20Vista).
 
 Atualizado em 22/12/2026; as colunas de processos são de 18/12/2026. Um arquivo por estado, do local mais preciso para o menos preciso.
 
 | Estado | Onde aconteceu | Mapa | Conferido | Ações no DataJud | Com publicação | Texto longo |
 |---|---|---|---|---|---|---|
-| [Pará](PA.md) | Ponto exato | [abrir](http://localhost:3000/?uf=PA) | sim | 785 | 5 de 10 | 2 |
-| [São Paulo](SP.md) | Ponto exato | [abrir](http://localhost:3000/?uf=SP) | sim | 4.128 | 8 de 10 | 0 |
-| [Amazonas](AM.md) | Ponto exato, só Manaus em 2021 | [abrir](http://localhost:3000/?uf=AM) | sim | 371 | 10 de 10 | 2 |
-| [Sergipe](SE.md) | Ponto exato, só 2014 e 2015 | [abrir](http://localhost:3000/?uf=SE) | não | 182 | 8 de 10 | 3 |
-| [Espírito Santo](ES.md) | Rua | [abrir](http://localhost:3000/?uf=ES) | sim | 300 | 6 de 10 | 2 |
-| [Paraná](PR.md) | Rua, só Curitiba; bairro no resto | [abrir](http://localhost:3000/?uf=PR) | sim | 685 | 10 de 10 | 9 |
-| [Minas Gerais](MG.md) | Bairro | [abrir](http://localhost:3000/?uf=MG) | sim | 1.852 | 9 de 10 | 5 |
-| [Rio Grande do Sul](RS.md) | Bairro | [abrir](http://localhost:3000/?uf=RS) | sim | 691 | 8 de 10 | 0 |
-| [Acre](AC.md) | Bairro | [abrir](http://localhost:3000/?uf=AC) | não | 129 | 3 de 9 | 1 |
-| [Alagoas](AL.md) | Bairro, só roubo seguido de morte | [abrir](http://localhost:3000/?uf=AL) | não | 119 | 8 de 10 | 2 |
-| [Bahia](BA.md) | Bairro, só roubo de veículo; município nos outros | [abrir](http://localhost:3000/?uf=BA) | sim | 734 | 9 de 10 | 5 |
-| [Mato Grosso do Sul](MS.md) | Bairro, só roubo de veículo | [abrir](http://localhost:3000/?uf=MS) | sim | 252 | 5 de 10 | 2 |
-| [Roraima](RR.md) | Bairro, só celular e veículo | [abrir](http://localhost:3000/?uf=RR) | sim | 74 | 4 de 10 | 1 |
-| [Mato Grosso](MT.md) | Bairro, só 2024 | [abrir](http://localhost:3000/?uf=MT) | não | 168 | 5 de 10 | 3 |
-| [Distrito Federal](DF.md) | Região Administrativa | [abrir](http://localhost:3000/?uf=DF) | não | 264 | 8 de 10 | 7 |
-| [Ceará](CE.md) | Área policial | [abrir](http://localhost:3000/?uf=CE) | sim | 689 | 4 de 10 | 0 |
-| [Rio de Janeiro](RJ.md) | Área de delegacia | [abrir](http://localhost:3000/?uf=RJ) | sim | 1.897 | 8 de 10 | 3 |
-| [Rio Grande do Norte](RN.md) | Município | [abrir](http://localhost:3000/?uf=RN) | não | 404 | 8 de 10 | 5 |
-| [Rondônia](RO.md) | Município | [abrir](http://localhost:3000/?uf=RO) | não | 202 | 8 de 10 | 3 |
-| [Tocantins](TO.md) | Município | [abrir](http://localhost:3000/?uf=TO) | não | 122 | 7 de 10 | 0 |
-| [Pernambuco](PE.md) | Município; ponto só no Recife em 2022 | [abrir](http://localhost:3000/?uf=PE) | sim | 1.237 | 5 de 10 | 2 |
-| [Amapá](AP.md) | Município, só janeiro a junho de 2026 | [abrir](http://localhost:3000/?uf=AP) | não | 155 | 7 de 10 | 4 |
-| [Piauí](PI.md) | Município, só Teresina | [abrir](http://localhost:3000/?uf=PI) | não | 429 | 10 de 10 | 7 |
-| [Paraíba](PB.md) | Município, só 7 cidades em 2024 | [abrir](http://localhost:3000/?uf=PB) | não | 307 | 9 de 10 | 6 |
-| [Goiás](GO.md) | Total do estado | [abrir](http://localhost:3000/?uf=GO) | não | 328 | 4 de 10 | 2 |
-| [Santa Catarina](SC.md) | Total do estado | [abrir](http://localhost:3000/?uf=SC) | não | 388 | 10 de 10 | 6 |
-| [Maranhão](MA.md) | Nada achado em fonte oficial | [abrir](http://localhost:3000/?uf=MA) | não | 621 | 8 de 10 | 6 |
+| [Pará](PA.md) | Ponto exato | [abrir](https://crime.felipe.software/?uf=PA) | sim | 785 | 5 de 10 | 2 |
+| [São Paulo](SP.md) | Ponto exato | [abrir](https://crime.felipe.software/?uf=SP) | sim | 4.128 | 8 de 10 | 0 |
+| [Amazonas](AM.md) | Ponto exato, só Manaus em 2021 | [abrir](https://crime.felipe.software/?uf=AM) | sim | 371 | 10 de 10 | 2 |
+| [Sergipe](SE.md) | Ponto exato, só 2014 e 2015 | [abrir](https://crime.felipe.software/?uf=SE) | não | 182 | 8 de 10 | 3 |
+| [Espírito Santo](ES.md) | Rua | [abrir](https://crime.felipe.software/?uf=ES) | sim | 300 | 6 de 10 | 2 |
+| [Paraná](PR.md) | Rua, só Curitiba; bairro no resto | [abrir](https://crime.felipe.software/?uf=PR) | sim | 685 | 10 de 10 | 9 |
+| [Minas Gerais](MG.md) | Bairro | [abrir](https://crime.felipe.software/?uf=MG) | sim | 1.852 | 9 de 10 | 5 |
+| [Rio Grande do Sul](RS.md) | Bairro | [abrir](https://crime.felipe.software/?uf=RS) | sim | 691 | 8 de 10 | 0 |
+| [Acre](AC.md) | Bairro | [abrir](https://crime.felipe.software/?uf=AC) | não | 129 | 3 de 9 | 1 |
+| [Alagoas](AL.md) | Bairro, só roubo seguido de morte | [abrir](https://crime.felipe.software/?uf=AL) | não | 119 | 8 de 10 | 2 |
+| [Bahia](BA.md) | Bairro, só roubo de veículo; município nos outros | [abrir](https://crime.felipe.software/?uf=BA) | sim | 734 | 9 de 10 | 5 |
+| [Mato Grosso do Sul](MS.md) | Bairro, só roubo de veículo | [abrir](https://crime.felipe.software/?uf=MS) | sim | 252 | 5 de 10 | 2 |
+| [Roraima](RR.md) | Bairro, só celular e veículo | [abrir](https://crime.felipe.software/?uf=RR) | sim | 74 | 4 de 10 | 1 |
+| [Mato Grosso](MT.md) | Bairro, só 2024 | [abrir](https://crime.felipe.software/?uf=MT) | não | 168 | 5 de 10 | 3 |
+| [Distrito Federal](DF.md) | Região Administrativa | [abrir](https://crime.felipe.software/?uf=DF) | não | 264 | 8 de 10 | 7 |
+| [Ceará](CE.md) | Área policial | [abrir](https://crime.felipe.software/?uf=CE) | sim | 689 | 4 de 10 | 0 |
+| [Rio de Janeiro](RJ.md) | Área de delegacia | [abrir](https://crime.felipe.software/?uf=RJ) | sim | 1.897 | 8 de 10 | 3 |
+| [Rio Grande do Norte](RN.md) | Município | [abrir](https://crime.felipe.software/?uf=RN) | não | 404 | 8 de 10 | 5 |
+| [Rondônia](RO.md) | Município | [abrir](https://crime.felipe.software/?uf=RO) | não | 202 | 8 de 10 | 3 |
+| [Tocantins](TO.md) | Município | [abrir](https://crime.felipe.software/?uf=TO) | não | 122 | 7 de 10 | 0 |
+| [Pernambuco](PE.md) | Município; ponto só no Recife em 2022 | [abrir](https://crime.felipe.software/?uf=PE) | sim | 1.237 | 5 de 10 | 2 |
+| [Amapá](AP.md) | Município, só janeiro a junho de 2026 | [abrir](https://crime.felipe.software/?uf=AP) | não | 155 | 7 de 10 | 4 |
+| [Piauí](PI.md) | Município, só Teresina | [abrir](https://crime.felipe.software/?uf=PI) | não | 429 | 10 de 10 | 7 |
+| [Paraíba](PB.md) | Município, só 7 cidades em 2024 | [abrir](https://crime.felipe.software/?uf=PB) | não | 307 | 9 de 10 | 6 |
+| [Goiás](GO.md) | Total do estado | [abrir](https://crime.felipe.software/?uf=GO) | não | 328 | 4 de 10 | 2 |
+| [Santa Catarina](SC.md) | Total do estado | [abrir](https://crime.felipe.software/?uf=SC) | não | 388 | 10 de 10 | 6 |
+| [Maranhão](MA.md) | Nada achado em fonte oficial | [abrir](https://crime.felipe.software/?uf=MA) | não | 621 | 8 de 10 | 6 |
 
 ## Como ler
 

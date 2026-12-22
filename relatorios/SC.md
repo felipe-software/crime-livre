@@ -14,7 +14,7 @@ Atualizado em 22/12/2026; a parte de processos é de 18/12/2026. Tema: roubo.
 Fonte: [SSP-SC, Segurança em Números](https://ssp.sc.gov.br/segurancaemnumeros/)
 
 - PDFs mensais com o total do estado: 4.310 roubos de janeiro a novembro de 2026.
-- [Abrir no mapa](http://localhost:3000/?uf=SC): roubo seguido de morte (latrocínio) (2019 a 2026).
+- [Abrir no mapa](https://crime.felipe.software/?uf=SC): roubo seguido de morte (latrocínio) (2019 a 2026).
 - **Outras opções no mapa:** homicídio doloso (2015 a 2026); feminicídio (2015 a 2026); tentativa de homicídio (2015 a 2026); tentativa de feminicídio (2015 a 2026); lesão corporal seguida de morte (2015 a 2026); mortes por agressão (saúde) (1996 a 2025). Fontes e avisos em [data/SC](../data/SC/README.md).
 
 ## Processos

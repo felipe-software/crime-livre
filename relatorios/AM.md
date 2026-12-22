@@ -17,7 +17,7 @@ Fonte: [SSP-AM, camada de mapa no ArcGIS](https://services3.arcgis.com/5yrshRp0y
 - Coordenada válida em 19.329 (97%).
 - Existe uma camada de 2025 com 19.277 pontos, mas sem data, rua ou tipo.
 - No estado todo, a [SSP-AM](https://www.ssp.am.gov.br/ssp-dados/) dá o total por município: 145.469 roubos de 2021 a outubro de 2026.
-- [Abrir no mapa](http://localhost:3000/?uf=AM): roubos em Manaus (2021 e 2025); roubos por município (2021 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
+- [Abrir no mapa](https://crime.felipe.software/?uf=AM): roubos em Manaus (2021 e 2025); roubos por município (2021 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
 - **Outras opções no mapa:** roubo (exceto veículo) (2021 a 2026); roubo de veículo (2021 a 2026); homicídio doloso (2015 a 2026); feminicídio (2016 a 2026); tentativa de homicídio (2015 a 2026); tentativa de feminicídio (2018 e 2020 a 2026); lesão corporal seguida de morte (2015 a 2026); mortes por agressão (saúde) (1996 a 2025); violência doméstica (2018 a 2026); furto de veículo (2021 a 2026); crimes pela internet (2021 a 2026). Fontes e avisos em [data/AM](../data/AM/README.md).
 
 ## Processos

@@ -15,7 +15,7 @@ Fonte: [SDS-PE, microdados de CVP](https://www.sds.pe.gov.br/estatisticas/indica
 
 - Totais por dia e município, de 2014 a novembro de 2026. Reúne roubo e crimes próximos, sem separar o tipo.
 - Recife, janeiro a julho de 2022: 3.259 pontos numa camada ArcGIS de conta pessoal. A origem oficial não foi confirmada.
-- [Abrir no mapa](http://localhost:3000/?uf=PE): crimes violentos contra o patrimônio (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026); crimes contra o patrimônio no Recife (2022).
+- [Abrir no mapa](https://crime.felipe.software/?uf=PE): crimes violentos contra o patrimônio (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026); crimes contra o patrimônio no Recife (2022).
 - **Outras opções no mapa:** homicídio doloso (2015 a 2026); feminicídio (2016 a 2026); mortes violentas (CVLI) (2004 a 2026); tentativa de homicídio (2015 e 2019 a 2026); tentativa de feminicídio (2019 a 2026); lesão corporal seguida de morte (2015 a 2026); mortes por agressão (saúde) (1996 a 2025); estupro (2012 a 2026); estupro de vulnerável (2012 a 2026); violência doméstica contra a mulher (2012 a 2026). Fontes e avisos em [data/PE](../data/PE/README.md).
 
 ## Processos
