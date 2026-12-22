@@ -1,0 +1,330 @@
+ano,codigo,area,bairro,crime,total,fonte
+2022,2905701,Camaçari,Abrantes,Morte por intervenção policial,8,SSP-BA
+2022,2905701,Camaçari,Areias,Morte por intervenção policial,1,SSP-BA
+2022,2905701,Camaçari,Arembepe,Morte por intervenção policial,1,SSP-BA
+2022,2905701,Camaçari,Barra de Pojuca,Morte por intervenção policial,1,SSP-BA
+2022,2905701,Camaçari,Bcs Camaçari,Homicídio doloso,9,SSP-BA
+2022,2905701,Camaçari,Limoeiro,Morte por intervenção policial,1,SSP-BA
+2022,2905701,Camaçari,Monte Gordo,Morte por intervenção policial,1,SSP-BA
+2022,2906501,Candeias,Bairro Malemba,Morte por intervenção policial,1,SSP-BA
+2022,2906501,Candeias,Sarandi,Morte por intervenção policial,1,SSP-BA
+2022,2910057,Dias d'Ávila,Centro,Homicídio doloso,1,SSP-BA
+2022,2910057,Dias d'Ávila,Centro,Morte por intervenção policial,1,SSP-BA
+2022,2910057,Dias d'Ávila,Santa Helena,Morte por intervenção policial,1,SSP-BA
+2022,2919207,Lauro de Freitas,Caixa D Agua,Morte por intervenção policial,1,SSP-BA
+2022,2919207,Lauro de Freitas,Centro,Morte por intervenção policial,1,SSP-BA
+2022,2919207,Lauro de Freitas,Itinga,Morte por intervenção policial,2,SSP-BA
+2022,2919207,Lauro de Freitas,Itinga Bcs,Homicídio doloso,13,SSP-BA
+2022,2919207,Lauro de Freitas,Parque Sao Paulo,Morte por intervenção policial,1,SSP-BA
+2022,2919207,Lauro de Freitas,Portao,Morte por intervenção policial,3,SSP-BA
+2022,2919207,Lauro de Freitas,Vida Nova,Morte por intervenção policial,1,SSP-BA
+2022,2919207,Lauro de Freitas,Vila Praiana,Morte por intervenção policial,1,SSP-BA
+2022,2925204,Pojuca,Palmeiras,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Acupe,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,Acupe,Homicídio doloso,1,SSP-BA
+2022,2927408,Salvador,Acupe,Morte por intervenção policial,4,SSP-BA
+2022,2927408,Salvador,Aeroporto,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Aguas Claras,Homicídio doloso,45,SSP-BA
+2022,2927408,Salvador,Aguas Claras,Morte por intervenção policial,25,SSP-BA
+2022,2927408,Salvador,Alto da Terezinha,Homicídio doloso,12,SSP-BA
+2022,2927408,Salvador,Alto da Terezinha,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Alto das Pombas,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Alto do Cabrito,Homicídio doloso,12,SSP-BA
+2022,2927408,Salvador,Alto do Coqueirinho,Homicídio doloso,1,SSP-BA
+2022,2927408,Salvador,Amaralina,Homicídio doloso,1,SSP-BA
+2022,2927408,Salvador,Amaralina,Morte por intervenção policial,2,SSP-BA
+2022,2927408,Salvador,Arenoso,Homicídio doloso,4,SSP-BA
+2022,2927408,Salvador,Arenoso,Morte por intervenção policial,6,SSP-BA
+2022,2927408,Salvador,Arraial do Retiro,Homicídio doloso,1,SSP-BA
+2022,2927408,Salvador,Arraial do Retiro,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Bairro da Paz,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Bairro da Paz,Morte por intervenção policial,4,SSP-BA
+2022,2927408,Salvador,Baixa de Quintas,Homicídio doloso,4,SSP-BA
+2022,2927408,Salvador,Barbalho,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,Barbalho,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Barra,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,Barra,Homicídio doloso,1,SSP-BA
+2022,2927408,Salvador,Barreiras,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Barreiras,Morte por intervenção policial,2,SSP-BA
+2022,2927408,Salvador,Barris,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Beiru/Tancredo Neves,Homicídio doloso,12,SSP-BA
+2022,2927408,Salvador,Beiru/Tancredo Neves,Lesão corporal seguida de morte,1,SSP-BA
+2022,2927408,Salvador,Beiru/Tancredo Neves,Morte por intervenção policial,9,SSP-BA
+2022,2927408,Salvador,Boa Vista de Brotas,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Boa Vista de Sao Caetano,Homicídio doloso,7,SSP-BA
+2022,2927408,Salvador,Boa Vista de Sao Caetano,Morte por intervenção policial,2,SSP-BA
+2022,2927408,Salvador,Boca da Mata,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Boca da Mata,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Boca do Rio,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,Boca do Rio,Homicídio doloso,10,SSP-BA
+2022,2927408,Salvador,Boca do Rio,Morte por intervenção policial,9,SSP-BA
+2022,2927408,Salvador,Boca do Rio,Roubo seguido de morte (latrocínio),1,SSP-BA
+2022,2927408,Salvador,Bom Jua,Homicídio doloso,4,SSP-BA
+2022,2927408,Salvador,Bom Jua,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Bonfim,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Brotas,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,Brotas,Homicídio doloso,14,SSP-BA
+2022,2927408,Salvador,Brotas,Lesão corporal seguida de morte,1,SSP-BA
+2022,2927408,Salvador,Brotas,Morte por intervenção policial,13,SSP-BA
+2022,2927408,Salvador,Cabula,Homicídio doloso,6,SSP-BA
+2022,2927408,Salvador,Cabula,Morte por intervenção policial,3,SSP-BA
+2022,2927408,Salvador,Caixa D´Agua,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Caixa D´Agua,Morte por intervenção policial,2,SSP-BA
+2022,2927408,Salvador,Cajazeiras II,Homicídio doloso,4,SSP-BA
+2022,2927408,Salvador,Cajazeiras IV,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Cajazeiras V,Homicídio doloso,6,SSP-BA
+2022,2927408,Salvador,Cajazeiras VI,Homicídio doloso,12,SSP-BA
+2022,2927408,Salvador,Cajazeiras VI,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Cajazeiras VII,Homicídio doloso,6,SSP-BA
+2022,2927408,Salvador,Cajazeiras VIII,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Cajazeiras X,Homicídio doloso,1,SSP-BA
+2022,2927408,Salvador,Cajazeiras X,Morte por intervenção policial,2,SSP-BA
+2022,2927408,Salvador,Cajazeiras XI,Homicídio doloso,5,SSP-BA
+2022,2927408,Salvador,Cajazeiras XI,Morte por intervenção policial,2,SSP-BA
+2022,2927408,Salvador,Calabar,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Calabar,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Calabetao,Homicídio doloso,1,SSP-BA
+2022,2927408,Salvador,Calabetao,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Calcada,Homicídio doloso,9,SSP-BA
+2022,2927408,Salvador,Calcada,Lesão corporal seguida de morte,1,SSP-BA
+2022,2927408,Salvador,Calcada,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Calcada,Roubo seguido de morte (latrocínio),1,SSP-BA
+2022,2927408,Salvador,Caminho das Arvores,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,Caminho das Arvores,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Caminho de Areia,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Caminho de Areia,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Campinas de Piraja,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Campinas de Piraja,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Campinas de Piraja,Roubo seguido de morte (latrocínio),1,SSP-BA
+2022,2927408,Salvador,Canabrava,Homicídio doloso,11,SSP-BA
+2022,2927408,Salvador,Canela,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Canela,Morte por intervenção policial,2,SSP-BA
+2022,2927408,Salvador,Capelinha,Homicídio doloso,8,SSP-BA
+2022,2927408,Salvador,Capelinha,Morte por intervenção policial,3,SSP-BA
+2022,2927408,Salvador,Cassange,Homicídio doloso,17,SSP-BA
+2022,2927408,Salvador,Cassange,Morte por intervenção policial,9,SSP-BA
+2022,2927408,Salvador,Castelo Branco,Homicídio doloso,13,SSP-BA
+2022,2927408,Salvador,Castelo Branco,Morte por intervenção policial,6,SSP-BA
+2022,2927408,Salvador,Centro,Homicídio doloso,7,SSP-BA
+2022,2927408,Salvador,Centro,Morte por intervenção policial,5,SSP-BA
+2022,2927408,Salvador,Centro,Roubo seguido de morte (latrocínio),1,SSP-BA
+2022,2927408,Salvador,Centro Administrativo da Bahia,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,Centro Administrativo da Bahia,Homicídio doloso,4,SSP-BA
+2022,2927408,Salvador,Centro Historico,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Chapada do Rio Vermelho,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,Chapada do Rio Vermelho,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Chapada do Rio Vermelho,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Cidade Nova,Homicídio doloso,11,SSP-BA
+2022,2927408,Salvador,Cidade Nova,Morte por intervenção policial,2,SSP-BA
+2022,2927408,Salvador,Comercio,Homicídio doloso,13,SSP-BA
+2022,2927408,Salvador,Cosme de Farias,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,Cosme de Farias,Homicídio doloso,11,SSP-BA
+2022,2927408,Salvador,Cosme de Farias,Morte por intervenção policial,8,SSP-BA
+2022,2927408,Salvador,Cosme de Farias,Roubo seguido de morte (latrocínio),1,SSP-BA
+2022,2927408,Salvador,Costa Azul,Roubo seguido de morte (latrocínio),1,SSP-BA
+2022,2927408,Salvador,Coutos,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,Coutos,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Coutos,Morte por intervenção policial,4,SSP-BA
+2022,2927408,Salvador,Curuzu,Homicídio doloso,8,SSP-BA
+2022,2927408,Salvador,Curuzu,Lesão corporal seguida de morte,1,SSP-BA
+2022,2927408,Salvador,Curuzu,Morte por intervenção policial,4,SSP-BA
+2022,2927408,Salvador,Dom Avelar,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Dom Avelar,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Doron,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Doron,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Engenho Velho da Federacao,Homicídio doloso,8,SSP-BA
+2022,2927408,Salvador,Engenho Velho da Federacao,Morte por intervenção policial,7,SSP-BA
+2022,2927408,Salvador,Engenho Velho de Brotas,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Engenho Velho de Brotas,Morte por intervenção policial,5,SSP-BA
+2022,2927408,Salvador,Engomadeira,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Engomadeira,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Fazenda Coutos,Homicídio doloso,16,SSP-BA
+2022,2927408,Salvador,Fazenda Coutos,Morte por intervenção policial,12,SSP-BA
+2022,2927408,Salvador,Fazenda Grande I,Homicídio doloso,9,SSP-BA
+2022,2927408,Salvador,Fazenda Grande I,Morte por intervenção policial,2,SSP-BA
+2022,2927408,Salvador,Fazenda Grande II,Homicídio doloso,9,SSP-BA
+2022,2927408,Salvador,Fazenda Grande III,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Fazenda Grande IV,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Fazenda Grande do Retiro,Homicídio doloso,29,SSP-BA
+2022,2927408,Salvador,Fazenda Grande do Retiro,Lesão corporal seguida de morte,1,SSP-BA
+2022,2927408,Salvador,Fazenda Grande do Retiro,Morte por intervenção policial,14,SSP-BA
+2022,2927408,Salvador,Federacao,Homicídio doloso,4,SSP-BA
+2022,2927408,Salvador,Federacao,Morte por intervenção policial,7,SSP-BA
+2022,2927408,Salvador,Garcia,Homicídio doloso,4,SSP-BA
+2022,2927408,Salvador,Garcia,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Graca,Homicídio doloso,1,SSP-BA
+2022,2927408,Salvador,Granjas Rurais Presidente Vargas,Homicídio doloso,7,SSP-BA
+2022,2927408,Salvador,IAPI,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,IAPI,Homicídio doloso,14,SSP-BA
+2022,2927408,Salvador,IAPI,Morte por intervenção policial,4,SSP-BA
+2022,2927408,Salvador,Ilha Amarela,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Ilha Amarela,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Imbui,Homicídio doloso,1,SSP-BA
+2022,2927408,Salvador,Imbui,Morte por intervenção policial,6,SSP-BA
+2022,2927408,Salvador,Itacaranha,Homicídio doloso,13,SSP-BA
+2022,2927408,Salvador,Itacaranha,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Itacaranha,Roubo seguido de morte (latrocínio),1,SSP-BA
+2022,2927408,Salvador,Itaigara,Homicídio doloso,1,SSP-BA
+2022,2927408,Salvador,Itapua,Homicídio doloso,26,SSP-BA
+2022,2927408,Salvador,Itapua,Morte por intervenção policial,2,SSP-BA
+2022,2927408,Salvador,Itapua,Roubo seguido de morte (latrocínio),3,SSP-BA
+2022,2927408,Salvador,Jaguaripe I,Homicídio doloso,1,SSP-BA
+2022,2927408,Salvador,Jardim Cajazeiras,Homicídio doloso,5,SSP-BA
+2022,2927408,Salvador,Jardim Nova Esperanca,Homicídio doloso,7,SSP-BA
+2022,2927408,Salvador,Jardim Nova Esperanca,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Jardim Santo Inacio,Homicídio doloso,4,SSP-BA
+2022,2927408,Salvador,Jardim das Margaridas,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Jardim das Margaridas,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Lapinha,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Liberdade,Homicídio doloso,29,SSP-BA
+2022,2927408,Salvador,Liberdade,Morte por intervenção policial,10,SSP-BA
+2022,2927408,Salvador,Liberdade,Roubo seguido de morte (latrocínio),1,SSP-BA
+2022,2927408,Salvador,Lobato,Homicídio doloso,28,SSP-BA
+2022,2927408,Salvador,Lobato,Morte por intervenção policial,13,SSP-BA
+2022,2927408,Salvador,Luiz Anselmo,Homicídio doloso,1,SSP-BA
+2022,2927408,Salvador,Luiz Anselmo,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Macaubas,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Macaubas,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Mangueira,Homicídio doloso,5,SSP-BA
+2022,2927408,Salvador,Marechal Rondon,Homicídio doloso,1,SSP-BA
+2022,2927408,Salvador,Marechal Rondon,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Mares,Lesão corporal seguida de morte,1,SSP-BA
+2022,2927408,Salvador,Mares,Morte por intervenção policial,2,SSP-BA
+2022,2927408,Salvador,Massaranduba,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,Massaranduba,Homicídio doloso,12,SSP-BA
+2022,2927408,Salvador,Massaranduba,Morte por intervenção policial,5,SSP-BA
+2022,2927408,Salvador,Mata Escura,Homicídio doloso,14,SSP-BA
+2022,2927408,Salvador,Mata Escura,Morte por intervenção policial,8,SSP-BA
+2022,2927408,Salvador,Matatu,Homicídio doloso,1,SSP-BA
+2022,2927408,Salvador,Matatu,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Mirantes de Periperi,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Monte Serrat,Homicídio doloso,1,SSP-BA
+2022,2927408,Salvador,Moradas da Lagoa,Homicídio doloso,6,SSP-BA
+2022,2927408,Salvador,Mussurunga,Homicídio doloso,16,SSP-BA
+2022,2927408,Salvador,Mussurunga,Morte por intervenção policial,3,SSP-BA
+2022,2927408,Salvador,Narandiba,Homicídio doloso,7,SSP-BA
+2022,2927408,Salvador,Narandiba,Morte por intervenção policial,4,SSP-BA
+2022,2927408,Salvador,Nazare,Homicídio doloso,5,SSP-BA
+2022,2927408,Salvador,Nazare,Lesão corporal seguida de morte,1,SSP-BA
+2022,2927408,Salvador,Nordeste de Amaralina,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,Nordeste de Amaralina,Homicídio doloso,4,SSP-BA
+2022,2927408,Salvador,Nordeste de Amaralina,Lesão corporal seguida de morte,1,SSP-BA
+2022,2927408,Salvador,Nordeste de Amaralina,Morte por intervenção policial,3,SSP-BA
+2022,2927408,Salvador,Nova Brasilia,Homicídio doloso,8,SSP-BA
+2022,2927408,Salvador,Nova Brasilia,Morte por intervenção policial,6,SSP-BA
+2022,2927408,Salvador,Nova Constituinte,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,Nova Constituinte,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Nova Esperanca,Homicídio doloso,8,SSP-BA
+2022,2927408,Salvador,Nova Esperanca,Lesão corporal seguida de morte,2,SSP-BA
+2022,2927408,Salvador,Nova Esperanca,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Nova Sussuarana,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Novo Horizonte,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Novo Horizonte,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Novo Marotinho,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Ondina,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Ondina,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Palestina,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Palestina,Morte por intervenção policial,3,SSP-BA
+2022,2927408,Salvador,Paralela Trecho Bairro da Paz,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Paralela Trecho Imbui,Homicídio doloso,1,SSP-BA
+2022,2927408,Salvador,Paralela Trecho Itapua,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Paralela Trecho Saboeiro,Homicídio doloso,1,SSP-BA
+2022,2927408,Salvador,Paralela Trecho Vale dos Lagos,Homicídio doloso,1,SSP-BA
+2022,2927408,Salvador,Paripe,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,Paripe,Homicídio doloso,27,SSP-BA
+2022,2927408,Salvador,Paripe,Lesão corporal seguida de morte,2,SSP-BA
+2022,2927408,Salvador,Paripe,Morte por intervenção policial,13,SSP-BA
+2022,2927408,Salvador,Paripe,Roubo seguido de morte (latrocínio),2,SSP-BA
+2022,2927408,Salvador,Patamares,Homicídio doloso,1,SSP-BA
+2022,2927408,Salvador,Pau Miudo,Homicídio doloso,10,SSP-BA
+2022,2927408,Salvador,Pau Miudo,Morte por intervenção policial,2,SSP-BA
+2022,2927408,Salvador,Pau da Lima,Homicídio doloso,12,SSP-BA
+2022,2927408,Salvador,Pau da Lima,Morte por intervenção policial,3,SSP-BA
+2022,2927408,Salvador,Periperi,Homicídio doloso,28,SSP-BA
+2022,2927408,Salvador,Periperi,Morte por intervenção policial,6,SSP-BA
+2022,2927408,Salvador,Periperi,Roubo seguido de morte (latrocínio),1,SSP-BA
+2022,2927408,Salvador,Pernambues,Homicídio doloso,25,SSP-BA
+2022,2927408,Salvador,Pernambues,Lesão corporal seguida de morte,1,SSP-BA
+2022,2927408,Salvador,Pernambues,Morte por intervenção policial,9,SSP-BA
+2022,2927408,Salvador,Pero Vaz,Homicídio doloso,7,SSP-BA
+2022,2927408,Salvador,Pero Vaz,Morte por intervenção policial,2,SSP-BA
+2022,2927408,Salvador,Piata,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Piraja,Homicídio doloso,25,SSP-BA
+2022,2927408,Salvador,Piraja,Morte por intervenção policial,12,SSP-BA
+2022,2927408,Salvador,Pituacu,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,Pituacu,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Pituacu,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Pituacu,Roubo seguido de morte (latrocínio),1,SSP-BA
+2022,2927408,Salvador,Pituba,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Pituba,Roubo seguido de morte (latrocínio),2,SSP-BA
+2022,2927408,Salvador,Plataforma,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,Plataforma,Homicídio doloso,17,SSP-BA
+2022,2927408,Salvador,Plataforma,Morte por intervenção policial,7,SSP-BA
+2022,2927408,Salvador,Porto Seco Piraja,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Praia Grande,Homicídio doloso,6,SSP-BA
+2022,2927408,Salvador,Resgate,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Retiro,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Retiro,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Ribeira,Homicídio doloso,10,SSP-BA
+2022,2927408,Salvador,Ribeira,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Rio Sena,Homicídio doloso,18,SSP-BA
+2022,2927408,Salvador,Rio Sena,Morte por intervenção policial,5,SSP-BA
+2022,2927408,Salvador,Rio Vermelho,Homicídio doloso,4,SSP-BA
+2022,2927408,Salvador,Roma,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Saboeiro,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Saboeiro,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Santa Cruz,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Santa Cruz,Lesão corporal seguida de morte,1,SSP-BA
+2022,2927408,Salvador,Santa Cruz,Morte por intervenção policial,2,SSP-BA
+2022,2927408,Salvador,Santa Luzia,Homicídio doloso,18,SSP-BA
+2022,2927408,Salvador,Santa Monica,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Santa Monica,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Sao Caetano,Homicídio doloso,20,SSP-BA
+2022,2927408,Salvador,Sao Caetano,Lesão corporal seguida de morte,1,SSP-BA
+2022,2927408,Salvador,Sao Caetano,Morte por intervenção policial,7,SSP-BA
+2022,2927408,Salvador,Sao Cristovao,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,Sao Cristovao,Homicídio doloso,22,SSP-BA
+2022,2927408,Salvador,Sao Cristovao,Morte por intervenção policial,20,SSP-BA
+2022,2927408,Salvador,Sao Goncalo,Homicídio doloso,4,SSP-BA
+2022,2927408,Salvador,Sao Goncalo,Morte por intervenção policial,6,SSP-BA
+2022,2927408,Salvador,Sao Joao do Cabrito,Homicídio doloso,14,SSP-BA
+2022,2927408,Salvador,Sao Joao do Cabrito,Morte por intervenção policial,2,SSP-BA
+2022,2927408,Salvador,Sao Marcos,Homicídio doloso,20,SSP-BA
+2022,2927408,Salvador,Sao Marcos,Morte por intervenção policial,10,SSP-BA
+2022,2927408,Salvador,Sao Rafael,Homicídio doloso,12,SSP-BA
+2022,2927408,Salvador,Sao Rafael,Morte por intervenção policial,5,SSP-BA
+2022,2927408,Salvador,Sao Tome,Homicídio doloso,4,SSP-BA
+2022,2927408,Salvador,Saramandaia,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Saramandaia,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Saude,Homicídio doloso,2,SSP-BA
+2022,2927408,Salvador,Sete de Abril,Homicídio doloso,9,SSP-BA
+2022,2927408,Salvador,Sete de Abril,Morte por intervenção policial,4,SSP-BA
+2022,2927408,Salvador,Stella Maris,Homicídio doloso,5,SSP-BA
+2022,2927408,Salvador,Stella Maris,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Sussuarana,Homicídio doloso,14,SSP-BA
+2022,2927408,Salvador,Sussuarana,Morte por intervenção policial,9,SSP-BA
+2022,2927408,Salvador,Tororo,Homicídio doloso,5,SSP-BA
+2022,2927408,Salvador,Tororo,Roubo seguido de morte (latrocínio),1,SSP-BA
+2022,2927408,Salvador,Trobogy,Homicídio doloso,4,SSP-BA
+2022,2927408,Salvador,Uruguai,Homicídio doloso,7,SSP-BA
+2022,2927408,Salvador,Uruguai,Morte por intervenção policial,6,SSP-BA
+2022,2927408,Salvador,Vale das Pedrinhas,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,Vale das Pedrinhas,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Vale das Pedrinhas,Morte por intervenção policial,3,SSP-BA
+2022,2927408,Salvador,Vale dos Lagos,Homicídio doloso,1,SSP-BA
+2022,2927408,Salvador,Valeria,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,Valeria,Homicídio doloso,30,SSP-BA
+2022,2927408,Salvador,Valeria,Morte por intervenção policial,24,SSP-BA
+2022,2927408,Salvador,Vila Canaria,Feminicídio,1,SSP-BA
+2022,2927408,Salvador,Vila Canaria,Homicídio doloso,13,SSP-BA
+2022,2927408,Salvador,Vila Canaria,Morte por intervenção policial,1,SSP-BA
+2022,2927408,Salvador,Vila Laura,Homicídio doloso,3,SSP-BA
+2022,2927408,Salvador,Vila Ruy Barbosa/Jadim Cruzeiro,Homicídio doloso,5,SSP-BA
+2022,2927408,Salvador,Vista Alegre,Homicídio doloso,5,SSP-BA
+2022,2927408,Salvador,Vista Alegre,Morte por intervenção policial,2,SSP-BA
+2022,2930709,Simões Filho,Centro,Morte por intervenção policial,1,SSP-BA
+2022,2930709,Simões Filho,Pitanguinha Nova,Morte por intervenção policial,3,SSP-BA
+2022,2929206,São Francisco do Conde,Caipe,Morte por intervenção policial,2,SSP-BA
+2022,2933208,Vera Cruz,Barra Grande,Morte por intervenção policial,1,SSP-BA
+2022,2933208,Vera Cruz,Faustina,Morte por intervenção policial,2,SSP-BA
+2022,2933208,Vera Cruz,Mar Grande/Centro,Morte por intervenção policial,3,SSP-BA

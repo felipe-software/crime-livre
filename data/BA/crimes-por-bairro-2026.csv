@@ -1,0 +1,2825 @@
+ano,codigo,area,bairro,crime,total,fonte
+2026,2900207,Abaré,Assentamento Antonio Conselheiro,Roubo de veículo,1,SSP-BA
+2026,2900207,Abaré,Centro,Furto de veículo,1,SSP-BA
+2026,2900207,Abaré,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2900108,Abaíra,Area Rural,Furto de veículo,1,SSP-BA
+2026,2900108,Abaíra,Centro,Furto de veículo,1,SSP-BA
+2026,2900355,Adustina,Centro,Furto de veículo,1,SSP-BA
+2026,2900355,Adustina,Zona Periurbana,Roubo de veículo,1,SSP-BA
+2026,2900702,Alagoinhas,Alagoinhas Velha,Furto de veículo,4,SSP-BA
+2026,2900702,Alagoinhas,Alagoinhas Velha,Roubo de veículo,3,SSP-BA
+2026,2900702,Alagoinhas,Barreiro,Roubo de veículo,1,SSP-BA
+2026,2900702,Alagoinhas,Catu,Furto de veículo,3,SSP-BA
+2026,2900702,Alagoinhas,Centro,Furto de veículo,19,SSP-BA
+2026,2900702,Alagoinhas,Centro,Roubo de veículo,3,SSP-BA
+2026,2900702,Alagoinhas,Cruzeiro dos Montes,Furto de veículo,1,SSP-BA
+2026,2900702,Alagoinhas,Dois de Julho,Roubo de veículo,3,SSP-BA
+2026,2900702,Alagoinhas,Jardim Petrolar,Furto de veículo,7,SSP-BA
+2026,2900702,Alagoinhas,Jardim Petrolar,Roubo de veículo,1,SSP-BA
+2026,2900702,Alagoinhas,Kennedy,Furto de veículo,1,SSP-BA
+2026,2900702,Alagoinhas,Kennedy,Roubo de veículo,1,SSP-BA
+2026,2900702,Alagoinhas,Santa Terezinha,Furto de veículo,2,SSP-BA
+2026,2900702,Alagoinhas,Santa Terezinha,Roubo de veículo,1,SSP-BA
+2026,2900702,Alagoinhas,Silva Jardim,Furto de veículo,2,SSP-BA
+2026,2900801,Alcobaça,Centro,Furto de veículo,3,SSP-BA
+2026,2900801,Alcobaça,Distr.To Sao Jose,Furto de veículo,1,SSP-BA
+2026,2900801,Alcobaça,Entre Canta Galo e Sao Jose,Roubo de veículo,1,SSP-BA
+2026,2900801,Alcobaça,Praia do Farol,Furto de veículo,1,SSP-BA
+2026,2900801,Alcobaça,Rural,Roubo de veículo,1,SSP-BA
+2026,2900801,Alcobaça,Sao Jos¿E de Alcobaca,Furto de veículo,1,SSP-BA
+2026,2900801,Alcobaça,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2900900,Almadina,Centro,Furto de veículo,1,SSP-BA
+2026,2900900,Almadina,Zona Rural,Roubo de veículo,3,SSP-BA
+2026,2901007,Amargosa,Centro,Furto de veículo,1,SSP-BA
+2026,2901007,Amargosa,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2901106,Amélia Rodrigues,Areal,Furto de veículo,1,SSP-BA
+2026,2901106,Amélia Rodrigues,Areal,Roubo de veículo,4,SSP-BA
+2026,2901106,Amélia Rodrigues,Bolandeira,Roubo de veículo,1,SSP-BA
+2026,2901106,Amélia Rodrigues,Camo Curso,Roubo de veículo,1,SSP-BA
+2026,2901106,Amélia Rodrigues,Camu Curso,Roubo de veículo,1,SSP-BA
+2026,2901106,Amélia Rodrigues,Camucurso,Roubo de veículo,2,SSP-BA
+2026,2901106,Amélia Rodrigues,Camurcurso,Roubo de veículo,1,SSP-BA
+2026,2901106,Amélia Rodrigues,Cento e Quinze,Roubo de veículo,1,SSP-BA
+2026,2901106,Amélia Rodrigues,Centro,Furto de veículo,6,SSP-BA
+2026,2901106,Amélia Rodrigues,Centro,Roubo de veículo,1,SSP-BA
+2026,2901106,Amélia Rodrigues,Centro/Mnoteiro,Roubo de veículo,1,SSP-BA
+2026,2901106,Amélia Rodrigues,Engenho Novo,Roubo de veículo,1,SSP-BA
+2026,2901106,Amélia Rodrigues,Humildes,Roubo de veículo,1,SSP-BA
+2026,2901106,Amélia Rodrigues,Itapicuru,Furto de veículo,3,SSP-BA
+2026,2901106,Amélia Rodrigues,Itapicuru,Roubo de veículo,2,SSP-BA
+2026,2901106,Amélia Rodrigues,Mata da Alianca,Roubo de veículo,1,SSP-BA
+2026,2901106,Amélia Rodrigues,Praca do Cruzeiro,Roubo de veículo,1,SSP-BA
+2026,2901106,Amélia Rodrigues,Rio Seco,Furto de veículo,1,SSP-BA
+2026,2901106,Amélia Rodrigues,Sao Luiz,Roubo de veículo,1,SSP-BA
+2026,2901106,Amélia Rodrigues,Serra,Furto de veículo,1,SSP-BA
+2026,2901106,Amélia Rodrigues,Serra,Roubo de veículo,5,SSP-BA
+2026,2901155,América Dourada,Centro,Furto de veículo,4,SSP-BA
+2026,2901155,América Dourada,Distrito de Prevenido,Roubo de veículo,1,SSP-BA
+2026,2901205,Anagé,Area Rural,Furto de veículo,1,SSP-BA
+2026,2901205,Anagé,Centro,Furto de veículo,3,SSP-BA
+2026,2901304,Andaraí,Centro,Furto de veículo,3,SSP-BA
+2026,2901353,Andorinha,Centro,Furto de veículo,2,SSP-BA
+2026,2901353,Andorinha,Do Tanque,Furto de veículo,1,SSP-BA
+2026,2901353,Andorinha,Vila Peixe,Furto de veículo,1,SSP-BA
+2026,2901403,Angical,Bairro Elpidio Pereira,Furto de veículo,1,SSP-BA
+2026,2901403,Angical,Varginha,Furto de veículo,2,SSP-BA
+2026,2901502,Anguera,Areia,Roubo de veículo,1,SSP-BA
+2026,2901502,Anguera,Centro,Roubo de veículo,1,SSP-BA
+2026,2901502,Anguera,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2901502,Anguera,Zona Rural,Roubo de veículo,3,SSP-BA
+2026,2901601,Antas,Antas,Furto de veículo,1,SSP-BA
+2026,2901601,Antas,Antas,Roubo de veículo,1,SSP-BA
+2026,2901700,Antônio Cardoso,Santo Estevao Velho,Furto de veículo,1,SSP-BA
+2026,2901700,Antônio Cardoso,Travessao,Roubo de veículo,1,SSP-BA
+2026,2901700,Antônio Cardoso,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2901700,Antônio Cardoso,Zona Rural,Roubo de veículo,5,SSP-BA
+2026,2901809,Antônio Gonçalves,Alto da Cajazeira,Furto de veículo,1,SSP-BA
+2026,2901809,Antônio Gonçalves,Maracangalha,Furto de veículo,1,SSP-BA
+2026,2901908,Aporá,Centro,Furto de veículo,1,SSP-BA
+2026,2901908,Aporá,Coco,Furto de veículo,1,SSP-BA
+2026,2901957,Apuarema,Barro Vermelho,Furto de veículo,1,SSP-BA
+2026,2901957,Apuarema,Centro,Furto de veículo,1,SSP-BA
+2026,2902005,Aracatu,Av. Conquista,Furto de veículo,1,SSP-BA
+2026,2902005,Aracatu,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2902104,Araci,Centro,Furto de veículo,1,SSP-BA
+2026,2902104,Araci,Coqueiro,Furto de veículo,1,SSP-BA
+2026,2902104,Araci,Morumbi,Furto de veículo,1,SSP-BA
+2026,2902203,Aramari,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2902252,Arataca,Arataca,Furto de veículo,1,SSP-BA
+2026,2902252,Arataca,Itatingui,Roubo de veículo,1,SSP-BA
+2026,2902252,Arataca,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2902302,Aratuípe,Cidade de Palha,Furto de veículo,1,SSP-BA
+2026,2902302,Aratuípe,Maragogipinho,Roubo de veículo,1,SSP-BA
+2026,2902054,Araçás,Aracas,Roubo de veículo,1,SSP-BA
+2026,2902054,Araçás,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2902401,Aurelino Leal,Centro,Furto de veículo,1,SSP-BA
+2026,2902401,Aurelino Leal,Zona Rural,Roubo de veículo,3,SSP-BA
+2026,2902609,Baixa Grande,Fazenda Morro Mulungu,Furto de veículo,1,SSP-BA
+2026,2902609,Baixa Grande,Sao Mateus,Furto de veículo,1,SSP-BA
+2026,2902609,Baixa Grande,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2902708,Barra,Alto do Junco,Furto de veículo,1,SSP-BA
+2026,2902708,Barra,Bairro Sao Francisco,Furto de veículo,1,SSP-BA
+2026,2902708,Barra,Beira Rio,Furto de veículo,1,SSP-BA
+2026,2902708,Barra,Lagoa da Porta,Roubo de veículo,1,SSP-BA
+2026,2902708,Barra,Sagrada Familia,Furto de veículo,3,SSP-BA
+2026,2902708,Barra,Vermelho,Furto de veículo,1,SSP-BA
+2026,2902708,Barra,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2902708,Barra,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2902807,Barra da Estiva,Zona Rural- Sao Domingos,Furto de veículo,1,SSP-BA
+2026,2902906,Barra do Choça,Centro,Furto de veículo,4,SSP-BA
+2026,2902906,Barra do Choça,Ouro Verde,Furto de veículo,1,SSP-BA
+2026,2902906,Barra do Choça,Pedro Santino,Furto de veículo,1,SSP-BA
+2026,2902906,Barra do Choça,Rural,Furto de veículo,1,SSP-BA
+2026,2902906,Barra do Choça,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2903003,Barra do Mendes,Centro,Furto de veículo,1,SSP-BA
+2026,2903102,Barra do Rocha,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2903201,Barreiras,Aratu,Furto de veículo,1,SSP-BA
+2026,2903201,Barreiras,Arboreto,Furto de veículo,1,SSP-BA
+2026,2903201,Barreiras,Arboreto I,Furto de veículo,1,SSP-BA
+2026,2903201,Barreiras,Barreiras,Furto de veículo,1,SSP-BA
+2026,2903201,Barreiras,Barreirinhas,Furto de veículo,1,SSP-BA
+2026,2903201,Barreiras,Bela Vista,Furto de veículo,1,SSP-BA
+2026,2903201,Barreiras,Cascalheira,Roubo de veículo,1,SSP-BA
+2026,2903201,Barreiras,Centro,Furto de veículo,12,SSP-BA
+2026,2903201,Barreiras,Cidade Nova,Furto de veículo,2,SSP-BA
+2026,2903201,Barreiras,JK,Furto de veículo,1,SSP-BA
+2026,2903201,Barreiras,Jardim Ouro Branco,Furto de veículo,1,SSP-BA
+2026,2903201,Barreiras,Jardim Vitoria,Furto de veículo,1,SSP-BA
+2026,2903201,Barreiras,Renato Goncalves,Furto de veículo,1,SSP-BA
+2026,2903201,Barreiras,Residencial Boa Sorte,Furto de veículo,1,SSP-BA
+2026,2903201,Barreiras,Rio Grande,Furto de veículo,1,SSP-BA
+2026,2903201,Barreiras,Rio de Ondas,Furto de veículo,3,SSP-BA
+2026,2903201,Barreiras,Sandra Regina,Furto de veículo,1,SSP-BA
+2026,2903201,Barreiras,Santa Luzia,Furto de veículo,2,SSP-BA
+2026,2903201,Barreiras,Santo Antonio,Furto de veículo,1,SSP-BA
+2026,2903201,Barreiras,Sao Francisco,Furto de veículo,1,SSP-BA
+2026,2903201,Barreiras,Sao Miguel,Furto de veículo,1,SSP-BA
+2026,2903201,Barreiras,Sao Pedro,Furto de veículo,2,SSP-BA
+2026,2903201,Barreiras,Sao Pedro,Roubo de veículo,2,SSP-BA
+2026,2903201,Barreiras,Sao Sebastiao,Furto de veículo,1,SSP-BA
+2026,2903201,Barreiras,Sombra da Tarde,Furto de veículo,1,SSP-BA
+2026,2903201,Barreiras,Vila Brasil,Roubo de veículo,1,SSP-BA
+2026,2903201,Barreiras,Vila Doce,Furto de veículo,1,SSP-BA
+2026,2903201,Barreiras,Vila Dulce,Furto de veículo,2,SSP-BA
+2026,2903201,Barreiras,Vila Regina,Furto de veículo,1,SSP-BA
+2026,2903201,Barreiras,Vila Rica,Furto de veículo,2,SSP-BA
+2026,2903201,Barreiras,Vila Rica,Roubo de veículo,1,SSP-BA
+2026,2903300,Barro Preto,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2903276,Barrocas,Area Rural,Furto de veículo,1,SSP-BA
+2026,2903276,Barrocas,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2903409,Belmonte,Centro,Furto de veículo,1,SSP-BA
+2026,2903409,Belmonte,Distrito Rural de Belmonte,Furto de veículo,1,SSP-BA
+2026,2903409,Belmonte,Fazenda Nova Esperanca,Furto de veículo,1,SSP-BA
+2026,2903409,Belmonte,Santa Maria Eterna na Fazenda Nova Esperanca,Furto de veículo,1,SSP-BA
+2026,2903409,Belmonte,Zona Rural de Belmonte,Furto de veículo,2,SSP-BA
+2026,2903409,Belmonte,Zona Rural de Belmonte,Roubo de veículo,3,SSP-BA
+2026,2903508,Belo Campo,Centro,Furto de veículo,2,SSP-BA
+2026,2903508,Belo Campo,Cidade Nova,Furto de veículo,1,SSP-BA
+2026,2903508,Belo Campo,Cidade Nova,Roubo de veículo,1,SSP-BA
+2026,2903508,Belo Campo,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2903607,Biritinga,Conjunto Habitacional Arco Iris,Furto de veículo,1,SSP-BA
+2026,2903607,Biritinga,Zona Rural,Furto de veículo,2,SSP-BA
+2026,2903607,Biritinga,Zona Rural,Roubo de veículo,3,SSP-BA
+2026,2903706,Boa Nova,Zona Rural,Furto de veículo,2,SSP-BA
+2026,2903805,Boa Vista do Tupim,Centro,Furto de veículo,1,SSP-BA
+2026,2903904,Bom Jesus da Lapa,Amaralina,Furto de veículo,3,SSP-BA
+2026,2903904,Bom Jesus da Lapa,Casas Novas Residencial Bom Jesus,Furto de veículo,1,SSP-BA
+2026,2903904,Bom Jesus da Lapa,Centro,Furto de veículo,2,SSP-BA
+2026,2903904,Bom Jesus da Lapa,Joao Paulo II,Furto de veículo,1,SSP-BA
+2026,2903904,Bom Jesus da Lapa,Lagoa Grande,Furto de veículo,3,SSP-BA
+2026,2903904,Bom Jesus da Lapa,Maravilha II,Furto de veículo,1,SSP-BA
+2026,2903904,Bom Jesus da Lapa,Nova Brasilia,Furto de veículo,1,SSP-BA
+2026,2903904,Bom Jesus da Lapa,Para,Furto de veículo,1,SSP-BA
+2026,2903904,Bom Jesus da Lapa,Parque Verde,Furto de veículo,1,SSP-BA
+2026,2903904,Bom Jesus da Lapa,Pedro Americo,Furto de veículo,1,SSP-BA
+2026,2903904,Bom Jesus da Lapa,Projeto Formoso,Furto de veículo,1,SSP-BA
+2026,2903904,Bom Jesus da Lapa,Saida Para Riacho de Santana,Furto de veículo,1,SSP-BA
+2026,2903904,Bom Jesus da Lapa,Saida da Cidade,Roubo de veículo,1,SSP-BA
+2026,2903904,Bom Jesus da Lapa,Santa Luzia,Furto de veículo,1,SSP-BA
+2026,2903904,Bom Jesus da Lapa,Sao Joao,Furto de veículo,1,SSP-BA
+2026,2903904,Bom Jesus da Lapa,Sao Miguel,Furto de veículo,1,SSP-BA
+2026,2903904,Bom Jesus da Lapa,Shangrila,Furto de veículo,1,SSP-BA
+2026,2903904,Bom Jesus da Lapa,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2904001,Boninal,Centro,Furto de veículo,1,SSP-BA
+2026,2904050,Bonito,Area Rural de Bonito,Furto de veículo,1,SSP-BA
+2026,2904100,Boquira,Centro,Furto de veículo,1,SSP-BA
+2026,2904209,Botuporã,Centro,Furto de veículo,1,SSP-BA
+2026,2904308,Brejões,Joana,Roubo de veículo,1,SSP-BA
+2026,2904308,Brejões,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2904605,Brumado,Area Rural de Brumado,Roubo de veículo,1,SSP-BA
+2026,2904605,Brumado,Centro,Furto de veículo,1,SSP-BA
+2026,2904605,Brumado,Cidade das Esmeraldas,Furto de veículo,1,SSP-BA
+2026,2904605,Brumado,Esconso,Roubo de veículo,1,SSP-BA
+2026,2904605,Brumado,Fazenda Lagoa do Leite,Roubo de veículo,1,SSP-BA
+2026,2904605,Brumado,Feliciano Pereira Santos,Furto de veículo,1,SSP-BA
+2026,2904605,Brumado,Malhada Branca,Furto de veículo,1,SSP-BA
+2026,2904605,Brumado,Mercado,Furto de veículo,1,SSP-BA
+2026,2904605,Brumado,Novo Brumado,Furto de veículo,1,SSP-BA
+2026,2904605,Brumado,Olhos D Agua,Furto de veículo,1,SSP-BA
+2026,2904605,Brumado,Olhos D Agua,Roubo de veículo,1,SSP-BA
+2026,2904605,Brumado,Rodoviario,Furto de veículo,1,SSP-BA
+2026,2904605,Brumado,Rodoviario,Roubo de veículo,1,SSP-BA
+2026,2904605,Brumado,Rural,Furto de veículo,1,SSP-BA
+2026,2904605,Brumado,Sao Felix,Furto de veículo,1,SSP-BA
+2026,2904605,Brumado,Sao Jorge,Furto de veículo,2,SSP-BA
+2026,2904605,Brumado,Sao Jose,Furto de veículo,1,SSP-BA
+2026,2904605,Brumado,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2904605,Brumado,Zona Rural,Roubo de veículo,7,SSP-BA
+2026,2904704,Buerarema,Centro,Furto de veículo,2,SSP-BA
+2026,2904704,Buerarema,Outra,Roubo de veículo,1,SSP-BA
+2026,2904704,Buerarema,Sao Sebastiao,Furto de veículo,1,SSP-BA
+2026,2904704,Buerarema,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2904704,Buerarema,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2904753,Buritirama,Centro,Furto de veículo,3,SSP-BA
+2026,2904852,Cabaceiras do Paraguaçu,Cabaceiras do Paraguacu,Roubo de veículo,1,SSP-BA
+2026,2904852,Cabaceiras do Paraguaçu,Centro,Furto de veículo,1,SSP-BA
+2026,2904852,Cabaceiras do Paraguaçu,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2904902,Cachoeira,Alecrim,Roubo de veículo,1,SSP-BA
+2026,2904902,Cachoeira,Cachoeira,Roubo de veículo,1,SSP-BA
+2026,2904902,Cachoeira,Capoeirucu,Furto de veículo,2,SSP-BA
+2026,2904902,Cachoeira,Formiga,Roubo de veículo,1,SSP-BA
+2026,2904902,Cachoeira,Igualpe,Roubo de veículo,1,SSP-BA
+2026,2904902,Cachoeira,Murutuba,Roubo de veículo,1,SSP-BA
+2026,2904902,Cachoeira,Tupim,Roubo de veículo,1,SSP-BA
+2026,2904902,Cachoeira,Zona Rural,Furto de veículo,2,SSP-BA
+2026,2904902,Cachoeira,Zona Rural,Roubo de veículo,6,SSP-BA
+2026,2904902,Cachoeira,Zona Rural - Povoado do Alto do Camelo,Roubo de veículo,1,SSP-BA
+2026,2905008,Caculé,Caculezinho,Furto de veículo,1,SSP-BA
+2026,2905008,Caculé,Centro,Furto de veículo,3,SSP-BA
+2026,2905008,Caculé,Jurema,Furto de veículo,1,SSP-BA
+2026,2905008,Caculé,Sao Cristovao,Furto de veículo,3,SSP-BA
+2026,2905008,Caculé,Sao Geraldo,Furto de veículo,3,SSP-BA
+2026,2905008,Caculé,Sao Joao Batista,Furto de veículo,1,SSP-BA
+2026,2905008,Caculé,Senhor do Bomfim,Furto de veículo,2,SSP-BA
+2026,2905008,Caculé,W-3,Furto de veículo,1,SSP-BA
+2026,2905008,Caculé,Zoina Rural,Roubo de veículo,1,SSP-BA
+2026,2905008,Caculé,Zona Rural,Furto de veículo,2,SSP-BA
+2026,2905156,Caetanos,Terra Branca,Furto de veículo,1,SSP-BA
+2026,2905156,Caetanos,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2905206,Caetité,Alto Buenos Aires,Furto de veículo,1,SSP-BA
+2026,2905206,Caetité,Barriguda,Furto de veículo,1,SSP-BA
+2026,2905206,Caetité,Caetite,Furto de veículo,1,SSP-BA
+2026,2905206,Caetité,Centro,Furto de veículo,15,SSP-BA
+2026,2905206,Caetité,Nossa Senhora D Paz,Furto de veículo,1,SSP-BA
+2026,2905206,Caetité,Ovidio Teixeira,Furto de veículo,5,SSP-BA
+2026,2905206,Caetité,Prisco Viana,Furto de veículo,1,SSP-BA
+2026,2905206,Caetité,Santo Antonio,Furto de veículo,2,SSP-BA
+2026,2905206,Caetité,Zona Rural,Furto de veículo,4,SSP-BA
+2026,2905206,Caetité,Zona Rural,Roubo de veículo,3,SSP-BA
+2026,2905305,Cafarnaum,Centro,Furto de veículo,1,SSP-BA
+2026,2905305,Cafarnaum,Zona Rural,Furto de veículo,2,SSP-BA
+2026,2905404,Cairu,Cais do ¿Porto Morro de Sao Paulo,Furto de veículo,1,SSP-BA
+2026,2905404,Cairu,Zimbo,Furto de veículo,1,SSP-BA
+2026,2905503,Caldeirão Grande,Centro,Furto de veículo,2,SSP-BA
+2026,2905602,Camacan,Antonio Elias Ribeiro,Furto de veículo,1,SSP-BA
+2026,2905602,Camacan,Centreo,Roubo de veículo,1,SSP-BA
+2026,2905602,Camacan,Centro,Furto de veículo,2,SSP-BA
+2026,2905602,Camacan,Nova Ipanema,Furto de veículo,1,SSP-BA
+2026,2905800,Camamu,Centro,Furto de veículo,2,SSP-BA
+2026,2905800,Camamu,Cidade Baixa,Furto de veículo,1,SSP-BA
+2026,2905800,Camamu,Diverso,Roubo de veículo,1,SSP-BA
+2026,2905800,Camamu,Multirao,Furto de veículo,1,SSP-BA
+2026,2905800,Camamu,Mutirao,Furto de veículo,1,SSP-BA
+2026,2905800,Camamu,Pau Seco,Furto de veículo,1,SSP-BA
+2026,2905800,Camamu,Via Publica,Roubo de veículo,1,SSP-BA
+2026,2905800,Camamu,Zona,Roubo de veículo,1,SSP-BA
+2026,2905800,Camamu,Zona Rural,Roubo de veículo,3,SSP-BA
+2026,2905701,Camaçari,Acajutiba,Roubo de veículo,1,SSP-BA
+2026,2905701,Camaçari,Alto da Cruz,Furto de veículo,2,SSP-BA
+2026,2905701,Camaçari,Alto da Cruz,Roubo de veículo,3,SSP-BA
+2026,2905701,Camaçari,Areias,Roubo de veículo,2,SSP-BA
+2026,2905701,Camaçari,Arembepe,Furto de veículo,11,SSP-BA
+2026,2905701,Camaçari,Arembepe,Roubo de veículo,13,SSP-BA
+2026,2905701,Camaçari,Barra do Jacuipe,Furto de veículo,2,SSP-BA
+2026,2905701,Camaçari,Barra do Jacuipe,Roubo de veículo,8,SSP-BA
+2026,2905701,Camaçari,Barra do Pojuca,Roubo de veículo,6,SSP-BA
+2026,2905701,Camaçari,Bela Vista,Furto de veículo,4,SSP-BA
+2026,2905701,Camaçari,Burisatuba,Furto de veículo,3,SSP-BA
+2026,2905701,Camaçari,Burisatuba,Roubo de veículo,3,SSP-BA
+2026,2905701,Camaçari,Busca Vida,Roubo de veículo,2,SSP-BA
+2026,2905701,Camaçari,Cajazeiras de Abrantes,Roubo de veículo,23,SSP-BA
+2026,2905701,Camaçari,Camacari de Dentro,Furto de veículo,3,SSP-BA
+2026,2905701,Camaçari,Camacari de Dentro,Roubo de veículo,1,SSP-BA
+2026,2905701,Camaçari,Catu de Abrantes,Furto de veículo,3,SSP-BA
+2026,2905701,Camaçari,Catu de Abrantes,Roubo de veículo,23,SSP-BA
+2026,2905701,Camaçari,Centro,Furto de veículo,21,SSP-BA
+2026,2905701,Camaçari,Centro,Roubo de veículo,15,SSP-BA
+2026,2905701,Camaçari,Coqueiros de Arembepe,Furto de veículo,2,SSP-BA
+2026,2905701,Camaçari,Coqueiros de Arembepe,Roubo de veículo,1,SSP-BA
+2026,2905701,Camaçari,Cristo Redentor,Roubo de veículo,2,SSP-BA
+2026,2905701,Camaçari,Dois de Julho,Furto de veículo,2,SSP-BA
+2026,2905701,Camaçari,Dois de Julho,Roubo de veículo,1,SSP-BA
+2026,2905701,Camaçari,Ficam,Furto de veículo,2,SSP-BA
+2026,2905701,Camaçari,Ficam,Roubo de veículo,1,SSP-BA
+2026,2905701,Camaçari,Gleba B,Furto de veículo,1,SSP-BA
+2026,2905701,Camaçari,Gleba C,Furto de veículo,15,SSP-BA
+2026,2905701,Camaçari,Gleba C,Roubo de veículo,3,SSP-BA
+2026,2905701,Camaçari,Gleba H,Furto de veículo,1,SSP-BA
+2026,2905701,Camaçari,Gleba H,Roubo de veículo,4,SSP-BA
+2026,2905701,Camaçari,Gleba a,Furto de veículo,1,SSP-BA
+2026,2905701,Camaçari,Gleba a,Roubo de veículo,2,SSP-BA
+2026,2905701,Camaçari,Gleba e (Dr. Ulisses Guimaraes),Furto de veículo,2,SSP-BA
+2026,2905701,Camaçari,Gleba e (Dr. Ulisses Guimaraes),Roubo de veículo,1,SSP-BA
+2026,2905701,Camaçari,Gravata,Furto de veículo,1,SSP-BA
+2026,2905701,Camaçari,Itacimirim,Roubo de veículo,1,SSP-BA
+2026,2905701,Camaçari,Jardim Brasilia,Furto de veículo,1,SSP-BA
+2026,2905701,Camaçari,Jardim Brasilia,Homicídio doloso,1,SSP-BA
+2026,2905701,Camaçari,Jardim Brasilia,Roubo de veículo,1,SSP-BA
+2026,2905701,Camaçari,Jardim Limoeiro,Furto de veículo,26,SSP-BA
+2026,2905701,Camaçari,Jardim Limoeiro,Roubo de veículo,12,SSP-BA
+2026,2905701,Camaçari,Jaua,Furto de veículo,19,SSP-BA
+2026,2905701,Camaçari,Jaua,Homicídio doloso,1,SSP-BA
+2026,2905701,Camaçari,Jaua,Morte por intervenção policial,2,SSP-BA
+2026,2905701,Camaçari,Jaua,Roubo de veículo,29,SSP-BA
+2026,2905701,Camaçari,Lama Preta,Furto de veículo,11,SSP-BA
+2026,2905701,Camaçari,Lama Preta,Roubo de veículo,12,SSP-BA
+2026,2905701,Camaçari,Machadinho,Roubo de veículo,18,SSP-BA
+2026,2905701,Camaçari,Malicia,Furto de veículo,1,SSP-BA
+2026,2905701,Camaçari,Malicia,Roubo de veículo,3,SSP-BA
+2026,2905701,Camaçari,Mangueiral,Furto de veículo,1,SSP-BA
+2026,2905701,Camaçari,Mangueiral,Roubo de veículo,2,SSP-BA
+2026,2905701,Camaçari,Monte Gordo,Furto de veículo,2,SSP-BA
+2026,2905701,Camaçari,Monte Gordo,Roubo de veículo,2,SSP-BA
+2026,2905701,Camaçari,Montenegro,Furto de veículo,1,SSP-BA
+2026,2905701,Camaçari,Nova Vitoria,Furto de veículo,2,SSP-BA
+2026,2905701,Camaçari,Nova Vitoria,Roubo de veículo,4,SSP-BA
+2026,2905701,Camaçari,Novo Horizonte,Furto de veículo,1,SSP-BA
+2026,2905701,Camaçari,Parafuso,Furto de veículo,4,SSP-BA
+2026,2905701,Camaçari,Parafuso,Roubo de veículo,18,SSP-BA
+2026,2905701,Camaçari,Parque Nascente do Capivara,Roubo de veículo,2,SSP-BA
+2026,2905701,Camaçari,Parque Real Serra Verde,Furto de veículo,2,SSP-BA
+2026,2905701,Camaçari,Parque Real Serra Verde,Roubo de veículo,8,SSP-BA
+2026,2905701,Camaçari,Parque Verde I,Furto de veículo,2,SSP-BA
+2026,2905701,Camaçari,Parque Verde I,Roubo de veículo,8,SSP-BA
+2026,2905701,Camaçari,Parque Verde II,Furto de veículo,1,SSP-BA
+2026,2905701,Camaçari,Parque Verde II,Roubo de veículo,3,SSP-BA
+2026,2905701,Camaçari,Parque das Mangabas,Furto de veículo,4,SSP-BA
+2026,2905701,Camaçari,Parque das Mangabas,Roubo de veículo,8,SSP-BA
+2026,2905701,Camaçari,Parque das Palmeiras,Roubo de veículo,3,SSP-BA
+2026,2905701,Camaçari,Phoc I (Nova Alianca),Furto de veículo,2,SSP-BA
+2026,2905701,Camaçari,Phoc I (Nova Alianca),Roubo de veículo,2,SSP-BA
+2026,2905701,Camaçari,Phoc II (Renascer),Furto de veículo,5,SSP-BA
+2026,2905701,Camaçari,Phoc II (Renascer),Roubo de veículo,5,SSP-BA
+2026,2905701,Camaçari,Phoc III (Tancredo Neves),Furto de veículo,2,SSP-BA
+2026,2905701,Camaçari,Phoc III (Tancredo Neves),Roubo de veículo,3,SSP-BA
+2026,2905701,Camaçari,Piacaveira,Furto de veículo,2,SSP-BA
+2026,2905701,Camaçari,Polo Industrial,Furto de veículo,25,SSP-BA
+2026,2905701,Camaçari,Polo Industrial,Roubo de veículo,21,SSP-BA
+2026,2905701,Camaçari,Ponto Certo,Furto de veículo,17,SSP-BA
+2026,2905701,Camaçari,Ponto Certo,Roubo de veículo,4,SSP-BA
+2026,2905701,Camaçari,Quarenta e Seis,Roubo de veículo,2,SSP-BA
+2026,2905701,Camaçari,Santa Maria,Furto de veículo,16,SSP-BA
+2026,2905701,Camaçari,Santa Maria,Roubo de veículo,5,SSP-BA
+2026,2905701,Camaçari,Santo Antonio,Roubo de veículo,11,SSP-BA
+2026,2905701,Camaçari,Triangulo,Roubo de veículo,3,SSP-BA
+2026,2905701,Camaçari,Verdes Horizontes,Furto de veículo,15,SSP-BA
+2026,2905701,Camaçari,Verdes Horizontes,Roubo de veículo,3,SSP-BA
+2026,2905701,Camaçari,Vila de Abrantes,Furto de veículo,16,SSP-BA
+2026,2905701,Camaçari,Vila de Abrantes,Roubo de veículo,72,SSP-BA
+2026,2905909,Campo Alegre de Lourdes,Centro,Furto de veículo,3,SSP-BA
+2026,2905909,Campo Alegre de Lourdes,Centro,Roubo de veículo,1,SSP-BA
+2026,2905909,Campo Alegre de Lourdes,Joao Jose Bezerra,Furto de veículo,1,SSP-BA
+2026,2905909,Campo Alegre de Lourdes,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2905909,Campo Alegre de Lourdes,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2906006,Campo Formoso,Centro,Furto de veículo,9,SSP-BA
+2026,2906006,Campo Formoso,Mutirao,Roubo de veículo,1,SSP-BA
+2026,2906006,Campo Formoso,Sao Francisco,Furto de veículo,1,SSP-BA
+2026,2906006,Campo Formoso,Zona Rural,Furto de veículo,3,SSP-BA
+2026,2906204,Canarana,Distrito de Salobro,Furto de veículo,1,SSP-BA
+2026,2906204,Canarana,Povoado,Furto de veículo,1,SSP-BA
+2026,2906303,Canavieiras,Augusto Reis,Furto de veículo,1,SSP-BA
+2026,2906303,Canavieiras,Centro,Furto de veículo,4,SSP-BA
+2026,2906303,Canavieiras,Cidade Nova,Furto de veículo,1,SSP-BA
+2026,2906303,Canavieiras,Zona Rual,Roubo de veículo,1,SSP-BA
+2026,2906303,Canavieiras,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2906402,Candeal,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2906501,Candeias,Bairro Industrial,Roubo de veículo,1,SSP-BA
+2026,2906501,Candeias,Bizum,Roubo de veículo,1,SSP-BA
+2026,2906501,Candeias,Boca da Mata,Roubo de veículo,2,SSP-BA
+2026,2906501,Candeias,Caboto,Furto de veículo,1,SSP-BA
+2026,2906501,Candeias,Caboto,Roubo de veículo,1,SSP-BA
+2026,2906501,Candeias,Canald Detrafego,Roubo de veículo,1,SSP-BA
+2026,2906501,Candeias,Canta Galo,Roubo de veículo,1,SSP-BA
+2026,2906501,Candeias,Caroba,Roubo de veículo,12,SSP-BA
+2026,2906501,Candeias,Centro,Furto de veículo,6,SSP-BA
+2026,2906501,Candeias,Centro,Roubo de veículo,4,SSP-BA
+2026,2906501,Candeias,Colonia,Roubo de veículo,1,SSP-BA
+2026,2906501,Candeias,Distrito Industrial,Roubo de veículo,2,SSP-BA
+2026,2906501,Candeias,Dom Avelar,Roubo de veículo,2,SSP-BA
+2026,2906501,Candeias,Don Avelar,Furto de veículo,1,SSP-BA
+2026,2906501,Candeias,Fazenda Madeira,Roubo de veículo,1,SSP-BA
+2026,2906501,Candeias,Madeira,Roubo de veículo,1,SSP-BA
+2026,2906501,Candeias,Maleba,Furto de veículo,1,SSP-BA
+2026,2906501,Candeias,Malemba,Furto de veículo,4,SSP-BA
+2026,2906501,Candeias,Malemba,Roubo de veículo,2,SSP-BA
+2026,2906501,Candeias,Massuim,Furto de veículo,1,SSP-BA
+2026,2906501,Candeias,Menino Jesus,Roubo de veículo,1,SSP-BA
+2026,2906501,Candeias,Menino de Jesus,Roubo de veículo,1,SSP-BA
+2026,2906501,Candeias,Nova Brasilia,Furto de veículo,3,SSP-BA
+2026,2906501,Candeias,Nova Candeias,Furto de veículo,3,SSP-BA
+2026,2906501,Candeias,Nova Candeias,Roubo de veículo,1,SSP-BA
+2026,2906501,Candeias,Ouro Negro,Furto de veículo,3,SSP-BA
+2026,2906501,Candeias,Ouro Negro,Roubo de veículo,5,SSP-BA
+2026,2906501,Candeias,Ouronegro,Furto de veículo,1,SSP-BA
+2026,2906501,Candeias,Passagem Texeira,Furto de veículo,1,SSP-BA
+2026,2906501,Candeias,Passagem de Teixeira,Roubo de veículo,1,SSP-BA
+2026,2906501,Candeias,Passe,Furto de veículo,1,SSP-BA
+2026,2906501,Candeias,Passe,Roubo de veículo,1,SSP-BA
+2026,2906501,Candeias,Pindoba,Roubo de veículo,5,SSP-BA
+2026,2906501,Candeias,Pitanga,Furto de veículo,1,SSP-BA
+2026,2906501,Candeias,Santa Clara,Roubo de veículo,1,SSP-BA
+2026,2906501,Candeias,Santo Antonio,Furto de veículo,2,SSP-BA
+2026,2906501,Candeias,Sarandi,Roubo de veículo,2,SSP-BA
+2026,2906501,Candeias,Urbi2,Roubo de veículo,1,SSP-BA
+2026,2906501,Candeias,Urbis 1,Furto de veículo,1,SSP-BA
+2026,2906501,Candeias,Urbis 1,Roubo de veículo,3,SSP-BA
+2026,2906501,Candeias,Urbis 2,Roubo de veículo,3,SSP-BA
+2026,2906501,Candeias,Urbis II,Roubo de veículo,1,SSP-BA
+2026,2906600,Candiba,Centro,Furto de veículo,2,SSP-BA
+2026,2906600,Candiba,Zona Rura,Furto de veículo,1,SSP-BA
+2026,2906808,Cansanção,Centro,Furto de veículo,1,SSP-BA
+2026,2906808,Cansanção,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2906824,Canudos,Bedengo,Roubo de veículo,4,SSP-BA
+2026,2906824,Canudos,California,Furto de veículo,2,SSP-BA
+2026,2906105,Canápolis,Setor Planalto,Furto de veículo,1,SSP-BA
+2026,2906873,Capim Grosso,Capim Grosso,Furto de veículo,1,SSP-BA
+2026,2906873,Capim Grosso,Estacao da Luz,Roubo de veículo,1,SSP-BA
+2026,2906873,Capim Grosso,Jardim Araujo,Furto de veículo,1,SSP-BA
+2026,2906873,Capim Grosso,Jose de Queiroz,Roubo de veículo,1,SSP-BA
+2026,2906873,Capim Grosso,Nova Avenida,Furto de veículo,1,SSP-BA
+2026,2906873,Capim Grosso,Novo Horizonte,Furto de veículo,1,SSP-BA
+2026,2906873,Capim Grosso,Novo Horizonte,Roubo de veículo,1,SSP-BA
+2026,2906873,Capim Grosso,Novo Oeste,Furto de veículo,3,SSP-BA
+2026,2906873,Capim Grosso,Oliveira,Furto de veículo,4,SSP-BA
+2026,2906873,Capim Grosso,Planaltino 2,Furto de veículo,1,SSP-BA
+2026,2906873,Capim Grosso,Povoado do Peixe,Furto de veículo,1,SSP-BA
+2026,2906873,Capim Grosso,Sacramento,Furto de veículo,1,SSP-BA
+2026,2906873,Capim Grosso,Sao Luis,Furto de veículo,1,SSP-BA
+2026,2906873,Capim Grosso,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2906907,Caravelas,Barra,Furto de veículo,1,SSP-BA
+2026,2906907,Caravelas,Entrada de Caravelas,Roubo de veículo,1,SSP-BA
+2026,2906899,Caraíbas,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2907004,Cardeal da Silva,Centro,Furto de veículo,2,SSP-BA
+2026,2907004,Cardeal da Silva,Nova Pastora,Furto de veículo,1,SSP-BA
+2026,2907103,Carinhanha,Alto da Colina,Furto de veículo,1,SSP-BA
+2026,2907103,Carinhanha,Angico,Furto de veículo,1,SSP-BA
+2026,2907103,Carinhanha,Centro,Furto de veículo,4,SSP-BA
+2026,2907103,Carinhanha,Povoado de Angico,Furto de veículo,1,SSP-BA
+2026,2907103,Carinhanha,Zona Rural,Furto de veículo,3,SSP-BA
+2026,2907202,Casa Nova,Area Industrial,Furto de veículo,2,SSP-BA
+2026,2907202,Casa Nova,Casinhas,Roubo de veículo,1,SSP-BA
+2026,2907202,Casa Nova,Centro,Furto de veículo,4,SSP-BA
+2026,2907202,Casa Nova,Centro,Roubo de veículo,1,SSP-BA
+2026,2907202,Casa Nova,"Iraque, Distrito Santana do Sobrado",Roubo de veículo,1,SSP-BA
+2026,2907202,Casa Nova,Loteamento Bera Lago,Furto de veículo,1,SSP-BA
+2026,2907202,Casa Nova,Loteamento Novo Horizonte,Roubo de veículo,1,SSP-BA
+2026,2907202,Casa Nova,Loteamento da Dagmar,Furto de veículo,1,SSP-BA
+2026,2907202,Casa Nova,Malvao,Roubo de veículo,1,SSP-BA
+2026,2907202,Casa Nova,Ouricuri,Furto de veículo,1,SSP-BA
+2026,2907202,Casa Nova,Povoado Poco da Pedra,Roubo de veículo,1,SSP-BA
+2026,2907202,Casa Nova,Povoado de Ouricuri,Furto de veículo,1,SSP-BA
+2026,2907202,Casa Nova,Povoado do Poco da Pedra,Furto de veículo,1,SSP-BA
+2026,2907202,Casa Nova,Santana do Sobrado,Furto de veículo,2,SSP-BA
+2026,2907202,Casa Nova,Serra da Pimenta,Roubo de veículo,4,SSP-BA
+2026,2907202,Casa Nova,Topol,Furto de veículo,3,SSP-BA
+2026,2907202,Casa Nova,Veredao,Roubo de veículo,1,SSP-BA
+2026,2907202,Casa Nova,Vila Sao Jose,Furto de veículo,1,SSP-BA
+2026,2907202,Casa Nova,Zona Rural,Roubo de veículo,9,SSP-BA
+2026,2907301,Castro Alves,Centro,Furto de veículo,3,SSP-BA
+2026,2907301,Castro Alves,Zona Rural,Furto de veículo,2,SSP-BA
+2026,2907301,Castro Alves,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2907400,Catolândia,Catolandia,Roubo de veículo,1,SSP-BA
+2026,2907509,Catu,Catu,Furto de veículo,1,SSP-BA
+2026,2907509,Catu,Catu,Roubo de veículo,1,SSP-BA
+2026,2907509,Catu,Chesf,Furto de veículo,1,SSP-BA
+2026,2907509,Catu,Gravito,Furto de veículo,1,SSP-BA
+2026,2907509,Catu,Panalto,Furto de veículo,1,SSP-BA
+2026,2907509,Catu,Pau Lavrado,Roubo de veículo,2,SSP-BA
+2026,2907509,Catu,Pioneiro,Furto de veículo,3,SSP-BA
+2026,2907509,Catu,Planalto 1,Furto de veículo,1,SSP-BA
+2026,2907509,Catu,Pojuca 2,Furto de veículo,1,SSP-BA
+2026,2907509,Catu,Povoado de Maringa,Roubo de veículo,1,SSP-BA
+2026,2907509,Catu,Rua Nova,Furto de veículo,1,SSP-BA
+2026,2907509,Catu,Rural,Roubo de veículo,1,SSP-BA
+2026,2907509,Catu,Sitio Novo,Roubo de veículo,2,SSP-BA
+2026,2907509,Catu,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2907558,Caturama,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2907558,Caturama,Zona Urbana,Furto de veículo,2,SSP-BA
+2026,2905107,Caém,Boa Vista,Roubo de veículo,1,SSP-BA
+2026,2905107,Caém,Centro,Furto de veículo,1,SSP-BA
+2026,2905107,Caém,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2907608,Central,Centro,Furto de veículo,1,SSP-BA
+2026,2907905,Cipó,Centro,Furto de veículo,1,SSP-BA
+2026,2907905,Cipó,Santos Dumont,Furto de veículo,2,SSP-BA
+2026,2908101,Cocos,Centro,Furto de veículo,1,SSP-BA
+2026,2908101,Cocos,Parque dos Umbuzeiros,Furto de veículo,1,SSP-BA
+2026,2908101,Cocos,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2908101,Cocos,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2908200,Conceição da Feira,Centro,Roubo de veículo,1,SSP-BA
+2026,2908200,Conceição da Feira,Conceicao da Feira,Roubo de veículo,1,SSP-BA
+2026,2908200,Conceição da Feira,Cruzeiro,Roubo de veículo,2,SSP-BA
+2026,2908200,Conceição da Feira,Duque,Roubo de veículo,1,SSP-BA
+2026,2908200,Conceição da Feira,Entrocamento,Roubo de veículo,2,SSP-BA
+2026,2908200,Conceição da Feira,Pinheiro,Furto de veículo,1,SSP-BA
+2026,2908200,Conceição da Feira,Pinheiro,Roubo de veículo,1,SSP-BA
+2026,2908200,Conceição da Feira,Santa Luzia,Roubo de veículo,1,SSP-BA
+2026,2908200,Conceição da Feira,Serra,Roubo de veículo,1,SSP-BA
+2026,2908200,Conceição da Feira,Timbo,Roubo de veículo,1,SSP-BA
+2026,2908200,Conceição da Feira,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2908309,Conceição do Almeida,Centro,Roubo de veículo,1,SSP-BA
+2026,2908309,Conceição do Almeida,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2908408,Conceição do Coité,Alto do Sao Joao,Furto de veículo,1,SSP-BA
+2026,2908408,Conceição do Coité,Bandiacu,Furto de veículo,1,SSP-BA
+2026,2908408,Conceição do Coité,Casas Populares,Furto de veículo,1,SSP-BA
+2026,2908408,Conceição do Coité,Centro,Furto de veículo,3,SSP-BA
+2026,2908408,Conceição do Coité,Cidade Jardim,Roubo de veículo,1,SSP-BA
+2026,2908408,Conceição do Coité,Cruzeiro,Roubo de veículo,1,SSP-BA
+2026,2908408,Conceição do Coité,Distrito de Salgada¿Lia,Roubo de veículo,1,SSP-BA
+2026,2908408,Conceição do Coité,Nova Esperanca,Furto de veículo,1,SSP-BA
+2026,2908408,Conceição do Coité,Pamplha,Furto de veículo,1,SSP-BA
+2026,2908408,Conceição do Coité,Rodoviaria,Furto de veículo,1,SSP-BA
+2026,2908408,Conceição do Coité,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2908507,Conceição do Jacuípe,Baldez,Roubo de veículo,2,SSP-BA
+2026,2908507,Conceição do Jacuípe,Bessa,Furto de veículo,1,SSP-BA
+2026,2908507,Conceição do Jacuípe,Centro,Furto de veículo,10,SSP-BA
+2026,2908507,Conceição do Jacuípe,Centro,Roubo de veículo,6,SSP-BA
+2026,2908507,Conceição do Jacuípe,Conceicao do Jacuipe,Furto de veículo,1,SSP-BA
+2026,2908507,Conceição do Jacuípe,Deiro,Furto de veículo,1,SSP-BA
+2026,2908507,Conceição do Jacuípe,Guedes,Furto de veículo,1,SSP-BA
+2026,2908507,Conceição do Jacuípe,Guedes,Roubo de veículo,2,SSP-BA
+2026,2908507,Conceição do Jacuípe,Ilicuritiba,Furto de veículo,1,SSP-BA
+2026,2908507,Conceição do Jacuípe,Ilicuritiba,Roubo de veículo,1,SSP-BA
+2026,2908507,Conceição do Jacuípe,Joel Caetano,Roubo de veículo,1,SSP-BA
+2026,2908507,Conceição do Jacuípe,Lages,Furto de veículo,1,SSP-BA
+2026,2908507,Conceição do Jacuípe,Lages,Roubo de veículo,2,SSP-BA
+2026,2908507,Conceição do Jacuípe,Nova Brasilia,Roubo de veículo,1,SSP-BA
+2026,2908507,Conceição do Jacuípe,Oarque Ouro Verde,Roubo de veículo,1,SSP-BA
+2026,2908507,Conceição do Jacuípe,Oitizeiros,Roubo de veículo,3,SSP-BA
+2026,2908507,Conceição do Jacuípe,Otizeiro,Roubo de veículo,3,SSP-BA
+2026,2908507,Conceição do Jacuípe,Parque Ouro Verde,Furto de veículo,1,SSP-BA
+2026,2908507,Conceição do Jacuípe,Picado,Roubo de veículo,6,SSP-BA
+2026,2908507,Conceição do Jacuípe,Pindobas,Furto de veículo,1,SSP-BA
+2026,2908507,Conceição do Jacuípe,Rural,Roubo de veículo,3,SSP-BA
+2026,2908507,Conceição do Jacuípe,Sape,Roubo de veículo,1,SSP-BA
+2026,2908507,Conceição do Jacuípe,Urbis,Roubo de veículo,1,SSP-BA
+2026,2908507,Conceição do Jacuípe,Urbis I,Roubo de veículo,3,SSP-BA
+2026,2908507,Conceição do Jacuípe,Urbis II,Furto de veículo,1,SSP-BA
+2026,2908507,Conceição do Jacuípe,Volta,Furto de veículo,5,SSP-BA
+2026,2908507,Conceição do Jacuípe,Volta,Roubo de veículo,2,SSP-BA
+2026,2908507,Conceição do Jacuípe,Zona Rural,Roubo de veículo,3,SSP-BA
+2026,2908606,Conde,Vila do Conde,Furto de veículo,1,SSP-BA
+2026,2908705,Condeúba,Paulo VI,Furto de veículo,1,SSP-BA
+2026,2908903,Coração de Maria,Antes da Divisa Irara,Roubo de veículo,1,SSP-BA
+2026,2908903,Coração de Maria,Centro,Furto de veículo,7,SSP-BA
+2026,2908903,Coração de Maria,Distrito de Itacava,Roubo de veículo,1,SSP-BA
+2026,2908903,Coração de Maria,Distrito do Retiro,Roubo de veículo,1,SSP-BA
+2026,2908903,Coração de Maria,Fazenda Lagoa Bonita,Furto de veículo,1,SSP-BA
+2026,2908903,Coração de Maria,Itacava,Roubo de veículo,1,SSP-BA
+2026,2908903,Coração de Maria,Retiro,Furto de veículo,2,SSP-BA
+2026,2908903,Coração de Maria,Retiro,Roubo de veículo,5,SSP-BA
+2026,2908903,Coração de Maria,Treze,Furto de veículo,1,SSP-BA
+2026,2908903,Coração de Maria,Zona Ruarl,Roubo de veículo,1,SSP-BA
+2026,2908903,Coração de Maria,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2908903,Coração de Maria,Zona Rural,Roubo de veículo,3,SSP-BA
+2026,2909000,Cordeiros,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2909109,Coribe,Centro,Furto de veículo,4,SSP-BA
+2026,2909208,Coronel João Sá,Centro,Furto de veículo,2,SSP-BA
+2026,2909307,Correntina,Alto da Extrema,Furto de veículo,1,SSP-BA
+2026,2909307,Correntina,Area Manoel,Furto de veículo,1,SSP-BA
+2026,2909307,Correntina,Centro,Furto de veículo,2,SSP-BA
+2026,2909307,Correntina,Centro,Roubo de veículo,2,SSP-BA
+2026,2909307,Correntina,Colina Azul,Furto de veículo,1,SSP-BA
+2026,2909307,Correntina,Itamarana,Furto de veículo,1,SSP-BA
+2026,2909307,Correntina,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2909406,Cotegipe,Centro,Furto de veículo,1,SSP-BA
+2026,2909703,Cristópolis,Jesusalem,Furto de veículo,2,SSP-BA
+2026,2909802,Cruz das Almas,Ana Lucia,Roubo de veículo,1,SSP-BA
+2026,2909802,Cruz das Almas,Assembleia,Furto de veículo,2,SSP-BA
+2026,2909802,Cruz das Almas,Baixa de Areia,Roubo de veículo,1,SSP-BA
+2026,2909802,Cruz das Almas,Caja,Roubo de veículo,1,SSP-BA
+2026,2909802,Cruz das Almas,Centro,Furto de veículo,6,SSP-BA
+2026,2909802,Cruz das Almas,Centro,Roubo de veículo,1,SSP-BA
+2026,2909802,Cruz das Almas,Ed Lacosta,Roubo de veículo,1,SSP-BA
+2026,2909802,Cruz das Almas,Imbira,Furto de veículo,1,SSP-BA
+2026,2909802,Cruz das Almas,Itapicuru,Furto de veículo,2,SSP-BA
+2026,2909802,Cruz das Almas,Itapicuru,Roubo de veículo,1,SSP-BA
+2026,2909802,Cruz das Almas,Lisboa,Roubo de veículo,1,SSP-BA
+2026,2909802,Cruz das Almas,Pov Ponto Certo,Furto de veículo,1,SSP-BA
+2026,2909802,Cruz das Almas,Sapucaia,Furto de veículo,1,SSP-BA
+2026,2909802,Cruz das Almas,Sentido Cruz das Almas,Roubo de veículo,1,SSP-BA
+2026,2909802,Cruz das Almas,Tabela,Roubo de veículo,1,SSP-BA
+2026,2909802,Cruz das Almas,Toquinha Prox a Br101,Roubo de veículo,1,SSP-BA
+2026,2909802,Cruz das Almas,Ufrb,Furto de veículo,2,SSP-BA
+2026,2909802,Cruz das Almas,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2909901,Curaçá,Centro,Furto de veículo,1,SSP-BA
+2026,2909901,Curaçá,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2906709,Cândido Sales,Centro,Furto de veículo,1,SSP-BA
+2026,2906709,Cândido Sales,Usina,Furto de veículo,1,SSP-BA
+2026,2906709,Cândido Sales,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2907806,Cícero Dantas,Centro,Furto de veículo,2,SSP-BA
+2026,2907806,Cícero Dantas,Rodoviaria,Furto de veículo,1,SSP-BA
+2026,2907806,Cícero Dantas,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2907806,Cícero Dantas,Zona Rural,Roubo de veículo,4,SSP-BA
+2026,2910057,Dias d'Ávila,Bosque Dias D'Avila,Furto de veículo,1,SSP-BA
+2026,2910057,Dias d'Ávila,Bosque Dias D'Avila,Roubo de veículo,3,SSP-BA
+2026,2910057,Dias d'Ávila,Centro,Furto de veículo,7,SSP-BA
+2026,2910057,Dias d'Ávila,Centro,Homicídio doloso,1,SSP-BA
+2026,2910057,Dias d'Ávila,Centro,Roubo de veículo,5,SSP-BA
+2026,2910057,Dias d'Ávila,Concordia,Furto de veículo,2,SSP-BA
+2026,2910057,Dias d'Ávila,Concordia,Roubo de veículo,2,SSP-BA
+2026,2910057,Dias d'Ávila,Cristo Rei,Furto de veículo,1,SSP-BA
+2026,2910057,Dias d'Ávila,Cristo Rei,Roubo de veículo,1,SSP-BA
+2026,2910057,Dias d'Ávila,Garcia D'Avila,Furto de veículo,1,SSP-BA
+2026,2910057,Dias d'Ávila,Garcia D'Avila,Roubo de veículo,2,SSP-BA
+2026,2910057,Dias d'Ávila,Genaro,Furto de veículo,1,SSP-BA
+2026,2910057,Dias d'Ávila,Imbassai,Furto de veículo,3,SSP-BA
+2026,2910057,Dias d'Ávila,Imbassai,Roubo de veículo,5,SSP-BA
+2026,2910057,Dias d'Ávila,Isaura,Roubo de veículo,1,SSP-BA
+2026,2910057,Dias d'Ávila,Jardim Alvorada,Furto de veículo,1,SSP-BA
+2026,2910057,Dias d'Ávila,Lessa Ribeiro,Furto de veículo,1,SSP-BA
+2026,2910057,Dias d'Ávila,Nova Dias D'Avila,Roubo de veículo,2,SSP-BA
+2026,2910057,Dias d'Ávila,Parque Dias D'Avila,Roubo de veículo,1,SSP-BA
+2026,2910057,Dias d'Ávila,Parque Petropolis,Furto de veículo,2,SSP-BA
+2026,2910057,Dias d'Ávila,Parque Petropolis,Roubo de veículo,3,SSP-BA
+2026,2910057,Dias d'Ávila,Polo de Servicos,Roubo de veículo,2,SSP-BA
+2026,2910057,Dias d'Ávila,Santa Terezinha,Furto de veículo,1,SSP-BA
+2026,2910057,Dias d'Ávila,Urbis,Furto de veículo,1,SSP-BA
+2026,2910057,Dias d'Ávila,Varginha,Furto de veículo,1,SSP-BA
+2026,2910107,Dom Basílio,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2910404,Encruzilhada,Fazenda Mamoeiro,Furto de veículo,1,SSP-BA
+2026,2910404,Encruzilhada,Fortaleza,Furto de veículo,1,SSP-BA
+2026,2910404,Encruzilhada,Jardim Progresso,Furto de veículo,1,SSP-BA
+2026,2910404,Encruzilhada,Macarani,Furto de veículo,1,SSP-BA
+2026,2910404,Encruzilhada,Zona Rural Povoado Lagoa de Domingao,Furto de veículo,1,SSP-BA
+2026,2910503,Entre Rios,Bela Vista,Furto de veículo,1,SSP-BA
+2026,2910503,Entre Rios,Centro,Furto de veículo,5,SSP-BA
+2026,2910503,Entre Rios,Centro,Roubo de veículo,1,SSP-BA
+2026,2910503,Entre Rios,Entre Rios,Roubo de veículo,1,SSP-BA
+2026,2910503,Entre Rios,Matuim,Roubo de veículo,1,SSP-BA
+2026,2910503,Entre Rios,Porto Sauipe,Roubo de veículo,1,SSP-BA
+2026,2910503,Entre Rios,Porto de Sauipe,Roubo de veículo,2,SSP-BA
+2026,2910503,Entre Rios,Povoado Subauma,Roubo de veículo,1,SSP-BA
+2026,2910503,Entre Rios,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2910503,Entre Rios,Zona Rural,Roubo de veículo,6,SSP-BA
+2026,2910602,Esplanada,Centro,Furto de veículo,2,SSP-BA
+2026,2910602,Esplanada,"Centro, Capuchinhos",Furto de veículo,1,SSP-BA
+2026,2910602,Esplanada,Esplanada,Furto de veículo,1,SSP-BA
+2026,2910602,Esplanada,Fazenda Barreto,Roubo de veículo,1,SSP-BA
+2026,2910602,Esplanada,Timbo,Roubo de veículo,1,SSP-BA
+2026,2910602,Esplanada,Via,Roubo de veículo,1,SSP-BA
+2026,2910602,Esplanada,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2910701,Euclides da Cunha,Centro,Furto de veículo,3,SSP-BA
+2026,2910701,Euclides da Cunha,Duda Macario,Furto de veículo,2,SSP-BA
+2026,2910701,Euclides da Cunha,Jeremias,Furto de veículo,1,SSP-BA
+2026,2910701,Euclides da Cunha,Nova America,Furto de veículo,1,SSP-BA
+2026,2910701,Euclides da Cunha,Nova America,Roubo de veículo,1,SSP-BA
+2026,2910701,Euclides da Cunha,Povoado de Lago do Guedes,Furto de veículo,1,SSP-BA
+2026,2910701,Euclides da Cunha,Residencial Ararinha Azul,Furto de veículo,1,SSP-BA
+2026,2910701,Euclides da Cunha,Zona Rural,Furto de veículo,2,SSP-BA
+2026,2910701,Euclides da Cunha,Zona Rural,Roubo de veículo,3,SSP-BA
+2026,2910727,Eunápolis,Alecrim/Tiago Mello,Furto de veículo,1,SSP-BA
+2026,2910727,Eunápolis,Alecrim/Tiago Mello,Roubo de veículo,2,SSP-BA
+2026,2910727,Eunápolis,Centauro Oeste,Furto de veículo,3,SSP-BA
+2026,2910727,Eunápolis,Centauro Oeste,Roubo de veículo,1,SSP-BA
+2026,2910727,Eunápolis,Centro,Furto de veículo,16,SSP-BA
+2026,2910727,Eunápolis,Centro,Roubo de veículo,6,SSP-BA
+2026,2910727,Eunápolis,Colonial,Furto de veículo,1,SSP-BA
+2026,2910727,Eunápolis,Costa Azul,Roubo de veículo,1,SSP-BA
+2026,2910727,Eunápolis,Delta Park,Roubo de veículo,3,SSP-BA
+2026,2910727,Eunápolis,Dina Borges,Furto de veículo,4,SSP-BA
+2026,2910727,Eunápolis,Dina Borges,Roubo de veículo,3,SSP-BA
+2026,2910727,Eunápolis,Dr. Gusmao,Furto de veículo,1,SSP-BA
+2026,2910727,Eunápolis,Dr. Gusmao,Roubo de veículo,6,SSP-BA
+2026,2910727,Eunápolis,Itapua,Furto de veículo,2,SSP-BA
+2026,2910727,Eunápolis,Juca Rosa,Furto de veículo,2,SSP-BA
+2026,2910727,Eunápolis,Juca Rosa,Roubo de veículo,7,SSP-BA
+2026,2910727,Eunápolis,Minas Gerais,Furto de veículo,1,SSP-BA
+2026,2910727,Eunápolis,Minas Gerais,Roubo de veículo,2,SSP-BA
+2026,2910727,Eunápolis,Moises Reis,Furto de veículo,1,SSP-BA
+2026,2910727,Eunápolis,Moises Reis,Roubo de veículo,3,SSP-BA
+2026,2910727,Eunápolis,Motor,Furto de veículo,3,SSP-BA
+2026,2910727,Eunápolis,Pequi,Furto de veículo,6,SSP-BA
+2026,2910727,Eunápolis,Pequi,Roubo de veículo,10,SSP-BA
+2026,2910727,Eunápolis,Rosa Neto,Furto de veículo,1,SSP-BA
+2026,2910727,Eunápolis,Rosa Neto,Roubo de veículo,2,SSP-BA
+2026,2910727,Eunápolis,Santa Izabel,Furto de veículo,1,SSP-BA
+2026,2910727,Eunápolis,Santa Lucia,Furto de veículo,2,SSP-BA
+2026,2910727,Eunápolis,Santa Lucia,Roubo de veículo,1,SSP-BA
+2026,2910727,Eunápolis,Stela Reis,Furto de veículo,1,SSP-BA
+2026,2910727,Eunápolis,Stela Reis,Roubo de veículo,1,SSP-BA
+2026,2910727,Eunápolis,Urbis II,Roubo de veículo,1,SSP-BA
+2026,2910727,Eunápolis,Urbis III,Furto de veículo,1,SSP-BA
+2026,2910727,Eunápolis,Urbis III,Roubo de veículo,1,SSP-BA
+2026,2910800,Feira de Santana,35O Bi,Furto de veículo,8,SSP-BA
+2026,2910800,Feira de Santana,35O Bi,Roubo de veículo,6,SSP-BA
+2026,2910800,Feira de Santana,Aeroporto,Roubo de veículo,12,SSP-BA
+2026,2910800,Feira de Santana,Asa Branca,Furto de veículo,2,SSP-BA
+2026,2910800,Feira de Santana,Asa Branca,Roubo de veículo,20,SSP-BA
+2026,2910800,Feira de Santana,Aviario,Furto de veículo,3,SSP-BA
+2026,2910800,Feira de Santana,Aviario,Roubo de veículo,5,SSP-BA
+2026,2910800,Feira de Santana,Barauna,Furto de veículo,1,SSP-BA
+2026,2910800,Feira de Santana,Barauna,Roubo de veículo,7,SSP-BA
+2026,2910800,Feira de Santana,Bonfim da Feira,Roubo de veículo,1,SSP-BA
+2026,2910800,Feira de Santana,Brasilia,Furto de veículo,6,SSP-BA
+2026,2910800,Feira de Santana,Brasilia,Roubo de veículo,24,SSP-BA
+2026,2910800,Feira de Santana,Calumbi,Furto de veículo,12,SSP-BA
+2026,2910800,Feira de Santana,Calumbi,Roubo de veículo,10,SSP-BA
+2026,2910800,Feira de Santana,Campo Limpo,Furto de veículo,10,SSP-BA
+2026,2910800,Feira de Santana,Campo Limpo,Roubo de veículo,42,SSP-BA
+2026,2910800,Feira de Santana,Campo do Gado Novo,Furto de veículo,2,SSP-BA
+2026,2910800,Feira de Santana,Campo do Gado Novo,Roubo de veículo,5,SSP-BA
+2026,2910800,Feira de Santana,Capuchinhos,Furto de veículo,3,SSP-BA
+2026,2910800,Feira de Santana,Capuchinhos,Roubo de veículo,4,SSP-BA
+2026,2910800,Feira de Santana,Caseb,Furto de veículo,16,SSP-BA
+2026,2910800,Feira de Santana,Caseb,Roubo de veículo,6,SSP-BA
+2026,2910800,Feira de Santana,Centro,Furto de veículo,76,SSP-BA
+2026,2910800,Feira de Santana,Centro,Roubo de veículo,24,SSP-BA
+2026,2910800,Feira de Santana,Centro Industrial de Subae,Roubo de veículo,5,SSP-BA
+2026,2910800,Feira de Santana,Chacara Sao Cosme,Furto de veículo,2,SSP-BA
+2026,2910800,Feira de Santana,Chacara Sao Cosme,Roubo de veículo,1,SSP-BA
+2026,2910800,Feira de Santana,Cidade Nova,Furto de veículo,9,SSP-BA
+2026,2910800,Feira de Santana,Cidade Nova,Roubo de veículo,1,SSP-BA
+2026,2910800,Feira de Santana,Conceicao,Furto de veículo,6,SSP-BA
+2026,2910800,Feira de Santana,Conceicao,Roubo de veículo,9,SSP-BA
+2026,2910800,Feira de Santana,Cruzeiro,Furto de veículo,2,SSP-BA
+2026,2910800,Feira de Santana,Feira de Santana,Roubo de veículo,1,SSP-BA
+2026,2910800,Feira de Santana,Gabriela,Roubo de veículo,9,SSP-BA
+2026,2910800,Feira de Santana,Jardim Acacia,Furto de veículo,5,SSP-BA
+2026,2910800,Feira de Santana,Jardim Acacia,Roubo de veículo,8,SSP-BA
+2026,2910800,Feira de Santana,Jardim Cruzeiro,Furto de veículo,5,SSP-BA
+2026,2910800,Feira de Santana,Jardim Cruzeiro,Roubo de veículo,28,SSP-BA
+2026,2910800,Feira de Santana,Lagoa Grande,Furto de veículo,3,SSP-BA
+2026,2910800,Feira de Santana,Lagoa Grande,Roubo de veículo,2,SSP-BA
+2026,2910800,Feira de Santana,Lagoa Salgada,Furto de veículo,2,SSP-BA
+2026,2910800,Feira de Santana,Lagoa Salgada,Roubo de veículo,12,SSP-BA
+2026,2910800,Feira de Santana,Limoeiro,Roubo de veículo,9,SSP-BA
+2026,2910800,Feira de Santana,Mangabeira,Furto de veículo,10,SSP-BA
+2026,2910800,Feira de Santana,Mangabeira,Roubo de veículo,16,SSP-BA
+2026,2910800,Feira de Santana,Maria Quiteria,Roubo de veículo,1,SSP-BA
+2026,2910800,Feira de Santana,Muchila,Furto de veículo,6,SSP-BA
+2026,2910800,Feira de Santana,Muchila,Roubo de veículo,34,SSP-BA
+2026,2910800,Feira de Santana,Nova Esperanca,Furto de veículo,1,SSP-BA
+2026,2910800,Feira de Santana,Nova Esperanca,Roubo de veículo,10,SSP-BA
+2026,2910800,Feira de Santana,Novo Horizonte,Roubo de veículo,6,SSP-BA
+2026,2910800,Feira de Santana,Olhos D'Agua,Furto de veículo,4,SSP-BA
+2026,2910800,Feira de Santana,Olhos D'Agua,Roubo de veículo,6,SSP-BA
+2026,2910800,Feira de Santana,Pampalona,Furto de veículo,3,SSP-BA
+2026,2910800,Feira de Santana,Pampalona,Roubo de veículo,2,SSP-BA
+2026,2910800,Feira de Santana,Papagaio,Furto de veículo,3,SSP-BA
+2026,2910800,Feira de Santana,Papagaio,Roubo de veículo,15,SSP-BA
+2026,2910800,Feira de Santana,Parque Getulio Vargas,Roubo de veículo,2,SSP-BA
+2026,2910800,Feira de Santana,Parque Ipe,Furto de veículo,4,SSP-BA
+2026,2910800,Feira de Santana,Parque Ipe,Roubo de veículo,1,SSP-BA
+2026,2910800,Feira de Santana,Pedra do Descanso,Furto de veículo,7,SSP-BA
+2026,2910800,Feira de Santana,Pedra do Descanso,Roubo de veículo,10,SSP-BA
+2026,2910800,Feira de Santana,Ponto Central,Furto de veículo,10,SSP-BA
+2026,2910800,Feira de Santana,Ponto Central,Roubo de veículo,1,SSP-BA
+2026,2910800,Feira de Santana,Queimadinha,Furto de veículo,8,SSP-BA
+2026,2910800,Feira de Santana,Queimadinha,Roubo de veículo,5,SSP-BA
+2026,2910800,Feira de Santana,Rua Nova,Roubo de veículo,3,SSP-BA
+2026,2910800,Feira de Santana,Santa Monica,Furto de veículo,6,SSP-BA
+2026,2910800,Feira de Santana,Santa Monica,Roubo de veículo,21,SSP-BA
+2026,2910800,Feira de Santana,Santo Antonio dos Prazeres,Furto de veículo,3,SSP-BA
+2026,2910800,Feira de Santana,Santo Antonio dos Prazeres,Roubo de veículo,34,SSP-BA
+2026,2910800,Feira de Santana,Sao Joao,Furto de veículo,23,SSP-BA
+2026,2910800,Feira de Santana,Sao Joao,Roubo de veículo,4,SSP-BA
+2026,2910800,Feira de Santana,Serraria Brasil,Furto de veículo,9,SSP-BA
+2026,2910800,Feira de Santana,Serraria Brasil,Roubo de veículo,8,SSP-BA
+2026,2910800,Feira de Santana,Servico de Integracao do Migrante,Furto de veículo,4,SSP-BA
+2026,2910800,Feira de Santana,Servico de Integracao do Migrante,Roubo de veículo,26,SSP-BA
+2026,2910800,Feira de Santana,Sobradinho,Furto de veículo,7,SSP-BA
+2026,2910800,Feira de Santana,Sobradinho,Roubo de veículo,15,SSP-BA
+2026,2910800,Feira de Santana,Subae,Furto de veículo,4,SSP-BA
+2026,2910800,Feira de Santana,Subae,Roubo de veículo,11,SSP-BA
+2026,2910800,Feira de Santana,Tomba,Furto de veículo,13,SSP-BA
+2026,2910800,Feira de Santana,Tomba,Roubo de veículo,128,SSP-BA
+2026,2910859,Filadélfia,Centro,Furto de veículo,1,SSP-BA
+2026,2910859,Filadélfia,Contorno,Furto de veículo,1,SSP-BA
+2026,2910859,Filadélfia,Jacare,Furto de veículo,2,SSP-BA
+2026,2911006,Floresta Azul,Centro,Furto de veículo,1,SSP-BA
+2026,2911006,Floresta Azul,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2911105,Formosa do Rio Preto,Projeto,Furto de veículo,3,SSP-BA
+2026,2911105,Formosa do Rio Preto,Urbano,Roubo de veículo,1,SSP-BA
+2026,2911105,Formosa do Rio Preto,"Zona Rural, Povoado Canada",Furto de veículo,1,SSP-BA
+2026,2910750,Fátima,Centro,Furto de veículo,3,SSP-BA
+2026,2910750,Fátima,Fatima,Furto de veículo,2,SSP-BA
+2026,2910750,Fátima,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2911204,Gandu,Almir Pereira,Furto de veículo,1,SSP-BA
+2026,2911204,Gandu,Centro,Furto de veículo,1,SSP-BA
+2026,2911204,Gandu,Jardim Gandu,Roubo de veículo,1,SSP-BA
+2026,2911204,Gandu,Marcopolo Valente,Roubo de veículo,1,SSP-BA
+2026,2911204,Gandu,Regiao dos Macacos (Pedreira),Roubo de veículo,1,SSP-BA
+2026,2911204,Gandu,Renovacao 2,Furto de veículo,1,SSP-BA
+2026,2911204,Gandu,Renovacao II,Furto de veículo,1,SSP-BA
+2026,2911204,Gandu,Zona Rrual,Roubo de veículo,1,SSP-BA
+2026,2911204,Gandu,Zona Rural,Roubo de veículo,12,SSP-BA
+2026,2911253,Gavião,Centro,Furto de veículo,1,SSP-BA
+2026,2911253,Gavião,Gaviao,Furto de veículo,4,SSP-BA
+2026,2911253,Gavião,Gaviao,Roubo de veículo,1,SSP-BA
+2026,2911253,Gavião,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2911303,Gentio do Ouro,Centro,Furto de veículo,2,SSP-BA
+2026,2911303,Gentio do Ouro,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2911501,Gongogi,Nova Palma,Furto de veículo,1,SSP-BA
+2026,2911600,Governador Mangabeira,Capivari,Roubo de veículo,1,SSP-BA
+2026,2911600,Governador Mangabeira,Cento,Roubo de veículo,1,SSP-BA
+2026,2911600,Governador Mangabeira,Centro,Furto de veículo,3,SSP-BA
+2026,2911600,Governador Mangabeira,Centro,Roubo de veículo,3,SSP-BA
+2026,2911600,Governador Mangabeira,Encruzo,Roubo de veículo,1,SSP-BA
+2026,2911600,Governador Mangabeira,Pontos,Furto de veículo,1,SSP-BA
+2026,2911600,Governador Mangabeira,Portao,Roubo de veículo,2,SSP-BA
+2026,2911600,Governador Mangabeira,Zona Rural,Roubo de veículo,8,SSP-BA
+2026,2911659,Guajeru,Centro,Furto de veículo,1,SSP-BA
+2026,2911709,Guanambi,Aeroporto Velho,Furto de veículo,2,SSP-BA
+2026,2911709,Guanambi,BNH,Furto de veículo,2,SSP-BA
+2026,2911709,Guanambi,Bairro Sao Francisco,Furto de veículo,1,SSP-BA
+2026,2911709,Guanambi,Beija Flor 2,Furto de veículo,1,SSP-BA
+2026,2911709,Guanambi,Beija Flor I,Roubo de veículo,1,SSP-BA
+2026,2911709,Guanambi,Beneval Boa Sorte,Furto de veículo,1,SSP-BA
+2026,2911709,Guanambi,Brindes,Furto de veículo,1,SSP-BA
+2026,2911709,Guanambi,Caicara,Furto de veículo,1,SSP-BA
+2026,2911709,Guanambi,Centro,Furto de veículo,11,SSP-BA
+2026,2911709,Guanambi,Dr. Jos¿E Humberto Nunes,Furto de veículo,1,SSP-BA
+2026,2911709,Guanambi,Industrial,Furto de veículo,1,SSP-BA
+2026,2911709,Guanambi,Lagoinha,Roubo de veículo,1,SSP-BA
+2026,2911709,Guanambi,Leocadia,Furto de veículo,1,SSP-BA
+2026,2911709,Guanambi,Loteamento Jardim das Palmeiras,Furto de veículo,1,SSP-BA
+2026,2911709,Guanambi,Morada Nova,Furto de veículo,1,SSP-BA
+2026,2911709,Guanambi,Morrinhos,Furto de veículo,2,SSP-BA
+2026,2911709,Guanambi,Mutas,Furto de veículo,1,SSP-BA
+2026,2911709,Guanambi,Renascer 01,Furto de veículo,1,SSP-BA
+2026,2911709,Guanambi,Sandoval Moraes,Furto de veículo,1,SSP-BA
+2026,2911709,Guanambi,Santo Andre,Furto de veículo,1,SSP-BA
+2026,2911709,Guanambi,Santo Antonio,Furto de veículo,1,SSP-BA
+2026,2911709,Guanambi,Sao Sebastiao,Furto de veículo,1,SSP-BA
+2026,2911709,Guanambi,Sitio Vomitamel,Furto de veículo,1,SSP-BA
+2026,2911709,Guanambi,Vila Nova,Furto de veículo,1,SSP-BA
+2026,2911709,Guanambi,Vomitamel,Furto de veículo,1,SSP-BA
+2026,2911709,Guanambi,Zona Rural,Furto de veículo,3,SSP-BA
+2026,2911808,Guaratinga,Monte Alegre,Roubo de veículo,1,SSP-BA
+2026,2911808,Guaratinga,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2911857,Heliópolis,Centro,Furto de veículo,1,SSP-BA
+2026,2911907,Iaçu,Boiadeira,Furto de veículo,3,SSP-BA
+2026,2911907,Iaçu,Joao Amaro,Furto de veículo,1,SSP-BA
+2026,2911907,Iaçu,Monte,Furto de veículo,1,SSP-BA
+2026,2911907,Iaçu,Morro Branco- Zona Rural,Furto de veículo,1,SSP-BA
+2026,2912004,Ibiassucê,Alto do Tanque,Furto de veículo,1,SSP-BA
+2026,2912004,Ibiassucê,Centro,Furto de veículo,2,SSP-BA
+2026,2912004,Ibiassucê,Venda Velha,Furto de veículo,1,SSP-BA
+2026,2912004,Ibiassucê,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2912103,Ibicaraí,Centro,Furto de veículo,1,SSP-BA
+2026,2912103,Ibicaraí,Delfino Guedes,Roubo de veículo,1,SSP-BA
+2026,2912103,Ibicaraí,Rural,Furto de veículo,1,SSP-BA
+2026,2912202,Ibicoara,Cascavel - Distrito,Furto de veículo,1,SSP-BA
+2026,2912202,Ibicoara,Centro,Furto de veículo,1,SSP-BA
+2026,2912202,Ibicoara,Centro,Roubo de veículo,1,SSP-BA
+2026,2912202,Ibicoara,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2912202,Ibicoara,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2912301,Ibicuí,Centro,Furto de veículo,2,SSP-BA
+2026,2912301,Ibicuí,Divisa,Roubo de veículo,1,SSP-BA
+2026,2912301,Ibicuí,Ibitupa,Furto de veículo,1,SSP-BA
+2026,2912400,Ibipeba,Centro,Furto de veículo,4,SSP-BA
+2026,2912400,Ibipeba,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2912400,Ibipeba,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2912509,Ibipitanga,Caixa Dagua,Roubo de veículo,1,SSP-BA
+2026,2912509,Ibipitanga,Centro,Furto de veículo,1,SSP-BA
+2026,2912707,Ibirapitanga,Area Rural,Roubo de veículo,1,SSP-BA
+2026,2912707,Ibirapitanga,Centro,Furto de veículo,2,SSP-BA
+2026,2912707,Ibirapitanga,Ibirapitanga,Roubo de veículo,1,SSP-BA
+2026,2912707,Ibirapitanga,Itamarati,Furto de veículo,1,SSP-BA
+2026,2912707,Ibirapitanga,Itamarati,Roubo de veículo,1,SSP-BA
+2026,2912707,Ibirapitanga,Manoel Timoteo,Furto de veículo,1,SSP-BA
+2026,2912707,Ibirapitanga,Rural,Roubo de veículo,1,SSP-BA
+2026,2912707,Ibirapitanga,Zona Rual,Furto de veículo,1,SSP-BA
+2026,2912707,Ibirapitanga,Zona Rural,Roubo de veículo,3,SSP-BA
+2026,2912806,Ibirapuã,Distrito de Juazeiro,Roubo de veículo,1,SSP-BA
+2026,2912905,Ibirataia,Algodao,Roubo de veículo,1,SSP-BA
+2026,2912905,Ibirataia,Centro,Furto de veículo,1,SSP-BA
+2026,2912905,Ibirataia,Distrito Algodao,Furto de veículo,1,SSP-BA
+2026,2912905,Ibirataia,Massaranduba,Furto de veículo,1,SSP-BA
+2026,2912905,Ibirataia,Santa Rita,Roubo de veículo,1,SSP-BA
+2026,2912905,Ibirataia,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2913002,Ibitiara,Casas Populares,Furto de veículo,1,SSP-BA
+2026,2913002,Ibitiara,Troches,Furto de veículo,1,SSP-BA
+2026,2913200,Ibotirama,Calumbi,Furto de veículo,1,SSP-BA
+2026,2913200,Ibotirama,Centro,Furto de veículo,2,SSP-BA
+2026,2913200,Ibotirama,Ibotiraminha,Furto de veículo,3,SSP-BA
+2026,2913200,Ibotirama,Sao Francisco,Furto de veículo,1,SSP-BA
+2026,2913408,Igaporã,Centro,Furto de veículo,1,SSP-BA
+2026,2913457,Igrapiúna,Pascasio Lima,Furto de veículo,1,SSP-BA
+2026,2913457,Igrapiúna,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2913457,Igrapiúna,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2913507,Iguaí,Centro,Furto de veículo,1,SSP-BA
+2026,2913606,Ilhéus,Banco da Vitoria,Furto de veículo,2,SSP-BA
+2026,2913606,Ilhéus,Banco da Vitoria,Roubo de veículo,5,SSP-BA
+2026,2913606,Ilhéus,Barra do Itaipe,Furto de veículo,2,SSP-BA
+2026,2913606,Ilhéus,Basilio,Furto de veículo,2,SSP-BA
+2026,2913606,Ilhéus,Basilio,Roubo de veículo,1,SSP-BA
+2026,2913606,Ilhéus,Centro,Furto de veículo,2,SSP-BA
+2026,2913606,Ilhéus,Centro,Roubo de veículo,2,SSP-BA
+2026,2913606,Ilhéus,Cidade Nova,Furto de veículo,1,SSP-BA
+2026,2913606,Ilhéus,Conquista,Furto de veículo,5,SSP-BA
+2026,2913606,Ilhéus,Conquista,Roubo de veículo,1,SSP-BA
+2026,2913606,Ilhéus,Esperanca,Furto de veículo,3,SSP-BA
+2026,2913606,Ilhéus,Esperanca,Roubo de veículo,1,SSP-BA
+2026,2913606,Ilhéus,Hernani Sa,Furto de veículo,3,SSP-BA
+2026,2913606,Ilhéus,Iguape,Furto de veículo,3,SSP-BA
+2026,2913606,Ilhéus,Iguape,Roubo de veículo,4,SSP-BA
+2026,2913606,Ilhéus,Jardim Savoia,Furto de veículo,1,SSP-BA
+2026,2913606,Ilhéus,Jardim Savoia,Roubo de veículo,1,SSP-BA
+2026,2913606,Ilhéus,Malhado,Furto de veículo,6,SSP-BA
+2026,2913606,Ilhéus,Malhado,Roubo de veículo,3,SSP-BA
+2026,2913606,Ilhéus,Nossa Senhora da Vitoria,Furto de veículo,3,SSP-BA
+2026,2913606,Ilhéus,Pontal,Furto de veículo,2,SSP-BA
+2026,2913606,Ilhéus,Sao Domingos,Roubo de veículo,3,SSP-BA
+2026,2913606,Ilhéus,Sao Francisco,Furto de veículo,1,SSP-BA
+2026,2913606,Ilhéus,Sao Miguel,Furto de veículo,1,SSP-BA
+2026,2913606,Ilhéus,Sao Miguel,Roubo de veículo,1,SSP-BA
+2026,2913606,Ilhéus,Tapera,Furto de veículo,1,SSP-BA
+2026,2913606,Ilhéus,Teotonio Vilela,Roubo de veículo,2,SSP-BA
+2026,2913606,Ilhéus,Teresopolis,Furto de veículo,2,SSP-BA
+2026,2913705,Inhambupe,Centro,Furto de veículo,4,SSP-BA
+2026,2913705,Inhambupe,Centro,Roubo de veículo,2,SSP-BA
+2026,2913705,Inhambupe,Mandacaru,Furto de veículo,1,SSP-BA
+2026,2913705,Inhambupe,Zona Rural,Furto de veículo,4,SSP-BA
+2026,2913705,Inhambupe,Zona Rural,Roubo de veículo,6,SSP-BA
+2026,2913804,Ipecaetá,Centro,Furto de veículo,2,SSP-BA
+2026,2913804,Ipecaetá,Distrito Cavunge,Furto de veículo,1,SSP-BA
+2026,2913804,Ipecaetá,Distrito Serrote,Furto de veículo,1,SSP-BA
+2026,2913804,Ipecaetá,Distrito do Cavunge,Roubo de veículo,1,SSP-BA
+2026,2913804,Ipecaetá,Zona Rural,Roubo de veículo,6,SSP-BA
+2026,2913903,Ipiaú,Avenida Esperanca,Roubo de veículo,1,SSP-BA
+2026,2913903,Ipiaú,Centro,Furto de veículo,5,SSP-BA
+2026,2913903,Ipiaú,Centro,Roubo de veículo,2,SSP-BA
+2026,2913903,Ipiaú,Emburrado,Furto de veículo,1,SSP-BA
+2026,2913903,Ipiaú,Irma Dulce,Furto de veículo,1,SSP-BA
+2026,2913903,Ipiaú,Santana,Furto de veículo,1,SSP-BA
+2026,2914000,Ipirá,Aguinaldo Lima,Furto de veículo,1,SSP-BA
+2026,2914000,Ipirá,Cacimba,Furto de veículo,1,SSP-BA
+2026,2914000,Ipirá,Centro,Roubo de veículo,1,SSP-BA
+2026,2914000,Ipirá,Novo Horizonte,Furto de veículo,1,SSP-BA
+2026,2914000,Ipirá,Povoado,Furto de veículo,1,SSP-BA
+2026,2914000,Ipirá,Povoado,Roubo de veículo,1,SSP-BA
+2026,2914000,Ipirá,Povoado Caixa da Agua,Furto de veículo,1,SSP-BA
+2026,2914000,Ipirá,Povoado Coracao de Maria,Roubo de veículo,1,SSP-BA
+2026,2914000,Ipirá,Tamburi,Furto de veículo,1,SSP-BA
+2026,2914000,Ipirá,Zona Rural,Roubo de veículo,5,SSP-BA
+2026,2914406,Iraquara,Ba I22,Furto de veículo,1,SSP-BA
+2026,2914406,Iraquara,Mke,Furto de veículo,1,SSP-BA
+2026,2914406,Iraquara,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2914505,Irará,Bento Simoes,Roubo de veículo,1,SSP-BA
+2026,2914505,Irará,Centro,Furto de veículo,8,SSP-BA
+2026,2914505,Irará,Centro,Roubo de veículo,2,SSP-BA
+2026,2914505,Irará,Irara,Roubo de veículo,1,SSP-BA
+2026,2914505,Irará,Povoado de Bento Simoes,Roubo de veículo,1,SSP-BA
+2026,2914505,Irará,Recanto das Arvores,Furto de veículo,1,SSP-BA
+2026,2914505,Irará,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2914604,Irecê,Alto do Moura,Furto de veículo,1,SSP-BA
+2026,2914604,Irecê,Asa Sul,Furto de veículo,2,SSP-BA
+2026,2914604,Irecê,Boa Vista,Furto de veículo,3,SSP-BA
+2026,2914604,Irecê,Centro,Furto de veículo,9,SSP-BA
+2026,2914604,Irecê,Forum,Furto de veículo,1,SSP-BA
+2026,2914604,Irecê,Ginasio de Esportes,Furto de veículo,2,SSP-BA
+2026,2914604,Irecê,Novo Horizonte,Furto de veículo,2,SSP-BA
+2026,2914604,Irecê,Paraiso,Furto de veículo,1,SSP-BA
+2026,2914604,Irecê,Povoado do Mocozeiro,Furto de veículo,1,SSP-BA
+2026,2914604,Irecê,Recanto das Arvores,Furto de veículo,1,SSP-BA
+2026,2914604,Irecê,Requintes,Furto de veículo,1,SSP-BA
+2026,2914604,Irecê,Sao Francisco,Furto de veículo,2,SSP-BA
+2026,2914604,Irecê,Shampoo Xarme,Furto de veículo,1,SSP-BA
+2026,2914604,Irecê,Vila Nobelino,Roubo de veículo,1,SSP-BA
+2026,2914604,Irecê,Vila Sao Francisco,Furto de veículo,1,SSP-BA
+2026,2914604,Irecê,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2914653,Itabela,Bandeirantes,Roubo de veículo,3,SSP-BA
+2026,2914653,Itabela,Centro,Furto de veículo,1,SSP-BA
+2026,2914653,Itabela,Centro,Roubo de veículo,3,SSP-BA
+2026,2914653,Itabela,Fransciqueto,Roubo de veículo,1,SSP-BA
+2026,2914653,Itabela,Irma Dulce,Roubo de veículo,1,SSP-BA
+2026,2914653,Itabela,Itabela,Roubo de veículo,1,SSP-BA
+2026,2914653,Itabela,Jardim Paqueta,Roubo de veículo,1,SSP-BA
+2026,2914653,Itabela,Monte Pascoal,Roubo de veículo,3,SSP-BA
+2026,2914653,Itabela,Ouro Verde,Roubo de veículo,1,SSP-BA
+2026,2914653,Itabela,Triunfo II,Furto de veículo,1,SSP-BA
+2026,2914653,Itabela,Zona Rural,Roubo de veículo,5,SSP-BA
+2026,2914703,Itaberaba,Acude Novo,Furto de veículo,4,SSP-BA
+2026,2914703,Itaberaba,Alameda das Umburanas,Furto de veículo,1,SSP-BA
+2026,2914703,Itaberaba,Alameda das Umburunas,Furto de veículo,1,SSP-BA
+2026,2914703,Itaberaba,Campo do Governo,Roubo de veículo,1,SSP-BA
+2026,2914703,Itaberaba,Centro,Furto de veículo,3,SSP-BA
+2026,2914703,Itaberaba,Cetro,Furto de veículo,1,SSP-BA
+2026,2914703,Itaberaba,Cidade de Deus,Furto de veículo,1,SSP-BA
+2026,2914703,Itaberaba,Irma Dulce,Furto de veículo,1,SSP-BA
+2026,2914703,Itaberaba,Itaberaba,Furto de veículo,1,SSP-BA
+2026,2914703,Itaberaba,Loteamento 02 Abril,Furto de veículo,1,SSP-BA
+2026,2914703,Itaberaba,Loteamento Madri,Furto de veículo,1,SSP-BA
+2026,2914703,Itaberaba,Morada dos Sonhos,Furto de veículo,1,SSP-BA
+2026,2914703,Itaberaba,Pe do Monte,Furto de veículo,1,SSP-BA
+2026,2914703,Itaberaba,Urbis,Furto de veículo,3,SSP-BA
+2026,2914703,Itaberaba,Zona Rual,Furto de veículo,6,SSP-BA
+2026,2914703,Itaberaba,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2914802,Itabuna,Alto Maron,Furto de veículo,6,SSP-BA
+2026,2914802,Itabuna,Banco Raso,Furto de veículo,4,SSP-BA
+2026,2914802,Itabuna,California,Furto de veículo,3,SSP-BA
+2026,2914802,Itabuna,California,Roubo de veículo,2,SSP-BA
+2026,2914802,Itabuna,Centro,Furto de veículo,21,SSP-BA
+2026,2914802,Itabuna,Centro,Roubo de veículo,3,SSP-BA
+2026,2914802,Itabuna,Ferradas,Furto de veículo,2,SSP-BA
+2026,2914802,Itabuna,Ferradas,Roubo de veículo,1,SSP-BA
+2026,2914802,Itabuna,Goes Calmon,Furto de veículo,1,SSP-BA
+2026,2914802,Itabuna,Jacana,Roubo de veículo,1,SSP-BA
+2026,2914802,Itabuna,Joao Soares,Furto de veículo,1,SSP-BA
+2026,2914802,Itabuna,Jorge Amado,Roubo de veículo,1,SSP-BA
+2026,2914802,Itabuna,Lomanto Junior,Furto de veículo,2,SSP-BA
+2026,2914802,Itabuna,Lomanto Junior,Roubo de veículo,3,SSP-BA
+2026,2914802,Itabuna,Mangabinha,Furto de veículo,4,SSP-BA
+2026,2914802,Itabuna,Manoel Leao,Furto de veículo,1,SSP-BA
+2026,2914802,Itabuna,Manoel Leao,Roubo de veículo,1,SSP-BA
+2026,2914802,Itabuna,Monte Cristo,Furto de veículo,1,SSP-BA
+2026,2914802,Itabuna,Monte Cristo,Roubo de veículo,1,SSP-BA
+2026,2914802,Itabuna,Nossa Senhora da Conceicao,Furto de veículo,3,SSP-BA
+2026,2914802,Itabuna,Nossa Senhora das Gracas,Roubo de veículo,1,SSP-BA
+2026,2914802,Itabuna,Nossa Senhora de Fatima,Furto de veículo,5,SSP-BA
+2026,2914802,Itabuna,Nova California,Furto de veículo,2,SSP-BA
+2026,2914802,Itabuna,Nova California,Roubo de veículo,4,SSP-BA
+2026,2914802,Itabuna,Nova Itabuna,Furto de veículo,1,SSP-BA
+2026,2914802,Itabuna,Nova Itabuna,Roubo de veículo,1,SSP-BA
+2026,2914802,Itabuna,Novo Sao Caetano,Furto de veículo,2,SSP-BA
+2026,2914802,Itabuna,Parque Santa Clara,Roubo de veículo,1,SSP-BA
+2026,2914802,Itabuna,Parque Verde,Furto de veículo,3,SSP-BA
+2026,2914802,Itabuna,Pedro Jeronimo,Furto de veículo,1,SSP-BA
+2026,2914802,Itabuna,Pontalzinho,Furto de veículo,2,SSP-BA
+2026,2914802,Itabuna,Roca do Povo,Roubo de veículo,1,SSP-BA
+2026,2914802,Itabuna,Santa Ines,Furto de veículo,1,SSP-BA
+2026,2914802,Itabuna,Santa Ines,Roubo de veículo,2,SSP-BA
+2026,2914802,Itabuna,Santo Antonio,Furto de veículo,7,SSP-BA
+2026,2914802,Itabuna,Santo Antonio,Roubo de veículo,1,SSP-BA
+2026,2914802,Itabuna,Sao Caetano,Furto de veículo,4,SSP-BA
+2026,2914802,Itabuna,Sao Caetano,Roubo de veículo,1,SSP-BA
+2026,2914802,Itabuna,Sao Judas Tadeu,Furto de veículo,2,SSP-BA
+2026,2914802,Itabuna,Sao Lourenco,Roubo de veículo,1,SSP-BA
+2026,2914802,Itabuna,Sao Pedro,Furto de veículo,3,SSP-BA
+2026,2914802,Itabuna,Sao Roque,Furto de veículo,2,SSP-BA
+2026,2914802,Itabuna,Sao Roque,Roubo de veículo,1,SSP-BA
+2026,2914802,Itabuna,Sarinha Alcantara,Furto de veículo,3,SSP-BA
+2026,2914802,Itabuna,Sinval Palmeira,Furto de veículo,1,SSP-BA
+2026,2914802,Itabuna,Vila Analia,Furto de veículo,3,SSP-BA
+2026,2914802,Itabuna,Zildolandia,Furto de veículo,1,SSP-BA
+2026,2914901,Itacaré,Centro,Furto de veículo,2,SSP-BA
+2026,2914901,Itacaré,Concha do Mar,Furto de veículo,1,SSP-BA
+2026,2914901,Itacaré,Regiao da Matinha,Furto de veículo,1,SSP-BA
+2026,2914901,Itacaré,Regiao da Matinha,Roubo de veículo,1,SSP-BA
+2026,2914901,Itacaré,Taboquinhas,Furto de veículo,1,SSP-BA
+2026,2914901,Itacaré,Taboquinhas,Roubo de veículo,1,SSP-BA
+2026,2915007,Itaeté,Centro,Furto de veículo,1,SSP-BA
+2026,2915205,Itagibá,Amaralina,Roubo de veículo,1,SSP-BA
+2026,2915205,Itagibá,Bairro Gilda Fonseca,Roubo de veículo,2,SSP-BA
+2026,2915205,Itagibá,Bairro Kleber Barreto,Roubo de veículo,1,SSP-BA
+2026,2915304,Itagimirim,Centro,Roubo de veículo,2,SSP-BA
+2026,2915353,Itaguaçu da Bahia,Povoado,Furto de veículo,2,SSP-BA
+2026,2915353,Itaguaçu da Bahia,Povoado,Roubo de veículo,1,SSP-BA
+2026,2915502,Itajuípe,Alto da Liberdade,Furto de veículo,1,SSP-BA
+2026,2915502,Itajuípe,Area Rural,Roubo de veículo,1,SSP-BA
+2026,2915502,Itajuípe,Centro,Furto de veículo,4,SSP-BA
+2026,2915502,Itajuípe,Jose de Anchieta,Furto de veículo,1,SSP-BA
+2026,2915502,Itajuípe,Santa Rita,Furto de veículo,1,SSP-BA
+2026,2915502,Itajuípe,Via Urbana,Roubo de veículo,1,SSP-BA
+2026,2915502,Itajuípe,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2915601,Itamaraju,Bairro Alvorada,Roubo de veículo,1,SSP-BA
+2026,2915601,Itamaraju,Baixa Fria,Furto de veículo,1,SSP-BA
+2026,2915601,Itamaraju,Centro,Furto de veículo,3,SSP-BA
+2026,2915601,Itamaraju,Distrito de Piraja,Roubo de veículo,1,SSP-BA
+2026,2915601,Itamaraju,Fatima,Furto de veículo,1,SSP-BA
+2026,2915601,Itamaraju,Novo Prado,Furto de veículo,1,SSP-BA
+2026,2915601,Itamaraju,Novo Prado,Roubo de veículo,1,SSP-BA
+2026,2915601,Itamaraju,Tarcisao,Roubo de veículo,1,SSP-BA
+2026,2915601,Itamaraju,Varze Aalegre,Roubo de veículo,1,SSP-BA
+2026,2915601,Itamaraju,Varzea Alegre,Roubo de veículo,1,SSP-BA
+2026,2915809,Itambé,Centro,Furto de veículo,3,SSP-BA
+2026,2915809,Itambé,Centro,Roubo de veículo,2,SSP-BA
+2026,2915809,Itambé,Osorio Gusmao,Furto de veículo,1,SSP-BA
+2026,2915809,Itambé,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2915908,Itanagra,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2916104,Itaparica,Centro,Furto de veículo,1,SSP-BA
+2026,2916104,Itaparica,Centro,Roubo de veículo,1,SSP-BA
+2026,2916104,Itaparica,Itaparica,Roubo de veículo,2,SSP-BA
+2026,2916104,Itaparica,Loteamento Parque das Fontes,Homicídio doloso,1,SSP-BA
+2026,2916302,Itapebi,Bairro Centro,Furto de veículo,1,SSP-BA
+2026,2916302,Itapebi,Centro,Furto de veículo,1,SSP-BA
+2026,2916302,Itapebi,Corrego das Garrafas,Furto de veículo,1,SSP-BA
+2026,2916302,Itapebi,Rural,Roubo de veículo,1,SSP-BA
+2026,2916401,Itapetinga,Camaca,Furto de veículo,2,SSP-BA
+2026,2916401,Itapetinga,Clodoaldo Costa,Furto de veículo,1,SSP-BA
+2026,2916401,Itapetinga,Nova Itapetinga,Furto de veículo,1,SSP-BA
+2026,2916401,Itapetinga,Primavera,Furto de veículo,1,SSP-BA
+2026,2916401,Itapetinga,Primavera,Roubo de veículo,1,SSP-BA
+2026,2916401,Itapetinga,Quintas do Morumbi,Furto de veículo,1,SSP-BA
+2026,2916401,Itapetinga,Recanto da Colina,Furto de veículo,1,SSP-BA
+2026,2916401,Itapetinga,Sao Fransisco,Furto de veículo,1,SSP-BA
+2026,2916401,Itapetinga,Vila Isabel,Roubo de veículo,1,SSP-BA
+2026,2916401,Itapetinga,Vitoria Regia,Furto de veículo,1,SSP-BA
+2026,2916401,Itapetinga,Z Rural,Furto de veículo,1,SSP-BA
+2026,2916401,Itapetinga,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2916401,Itapetinga,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2916500,Itapicuru,Centro,Furto de veículo,2,SSP-BA
+2026,2916500,Itapicuru,Povoado,Roubo de veículo,1,SSP-BA
+2026,2916500,Itapicuru,Povoado Catu Grande,Furto de veículo,1,SSP-BA
+2026,2916500,Itapicuru,Zona Rural,Furto de veículo,2,SSP-BA
+2026,2916500,Itapicuru,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2916609,Itapitanga,Centro,Roubo de veículo,2,SSP-BA
+2026,2916609,Itapitanga,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2916807,Itarantim,"Distrito de Ribeirao do Salto, Itarantim, Bahia",Furto de veículo,1,SSP-BA
+2026,2916856,Itatim,Centro,Furto de veículo,8,SSP-BA
+2026,2916856,Itatim,Centro da Cidade,Furto de veículo,1,SSP-BA
+2026,2916856,Itatim,Parque dos Coqueiros,Furto de veículo,1,SSP-BA
+2026,2916856,Itatim,Rua Nova,Furto de veículo,1,SSP-BA
+2026,2916856,Itatim,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2916856,Itatim,Zona Rural,Roubo de veículo,4,SSP-BA
+2026,2917003,Itiúba,Centro,Furto de veículo,3,SSP-BA
+2026,2917003,Itiúba,Corte,Furto de veículo,1,SSP-BA
+2026,2917003,Itiúba,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2917102,Itororó,Centro,Roubo de veículo,1,SSP-BA
+2026,2917102,Itororó,Distrito de Rio do Meio,Furto de veículo,1,SSP-BA
+2026,2917102,Itororó,Urbis,Furto de veículo,1,SSP-BA
+2026,2917201,Ituaçu,Dois de Julho,Furto de veículo,1,SSP-BA
+2026,2917201,Ituaçu,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2917300,Ituberá,Centro,Furto de veículo,1,SSP-BA
+2026,2917300,Ituberá,Via Publica,Roubo de veículo,1,SSP-BA
+2026,2917334,Iuiu,Jacarezinho,Furto de veículo,1,SSP-BA
+2026,2917334,Iuiu,Jardim Castalia,Furto de veículo,1,SSP-BA
+2026,2917334,Iuiu,Pindorama,Furto de veículo,3,SSP-BA
+2026,2917359,Jaborandi,Jaborandi,Furto de veículo,1,SSP-BA
+2026,2917409,Jacaraci,Centro,Furto de veículo,1,SSP-BA
+2026,2917508,Jacobina,Bela Vista,Furto de veículo,1,SSP-BA
+2026,2917508,Jacobina,Caatinga do Moura,Furto de veículo,2,SSP-BA
+2026,2917508,Jacobina,Centro,Furto de veículo,1,SSP-BA
+2026,2917508,Jacobina,Curralinho,Furto de veículo,2,SSP-BA
+2026,2917508,Jacobina,Indios,Furto de veículo,1,SSP-BA
+2026,2917508,Jacobina,Jacobina III,Furto de veículo,1,SSP-BA
+2026,2917508,Jacobina,Junco,Furto de veículo,1,SSP-BA
+2026,2917508,Jacobina,Malhadinha,Furto de veículo,2,SSP-BA
+2026,2917508,Jacobina,Paraiso,Furto de veículo,1,SSP-BA
+2026,2917508,Jacobina,Pedra Branca,Roubo de veículo,1,SSP-BA
+2026,2917508,Jacobina,Peru,Furto de veículo,3,SSP-BA
+2026,2917508,Jacobina,Porto Feliz,Furto de veículo,1,SSP-BA
+2026,2917508,Jacobina,Povoado do Caatinga do Moura,Furto de veículo,1,SSP-BA
+2026,2917508,Jacobina,Zona Rural,Furto de veículo,2,SSP-BA
+2026,2917508,Jacobina,Zona Rural,Roubo de veículo,3,SSP-BA
+2026,2917607,Jaguaquara,Bela Vista,Furto de veículo,1,SSP-BA
+2026,2917607,Jaguaquara,Casca,Furto de veículo,1,SSP-BA
+2026,2917607,Jaguaquara,Centro,Furto de veículo,2,SSP-BA
+2026,2917607,Jaguaquara,Entrocamento de Jaguaquara,Furto de veículo,1,SSP-BA
+2026,2917607,Jaguaquara,Jardim das Flores,Furto de veículo,1,SSP-BA
+2026,2917607,Jaguaquara,Malvinas II,Furto de veículo,1,SSP-BA
+2026,2917607,Jaguaquara,Nova Jaguaquara,Furto de veículo,1,SSP-BA
+2026,2917607,Jaguaquara,Palmeira,Furto de veículo,1,SSP-BA
+2026,2917607,Jaguaquara,Popular,Furto de veículo,1,SSP-BA
+2026,2917607,Jaguaquara,Sao Jorge,Furto de veículo,1,SSP-BA
+2026,2917607,Jaguaquara,Sao Jorge,Roubo de veículo,1,SSP-BA
+2026,2917706,Jaguarari,Centro/ Distrito de Pilar,Furto de veículo,1,SSP-BA
+2026,2917706,Jaguarari,Distrito de Pilar,Furto de veículo,1,SSP-BA
+2026,2917706,Jaguarari,Zona Rural,Furto de veículo,3,SSP-BA
+2026,2917805,Jaguaripe,Barreiras do Jacuruna,Roubo de veículo,1,SSP-BA
+2026,2917805,Jaguaripe,Camassandi,Roubo de veículo,1,SSP-BA
+2026,2917805,Jaguaripe,Centro,Furto de veículo,2,SSP-BA
+2026,2917805,Jaguaripe,Ilha D`Ajuda,Furto de veículo,1,SSP-BA
+2026,2917805,Jaguaripe,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2917805,Jaguaripe,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2917904,Jandaíra,Anadia,Furto de veículo,1,SSP-BA
+2026,2917904,Jandaíra,Centro,Roubo de veículo,1,SSP-BA
+2026,2917904,Jandaíra,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2917904,Jandaíra,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2918001,Jequié,Agua Branca,Furto de veículo,1,SSP-BA
+2026,2918001,Jequié,Barragem,Roubo de veículo,1,SSP-BA
+2026,2918001,Jequié,Cachoeirinha,Furto de veículo,1,SSP-BA
+2026,2918001,Jequié,Campo do America,Furto de veículo,1,SSP-BA
+2026,2918001,Jequié,Cansancao,Furto de veículo,4,SSP-BA
+2026,2918001,Jequié,Cansancao,Roubo de veículo,1,SSP-BA
+2026,2918001,Jequié,Cansnacao,Roubo de veículo,1,SSP-BA
+2026,2918001,Jequié,Cansncao,Furto de veículo,1,SSP-BA
+2026,2918001,Jequié,Centro,Furto de veículo,19,SSP-BA
+2026,2918001,Jequié,Centro,Roubo de veículo,2,SSP-BA
+2026,2918001,Jequié,Cidade Nova,Roubo de veículo,1,SSP-BA
+2026,2918001,Jequié,Curral Novo,Roubo de veículo,5,SSP-BA
+2026,2918001,Jequié,Distrito de Florestal,Roubo de veículo,1,SSP-BA
+2026,2918001,Jequié,Jequiezinho,Furto de veículo,9,SSP-BA
+2026,2918001,Jequié,Jequiezinho,Roubo de veículo,7,SSP-BA
+2026,2918001,Jequié,Joaquim Romao,Furto de veículo,8,SSP-BA
+2026,2918001,Jequié,Joaquim Romao,Roubo de veículo,3,SSP-BA
+2026,2918001,Jequié,Mandacaru,Roubo de veículo,1,SSP-BA
+2026,2918001,Jequié,Pompilio Sampaio,Furto de veículo,1,SSP-BA
+2026,2918001,Jequié,Regiao de Jequie,Furto de veículo,1,SSP-BA
+2026,2918001,Jequié,Regiao de Porto Alegre,Furto de veículo,1,SSP-BA
+2026,2918001,Jequié,Sao Judas Tadeu,Furto de veículo,1,SSP-BA
+2026,2918001,Jequié,Suica,Roubo de veículo,2,SSP-BA
+2026,2918001,Jequié,Vovo Camila,Furto de veículo,2,SSP-BA
+2026,2918001,Jequié,Zona Rural,Roubo de veículo,4,SSP-BA
+2026,2918100,Jeremoabo,Centro,Furto de veículo,2,SSP-BA
+2026,2918100,Jeremoabo,Joao Paulo II,Furto de veículo,1,SSP-BA
+2026,2918100,Jeremoabo,Popvoado,Furto de veículo,1,SSP-BA
+2026,2918100,Jeremoabo,Povoado,Roubo de veículo,1,SSP-BA
+2026,2918100,Jeremoabo,Povoado Gaiola,Roubo de veículo,1,SSP-BA
+2026,2918209,Jiquiriçá,Centro,Furto de veículo,2,SSP-BA
+2026,2918209,Jiquiriçá,Zona Rural,Furto de veículo,3,SSP-BA
+2026,2918209,Jiquiriçá,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2918308,Jitaúna,Centro,Furto de veículo,1,SSP-BA
+2026,2918308,Jitaúna,Centro,Roubo de veículo,1,SSP-BA
+2026,2918308,Jitaúna,Primavera,Furto de veículo,1,SSP-BA
+2026,2918357,João Dourado,Avenida do Contorno,Furto de veículo,1,SSP-BA
+2026,2918357,João Dourado,Centro,Furto de veículo,5,SSP-BA
+2026,2918357,João Dourado,Povoado de Conquista,Furto de veículo,2,SSP-BA
+2026,2918357,João Dourado,Povoado de Gameleira,Furto de veículo,1,SSP-BA
+2026,2918357,João Dourado,Recanto das Arvores,Furto de veículo,1,SSP-BA
+2026,2918357,João Dourado,Rua do Angico,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Alagadico,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Alto da Alianca,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Alto da Maravilha,Furto de veículo,6,SSP-BA
+2026,2918407,Juazeiro,Alto do Alencar,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Alto do Alencar,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Antonio Conselheiro,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Antonio Conselheiro,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Antonio Guelherminio,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Antonio Guilherminio,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Antonio Gulhermino,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Aqssentamento do Sem Terra,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Area Rural,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Argemiro,Furto de veículo,2,SSP-BA
+2026,2918407,Juazeiro,Calderaozinho,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Castelo Branco,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Castelo Branco,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Centenario,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Centenario,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Centro,Furto de veículo,15,SSP-BA
+2026,2918407,Juazeiro,Centro,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Chacara da Batateira,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Coreia,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Distrito Industrial,Furto de veículo,2,SSP-BA
+2026,2918407,Juazeiro,Dom Jose Rodrigues,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Dom Jose Rodrigues,Roubo de veículo,3,SSP-BA
+2026,2918407,Juazeiro,Dom Jose Rodriogues,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Dom Tomaz,Furto de veículo,3,SSP-BA
+2026,2918407,Juazeiro,Doutor Hunberto,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Dr; Humberto,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Itaberaba,Furto de veículo,6,SSP-BA
+2026,2918407,Juazeiro,Itaberaba,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Jardim Florida,Furto de veículo,2,SSP-BA
+2026,2918407,Juazeiro,Jardim Vitoria,Furto de veículo,2,SSP-BA
+2026,2918407,Juazeiro,Jardim das Acacias,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Jatoba,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Joao Paulo II,Furto de veículo,4,SSP-BA
+2026,2918407,Juazeiro,Joao Paulo II,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Joao Xxiii,Furto de veículo,2,SSP-BA
+2026,2918407,Juazeiro,Joao Xxiii,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Malhada da Areia,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Malhada da Areia,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Mandacaru I,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Maria Gorete,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Maringa,Furto de veículo,2,SSP-BA
+2026,2918407,Juazeiro,Moerrao,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Nossa Senhora da Penha,Furto de veículo,2,SSP-BA
+2026,2918407,Juazeiro,Padre Vicente,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Parque Residencial,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Pinhoes,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Piranga,Furto de veículo,2,SSP-BA
+2026,2918407,Juazeiro,Piranga,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Piranga 01,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Piranga I,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Praca da Miseric¿Ordia,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Quide,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Residencial Itaberaba 1,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Residencial Juazeiro 3,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Residencial Juazeiro II,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Residencial Praia do Rodeadouro,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Residencial Sao Francisco,Furto de veículo,4,SSP-BA
+2026,2918407,Juazeiro,Residencial Sao Francisco,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Rodeadouro,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Santo Antonio,Furto de veículo,21,SSP-BA
+2026,2918407,Juazeiro,Santo Antonio,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Sao Geraldo,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Sol Levante,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Tabuleiro,Furto de veículo,3,SSP-BA
+2026,2918407,Juazeiro,Tabuleiro,Roubo de veículo,3,SSP-BA
+2026,2918407,Juazeiro,Tancredo Neves,Furto de veículo,3,SSP-BA
+2026,2918407,Juazeiro,Tancredo Neves,Roubo de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Vila Auxiliar,Furto de veículo,1,SSP-BA
+2026,2918407,Juazeiro,Zona Rural,Roubo de veículo,3,SSP-BA
+2026,2918456,Jucuruçu,California,Furto de veículo,1,SSP-BA
+2026,2918456,Jucuruçu,Centro,Furto de veículo,1,SSP-BA
+2026,2918456,Jucuruçu,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2918506,Jussara,Centro,Furto de veículo,4,SSP-BA
+2026,2918753,Lagoa Real,Centr.O,Furto de veículo,1,SSP-BA
+2026,2918753,Lagoa Real,Centro,Furto de veículo,3,SSP-BA
+2026,2918753,Lagoa Real,Centro,Roubo de veículo,1,SSP-BA
+2026,2918753,Lagoa Real,Parque do Vaqueiro,Furto de veículo,1,SSP-BA
+2026,2918803,Laje,Centro,Furto de veículo,1,SSP-BA
+2026,2918803,Laje,Centro,Roubo de veículo,1,SSP-BA
+2026,2918803,Laje,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2918803,Laje,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2918803,Laje,Zona Rural Riacho da Lama,Roubo de veículo,1,SSP-BA
+2026,2918803,Laje,Zona Rural Samambaia,Roubo de veículo,1,SSP-BA
+2026,2919108,Lamarão,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2919157,Lapão,Centro,Furto de veículo,2,SSP-BA
+2026,2919157,Lapão,Povoado Aguada Nova,Roubo de veículo,1,SSP-BA
+2026,2919157,Lapão,Rural,Furto de veículo,2,SSP-BA
+2026,2919207,Lauro de Freitas,Aracui,Furto de veículo,2,SSP-BA
+2026,2919207,Lauro de Freitas,Aracui,Roubo de veículo,1,SSP-BA
+2026,2919207,Lauro de Freitas,Areia Branca,Furto de veículo,8,SSP-BA
+2026,2919207,Lauro de Freitas,Areia Branca,Roubo de veículo,75,SSP-BA
+2026,2919207,Lauro de Freitas,Barro Duro,Roubo de veículo,1,SSP-BA
+2026,2919207,Lauro de Freitas,Buraquinho,Furto de veículo,4,SSP-BA
+2026,2919207,Lauro de Freitas,Buraquinho,Roubo de veículo,19,SSP-BA
+2026,2919207,Lauro de Freitas,Caixa D'Agua,Furto de veículo,2,SSP-BA
+2026,2919207,Lauro de Freitas,Caixa D'Agua,Roubo de veículo,21,SSP-BA
+2026,2919207,Lauro de Freitas,Caji,Furto de veículo,4,SSP-BA
+2026,2919207,Lauro de Freitas,Caji,Roubo de veículo,54,SSP-BA
+2026,2919207,Lauro de Freitas,Centro,Furto de veículo,32,SSP-BA
+2026,2919207,Lauro de Freitas,Centro,Roubo de veículo,74,SSP-BA
+2026,2919207,Lauro de Freitas,Centro Oeste,Furto de veículo,1,SSP-BA
+2026,2919207,Lauro de Freitas,Centro Oeste,Roubo de veículo,1,SSP-BA
+2026,2919207,Lauro de Freitas,Country Clube,Furto de veículo,1,SSP-BA
+2026,2919207,Lauro de Freitas,General Dultra,Furto de veículo,1,SSP-BA
+2026,2919207,Lauro de Freitas,Ipitanga,Furto de veículo,15,SSP-BA
+2026,2919207,Lauro de Freitas,Ipitanga,Roubo de veículo,37,SSP-BA
+2026,2919207,Lauro de Freitas,Itinga,Furto de veículo,42,SSP-BA
+2026,2919207,Lauro de Freitas,Itinga,Roubo de veículo,104,SSP-BA
+2026,2919207,Lauro de Freitas,Jambeiro,Roubo de veículo,27,SSP-BA
+2026,2919207,Lauro de Freitas,Jardim Por do Sol,Roubo de veículo,1,SSP-BA
+2026,2919207,Lauro de Freitas,Palmares,Furto de veículo,1,SSP-BA
+2026,2919207,Lauro de Freitas,Parque Residencial,Furto de veículo,1,SSP-BA
+2026,2919207,Lauro de Freitas,Parque Sao Paulo,Furto de veículo,3,SSP-BA
+2026,2919207,Lauro de Freitas,Parque Sao Paulo,Roubo de veículo,7,SSP-BA
+2026,2919207,Lauro de Freitas,Piranga,Roubo de veículo,1,SSP-BA
+2026,2919207,Lauro de Freitas,Pitangueiras,Furto de veículo,9,SSP-BA
+2026,2919207,Lauro de Freitas,Pitangueiras,Roubo de veículo,24,SSP-BA
+2026,2919207,Lauro de Freitas,Portao,Furto de veículo,5,SSP-BA
+2026,2919207,Lauro de Freitas,Portao,Homicídio doloso,1,SSP-BA
+2026,2919207,Lauro de Freitas,Portao,Roubo de veículo,7,SSP-BA
+2026,2919207,Lauro de Freitas,Quingoma,Furto de veículo,1,SSP-BA
+2026,2919207,Lauro de Freitas,Quingoma,Roubo de veículo,21,SSP-BA
+2026,2919207,Lauro de Freitas,Recreio Ipitanga,Furto de veículo,2,SSP-BA
+2026,2919207,Lauro de Freitas,Recreio Ipitanga,Roubo de veículo,20,SSP-BA
+2026,2919207,Lauro de Freitas,Vida Nova,Furto de veículo,10,SSP-BA
+2026,2919207,Lauro de Freitas,Vida Nova,Roubo de veículo,23,SSP-BA
+2026,2919207,Lauro de Freitas,Vila Praiana,Furto de veículo,6,SSP-BA
+2026,2919207,Lauro de Freitas,Vila Praiana,Roubo de veículo,7,SSP-BA
+2026,2919207,Lauro de Freitas,Vilas do Atlantico,Furto de veículo,6,SSP-BA
+2026,2919207,Lauro de Freitas,Vilas do Atlantico,Roubo de veículo,31,SSP-BA
+2026,2919306,Lençóis,Centro,Furto de veículo,1,SSP-BA
+2026,2919306,Lençóis,Distrito de Tanquinho de Lencois,Roubo de veículo,4,SSP-BA
+2026,2919306,Lençóis,Lavrado,Furto de veículo,1,SSP-BA
+2026,2919306,Lençóis,Parque do Ribeirao - Zona Periurbana,Roubo de veículo,1,SSP-BA
+2026,2919306,Lençóis,Zona Rural,Furto de veículo,2,SSP-BA
+2026,2919306,Lençóis,Zona Rural,Roubo de veículo,4,SSP-BA
+2026,2919405,Licínio de Almeida,Centro,Furto de veículo,1,SSP-BA
+2026,2919405,Licínio de Almeida,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2919504,Livramento de Nossa Senhora,Centro,Furto de veículo,2,SSP-BA
+2026,2919504,Livramento de Nossa Senhora,Estocada,Furto de veículo,2,SSP-BA
+2026,2919504,Livramento de Nossa Senhora,Picarrao,Furto de veículo,1,SSP-BA
+2026,2919504,Livramento de Nossa Senhora,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2919504,Livramento de Nossa Senhora,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Ambiente Virtual,Furto de veículo,2,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Bela Vista,Furto de veículo,3,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Bosque dos Girassois,Furto de veículo,1,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Centro,Furto de veículo,8,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Conquista,Furto de veículo,1,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Floraes Lea,Furto de veículo,1,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Florais Lea,Furto de veículo,2,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Florais Lea 3,Furto de veículo,1,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Jardim Imperial,Furto de veículo,2,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Jardim Ipe,Roubo de veículo,1,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Jardim Paraiso,Furto de veículo,1,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Jardim das Acacias,Furto de veículo,3,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Jardim das Oliveiras,Furto de veículo,3,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Jardim das Oliveiras,Roubo de veículo,1,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Jardins das Acacias,Roubo de veículo,1,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Mimoso,Furto de veículo,1,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Mimoso 2,Furto de veículo,1,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Mimoso I,Furto de veículo,1,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Mimoso do Oeste,Furto de veículo,2,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Parque Sao Jose,Furto de veículo,1,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Santa Cruz,Furto de veículo,18,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Santa Cruz,Roubo de veículo,1,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Sao Jose,Furto de veículo,1,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Top Park,Furto de veículo,1,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Zona Rural,Furto de veículo,3,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2919553,Luís Eduardo Magalhães,Zona Urbana,Furto de veículo,1,SSP-BA
+2026,2919603,Macajuba,Centro,Furto de veículo,2,SSP-BA
+2026,2919702,Macarani,Centro,Furto de veículo,2,SSP-BA
+2026,2919702,Macarani,Centro,Roubo de veículo,1,SSP-BA
+2026,2919702,Macarani,Macarani,Roubo de veículo,1,SSP-BA
+2026,2919702,Macarani,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2919801,Macaúbas,Alto da Santa Cruz,Furto de veículo,1,SSP-BA
+2026,2919801,Macaúbas,Alto do Cruzeiro,Furto de veículo,1,SSP-BA
+2026,2919801,Macaúbas,Centro,Furto de veículo,2,SSP-BA
+2026,2919801,Macaúbas,Loteamento Bastos,Furto de veículo,2,SSP-BA
+2026,2919801,Macaúbas,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2919801,Macaúbas,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2919926,Madre de Deus,Centro,Furto de veículo,1,SSP-BA
+2026,2919926,Madre de Deus,Centro,Homicídio doloso,1,SSP-BA
+2026,2919926,Madre de Deus,Cururupeba,Furto de veículo,1,SSP-BA
+2026,2919926,Madre de Deus,Madre de Deus,Furto de veículo,1,SSP-BA
+2026,2919926,Madre de Deus,Mirin,Roubo de veículo,1,SSP-BA
+2026,2919959,Maetinga,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2920007,Maiquinique,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2920106,Mairi,Alto da Boa Vista,Furto de veículo,1,SSP-BA
+2026,2920106,Mairi,Angico,Furto de veículo,2,SSP-BA
+2026,2920106,Mairi,Angico,Roubo de veículo,1,SSP-BA
+2026,2920106,Mairi,Centro,Furto de veículo,1,SSP-BA
+2026,2920106,Mairi,Coqueiro,Furto de veículo,1,SSP-BA
+2026,2920106,Mairi,Rua do Tanque,Furto de veículo,1,SSP-BA
+2026,2920205,Malhada,Centro,Furto de veículo,1,SSP-BA
+2026,2920205,Malhada,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2920304,Malhada de Pedras,Malhada de Pedras,Roubo de veículo,1,SSP-BA
+2026,2920304,Malhada de Pedras,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2920403,Manoel Vitorino,Centro,Furto de veículo,1,SSP-BA
+2026,2920403,Manoel Vitorino,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2920403,Manoel Vitorino,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2920502,Maracás,Boa Vista,Furto de veículo,1,SSP-BA
+2026,2920502,Maracás,Centro,Furto de veículo,1,SSP-BA
+2026,2920502,Maracás,Centro,Roubo de veículo,1,SSP-BA
+2026,2920502,Maracás,Maria da Paixao,Furto de veículo,2,SSP-BA
+2026,2920502,Maracás,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2920502,Maracás,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2920601,Maragogipe,Coqueiros,Roubo de veículo,1,SSP-BA
+2026,2920700,Maraú,Algodoes,Furto de veículo,1,SSP-BA
+2026,2920700,Maraú,Penisula,Furto de veículo,1,SSP-BA
+2026,2920700,Maraú,Ponta do Muta,Furto de veículo,2,SSP-BA
+2026,2920700,Maraú,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2920908,Mascote,Centro,Furto de veículo,1,SSP-BA
+2026,2920908,Mascote,Centro,Roubo de veículo,1,SSP-BA
+2026,2920908,Mascote,Jaracussu,Roubo de veículo,1,SSP-BA
+2026,2920908,Mascote,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2920908,Mascote,Zonta Rural,Furto de veículo,1,SSP-BA
+2026,2921005,Mata de São João,Agroville,Roubo de veículo,1,SSP-BA
+2026,2921005,Mata de São João,Amado Bahia,Furto de veículo,3,SSP-BA
+2026,2921005,Mata de São João,Amado Baia,Furto de veículo,1,SSP-BA
+2026,2921005,Mata de São João,Amado Baia,Roubo de veículo,1,SSP-BA
+2026,2921005,Mata de São João,Cabore,Furto de veículo,3,SSP-BA
+2026,2921005,Mata de São João,Cabore,Roubo de veículo,1,SSP-BA
+2026,2921005,Mata de São João,Centro,Furto de veículo,1,SSP-BA
+2026,2921005,Mata de São João,Colonia JK,Roubo de veículo,1,SSP-BA
+2026,2921005,Mata de São João,Diogo,Roubo de veículo,1,SSP-BA
+2026,2921005,Mata de São João,Imbassai,Furto de veículo,2,SSP-BA
+2026,2921005,Mata de São João,Imbassai,Roubo de veículo,3,SSP-BA
+2026,2921005,Mata de São João,Malhada,Furto de veículo,1,SSP-BA
+2026,2921005,Mata de São João,Malhadas,Roubo de veículo,1,SSP-BA
+2026,2921005,Mata de São João,Mar Belo,Furto de veículo,2,SSP-BA
+2026,2921005,Mata de São João,Praia do Forte,Furto de veículo,4,SSP-BA
+2026,2921005,Mata de São João,Praia do Forte,Roubo de veículo,2,SSP-BA
+2026,2921005,Mata de São João,Sao Felipe,Furto de veículo,1,SSP-BA
+2026,2921005,Mata de São João,Sauipe,Roubo de veículo,1,SSP-BA
+2026,2921005,Mata de São João,Tapera,Roubo de veículo,2,SSP-BA
+2026,2921005,Mata de São João,Terere,Roubo de veículo,1,SSP-BA
+2026,2921005,Mata de São João,Vila Sauipe,Roubo de veículo,1,SSP-BA
+2026,2921005,Mata de São João,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2921054,Matina,Centro,Furto de veículo,1,SSP-BA
+2026,2921104,Medeiros Neto,Medeiros Neto,Furto de veículo,1,SSP-BA
+2026,2921104,Medeiros Neto,Nossa Sra. Aparecida,Furto de veículo,1,SSP-BA
+2026,2921104,Medeiros Neto,Planalto,Furto de veículo,1,SSP-BA
+2026,2921104,Medeiros Neto,Uldurico Pinto,Furto de veículo,1,SSP-BA
+2026,2921104,Medeiros Neto,Vila Ronaldo,Furto de veículo,1,SSP-BA
+2026,2921203,Miguel Calmon,Arroz,Furto de veículo,1,SSP-BA
+2026,2921203,Miguel Calmon,Centro,Furto de veículo,3,SSP-BA
+2026,2921203,Miguel Calmon,Centro,Roubo de veículo,2,SSP-BA
+2026,2921302,Milagres,Centro,Furto de veículo,8,SSP-BA
+2026,2921302,Milagres,Cidade Nova,Furto de veículo,1,SSP-BA
+2026,2921302,Milagres,Cidade Nova,Roubo de veículo,1,SSP-BA
+2026,2921302,Milagres,Parque dos Umbuzeiros,Roubo de veículo,1,SSP-BA
+2026,2921302,Milagres,Povoado Jacare,Roubo de veículo,1,SSP-BA
+2026,2921302,Milagres,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2921302,Milagres,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2921450,Mirante,Monte Alegre,Furto de veículo,1,SSP-BA
+2026,2921450,Mirante,Rural,Furto de veículo,3,SSP-BA
+2026,2921500,Monte Santo,Alto da Colina,Furto de veículo,1,SSP-BA
+2026,2921500,Monte Santo,Area Rural de Monte Santo,Furto de veículo,2,SSP-BA
+2026,2921500,Monte Santo,Area Rural de Monte Santo,Roubo de veículo,2,SSP-BA
+2026,2921500,Monte Santo,Centro,Furto de veículo,2,SSP-BA
+2026,2921500,Monte Santo,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2921708,Morro do Chapéu,Alto da Chapada,Furto de veículo,1,SSP-BA
+2026,2921708,Morro do Chapéu,Sao Vicente,Furto de veículo,1,SSP-BA
+2026,2921708,Morro do Chapéu,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2922003,Mucuri,Centro,Furto de veículo,2,SSP-BA
+2026,2922003,Mucuri,Cidade Nova I,Furto de veículo,1,SSP-BA
+2026,2922003,Mucuri,Distrito de Belo Cruzeiro,Roubo de veículo,1,SSP-BA
+2026,2922003,Mucuri,Gazzinelandia,Furto de veículo,1,SSP-BA
+2026,2922003,Mucuri,Santa Rita,Furto de veículo,1,SSP-BA
+2026,2922003,Mucuri,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2922052,Mulungu do Morro,Centro,Furto de veículo,1,SSP-BA
+2026,2922052,Mulungu do Morro,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2922102,Mundo Novo,Centro,Furto de veículo,1,SSP-BA
+2026,2922102,Mundo Novo,Ibiapora,Roubo de veículo,1,SSP-BA
+2026,2922102,Mundo Novo,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2922201,Muniz Ferreira,Alto do Cruzeiro,Furto de veículo,1,SSP-BA
+2026,2922201,Muniz Ferreira,Centro,Roubo de veículo,1,SSP-BA
+2026,2922201,Muniz Ferreira,Distrito do Taitinga,Roubo de veículo,1,SSP-BA
+2026,2922201,Muniz Ferreira,Rural,Roubo de veículo,1,SSP-BA
+2026,2922300,Muritiba,Av. Paulo Souto,Roubo de veículo,1,SSP-BA
+2026,2922300,Muritiba,Centro,Furto de veículo,3,SSP-BA
+2026,2922300,Muritiba,Centro,Roubo de veículo,2,SSP-BA
+2026,2922300,Muritiba,Laranjeiras ( Zona Rural),Roubo de veículo,1,SSP-BA
+2026,2922300,Muritiba,Sanca,Roubo de veículo,1,SSP-BA
+2026,2922300,Muritiba,Zona Rural,Roubo de veículo,4,SSP-BA
+2026,2922409,Mutuípe,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2922508,Nazaré,Centro,Furto de veículo,2,SSP-BA
+2026,2922508,Nazaré,Conceicao,Furto de veículo,1,SSP-BA
+2026,2922508,Nazaré,Via Estadual,Roubo de veículo,1,SSP-BA
+2026,2922508,Nazaré,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2922607,Nilo Peçanha,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2922656,Nordestina,Centro,Furto de veículo,4,SSP-BA
+2026,2922656,Nordestina,Centro,Roubo de veículo,1,SSP-BA
+2026,2922730,Nova Fátima,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2922755,Nova Ibiá,Centro,Roubo de veículo,1,SSP-BA
+2026,2922755,Nova Ibiá,Regiao da Agencia,Roubo de veículo,1,SSP-BA
+2026,2922755,Nova Ibiá,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2922805,Nova Itarana,Centro,Roubo de veículo,1,SSP-BA
+2026,2922854,Nova Redenção,Centro,Furto de veículo,1,SSP-BA
+2026,2922904,Nova Soure,Centro,Furto de veículo,1,SSP-BA
+2026,2922904,Nova Soure,Fatima,Furto de veículo,1,SSP-BA
+2026,2922904,Nova Soure,Vila Bananeira,Furto de veículo,1,SSP-BA
+2026,2922904,Nova Soure,Zona Rural,Furto de veículo,2,SSP-BA
+2026,2923001,Nova Viçosa,Centro,Furto de veículo,3,SSP-BA
+2026,2923001,Nova Viçosa,Cleriston Andrade,Furto de veículo,1,SSP-BA
+2026,2923001,Nova Viçosa,Sitio Novo,Furto de veículo,1,SSP-BA
+2026,2923050,Novo Triunfo,Centro,Furto de veículo,1,SSP-BA
+2026,2923100,Olindina,Centro,Roubo de veículo,1,SSP-BA
+2026,2923100,Olindina,Zona Rural,Furto de veículo,2,SSP-BA
+2026,2923209,Oliveira dos Brejinhos,Beira Rio,Roubo de veículo,2,SSP-BA
+2026,2923209,Oliveira dos Brejinhos,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2923357,Ourolândia,Centro,Furto de veículo,1,SSP-BA
+2026,2923407,Palmas de Monte Alto,Centro,Furto de veículo,3,SSP-BA
+2026,2923407,Palmas de Monte Alto,Girassol,Furto de veículo,1,SSP-BA
+2026,2923407,Palmas de Monte Alto,Perimetro Urbano,Furto de veículo,1,SSP-BA
+2026,2923407,Palmas de Monte Alto,Zona Rual,Furto de veículo,1,SSP-BA
+2026,2923407,Palmas de Monte Alto,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2923506,Palmeiras,Centro,Furto de veículo,1,SSP-BA
+2026,2923506,Palmeiras,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2923605,Paramirim,Caraibas,Furto de veículo,1,SSP-BA
+2026,2923605,Paramirim,Centro,Furto de veículo,1,SSP-BA
+2026,2923605,Paramirim,Roseirao,Furto de veículo,1,SSP-BA
+2026,2923605,Paramirim,Santa Maria,Furto de veículo,1,SSP-BA
+2026,2923704,Paratinga,Alcides de Oliveira Dourado,Furto de veículo,1,SSP-BA
+2026,2923704,Paratinga,Brejo das Mocas,Roubo de veículo,1,SSP-BA
+2026,2923704,Paratinga,Centro,Furto de veículo,1,SSP-BA
+2026,2923704,Paratinga,Coqueiro,Roubo de veículo,1,SSP-BA
+2026,2923704,Paratinga,Sao Joao,Furto de veículo,2,SSP-BA
+2026,2923704,Paratinga,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2923803,Paripiranga,Centro,Furto de veículo,2,SSP-BA
+2026,2923803,Paripiranga,Centro,Roubo de veículo,1,SSP-BA
+2026,2923803,Paripiranga,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2924009,Paulo Afonso,Boa Esperanca,Furto de veículo,1,SSP-BA
+2026,2924009,Paulo Afonso,Centenario,Furto de veículo,1,SSP-BA
+2026,2924009,Paulo Afonso,Centro,Furto de veículo,8,SSP-BA
+2026,2924009,Paulo Afonso,Centro,Roubo de veículo,1,SSP-BA
+2026,2924009,Paulo Afonso,Chesf,Furto de veículo,2,SSP-BA
+2026,2924009,Paulo Afonso,General Dultra,Furto de veículo,1,SSP-BA
+2026,2924009,Paulo Afonso,Jardim Bahia,Roubo de veículo,1,SSP-BA
+2026,2924009,Paulo Afonso,Panorama,Furto de veículo,1,SSP-BA
+2026,2924009,Paulo Afonso,Perpetuo Socorro,Furto de veículo,1,SSP-BA
+2026,2924009,Paulo Afonso,Sao Vicente,Furto de veículo,1,SSP-BA
+2026,2924009,Paulo Afonso,Tancredo Neves II,Furto de veículo,2,SSP-BA
+2026,2924009,Paulo Afonso,Tancredo Neves III,Furto de veículo,2,SSP-BA
+2026,2924009,Paulo Afonso,Tancredo Neves III,Roubo de veículo,1,SSP-BA
+2026,2924207,Pedro Alexandre,Centro,Furto de veículo,2,SSP-BA
+2026,2924405,Pilão Arcado,Centro,Furto de veículo,1,SSP-BA
+2026,2924504,Pindaí,Centro,Furto de veículo,1,SSP-BA
+2026,2924504,Pindaí,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2924603,Pindobaçu,Centro,Furto de veículo,1,SSP-BA
+2026,2924603,Pindobaçu,Serra da Carnaiba de Cima,Furto de veículo,1,SSP-BA
+2026,2924652,Pintadas,Centro,Furto de veículo,2,SSP-BA
+2026,2924652,Pintadas,Rural,Furto de veículo,2,SSP-BA
+2026,2924652,Pintadas,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2924678,Piraí do Norte,Centro,Furto de veículo,1,SSP-BA
+2026,2924678,Piraí do Norte,Novo,Furto de veículo,1,SSP-BA
+2026,2924801,Piritiba,Distrito do Franca,Furto de veículo,1,SSP-BA
+2026,2924900,Planaltino,Centro,Roubo de veículo,2,SSP-BA
+2026,2924900,Planaltino,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2925006,Planalto,Centro,Furto de veículo,3,SSP-BA
+2026,2925006,Planalto,Morada do Planalto,Furto de veículo,1,SSP-BA
+2026,2925006,Planalto,Zona Rural,Furto de veículo,3,SSP-BA
+2026,2925006,Planalto,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2925204,Pojuca,Centro de Abastecimento,Furto de veículo,1,SSP-BA
+2026,2925204,Pojuca,Los Angeles,Homicídio doloso,1,SSP-BA
+2026,2925204,Pojuca,Pojuca,Roubo de veículo,1,SSP-BA
+2026,2925204,Pojuca,Santiago,Furto de veículo,1,SSP-BA
+2026,2925204,Pojuca,Santiago - Zona Rural,Furto de veículo,1,SSP-BA
+2026,2925204,Pojuca,Sao Francisco,Furto de veículo,1,SSP-BA
+2026,2925204,Pojuca,Sobe e Desce,Furto de veículo,1,SSP-BA
+2026,2925204,Pojuca,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2925253,Ponto Novo,Bairro Pedreiras,Roubo de veículo,1,SSP-BA
+2026,2925253,Ponto Novo,Oscar Macedo I,Furto de veículo,1,SSP-BA
+2026,2925253,Ponto Novo,Zano Rural,Furto de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Agrovila,Furto de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Agrovila,Roubo de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Alto do Mundai,Roubo de veículo,2,SSP-BA
+2026,2925303,Porto Seguro,Areial,Roubo de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Arraial D'Ajuda,Furto de veículo,6,SSP-BA
+2026,2925303,Porto Seguro,Arraial D'Ajuda,Roubo de veículo,5,SSP-BA
+2026,2925303,Porto Seguro,Cambolo,Furto de veículo,6,SSP-BA
+2026,2925303,Porto Seguro,Cambolo,Roubo de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Casas Novas/Baianao,Furto de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Centro,Furto de veículo,86,SSP-BA
+2026,2925303,Porto Seguro,Centro,Roubo de veículo,8,SSP-BA
+2026,2925303,Porto Seguro,Centro Historico,Furto de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Cidade Alta,Furto de veículo,10,SSP-BA
+2026,2925303,Porto Seguro,Frei Calixto,Furto de veículo,6,SSP-BA
+2026,2925303,Porto Seguro,Frei Calixto,Roubo de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Manoel Carneiro,Furto de veículo,2,SSP-BA
+2026,2925303,Porto Seguro,Manoel Carneiro,Roubo de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Mercado do Povo,Furto de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Mirante Caravelas,Furto de veículo,2,SSP-BA
+2026,2925303,Porto Seguro,Mundai,Furto de veículo,2,SSP-BA
+2026,2925303,Porto Seguro,Mundai,Roubo de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Muta,Furto de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Muta,Roubo de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Paraguai,Furto de veículo,4,SSP-BA
+2026,2925303,Porto Seguro,Paraguai,Roubo de veículo,2,SSP-BA
+2026,2925303,Porto Seguro,Paraiso dos Pataxos,Furto de veículo,2,SSP-BA
+2026,2925303,Porto Seguro,Paraiso dos Pataxos,Roubo de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Parque Ecologico Joao Carlos I,Furto de veículo,2,SSP-BA
+2026,2925303,Porto Seguro,Parque Ecologico Joao Carlos I,Roubo de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Parque Ecologico Joao Carlos II,Roubo de veículo,2,SSP-BA
+2026,2925303,Porto Seguro,Parque Ecologico Joao Carlos III,Roubo de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Porto Alegre I,Roubo de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Quinta do Descobrimento,Furto de veículo,2,SSP-BA
+2026,2925303,Porto Seguro,Sapoti,Furto de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Sapoti,Roubo de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Tabapiri,Furto de veículo,2,SSP-BA
+2026,2925303,Porto Seguro,Trancoso,Furto de veículo,10,SSP-BA
+2026,2925303,Porto Seguro,Trancoso,Roubo de veículo,4,SSP-BA
+2026,2925303,Porto Seguro,Vale Verde,Roubo de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Vila Jardim/Ubaldinao,Roubo de veículo,2,SSP-BA
+2026,2925303,Porto Seguro,Vila Valdete,Furto de veículo,2,SSP-BA
+2026,2925303,Porto Seguro,Vila Vitoria,Roubo de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Vilage,Furto de veículo,1,SSP-BA
+2026,2925303,Porto Seguro,Vilage 1,Roubo de veículo,1,SSP-BA
+2026,2925402,Potiraguá,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2925105,Poções,Acude,Roubo de veículo,1,SSP-BA
+2026,2925105,Poções,Alto da Vitoria,Furto de veículo,4,SSP-BA
+2026,2925105,Poções,Alto do Recreio,Furto de veículo,1,SSP-BA
+2026,2925105,Poções,Centro,Furto de veículo,4,SSP-BA
+2026,2925105,Poções,Indaia,Furto de veículo,3,SSP-BA
+2026,2925105,Poções,Sao Paulo,Furto de veículo,1,SSP-BA
+2026,2925105,Poções,Tigre,Furto de veículo,1,SSP-BA
+2026,2925105,Poções,Zona Rural,Furto de veículo,3,SSP-BA
+2026,2925105,Poções,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2925501,Prado,Centro,Furto de veículo,1,SSP-BA
+2026,2925501,Prado,Corumbau,Roubo de veículo,2,SSP-BA
+2026,2925501,Prado,Cumuruxatiba,Roubo de veículo,2,SSP-BA
+2026,2925501,Prado,Guarani,Furto de veículo,2,SSP-BA
+2026,2925501,Prado,Guarany,Furto de veículo,1,SSP-BA
+2026,2925501,Prado,Lagoa Grande,Furto de veículo,1,SSP-BA
+2026,2925501,Prado,Povoado do Pau Rancado,Roubo de veículo,1,SSP-BA
+2026,2925501,Prado,Prado,Roubo de veículo,1,SSP-BA
+2026,2925501,Prado,Praia da Paixao,Furto de veículo,1,SSP-BA
+2026,2925501,Prado,Sao Sebastiao,Furto de veículo,2,SSP-BA
+2026,2925501,Prado,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2925501,Prado,Zona Rural - Barro Branco,Roubo de veículo,1,SSP-BA
+2026,2925600,Presidente Dutra,Centro,Furto de veículo,1,SSP-BA
+2026,2925709,Presidente Jânio Quadros,Vila Elisa,Furto de veículo,1,SSP-BA
+2026,2925758,Presidente Tancredo Neves,Centro,Furto de veículo,4,SSP-BA
+2026,2925758,Presidente Tancredo Neves,Centro,Roubo de veículo,1,SSP-BA
+2026,2925758,Presidente Tancredo Neves,Estadio,Furto de veículo,1,SSP-BA
+2026,2925758,Presidente Tancredo Neves,Ginasio,Furto de veículo,2,SSP-BA
+2026,2925758,Presidente Tancredo Neves,Malvina,Furto de veículo,1,SSP-BA
+2026,2925758,Presidente Tancredo Neves,Moenda,Furto de veículo,1,SSP-BA
+2026,2925758,Presidente Tancredo Neves,Nova Aurora,Roubo de veículo,1,SSP-BA
+2026,2925758,Presidente Tancredo Neves,Praca,Furto de veículo,1,SSP-BA
+2026,2925758,Presidente Tancredo Neves,Regiao Pedra,Roubo de veículo,1,SSP-BA
+2026,2925758,Presidente Tancredo Neves,Santa Rita,Furto de veículo,1,SSP-BA
+2026,2925758,Presidente Tancredo Neves,Ubauba,Roubo de veículo,1,SSP-BA
+2026,2925758,Presidente Tancredo Neves,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2925758,Presidente Tancredo Neves,Zona Rural,Roubo de veículo,3,SSP-BA
+2026,2924058,Pé de Serra,Centro,Roubo de veículo,1,SSP-BA
+2026,2924058,Pé de Serra,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2924058,Pé de Serra,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2925808,Queimadas,Alto do Santo Antonio,Furto de veículo,1,SSP-BA
+2026,2925808,Queimadas,Campo de Aviacao,Furto de veículo,1,SSP-BA
+2026,2925808,Queimadas,Centro,Furto de veículo,2,SSP-BA
+2026,2925808,Queimadas,Zona Rural,Furto de veículo,2,SSP-BA
+2026,2925907,Quijingue,Zona Rural,Furto de veículo,3,SSP-BA
+2026,2925907,Quijingue,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2925931,Quixabeira,Centro,Furto de veículo,1,SSP-BA
+2026,2925931,Quixabeira,Sede,Furto de veículo,1,SSP-BA
+2026,2925931,Quixabeira,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2925956,Rafael Jambeiro,Argoim,Roubo de veículo,1,SSP-BA
+2026,2925956,Rafael Jambeiro,Brejo,Roubo de veículo,1,SSP-BA
+2026,2925956,Rafael Jambeiro,Centro,Furto de veículo,1,SSP-BA
+2026,2925956,Rafael Jambeiro,Comunidade Morro,Roubo de veículo,1,SSP-BA
+2026,2925956,Rafael Jambeiro,Distrito Argoim,Furto de veículo,1,SSP-BA
+2026,2925956,Rafael Jambeiro,Fazenda Pedrinha,Roubo de veículo,1,SSP-BA
+2026,2925956,Rafael Jambeiro,Leandro,Roubo de veículo,1,SSP-BA
+2026,2925956,Rafael Jambeiro,Localidade Mussurunga,Roubo de veículo,1,SSP-BA
+2026,2925956,Rafael Jambeiro,Maracana,Roubo de veículo,1,SSP-BA
+2026,2925956,Rafael Jambeiro,Paraguacu,Furto de veículo,1,SSP-BA
+2026,2925956,Rafael Jambeiro,Povoado Cajueiro,Roubo de veículo,2,SSP-BA
+2026,2925956,Rafael Jambeiro,Povoado Rosarinho,Roubo de veículo,1,SSP-BA
+2026,2925956,Rafael Jambeiro,Serrote 1,Roubo de veículo,1,SSP-BA
+2026,2925956,Rafael Jambeiro,Vargem Grande,Roubo de veículo,1,SSP-BA
+2026,2925956,Rafael Jambeiro,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2926004,Remanso,Alto do Cruzeiro,Furto de veículo,1,SSP-BA
+2026,2926004,Remanso,Beira Lago,Furto de veículo,1,SSP-BA
+2026,2926004,Remanso,Centro,Furto de veículo,3,SSP-BA
+2026,2926004,Remanso,Centro,Roubo de veículo,1,SSP-BA
+2026,2926004,Remanso,Lago de Sobradinho,Furto de veículo,1,SSP-BA
+2026,2926004,Remanso,Qaudra 17,Furto de veículo,1,SSP-BA
+2026,2926004,Remanso,Vila Dalvina,Furto de veículo,1,SSP-BA
+2026,2926004,Remanso,Vila Dalvina,Roubo de veículo,1,SSP-BA
+2026,2926004,Remanso,Vila Santana,Roubo de veículo,1,SSP-BA
+2026,2926103,Retirolândia,Centro,Furto de veículo,3,SSP-BA
+2026,2926103,Retirolândia,Centro,Roubo de veículo,1,SSP-BA
+2026,2926400,Riacho de Santana,Centro,Furto de veículo,2,SSP-BA
+2026,2926400,Riacho de Santana,Volta da Pedra,Roubo de veículo,1,SSP-BA
+2026,2926202,Riachão das Neves,Fazenda Savana -Anel da Soja,Furto de veículo,1,SSP-BA
+2026,2926202,Riachão das Neves,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2926301,Riachão do Jacuípe,Mandacaru,Furto de veículo,2,SSP-BA
+2026,2926301,Riachão do Jacuípe,Povoado Vila Sao Francisco do Angico,Furto de veículo,1,SSP-BA
+2026,2926301,Riachão do Jacuípe,Povoado de Vila Aparecida,Furto de veículo,1,SSP-BA
+2026,2926301,Riachão do Jacuípe,Zona Rural,Roubo de veículo,3,SSP-BA
+2026,2926509,Ribeira do Amparo,Centro,Furto de veículo,2,SSP-BA
+2026,2926509,Ribeira do Amparo,Zona Periurbana,Furto de veículo,1,SSP-BA
+2026,2926509,Ribeira do Amparo,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2926608,Ribeira do Pombal,Area Rural,Roubo de veículo,1,SSP-BA
+2026,2926608,Ribeira do Pombal,Centro,Furto de veículo,6,SSP-BA
+2026,2926608,Ribeira do Pombal,Centro,Roubo de veículo,1,SSP-BA
+2026,2926608,Ribeira do Pombal,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2927002,Rio Real,Centro,Furto de veículo,8,SSP-BA
+2026,2927002,Rio Real,Centro,Roubo de veículo,2,SSP-BA
+2026,2927002,Rio Real,Certo,Furto de veículo,1,SSP-BA
+2026,2927002,Rio Real,Loreto,Roubo de veículo,2,SSP-BA
+2026,2927002,Rio Real,Matadouro Novo,Roubo de veículo,1,SSP-BA
+2026,2927002,Rio Real,Povoado,Furto de veículo,2,SSP-BA
+2026,2927002,Rio Real,Povoado,Roubo de veículo,1,SSP-BA
+2026,2927002,Rio Real,Zona Rual,Roubo de veículo,1,SSP-BA
+2026,2927002,Rio Real,Zona Rural,Furto de veículo,5,SSP-BA
+2026,2927002,Rio Real,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2926806,Rio do Antônio,Centro,Furto de veículo,2,SSP-BA
+2026,2926806,Rio do Antônio,Distrito de Ibitira,Furto de veículo,2,SSP-BA
+2026,2927101,Rodelas,Centro,Furto de veículo,1,SSP-BA
+2026,2927101,Rodelas,Rodelas,Furto de veículo,1,SSP-BA
+2026,2927200,Ruy Barbosa,Sao Francisco,Furto de veículo,1,SSP-BA
+2026,2927309,Salinas da Margarida,Cacoes,Roubo de veículo,1,SSP-BA
+2026,2927309,Salinas da Margarida,Cairu,Homicídio doloso,1,SSP-BA
+2026,2927309,Salinas da Margarida,Encarnacao,Furto de veículo,1,SSP-BA
+2026,2927408,Salvador,Acupe,Furto de veículo,6,SSP-BA
+2026,2927408,Salvador,Acupe,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Acupe,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Aguas Claras,Furto de veículo,19,SSP-BA
+2026,2927408,Salvador,Aguas Claras,Homicídio doloso,10,SSP-BA
+2026,2927408,Salvador,Aguas Claras,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Aguas Claras,Roubo de veículo,43,SSP-BA
+2026,2927408,Salvador,Alto da Boa Vista,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Alto da Terezinha,Furto de veículo,2,SSP-BA
+2026,2927408,Salvador,Alto da Terezinha,Homicídio doloso,3,SSP-BA
+2026,2927408,Salvador,Alto da Terezinha,Roubo de veículo,2,SSP-BA
+2026,2927408,Salvador,Alto do Cabrito,Furto de veículo,6,SSP-BA
+2026,2927408,Salvador,Alto do Cabrito,Homicídio doloso,4,SSP-BA
+2026,2927408,Salvador,Alto do Cabrito,Roubo de veículo,17,SSP-BA
+2026,2927408,Salvador,Alto do Coqueirinho,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Amaralina,Furto de veículo,8,SSP-BA
+2026,2927408,Salvador,Amaralina,Roubo de veículo,2,SSP-BA
+2026,2927408,Salvador,Arenoso,Furto de veículo,5,SSP-BA
+2026,2927408,Salvador,Arenoso,Homicídio doloso,3,SSP-BA
+2026,2927408,Salvador,Arenoso,Morte por intervenção policial,3,SSP-BA
+2026,2927408,Salvador,Arenoso,Roubo de veículo,3,SSP-BA
+2026,2927408,Salvador,Armacao,Furto de veículo,7,SSP-BA
+2026,2927408,Salvador,Armacao,Roubo de veículo,2,SSP-BA
+2026,2927408,Salvador,Arraial do Retiro,Furto de veículo,5,SSP-BA
+2026,2927408,Salvador,Arraial do Retiro,Homicídio doloso,4,SSP-BA
+2026,2927408,Salvador,Arraial do Retiro,Roubo de veículo,6,SSP-BA
+2026,2927408,Salvador,Bairro da Paz,Furto de veículo,5,SSP-BA
+2026,2927408,Salvador,Bairro da Paz,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Bairro da Paz,Morte por intervenção policial,3,SSP-BA
+2026,2927408,Salvador,Bairro da Paz,Roubo de veículo,5,SSP-BA
+2026,2927408,Salvador,Bairro da Paz,Roubo seguido de morte (latrocínio),1,SSP-BA
+2026,2927408,Salvador,Baixa de Quintas,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Baixa de Quintas,Roubo de veículo,8,SSP-BA
+2026,2927408,Salvador,Barbalho,Feminicídio,1,SSP-BA
+2026,2927408,Salvador,Barbalho,Furto de veículo,7,SSP-BA
+2026,2927408,Salvador,Barbalho,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Barbalho,Roubo de veículo,12,SSP-BA
+2026,2927408,Salvador,Barra,Furto de veículo,44,SSP-BA
+2026,2927408,Salvador,Barra,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Barreiras,Furto de veículo,1,SSP-BA
+2026,2927408,Salvador,Barreiras,Homicídio doloso,8,SSP-BA
+2026,2927408,Salvador,Barreiras,Morte por intervenção policial,7,SSP-BA
+2026,2927408,Salvador,Barreiras,Roubo de veículo,4,SSP-BA
+2026,2927408,Salvador,Barris,Furto de veículo,7,SSP-BA
+2026,2927408,Salvador,Barris,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Beiru/Tancredo Neves,Feminicídio,1,SSP-BA
+2026,2927408,Salvador,Beiru/Tancredo Neves,Furto de veículo,11,SSP-BA
+2026,2927408,Salvador,Beiru/Tancredo Neves,Homicídio doloso,14,SSP-BA
+2026,2927408,Salvador,Beiru/Tancredo Neves,Morte por intervenção policial,7,SSP-BA
+2026,2927408,Salvador,Beiru/Tancredo Neves,Roubo de veículo,12,SSP-BA
+2026,2927408,Salvador,Boa Viagem,Furto de veículo,4,SSP-BA
+2026,2927408,Salvador,Boa Viagem,Roubo de veículo,2,SSP-BA
+2026,2927408,Salvador,Boa Vista de Brotas,Feminicídio,1,SSP-BA
+2026,2927408,Salvador,Boa Vista de Brotas,Furto de veículo,1,SSP-BA
+2026,2927408,Salvador,Boa Vista de Brotas,Homicídio doloso,3,SSP-BA
+2026,2927408,Salvador,Boa Vista de Sao Caetano,Furto de veículo,7,SSP-BA
+2026,2927408,Salvador,Boa Vista de Sao Caetano,Homicídio doloso,4,SSP-BA
+2026,2927408,Salvador,Boa Vista de Sao Caetano,Morte por intervenção policial,5,SSP-BA
+2026,2927408,Salvador,Boa Vista de Sao Caetano,Roubo de veículo,4,SSP-BA
+2026,2927408,Salvador,Boca da Mata,Furto de veículo,10,SSP-BA
+2026,2927408,Salvador,Boca da Mata,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Boca da Mata,Morte por intervenção policial,2,SSP-BA
+2026,2927408,Salvador,Boca da Mata,Roubo de veículo,11,SSP-BA
+2026,2927408,Salvador,Boca do Rio,Furto de veículo,43,SSP-BA
+2026,2927408,Salvador,Boca do Rio,Homicídio doloso,7,SSP-BA
+2026,2927408,Salvador,Boca do Rio,Lesão corporal seguida de morte,1,SSP-BA
+2026,2927408,Salvador,Boca do Rio,Morte por intervenção policial,13,SSP-BA
+2026,2927408,Salvador,Boca do Rio,Roubo de veículo,34,SSP-BA
+2026,2927408,Salvador,Bom Jua,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Bom Jua,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Bom Jua,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Bom Jua,Roubo de veículo,15,SSP-BA
+2026,2927408,Salvador,Bonfim,Furto de veículo,11,SSP-BA
+2026,2927408,Salvador,Bonfim,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Brotas,Furto de veículo,56,SSP-BA
+2026,2927408,Salvador,Brotas,Homicídio doloso,3,SSP-BA
+2026,2927408,Salvador,Brotas,Morte por intervenção policial,3,SSP-BA
+2026,2927408,Salvador,Brotas,Roubo de veículo,23,SSP-BA
+2026,2927408,Salvador,Brotas,Roubo seguido de morte (latrocínio),1,SSP-BA
+2026,2927408,Salvador,Cabula,Furto de veículo,28,SSP-BA
+2026,2927408,Salvador,Cabula,Homicídio doloso,3,SSP-BA
+2026,2927408,Salvador,Cabula,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Cabula,Roubo de veículo,40,SSP-BA
+2026,2927408,Salvador,Cabula VI,Furto de veículo,14,SSP-BA
+2026,2927408,Salvador,Cabula VI,Roubo de veículo,6,SSP-BA
+2026,2927408,Salvador,Caixa D'Agua,Furto de veículo,4,SSP-BA
+2026,2927408,Salvador,Caixa D'Agua,Roubo de veículo,6,SSP-BA
+2026,2927408,Salvador,Caixa D´Agua,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Cajazeiras II,Homicídio doloso,4,SSP-BA
+2026,2927408,Salvador,Cajazeiras II,Roubo de veículo,13,SSP-BA
+2026,2927408,Salvador,Cajazeiras IV,Homicídio doloso,3,SSP-BA
+2026,2927408,Salvador,Cajazeiras IV,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Cajazeiras IV,Roubo de veículo,7,SSP-BA
+2026,2927408,Salvador,Cajazeiras V,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Cajazeiras V,Homicídio doloso,4,SSP-BA
+2026,2927408,Salvador,Cajazeiras V,Morte por intervenção policial,15,SSP-BA
+2026,2927408,Salvador,Cajazeiras V,Roubo de veículo,4,SSP-BA
+2026,2927408,Salvador,Cajazeiras VI,Furto de veículo,4,SSP-BA
+2026,2927408,Salvador,Cajazeiras VI,Homicídio doloso,3,SSP-BA
+2026,2927408,Salvador,Cajazeiras VI,Roubo de veículo,2,SSP-BA
+2026,2927408,Salvador,Cajazeiras VII,Furto de veículo,2,SSP-BA
+2026,2927408,Salvador,Cajazeiras VII,Roubo de veículo,2,SSP-BA
+2026,2927408,Salvador,Cajazeiras VIII,Furto de veículo,4,SSP-BA
+2026,2927408,Salvador,Cajazeiras VIII,Homicídio doloso,4,SSP-BA
+2026,2927408,Salvador,Cajazeiras VIII,Morte por intervenção policial,6,SSP-BA
+2026,2927408,Salvador,Cajazeiras VIII,Roubo de veículo,13,SSP-BA
+2026,2927408,Salvador,Cajazeiras X,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Cajazeiras X,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Cajazeiras X,Roubo de veículo,10,SSP-BA
+2026,2927408,Salvador,Cajazeiras XI,Furto de veículo,7,SSP-BA
+2026,2927408,Salvador,Cajazeiras XI,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Cajazeiras XI,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Cajazeiras XI,Roubo de veículo,9,SSP-BA
+2026,2927408,Salvador,Calabar,Furto de veículo,1,SSP-BA
+2026,2927408,Salvador,Calabar,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Calabetao,Furto de veículo,5,SSP-BA
+2026,2927408,Salvador,Calabetao,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Calabetao,Roubo de veículo,2,SSP-BA
+2026,2927408,Salvador,Calcada,Furto de veículo,7,SSP-BA
+2026,2927408,Salvador,Calcada,Homicídio doloso,6,SSP-BA
+2026,2927408,Salvador,Calcada,Roubo de veículo,19,SSP-BA
+2026,2927408,Salvador,Caminho das Arvores,Furto de veículo,102,SSP-BA
+2026,2927408,Salvador,Caminho das Arvores,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Caminho das Arvores,Roubo de veículo,10,SSP-BA
+2026,2927408,Salvador,Caminho de Areia,Furto de veículo,8,SSP-BA
+2026,2927408,Salvador,Caminho de Areia,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Caminho de Areia,Roubo de veículo,3,SSP-BA
+2026,2927408,Salvador,Campinas de Piraja,Furto de veículo,10,SSP-BA
+2026,2927408,Salvador,Campinas de Piraja,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Campinas de Piraja,Roubo de veículo,34,SSP-BA
+2026,2927408,Salvador,Canabrava,Furto de veículo,12,SSP-BA
+2026,2927408,Salvador,Canabrava,Homicídio doloso,3,SSP-BA
+2026,2927408,Salvador,Canabrava,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Canabrava,Roubo de veículo,15,SSP-BA
+2026,2927408,Salvador,Candeal,Furto de veículo,8,SSP-BA
+2026,2927408,Salvador,Candeal,Roubo de veículo,3,SSP-BA
+2026,2927408,Salvador,Canela,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Canela,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Capelinha,Homicídio doloso,4,SSP-BA
+2026,2927408,Salvador,Capelinha,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Capelinha,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Cassange,Furto de veículo,5,SSP-BA
+2026,2927408,Salvador,Cassange,Homicídio doloso,5,SSP-BA
+2026,2927408,Salvador,Cassange,Roubo de veículo,43,SSP-BA
+2026,2927408,Salvador,Castelo Branco,Furto de veículo,11,SSP-BA
+2026,2927408,Salvador,Castelo Branco,Homicídio doloso,17,SSP-BA
+2026,2927408,Salvador,Castelo Branco,Morte por intervenção policial,5,SSP-BA
+2026,2927408,Salvador,Castelo Branco,Roubo de veículo,25,SSP-BA
+2026,2927408,Salvador,Centro,Furto de veículo,18,SSP-BA
+2026,2927408,Salvador,Centro,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Centro,Morte por intervenção policial,3,SSP-BA
+2026,2927408,Salvador,Centro,Roubo de veículo,4,SSP-BA
+2026,2927408,Salvador,Centro Administrativo da Bahia,Furto de veículo,1,SSP-BA
+2026,2927408,Salvador,Centro Administrativo da Bahia,Roubo de veículo,3,SSP-BA
+2026,2927408,Salvador,Centro Historico,Lesão corporal seguida de morte,1,SSP-BA
+2026,2927408,Salvador,Chame Chame,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Chapada do Rio Vermelho,Furto de veículo,1,SSP-BA
+2026,2927408,Salvador,Chapada do Rio Vermelho,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Chapada do Rio Vermelho,Morte por intervenção policial,3,SSP-BA
+2026,2927408,Salvador,Cidade Nova,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Cidade Nova,Homicídio doloso,6,SSP-BA
+2026,2927408,Salvador,Cidade Nova,Roubo de veículo,2,SSP-BA
+2026,2927408,Salvador,Colinas de Periperi,Furto de veículo,1,SSP-BA
+2026,2927408,Salvador,Colinas de Periperi,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Comercio,Furto de veículo,13,SSP-BA
+2026,2927408,Salvador,Comercio,Homicídio doloso,9,SSP-BA
+2026,2927408,Salvador,Comercio,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Comercio,Roubo de veículo,13,SSP-BA
+2026,2927408,Salvador,Cosme de Farias,Furto de veículo,9,SSP-BA
+2026,2927408,Salvador,Cosme de Farias,Homicídio doloso,5,SSP-BA
+2026,2927408,Salvador,Cosme de Farias,Morte por intervenção policial,13,SSP-BA
+2026,2927408,Salvador,Cosme de Farias,Roubo de veículo,7,SSP-BA
+2026,2927408,Salvador,Costa Azul,Furto de veículo,9,SSP-BA
+2026,2927408,Salvador,Costa Azul,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Costa Azul,Morte por intervenção policial,4,SSP-BA
+2026,2927408,Salvador,Costa Azul,Roubo de veículo,8,SSP-BA
+2026,2927408,Salvador,Coutos,Feminicídio,1,SSP-BA
+2026,2927408,Salvador,Coutos,Furto de veículo,9,SSP-BA
+2026,2927408,Salvador,Coutos,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Coutos,Roubo de veículo,6,SSP-BA
+2026,2927408,Salvador,Coutos,Roubo seguido de morte (latrocínio),1,SSP-BA
+2026,2927408,Salvador,Curuzu,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Curuzu,Roubo de veículo,8,SSP-BA
+2026,2927408,Salvador,Dois de Julho,Furto de veículo,4,SSP-BA
+2026,2927408,Salvador,Dois de Julho,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Dois de Julho,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Dom Avelar,Furto de veículo,4,SSP-BA
+2026,2927408,Salvador,Dom Avelar,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Dom Avelar,Morte por intervenção policial,9,SSP-BA
+2026,2927408,Salvador,Dom Avelar,Roubo de veículo,6,SSP-BA
+2026,2927408,Salvador,Doron,Feminicídio,1,SSP-BA
+2026,2927408,Salvador,Doron,Furto de veículo,5,SSP-BA
+2026,2927408,Salvador,Doron,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Engenho Velho da Federacao,Feminicídio,1,SSP-BA
+2026,2927408,Salvador,Engenho Velho da Federacao,Furto de veículo,9,SSP-BA
+2026,2927408,Salvador,Engenho Velho da Federacao,Homicídio doloso,5,SSP-BA
+2026,2927408,Salvador,Engenho Velho da Federacao,Morte por intervenção policial,9,SSP-BA
+2026,2927408,Salvador,Engenho Velho de Brotas,Furto de veículo,11,SSP-BA
+2026,2927408,Salvador,Engenho Velho de Brotas,Homicídio doloso,6,SSP-BA
+2026,2927408,Salvador,Engenho Velho de Brotas,Morte por intervenção policial,9,SSP-BA
+2026,2927408,Salvador,Engenho Velho de Brotas,Roubo de veículo,2,SSP-BA
+2026,2927408,Salvador,Engomadeira,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Engomadeira,Morte por intervenção policial,5,SSP-BA
+2026,2927408,Salvador,Engomadeira,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Fazenda Couto,Furto de veículo,4,SSP-BA
+2026,2927408,Salvador,Fazenda Couto,Roubo de veículo,21,SSP-BA
+2026,2927408,Salvador,Fazenda Coutos,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Fazenda Coutos,Morte por intervenção policial,2,SSP-BA
+2026,2927408,Salvador,Fazenda Grande I,Furto de veículo,1,SSP-BA
+2026,2927408,Salvador,Fazenda Grande I,Homicídio doloso,5,SSP-BA
+2026,2927408,Salvador,Fazenda Grande I,Morte por intervenção policial,2,SSP-BA
+2026,2927408,Salvador,Fazenda Grande I,Roubo de veículo,5,SSP-BA
+2026,2927408,Salvador,Fazenda Grande II,Furto de veículo,9,SSP-BA
+2026,2927408,Salvador,Fazenda Grande II,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Fazenda Grande II,Lesão corporal seguida de morte,1,SSP-BA
+2026,2927408,Salvador,Fazenda Grande II,Roubo de veículo,11,SSP-BA
+2026,2927408,Salvador,Fazenda Grande III,Homicídio doloso,7,SSP-BA
+2026,2927408,Salvador,Fazenda Grande III,Roubo de veículo,11,SSP-BA
+2026,2927408,Salvador,Fazenda Grande IV,Furto de veículo,2,SSP-BA
+2026,2927408,Salvador,Fazenda Grande IV,Homicídio doloso,5,SSP-BA
+2026,2927408,Salvador,Fazenda Grande IV,Roubo de veículo,15,SSP-BA
+2026,2927408,Salvador,Fazenda Grande do Retiro,Furto de veículo,20,SSP-BA
+2026,2927408,Salvador,Fazenda Grande do Retiro,Homicídio doloso,4,SSP-BA
+2026,2927408,Salvador,Fazenda Grande do Retiro,Lesão corporal seguida de morte,1,SSP-BA
+2026,2927408,Salvador,Fazenda Grande do Retiro,Morte por intervenção policial,2,SSP-BA
+2026,2927408,Salvador,Fazenda Grande do Retiro,Roubo de veículo,22,SSP-BA
+2026,2927408,Salvador,Federacao,Feminicídio,2,SSP-BA
+2026,2927408,Salvador,Federacao,Furto de veículo,21,SSP-BA
+2026,2927408,Salvador,Federacao,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Federacao,Morte por intervenção policial,2,SSP-BA
+2026,2927408,Salvador,Federacao,Roubo de veículo,5,SSP-BA
+2026,2927408,Salvador,Garcia,Furto de veículo,8,SSP-BA
+2026,2927408,Salvador,Garcia,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Graca,Furto de veículo,5,SSP-BA
+2026,2927408,Salvador,Graca,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Graca,Roubo de veículo,4,SSP-BA
+2026,2927408,Salvador,Granjas Rurais Presidente Vargas,Feminicídio,1,SSP-BA
+2026,2927408,Salvador,Granjas Rurais Presidente Vargas,Furto de veículo,6,SSP-BA
+2026,2927408,Salvador,Granjas Rurais Presidente Vargas,Homicídio doloso,4,SSP-BA
+2026,2927408,Salvador,Granjas Rurais Presidente Vargas,Roubo de veículo,17,SSP-BA
+2026,2927408,Salvador,Horto Florestal,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Horto Florestal,Roubo de veículo,3,SSP-BA
+2026,2927408,Salvador,IAPI,Feminicídio,1,SSP-BA
+2026,2927408,Salvador,IAPI,Furto de veículo,22,SSP-BA
+2026,2927408,Salvador,IAPI,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,IAPI,Roubo de veículo,21,SSP-BA
+2026,2927408,Salvador,Ilha Amarela,Furto de veículo,5,SSP-BA
+2026,2927408,Salvador,Ilha Amarela,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Ilha Amarela,Morte por intervenção policial,3,SSP-BA
+2026,2927408,Salvador,Ilha Amarela,Roubo de veículo,2,SSP-BA
+2026,2927408,Salvador,Imbui,Furto de veículo,28,SSP-BA
+2026,2927408,Salvador,Imbui,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Imbui,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Imbui,Roubo de veículo,19,SSP-BA
+2026,2927408,Salvador,Imbui,Roubo seguido de morte (latrocínio),1,SSP-BA
+2026,2927408,Salvador,Itacaranha,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Itacaranha,Homicídio doloso,4,SSP-BA
+2026,2927408,Salvador,Itacaranha,Roubo de veículo,3,SSP-BA
+2026,2927408,Salvador,Itaigara,Furto de veículo,8,SSP-BA
+2026,2927408,Salvador,Itaigara,Roubo de veículo,9,SSP-BA
+2026,2927408,Salvador,Itapua,Furto de veículo,71,SSP-BA
+2026,2927408,Salvador,Itapua,Homicídio doloso,11,SSP-BA
+2026,2927408,Salvador,Itapua,Morte por intervenção policial,4,SSP-BA
+2026,2927408,Salvador,Itapua,Roubo de veículo,53,SSP-BA
+2026,2927408,Salvador,Itapua,Roubo seguido de morte (latrocínio),3,SSP-BA
+2026,2927408,Salvador,Jaguaripe I,Furto de veículo,9,SSP-BA
+2026,2927408,Salvador,Jaguaripe I,Roubo de veículo,3,SSP-BA
+2026,2927408,Salvador,Jardim Cajazeiras,Furto de veículo,8,SSP-BA
+2026,2927408,Salvador,Jardim Cajazeiras,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Jardim Cajazeiras,Roubo de veículo,4,SSP-BA
+2026,2927408,Salvador,Jardim Nova Esperanca,Furto de veículo,5,SSP-BA
+2026,2927408,Salvador,Jardim Nova Esperanca,Homicídio doloso,4,SSP-BA
+2026,2927408,Salvador,Jardim Nova Esperanca,Morte por intervenção policial,2,SSP-BA
+2026,2927408,Salvador,Jardim Nova Esperanca,Roubo de veículo,12,SSP-BA
+2026,2927408,Salvador,Jardim Santo Inacio,Homicídio doloso,3,SSP-BA
+2026,2927408,Salvador,Jardim Santo Inacio,Morte por intervenção policial,3,SSP-BA
+2026,2927408,Salvador,Jardim Santo Inacio,Roubo de veículo,3,SSP-BA
+2026,2927408,Salvador,Jardim das Margaridas,Furto de veículo,13,SSP-BA
+2026,2927408,Salvador,Jardim das Margaridas,Morte por intervenção policial,2,SSP-BA
+2026,2927408,Salvador,Jardim das Margaridas,Roubo de veículo,36,SSP-BA
+2026,2927408,Salvador,Lapinha,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Lapinha,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Lapinha,Roubo de veículo,3,SSP-BA
+2026,2927408,Salvador,Liberdade,Furto de veículo,20,SSP-BA
+2026,2927408,Salvador,Liberdade,Homicídio doloso,9,SSP-BA
+2026,2927408,Salvador,Liberdade,Lesão corporal seguida de morte,1,SSP-BA
+2026,2927408,Salvador,Liberdade,Morte por intervenção policial,3,SSP-BA
+2026,2927408,Salvador,Liberdade,Roubo de veículo,37,SSP-BA
+2026,2927408,Salvador,Lobato,Furto de veículo,11,SSP-BA
+2026,2927408,Salvador,Lobato,Homicídio doloso,15,SSP-BA
+2026,2927408,Salvador,Lobato,Morte por intervenção policial,6,SSP-BA
+2026,2927408,Salvador,Lobato,Roubo de veículo,38,SSP-BA
+2026,2927408,Salvador,Luiz Anselmo,Furto de veículo,8,SSP-BA
+2026,2927408,Salvador,Luiz Anselmo,Roubo de veículo,6,SSP-BA
+2026,2927408,Salvador,Macaubas,Furto de veículo,2,SSP-BA
+2026,2927408,Salvador,Macaubas,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Macaubas,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Marechal Rondon,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Marechal Rondon,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Marechal Rondon,Morte por intervenção policial,4,SSP-BA
+2026,2927408,Salvador,Marechal Rondon,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Mares,Furto de veículo,4,SSP-BA
+2026,2927408,Salvador,Mares,Roubo de veículo,5,SSP-BA
+2026,2927408,Salvador,Massaranduba,Furto de veículo,7,SSP-BA
+2026,2927408,Salvador,Massaranduba,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Massaranduba,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Mata Escura,Furto de veículo,13,SSP-BA
+2026,2927408,Salvador,Mata Escura,Homicídio doloso,3,SSP-BA
+2026,2927408,Salvador,Mata Escura,Morte por intervenção policial,9,SSP-BA
+2026,2927408,Salvador,Mata Escura,Roubo de veículo,11,SSP-BA
+2026,2927408,Salvador,Matatu,Feminicídio,1,SSP-BA
+2026,2927408,Salvador,Matatu,Furto de veículo,11,SSP-BA
+2026,2927408,Salvador,Matatu,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Matatu,Roubo de veículo,3,SSP-BA
+2026,2927408,Salvador,Matatu,Roubo seguido de morte (latrocínio),1,SSP-BA
+2026,2927408,Salvador,Mirantes do Periperi,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Monte Serrat,Furto de veículo,5,SSP-BA
+2026,2927408,Salvador,Monte Serrat,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Moradas da Lagoa,Feminicídio,1,SSP-BA
+2026,2927408,Salvador,Moradas da Lagoa,Furto de veículo,2,SSP-BA
+2026,2927408,Salvador,Moradas da Lagoa,Morte por intervenção policial,4,SSP-BA
+2026,2927408,Salvador,Moradas da Lagoa,Roubo de veículo,2,SSP-BA
+2026,2927408,Salvador,Mussurunga,Furto de veículo,20,SSP-BA
+2026,2927408,Salvador,Mussurunga,Homicídio doloso,3,SSP-BA
+2026,2927408,Salvador,Mussurunga,Morte por intervenção policial,3,SSP-BA
+2026,2927408,Salvador,Mussurunga,Roubo de veículo,17,SSP-BA
+2026,2927408,Salvador,Narandiba,Furto de veículo,15,SSP-BA
+2026,2927408,Salvador,Narandiba,Homicídio doloso,15,SSP-BA
+2026,2927408,Salvador,Narandiba,Lesão corporal seguida de morte,1,SSP-BA
+2026,2927408,Salvador,Narandiba,Roubo de veículo,6,SSP-BA
+2026,2927408,Salvador,Nazare,Furto de veículo,37,SSP-BA
+2026,2927408,Salvador,Nazare,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Nazare,Lesão corporal seguida de morte,1,SSP-BA
+2026,2927408,Salvador,Nazare,Roubo de veículo,5,SSP-BA
+2026,2927408,Salvador,Nordeste de Amaralina,Furto de veículo,6,SSP-BA
+2026,2927408,Salvador,Nordeste de Amaralina,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Nordeste de Amaralina,Morte por intervenção policial,12,SSP-BA
+2026,2927408,Salvador,Nova Brasilia,Furto de veículo,15,SSP-BA
+2026,2927408,Salvador,Nova Brasilia,Homicídio doloso,3,SSP-BA
+2026,2927408,Salvador,Nova Brasilia,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Nova Brasilia,Roubo de veículo,15,SSP-BA
+2026,2927408,Salvador,Nova Constituinte,Furto de veículo,1,SSP-BA
+2026,2927408,Salvador,Nova Constituinte,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Nova Esperanca,Furto de veículo,2,SSP-BA
+2026,2927408,Salvador,Nova Esperanca,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Nova Esperanca,Morte por intervenção policial,9,SSP-BA
+2026,2927408,Salvador,Nova Esperanca,Roubo de veículo,3,SSP-BA
+2026,2927408,Salvador,Nova Sussuarana,Furto de veículo,6,SSP-BA
+2026,2927408,Salvador,Nova Sussuarana,Morte por intervenção policial,2,SSP-BA
+2026,2927408,Salvador,Nova Sussuarana,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Novo Horizonte,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Novo Horizonte,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Novo Marotinho,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Novo Marotinho,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Novo Marotinho,Roubo de veículo,4,SSP-BA
+2026,2927408,Salvador,Ondina,Furto de veículo,14,SSP-BA
+2026,2927408,Salvador,Ondina,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Ondina,Morte por intervenção policial,3,SSP-BA
+2026,2927408,Salvador,Ondina,Roubo de veículo,2,SSP-BA
+2026,2927408,Salvador,Palestina,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Palestina,Roubo de veículo,8,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Bairro da Paz,Furto de veículo,12,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Bairro da Paz,Roubo de veículo,3,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Canabrava,Furto de veículo,1,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Canabrava,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Centro Administrativo da Bahia,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Centro Administrativo da Bahia,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Imbui,Furto de veículo,1,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Imbui,Roubo de veículo,5,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Itapua,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Itapua,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Mussurunga,Furto de veículo,7,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Mussurunga,Roubo de veículo,4,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Patamares,Furto de veículo,4,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Patamares,Roubo de veículo,2,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Pernambues,Furto de veículo,2,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Pernambues,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Piata,Furto de veículo,6,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Piata,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Pituacu,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Pituacu,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Sao Cristovao,Furto de veículo,14,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Sao Cristovao,Roubo de veículo,7,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Sao Rafael,Roubo de veículo,3,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Stiep,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Trobogy,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Paralela Trecho Trobogy,Roubo de veículo,2,SSP-BA
+2026,2927408,Salvador,Paripe,Furto de veículo,20,SSP-BA
+2026,2927408,Salvador,Paripe,Homicídio doloso,15,SSP-BA
+2026,2927408,Salvador,Paripe,Lesão corporal seguida de morte,1,SSP-BA
+2026,2927408,Salvador,Paripe,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Paripe,Roubo de veículo,30,SSP-BA
+2026,2927408,Salvador,Patamares,Furto de veículo,17,SSP-BA
+2026,2927408,Salvador,Patamares,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Patamares,Roubo de veículo,10,SSP-BA
+2026,2927408,Salvador,Pau Miudo,Feminicídio,1,SSP-BA
+2026,2927408,Salvador,Pau Miudo,Furto de veículo,8,SSP-BA
+2026,2927408,Salvador,Pau Miudo,Homicídio doloso,6,SSP-BA
+2026,2927408,Salvador,Pau Miudo,Morte por intervenção policial,3,SSP-BA
+2026,2927408,Salvador,Pau Miudo,Roubo de veículo,13,SSP-BA
+2026,2927408,Salvador,Pau da Lima,Furto de veículo,18,SSP-BA
+2026,2927408,Salvador,Pau da Lima,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Pau da Lima,Morte por intervenção policial,3,SSP-BA
+2026,2927408,Salvador,Pau da Lima,Roubo de veículo,22,SSP-BA
+2026,2927408,Salvador,Periperi,Furto de veículo,19,SSP-BA
+2026,2927408,Salvador,Periperi,Homicídio doloso,19,SSP-BA
+2026,2927408,Salvador,Periperi,Morte por intervenção policial,3,SSP-BA
+2026,2927408,Salvador,Periperi,Roubo de veículo,31,SSP-BA
+2026,2927408,Salvador,Pernambues,Feminicídio,1,SSP-BA
+2026,2927408,Salvador,Pernambues,Furto de veículo,24,SSP-BA
+2026,2927408,Salvador,Pernambues,Homicídio doloso,8,SSP-BA
+2026,2927408,Salvador,Pernambues,Morte por intervenção policial,3,SSP-BA
+2026,2927408,Salvador,Pernambues,Roubo de veículo,31,SSP-BA
+2026,2927408,Salvador,Pero Vaz,Feminicídio,1,SSP-BA
+2026,2927408,Salvador,Pero Vaz,Furto de veículo,8,SSP-BA
+2026,2927408,Salvador,Pero Vaz,Homicídio doloso,7,SSP-BA
+2026,2927408,Salvador,Pero Vaz,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Pero Vaz,Roubo de veículo,8,SSP-BA
+2026,2927408,Salvador,Piata,Furto de veículo,37,SSP-BA
+2026,2927408,Salvador,Piata,Roubo de veículo,22,SSP-BA
+2026,2927408,Salvador,Piraja,Furto de veículo,16,SSP-BA
+2026,2927408,Salvador,Piraja,Homicídio doloso,10,SSP-BA
+2026,2927408,Salvador,Piraja,Morte por intervenção policial,13,SSP-BA
+2026,2927408,Salvador,Piraja,Roubo de veículo,42,SSP-BA
+2026,2927408,Salvador,Pituacu,Furto de veículo,19,SSP-BA
+2026,2927408,Salvador,Pituacu,Homicídio doloso,3,SSP-BA
+2026,2927408,Salvador,Pituacu,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Pituacu,Roubo de veículo,16,SSP-BA
+2026,2927408,Salvador,Pituba,Furto de veículo,38,SSP-BA
+2026,2927408,Salvador,Pituba,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Pituba,Morte por intervenção policial,2,SSP-BA
+2026,2927408,Salvador,Pituba,Roubo de veículo,18,SSP-BA
+2026,2927408,Salvador,Pituba,Roubo seguido de morte (latrocínio),1,SSP-BA
+2026,2927408,Salvador,Plataforma,Furto de veículo,8,SSP-BA
+2026,2927408,Salvador,Plataforma,Homicídio doloso,7,SSP-BA
+2026,2927408,Salvador,Plataforma,Morte por intervenção policial,7,SSP-BA
+2026,2927408,Salvador,Plataforma,Roubo de veículo,5,SSP-BA
+2026,2927408,Salvador,Porto Seco Piraja,Furto de veículo,6,SSP-BA
+2026,2927408,Salvador,Porto Seco Piraja,Roubo de veículo,11,SSP-BA
+2026,2927408,Salvador,Praia Grande,Furto de veículo,6,SSP-BA
+2026,2927408,Salvador,Praia Grande,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Praia Grande,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Praia Grande,Roubo de veículo,3,SSP-BA
+2026,2927408,Salvador,Resgate,Furto de veículo,6,SSP-BA
+2026,2927408,Salvador,Resgate,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Resgate,Roubo de veículo,2,SSP-BA
+2026,2927408,Salvador,Retiro,Furto de veículo,11,SSP-BA
+2026,2927408,Salvador,Retiro,Homicídio doloso,5,SSP-BA
+2026,2927408,Salvador,Retiro,Roubo de veículo,20,SSP-BA
+2026,2927408,Salvador,Ribeira,Furto de veículo,12,SSP-BA
+2026,2927408,Salvador,Ribeira,Homicídio doloso,5,SSP-BA
+2026,2927408,Salvador,Ribeira,Roubo de veículo,5,SSP-BA
+2026,2927408,Salvador,Rio Sena,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Rio Sena,Morte por intervenção policial,3,SSP-BA
+2026,2927408,Salvador,Rio Sena,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Rio Vermelho,Furto de veículo,17,SSP-BA
+2026,2927408,Salvador,Rio Vermelho,Homicídio doloso,3,SSP-BA
+2026,2927408,Salvador,Rio Vermelho,Roubo de veículo,13,SSP-BA
+2026,2927408,Salvador,Roma,Furto de veículo,8,SSP-BA
+2026,2927408,Salvador,Roma,Roubo de veículo,4,SSP-BA
+2026,2927408,Salvador,Saboeiro,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Saboeiro,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Saboeiro,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Santa Cruz,Furto de veículo,2,SSP-BA
+2026,2927408,Salvador,Santa Cruz,Homicídio doloso,3,SSP-BA
+2026,2927408,Salvador,Santa Cruz,Morte por intervenção policial,23,SSP-BA
+2026,2927408,Salvador,Santa Cruz,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Santa Luzia,Homicídio doloso,3,SSP-BA
+2026,2927408,Salvador,Santa Luzia,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Santa Monica,Furto de veículo,1,SSP-BA
+2026,2927408,Salvador,Santa Monica,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Santa Monica,Morte por intervenção policial,2,SSP-BA
+2026,2927408,Salvador,Santa Monica,Roubo de veículo,7,SSP-BA
+2026,2927408,Salvador,Santo Agostinho,Furto de veículo,2,SSP-BA
+2026,2927408,Salvador,Santo Antonio,Furto de veículo,2,SSP-BA
+2026,2927408,Salvador,Sao Caetano,Furto de veículo,21,SSP-BA
+2026,2927408,Salvador,Sao Caetano,Homicídio doloso,4,SSP-BA
+2026,2927408,Salvador,Sao Caetano,Morte por intervenção policial,6,SSP-BA
+2026,2927408,Salvador,Sao Caetano,Roubo de veículo,36,SSP-BA
+2026,2927408,Salvador,Sao Cristovao,Furto de veículo,62,SSP-BA
+2026,2927408,Salvador,Sao Cristovao,Homicídio doloso,18,SSP-BA
+2026,2927408,Salvador,Sao Cristovao,Morte por intervenção policial,10,SSP-BA
+2026,2927408,Salvador,Sao Cristovao,Roubo de veículo,64,SSP-BA
+2026,2927408,Salvador,Sao Goncalo,Furto de veículo,4,SSP-BA
+2026,2927408,Salvador,Sao Goncalo,Homicídio doloso,4,SSP-BA
+2026,2927408,Salvador,Sao Goncalo,Morte por intervenção policial,6,SSP-BA
+2026,2927408,Salvador,Sao Goncalo,Roubo de veículo,11,SSP-BA
+2026,2927408,Salvador,Sao Joao do Cabrito,Furto de veículo,1,SSP-BA
+2026,2927408,Salvador,Sao Joao do Cabrito,Homicídio doloso,11,SSP-BA
+2026,2927408,Salvador,Sao Joao do Cabrito,Morte por intervenção policial,2,SSP-BA
+2026,2927408,Salvador,Sao Joao do Cabrito,Roubo de veículo,7,SSP-BA
+2026,2927408,Salvador,Sao Marcos,Furto de veículo,31,SSP-BA
+2026,2927408,Salvador,Sao Marcos,Homicídio doloso,4,SSP-BA
+2026,2927408,Salvador,Sao Marcos,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Sao Marcos,Roubo de veículo,20,SSP-BA
+2026,2927408,Salvador,Sao Rafael,Furto de veículo,21,SSP-BA
+2026,2927408,Salvador,Sao Rafael,Homicídio doloso,4,SSP-BA
+2026,2927408,Salvador,Sao Rafael,Morte por intervenção policial,4,SSP-BA
+2026,2927408,Salvador,Sao Rafael,Roubo de veículo,14,SSP-BA
+2026,2927408,Salvador,Sao Tome,Furto de veículo,4,SSP-BA
+2026,2927408,Salvador,Sao Tome,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Sao Tome,Roubo de veículo,13,SSP-BA
+2026,2927408,Salvador,Saramandaia,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Saramandaia,Morte por intervenção policial,5,SSP-BA
+2026,2927408,Salvador,Saude,Furto de veículo,3,SSP-BA
+2026,2927408,Salvador,Sete de Abril,Furto de veículo,25,SSP-BA
+2026,2927408,Salvador,Sete de Abril,Homicídio doloso,6,SSP-BA
+2026,2927408,Salvador,Sete de Abril,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Sete de Abril,Roubo de veículo,11,SSP-BA
+2026,2927408,Salvador,Stela Maris,Furto de veículo,14,SSP-BA
+2026,2927408,Salvador,Stela Maris,Roubo de veículo,43,SSP-BA
+2026,2927408,Salvador,Stella Maris,Homicídio doloso,3,SSP-BA
+2026,2927408,Salvador,Stiep,Furto de veículo,8,SSP-BA
+2026,2927408,Salvador,Stiep,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Stiep,Roubo de veículo,4,SSP-BA
+2026,2927408,Salvador,Sussuarana,Furto de veículo,25,SSP-BA
+2026,2927408,Salvador,Sussuarana,Homicídio doloso,11,SSP-BA
+2026,2927408,Salvador,Sussuarana,Morte por intervenção policial,3,SSP-BA
+2026,2927408,Salvador,Sussuarana,Roubo de veículo,41,SSP-BA
+2026,2927408,Salvador,Tororo,Furto de veículo,6,SSP-BA
+2026,2927408,Salvador,Tororo,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Tororo,Roubo de veículo,4,SSP-BA
+2026,2927408,Salvador,Trobogy,Furto de veículo,11,SSP-BA
+2026,2927408,Salvador,Trobogy,Homicídio doloso,5,SSP-BA
+2026,2927408,Salvador,Trobogy,Morte por intervenção policial,1,SSP-BA
+2026,2927408,Salvador,Trobogy,Roubo de veículo,9,SSP-BA
+2026,2927408,Salvador,Uruguai,Furto de veículo,25,SSP-BA
+2026,2927408,Salvador,Uruguai,Homicídio doloso,3,SSP-BA
+2026,2927408,Salvador,Uruguai,Lesão corporal seguida de morte,1,SSP-BA
+2026,2927408,Salvador,Uruguai,Morte por intervenção policial,2,SSP-BA
+2026,2927408,Salvador,Uruguai,Roubo de veículo,19,SSP-BA
+2026,2927408,Salvador,Vale das Pedrinhas,Furto de veículo,2,SSP-BA
+2026,2927408,Salvador,Vale das Pedrinhas,Homicídio doloso,3,SSP-BA
+2026,2927408,Salvador,Vale das Pedrinhas,Morte por intervenção policial,3,SSP-BA
+2026,2927408,Salvador,Vale dos Lagos,Furto de veículo,4,SSP-BA
+2026,2927408,Salvador,Vale dos Lagos,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Vale dos Lagos,Roubo de veículo,3,SSP-BA
+2026,2927408,Salvador,Valeria,Furto de veículo,11,SSP-BA
+2026,2927408,Salvador,Valeria,Homicídio doloso,10,SSP-BA
+2026,2927408,Salvador,Valeria,Morte por intervenção policial,8,SSP-BA
+2026,2927408,Salvador,Valeria,Roubo de veículo,51,SSP-BA
+2026,2927408,Salvador,Vila Canaria,Furto de veículo,6,SSP-BA
+2026,2927408,Salvador,Vila Canaria,Homicídio doloso,2,SSP-BA
+2026,2927408,Salvador,Vila Canaria,Lesão corporal seguida de morte,1,SSP-BA
+2026,2927408,Salvador,Vila Canaria,Morte por intervenção policial,3,SSP-BA
+2026,2927408,Salvador,Vila Canaria,Roubo de veículo,3,SSP-BA
+2026,2927408,Salvador,Vila Laura,Furto de veículo,13,SSP-BA
+2026,2927408,Salvador,Vila Laura,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Vila Laura,Roubo de veículo,10,SSP-BA
+2026,2927408,Salvador,Vila Ruy Barbosa/Jadim Cruzeiro,Homicídio doloso,1,SSP-BA
+2026,2927408,Salvador,Vila Ruy Barbosa/Jardim Cruzeiro,Furto de veículo,4,SSP-BA
+2026,2927408,Salvador,Vila Ruy Barbosa/Jardim Cruzeiro,Roubo de veículo,1,SSP-BA
+2026,2927408,Salvador,Vista Alegre,Furto de veículo,2,SSP-BA
+2026,2927408,Salvador,Vista Alegre,Roubo de veículo,12,SSP-BA
+2026,2927408,Salvador,Vitoria,Roubo de veículo,1,SSP-BA
+2026,2927606,Santa Brígida,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2927507,Santa Bárbara,Areal,Roubo de veículo,1,SSP-BA
+2026,2927507,Santa Bárbara,Centro,Furto de veículo,1,SSP-BA
+2026,2927507,Santa Bárbara,Centro,Roubo de veículo,1,SSP-BA
+2026,2927507,Santa Bárbara,Matadouro,Furto de veículo,1,SSP-BA
+2026,2927507,Santa Bárbara,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2927705,Santa Cruz Cabrália,Aldeia Santa Maria,Furto de veículo,1,SSP-BA
+2026,2927705,Santa Cruz Cabrália,Cabralia,Furto de veículo,1,SSP-BA
+2026,2927705,Santa Cruz Cabrália,Campinho,Furto de veículo,1,SSP-BA
+2026,2927705,Santa Cruz Cabrália,Campo Verde,Furto de veículo,1,SSP-BA
+2026,2927705,Santa Cruz Cabrália,Caraja,Roubo de veículo,1,SSP-BA
+2026,2927705,Santa Cruz Cabrália,Carajas - Coroa Vermelha,Roubo de veículo,1,SSP-BA
+2026,2927705,Santa Cruz Cabrália,Centro,Furto de veículo,3,SSP-BA
+2026,2927705,Santa Cruz Cabrália,Centro,Roubo de veículo,2,SSP-BA
+2026,2927705,Santa Cruz Cabrália,Coroa Vermelha,Furto de veículo,7,SSP-BA
+2026,2927705,Santa Cruz Cabrália,Geraldao,Furto de veículo,1,SSP-BA
+2026,2927705,Santa Cruz Cabrália,Ponto Central,Roubo de veículo,1,SSP-BA
+2026,2927705,Santa Cruz Cabrália,Quinto Centenario,Furto de veículo,1,SSP-BA
+2026,2927705,Santa Cruz Cabrália,Quinto Centenario,Roubo de veículo,1,SSP-BA
+2026,2927705,Santa Cruz Cabrália,Santa Helena,Furto de veículo,1,SSP-BA
+2026,2927705,Santa Cruz Cabrália,Santo Antonio,Furto de veículo,1,SSP-BA
+2026,2927705,Santa Cruz Cabrália,Tania,Furto de veículo,1,SSP-BA
+2026,2927705,Santa Cruz Cabrália,Tania,Roubo de veículo,2,SSP-BA
+2026,2927705,Santa Cruz Cabrália,Terra de Cabral,Furto de veículo,1,SSP-BA
+2026,2927804,Santa Cruz da Vitória,Centro,Furto de veículo,1,SSP-BA
+2026,2927804,Santa Cruz da Vitória,Via Publica,Roubo de veículo,1,SSP-BA
+2026,2927804,Santa Cruz da Vitória,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2927903,Santa Inês,Centro,Furto de veículo,5,SSP-BA
+2026,2928059,Santa Luzia,Centro,Furto de veículo,1,SSP-BA
+2026,2928109,Santa Maria da Vitória,Centro,Furto de veículo,3,SSP-BA
+2026,2928109,Santa Maria da Vitória,Dr. Roberto,Furto de veículo,1,SSP-BA
+2026,2928109,Santa Maria da Vitória,Macambira,Furto de veículo,2,SSP-BA
+2026,2928109,Santa Maria da Vitória,Malvao,Furto de veículo,1,SSP-BA
+2026,2928109,Santa Maria da Vitória,Parque de Exposicao,Furto de veículo,1,SSP-BA
+2026,2928109,Santa Maria da Vitória,Pq de Exposicao,Furto de veículo,1,SSP-BA
+2026,2928109,Santa Maria da Vitória,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2928406,Santa Rita de Cássia,Centro,Furto de veículo,3,SSP-BA
+2026,2928505,Santa Terezinha,Rio Seco,Roubo de veículo,1,SSP-BA
+2026,2928505,Santa Terezinha,Zona Rural,Furto de veículo,3,SSP-BA
+2026,2928505,Santa Terezinha,Zona Rural,Roubo de veículo,8,SSP-BA
+2026,2928000,Santaluz,Bairro Jardim de Alah,Furto de veículo,1,SSP-BA
+2026,2928000,Santaluz,Centro,Furto de veículo,1,SSP-BA
+2026,2928000,Santaluz,Cntro,Furto de veículo,1,SSP-BA
+2026,2928000,Santaluz,Jorge Vilas Boas,Furto de veículo,1,SSP-BA
+2026,2928000,Santaluz,Mae Rufina,Furto de veículo,2,SSP-BA
+2026,2928000,Santaluz,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2928208,Santana,Centro,Roubo de veículo,1,SSP-BA
+2026,2928208,Santana,Salinas (Zona Rural),Roubo de veículo,1,SSP-BA
+2026,2928307,Santanópolis,Centro,Furto de veículo,1,SSP-BA
+2026,2928307,Santanópolis,Zona Rural,Furto de veículo,3,SSP-BA
+2026,2928307,Santanópolis,Zona Rural,Roubo de veículo,4,SSP-BA
+2026,2928307,Santanópolis,Zona Urbana,Roubo de veículo,1,SSP-BA
+2026,2928604,Santo Amaro,Baixa Grande,Roubo de veículo,1,SSP-BA
+2026,2928604,Santo Amaro,Campinhos,Roubo de veículo,1,SSP-BA
+2026,2928604,Santo Amaro,Candolandia,Furto de veículo,1,SSP-BA
+2026,2928604,Santo Amaro,Centro,Furto de veículo,9,SSP-BA
+2026,2928604,Santo Amaro,Muringue,Roubo de veículo,1,SSP-BA
+2026,2928604,Santo Amaro,Nova Conquista,Roubo de veículo,1,SSP-BA
+2026,2928604,Santo Amaro,Nova Santo a Maro,Furto de veículo,1,SSP-BA
+2026,2928604,Santo Amaro,Oliveira dos Campinhos,Roubo de veículo,6,SSP-BA
+2026,2928604,Santo Amaro,Pedra,Roubo de veículo,1,SSP-BA
+2026,2928604,Santo Amaro,Pedra da Egua,Roubo de veículo,1,SSP-BA
+2026,2928604,Santo Amaro,Pitinga,Roubo de veículo,1,SSP-BA
+2026,2928604,Santo Amaro,Povoado Itapema,Furto de veículo,1,SSP-BA
+2026,2928604,Santo Amaro,Povoado da Pitanga,Roubo de veículo,1,SSP-BA
+2026,2928604,Santo Amaro,Povoado da Vitoria,Roubo de veículo,1,SSP-BA
+2026,2928604,Santo Amaro,Sacramento,Furto de veículo,1,SSP-BA
+2026,2928604,Santo Amaro,Santo Amaro,Roubo de veículo,1,SSP-BA
+2026,2928604,Santo Amaro,Sao Braz,Roubo de veículo,1,SSP-BA
+2026,2928604,Santo Amaro,Sinibu,Roubo de veículo,1,SSP-BA
+2026,2928604,Santo Amaro,Tanque Senzala,Roubo de veículo,3,SSP-BA
+2026,2928604,Santo Amaro,Verde Vale,Furto de veículo,1,SSP-BA
+2026,2928604,Santo Amaro,Zona Rural,Roubo de veículo,4,SSP-BA
+2026,2928703,Santo Antônio de Jesus,"A,Paro",Furto de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Amparo,Furto de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Amparo,Roubo de veículo,2,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Andaia,Furto de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Barro Vermelho,Furto de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Barro Vermelho,Roubo de veículo,2,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Benfica,Roubo de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Cajueiro,Furto de veículo,3,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Cajueiro,Roubo de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Calaba,Furto de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Campo do Governo,Furto de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Centro,Furto de veículo,5,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Centro,Roubo de veículo,2,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Cunha,Roubo de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Irma Dulce,Furto de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Irma Dulce,Roubo de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Jardim Bahia,Furto de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Loteamento Sales,Roubo de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Maria Preta,Furto de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Maria Preta,Roubo de veículo,2,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Mutum,Roubo de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Mutum Irma Dulce,Roubo de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Renato Machado,Roubo de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Rural,Roubo de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Santa Terezinha,Furto de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Santa Terezinha,Roubo de veículo,2,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Sao Benedito,Roubo de veículo,5,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Sao Paulo,Furto de veículo,2,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Sao Paulo,Roubo de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Sobradinho,Roubo de veículo,1,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Zona Rural,Roubo de veículo,6,SSP-BA
+2026,2928703,Santo Antônio de Jesus,Zona Rural Benfica,Roubo de veículo,1,SSP-BA
+2026,2928802,Santo Estêvão,Caminho do Oeste,Furto de veículo,1,SSP-BA
+2026,2928802,Santo Estêvão,Centro,Furto de veículo,6,SSP-BA
+2026,2928802,Santo Estêvão,Centro de Abastecimento,Furto de veículo,1,SSP-BA
+2026,2928802,Santo Estêvão,Conj Ismael,Roubo de veículo,1,SSP-BA
+2026,2928802,Santo Estêvão,Lagoa do Capim,Furto de veículo,2,SSP-BA
+2026,2928802,Santo Estêvão,Lagoinha,Furto de veículo,1,SSP-BA
+2026,2928802,Santo Estêvão,Paulo de Vela,Roubo de veículo,1,SSP-BA
+2026,2928802,Santo Estêvão,Zon Rural,Roubo de veículo,1,SSP-BA
+2026,2928802,Santo Estêvão,Zona Rural,Furto de veículo,3,SSP-BA
+2026,2928802,Santo Estêvão,Zona Rural,Roubo de veículo,12,SSP-BA
+2026,2929602,Sapeaçu,Centro,Furto de veículo,2,SSP-BA
+2026,2929602,Sapeaçu,Centro,Roubo de veículo,1,SSP-BA
+2026,2929602,Sapeaçu,Sao Jose,Furto de veículo,1,SSP-BA
+2026,2929602,Sapeaçu,Urbis I,Furto de veículo,1,SSP-BA
+2026,2929602,Sapeaçu,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2929602,Sapeaçu,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2929750,Saubara,Bom Jesus dos Pobres,Furto de veículo,2,SSP-BA
+2026,2929750,Saubara,Cabucu,Furto de veículo,1,SSP-BA
+2026,2929750,Saubara,Centro,Roubo de veículo,1,SSP-BA
+2026,2929800,Saúde,Mariquita,Furto de veículo,1,SSP-BA
+2026,2929800,Saúde,Povoado Itapicuru,Roubo de veículo,1,SSP-BA
+2026,2929800,Saúde,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2929909,Seabra,Area Rural de Seabra,Furto de veículo,1,SSP-BA
+2026,2929909,Seabra,Artur Alves,Furto de veículo,1,SSP-BA
+2026,2929909,Seabra,Boa Vista,Furto de veículo,1,SSP-BA
+2026,2929909,Seabra,Centro,Furto de veículo,2,SSP-BA
+2026,2929909,Seabra,Nossa Senhora das Gracas,Furto de veículo,1,SSP-BA
+2026,2929909,Seabra,Uniao,Furto de veículo,1,SSP-BA
+2026,2929909,Seabra,Vasco Filho,Furto de veículo,1,SSP-BA
+2026,2929909,Seabra,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2929909,Seabra,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2930006,Sebastião Laranjeiras,Centro,Furto de veículo,1,SSP-BA
+2026,2930105,Senhor do Bonfim,Alto Docigano,Roubo de veículo,1,SSP-BA
+2026,2930105,Senhor do Bonfim,Barbosa Santos,Furto de veículo,1,SSP-BA
+2026,2930105,Senhor do Bonfim,Bonfim3,Furto de veículo,1,SSP-BA
+2026,2930105,Senhor do Bonfim,Cazuba II,Furto de veículo,1,SSP-BA
+2026,2930105,Senhor do Bonfim,Centro,Roubo de veículo,1,SSP-BA
+2026,2930105,Senhor do Bonfim,Gameleira,Roubo de veículo,1,SSP-BA
+2026,2930105,Senhor do Bonfim,Igara,Furto de veículo,1,SSP-BA
+2026,2930105,Senhor do Bonfim,Ladeira do Coite,Roubo de veículo,1,SSP-BA
+2026,2930105,Senhor do Bonfim,"Lomanto Junior , Br407",Furto de veículo,1,SSP-BA
+2026,2930105,Senhor do Bonfim,Missao do Sahy,Roubo de veículo,1,SSP-BA
+2026,2930105,Senhor do Bonfim,Monte Alegre 01,Furto de veículo,1,SSP-BA
+2026,2930105,Senhor do Bonfim,Monte Alegre II,Furto de veículo,1,SSP-BA
+2026,2930105,Senhor do Bonfim,Rodoviaria,Furto de veículo,1,SSP-BA
+2026,2930105,Senhor do Bonfim,Sao Jorge,Furto de veículo,2,SSP-BA
+2026,2930105,Senhor do Bonfim,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2930204,Sento Sé,Povoado Riacho dos Paes,Furto de veículo,1,SSP-BA
+2026,2930204,Sento Sé,Povoado da Quixaba,Furto de veículo,1,SSP-BA
+2026,2930303,Serra Dourada,Serradouradinha,Furto de veículo,1,SSP-BA
+2026,2930402,Serra Preta,Area Rural,Roubo de veículo,1,SSP-BA
+2026,2930402,Serra Preta,Coita Manhoso,Roubo de veículo,1,SSP-BA
+2026,2930402,Serra Preta,Distrito do Bravo,Roubo de veículo,1,SSP-BA
+2026,2930402,Serra Preta,Periurbano,Roubo de veículo,1,SSP-BA
+2026,2930402,Serra Preta,Povoado Morro de Eliseu,Furto de veículo,1,SSP-BA
+2026,2930402,Serra Preta,Roma,Roubo de veículo,1,SSP-BA
+2026,2930154,Serra do Ramalho,Agrovila 07,Furto de veículo,1,SSP-BA
+2026,2930154,Serra do Ramalho,Agrovila 07,Roubo de veículo,1,SSP-BA
+2026,2930154,Serra do Ramalho,Agrovila 08,Furto de veículo,1,SSP-BA
+2026,2930154,Serra do Ramalho,Agrovila 1,Furto de veículo,1,SSP-BA
+2026,2930154,Serra do Ramalho,Agrovila 12,Roubo de veículo,1,SSP-BA
+2026,2930154,Serra do Ramalho,Agrovila 14,Roubo de veículo,1,SSP-BA
+2026,2930154,Serra do Ramalho,Baixada Fluminense,Furto de veículo,4,SSP-BA
+2026,2930154,Serra do Ramalho,Baixada Fluminese,Furto de veículo,1,SSP-BA
+2026,2930154,Serra do Ramalho,Belenzinho,Roubo de veículo,1,SSP-BA
+2026,2930154,Serra do Ramalho,Centro,Furto de veículo,2,SSP-BA
+2026,2930154,Serra do Ramalho,Povoado de Pambu,Furto de veículo,1,SSP-BA
+2026,2930501,Serrinha,Area Rural,Furto de veículo,1,SSP-BA
+2026,2930501,Serrinha,Area Rural,Roubo de veículo,1,SSP-BA
+2026,2930501,Serrinha,Bomba,Furto de veículo,1,SSP-BA
+2026,2930501,Serrinha,Centro,Furto de veículo,10,SSP-BA
+2026,2930501,Serrinha,Cidade Nova,Furto de veículo,1,SSP-BA
+2026,2930501,Serrinha,Cidade Nova,Roubo de veículo,1,SSP-BA
+2026,2930501,Serrinha,Colina das Mangueiras,Furto de veículo,2,SSP-BA
+2026,2930501,Serrinha,Estacao,Furto de veículo,1,SSP-BA
+2026,2930501,Serrinha,Ginasio,Furto de veículo,1,SSP-BA
+2026,2930501,Serrinha,Ginasio,Roubo de veículo,1,SSP-BA
+2026,2930501,Serrinha,Levada,Roubo de veículo,1,SSP-BA
+2026,2930501,Serrinha,Povoado,Roubo de veículo,1,SSP-BA
+2026,2930501,Serrinha,Povoado do Subae,Roubo de veículo,2,SSP-BA
+2026,2930501,Serrinha,Rodoviaria,Furto de veículo,1,SSP-BA
+2026,2930501,Serrinha,Travessa Saco do Moura,Furto de veículo,1,SSP-BA
+2026,2930501,Serrinha,Urbis I,Furto de veículo,1,SSP-BA
+2026,2930501,Serrinha,Vaquejada,Furto de veículo,4,SSP-BA
+2026,2930501,Serrinha,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2930501,Serrinha,Zona Rural,Roubo de veículo,3,SSP-BA
+2026,2930600,Serrolândia,Amarante,Roubo de veículo,1,SSP-BA
+2026,2930600,Serrolândia,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2930709,Simões Filho,Baixada da Jaqueira,Roubo de veículo,2,SSP-BA
+2026,2930709,Simões Filho,CIA I,Furto de veículo,10,SSP-BA
+2026,2930709,Simões Filho,CIA I,Morte por intervenção policial,2,SSP-BA
+2026,2930709,Simões Filho,CIA I,Roubo de veículo,77,SSP-BA
+2026,2930709,Simões Filho,CIA II,Furto de veículo,5,SSP-BA
+2026,2930709,Simões Filho,CIA II,Roubo de veículo,3,SSP-BA
+2026,2930709,Simões Filho,Centro,Furto de veículo,13,SSP-BA
+2026,2930709,Simões Filho,Centro,Roubo de veículo,25,SSP-BA
+2026,2930709,Simões Filho,Conjunto Habitacional Simoes Filho I,Furto de veículo,3,SSP-BA
+2026,2930709,Simões Filho,Conjunto Habitacional Simoes Filho I,Roubo de veículo,5,SSP-BA
+2026,2930709,Simões Filho,Conjunto Vida Nova,Furto de veículo,1,SSP-BA
+2026,2930709,Simões Filho,Coroa da Lagoa,Furto de veículo,1,SSP-BA
+2026,2930709,Simões Filho,Cova da Gia,Roubo de veículo,2,SSP-BA
+2026,2930709,Simões Filho,Engenho Novo,Furto de veículo,1,SSP-BA
+2026,2930709,Simões Filho,Eucalipto,Furto de veículo,2,SSP-BA
+2026,2930709,Simões Filho,Eucalipto,Roubo de veículo,1,SSP-BA
+2026,2930709,Simões Filho,Goes Calmon,Furto de veículo,1,SSP-BA
+2026,2930709,Simões Filho,Goes Calmon,Roubo de veículo,7,SSP-BA
+2026,2930709,Simões Filho,Luis Eduardo Magalhaes,Furto de veículo,1,SSP-BA
+2026,2930709,Simões Filho,Parque Continental,Roubo de veículo,1,SSP-BA
+2026,2930709,Simões Filho,Pitanguinha Nova,Furto de veículo,1,SSP-BA
+2026,2930709,Simões Filho,Pitanguinha Nova,Roubo de veículo,5,SSP-BA
+2026,2930709,Simões Filho,Pitanguinha Velha,Roubo de veículo,5,SSP-BA
+2026,2930709,Simões Filho,Ponto Parada,Roubo de veículo,4,SSP-BA
+2026,2930709,Simões Filho,Santa Rosa,Roubo de veículo,1,SSP-BA
+2026,2930709,Simões Filho,Santo Antonio,Roubo de veículo,5,SSP-BA
+2026,2930774,Sobradinho,Sao Joaquim,Furto de veículo,1,SSP-BA
+2026,2930774,Sobradinho,Vila Sao Joaquim,Furto de veículo,4,SSP-BA
+2026,2930774,Sobradinho,Vila Sao Joaquim,Roubo de veículo,1,SSP-BA
+2026,2930808,Souto Soares,Alagadicio de Pocinho,Furto de veículo,1,SSP-BA
+2026,2930808,Souto Soares,Centro,Furto de veículo,2,SSP-BA
+2026,2930808,Souto Soares,Cisterna,Roubo de veículo,1,SSP-BA
+2026,2930808,Souto Soares,Pau Ferro,Roubo de veículo,1,SSP-BA
+2026,2930808,Souto Soares,Segredo,Furto de veículo,1,SSP-BA
+2026,2929701,Sátiro Dias,Bela Vista,Furto de veículo,1,SSP-BA
+2026,2929701,Sátiro Dias,Povoado Mimoso,Roubo de veículo,1,SSP-BA
+2026,2929701,Sátiro Dias,Zona Rural,Roubo de veículo,3,SSP-BA
+2026,2928901,São Desidério,Campo Grande - Zona Rural Sao Desiderio/Ba,Roubo de veículo,1,SSP-BA
+2026,2928901,São Desidério,Centro,Furto de veículo,1,SSP-BA
+2026,2928901,São Desidério,Roda Velha,Furto de veículo,1,SSP-BA
+2026,2928901,São Desidério,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2928901,São Desidério,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2928950,São Domingos,Rural,Furto de veículo,1,SSP-BA
+2026,2929107,São Felipe,Area Rural,Roubo de veículo,1,SSP-BA
+2026,2929107,São Felipe,Centro,Furto de veículo,1,SSP-BA
+2026,2929107,São Felipe,Centro,Roubo de veículo,1,SSP-BA
+2026,2929107,São Felipe,Zona Rural,Roubo de veículo,2,SSP-BA
+2026,2929206,São Francisco do Conde,Anel Viario,Roubo de veículo,1,SSP-BA
+2026,2929206,São Francisco do Conde,Baixa Fria,Roubo de veículo,1,SSP-BA
+2026,2929206,São Francisco do Conde,Caipe,Furto de veículo,1,SSP-BA
+2026,2929206,São Francisco do Conde,Caipe,Homicídio doloso,1,SSP-BA
+2026,2929206,São Francisco do Conde,Caipe de Baixo,Furto de veículo,1,SSP-BA
+2026,2929206,São Francisco do Conde,Coroado,Roubo de veículo,1,SSP-BA
+2026,2929206,São Francisco do Conde,Distrito de Paramirim,Roubo de veículo,1,SSP-BA
+2026,2929206,São Francisco do Conde,Do Caipe de Baixo,Roubo de veículo,1,SSP-BA
+2026,2929206,São Francisco do Conde,Macaco,Roubo de veículo,1,SSP-BA
+2026,2929206,São Francisco do Conde,Mataripe,Furto de veículo,1,SSP-BA
+2026,2929206,São Francisco do Conde,Paramirim,Roubo de veículo,2,SSP-BA
+2026,2929206,São Francisco do Conde,Refinaria de Mataripe,Roubo de veículo,1,SSP-BA
+2026,2929206,São Francisco do Conde,Rotatorio do Sem Terra,Furto de veículo,1,SSP-BA
+2026,2929206,São Francisco do Conde,Santa Elisa,Roubo de veículo,1,SSP-BA
+2026,2929206,São Francisco do Conde,Santa Eliza,Roubo de veículo,2,SSP-BA
+2026,2929206,São Francisco do Conde,Santo Estevao,Homicídio doloso,1,SSP-BA
+2026,2929057,São Félix do Coribe,Centro,Furto de veículo,1,SSP-BA
+2026,2929255,São Gabriel,Centro,Furto de veículo,1,SSP-BA
+2026,2929255,São Gabriel,Macambao I,Furto de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Boa Hora,Roubo de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Centro,Furto de veículo,8,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Centro,Roubo de veículo,7,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Cruz,Roubo de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Distrito de Merces,Roubo de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Flores,Roubo de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Jacare,Furto de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Jacare,Roubo de veículo,2,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Magalhaes,Roubo de veículo,6,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Merces,Roubo de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Merces/Santana,Roubo de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Murilo Leite,Roubo de veículo,2,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Parque Viver,Furto de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Pitubinha,Furto de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Pov Magalhaes,Roubo de veículo,2,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Pov. Jacare,Roubo de veículo,2,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Povoado Afligidos,Roubo de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Povoado Sobradinho,Roubo de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Povoado da Tapera,Roubo de veículo,2,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Povoado das Flores,Roubo de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Povoado de Flores,Roubo de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Povoado de Magalhaes,Roubo de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Povoado de Santana,Roubo de veículo,2,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Povoado do Jacare,Roubo de veículo,3,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Povoado do Magalhaes,Roubo de veículo,2,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Povoado do Murundu,Roubo de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Rural,Roubo de veículo,2,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Santana,Roubo de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Santana de Itaquari,Roubo de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Santana de Taquari,Roubo de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Sao Goncalo dos Campos,Roubo de veículo,2,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Sao Joao Grande,Roubo de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Sobradinho,Roubo de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Tapera,Roubo de veículo,3,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Zona Rural,Roubo de veículo,15,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Zona Rural Santana,Roubo de veículo,1,SSP-BA
+2026,2929305,São Gonçalo dos Campos,Zona Rural/ Umbaubeira,Roubo de veículo,1,SSP-BA
+2026,2929354,São José da Vitória,Fazenda,Roubo de veículo,1,SSP-BA
+2026,2929354,São José da Vitória,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2929370,São José do Jacuípe,Distrito de Itatiaia,Roubo de veículo,1,SSP-BA
+2026,2929370,São José do Jacuípe,Povoado de Santa Maria,Furto de veículo,1,SSP-BA
+2026,2929370,São José do Jacuípe,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2929404,São Miguel das Matas,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2929404,São Miguel das Matas,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2929503,São Sebastião do Passé,Alegre,Roubo de veículo,1,SSP-BA
+2026,2929503,São Sebastião do Passé,Banco de Areia,Roubo de veículo,2,SSP-BA
+2026,2929503,São Sebastião do Passé,Barbado 1,Roubo de veículo,1,SSP-BA
+2026,2929503,São Sebastião do Passé,"Bica do Seis ""Banco de Areia""",Roubo de veículo,1,SSP-BA
+2026,2929503,São Sebastião do Passé,Brasilia,Furto de veículo,1,SSP-BA
+2026,2929503,São Sebastião do Passé,Brasilia,Roubo de veículo,1,SSP-BA
+2026,2929503,São Sebastião do Passé,Centro,Furto de veículo,1,SSP-BA
+2026,2929503,São Sebastião do Passé,Centro de Abastecimento,Furto de veículo,1,SSP-BA
+2026,2929503,São Sebastião do Passé,Fazenda Pinheiro,Roubo de veículo,1,SSP-BA
+2026,2929503,São Sebastião do Passé,Geari,Furto de veículo,1,SSP-BA
+2026,2929503,São Sebastião do Passé,Geari,Roubo de veículo,3,SSP-BA
+2026,2929503,São Sebastião do Passé,Humildes,Furto de veículo,1,SSP-BA
+2026,2929503,São Sebastião do Passé,Jacare,Roubo de veículo,1,SSP-BA
+2026,2929503,São Sebastião do Passé,Lamarao,Roubo de veículo,2,SSP-BA
+2026,2929503,São Sebastião do Passé,Lamarao do Passe,Roubo de veículo,2,SSP-BA
+2026,2929503,São Sebastião do Passé,Leandrinho,Roubo de veículo,1,SSP-BA
+2026,2929503,São Sebastião do Passé,Malhada,Furto de veículo,1,SSP-BA
+2026,2929503,São Sebastião do Passé,Maracangalha,Roubo de veículo,4,SSP-BA
+2026,2929503,São Sebastião do Passé,Massape,Roubo de veículo,1,SSP-BA
+2026,2929503,São Sebastião do Passé,Nazare Bdo Jacuipe,Roubo de veículo,1,SSP-BA
+2026,2929503,São Sebastião do Passé,Nazare de Jacuipe,Roubo de veículo,2,SSP-BA
+2026,2929503,São Sebastião do Passé,Nazare do Jacuipe,Roubo de veículo,1,SSP-BA
+2026,2929503,São Sebastião do Passé,Palmeira,Roubo de veículo,1,SSP-BA
+2026,2929503,São Sebastião do Passé,Rainha dos Anos,Roubo de veículo,1,SSP-BA
+2026,2929503,São Sebastião do Passé,Sao Roque,Furto de veículo,2,SSP-BA
+2026,2929503,São Sebastião do Passé,Sao Sebastiao,Roubo de veículo,1,SSP-BA
+2026,2930758,Sítio do Mato,Centro,Furto de veículo,2,SSP-BA
+2026,2930766,Sítio do Quinto,Centro,Furto de veículo,2,SSP-BA
+2026,2930766,Sítio do Quinto,Zoba Rural,Roubo de veículo,1,SSP-BA
+2026,2930766,Sítio do Quinto,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2930766,Sítio do Quinto,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2931004,Tanhaçu,Centro,Furto de veículo,1,SSP-BA
+2026,2931004,Tanhaçu,Jurema,Furto de veículo,1,SSP-BA
+2026,2931053,Tanque Novo,Alto dos Coqueiros,Furto de veículo,1,SSP-BA
+2026,2931053,Tanque Novo,Centro,Furto de veículo,3,SSP-BA
+2026,2931103,Tanquinho,Centro,Furto de veículo,1,SSP-BA
+2026,2931103,Tanquinho,Centro,Roubo de veículo,1,SSP-BA
+2026,2931202,Taperoá,Centro,Roubo de veículo,2,SSP-BA
+2026,2931301,Tapiramutá,Centro,Furto de veículo,1,SSP-BA
+2026,2931301,Tapiramutá,Sol Nascente,Furto de veículo,1,SSP-BA
+2026,2931301,Tapiramutá,Tapiramuta,Furto de veículo,1,SSP-BA
+2026,2931350,Teixeira de Freitas,Bela Vista,Furto de veículo,4,SSP-BA
+2026,2931350,Teixeira de Freitas,Bela Vista,Roubo de veículo,2,SSP-BA
+2026,2931350,Teixeira de Freitas,Caminho do Mar,Furto de veículo,2,SSP-BA
+2026,2931350,Teixeira de Freitas,Castelinho,Furto de veículo,1,SSP-BA
+2026,2931350,Teixeira de Freitas,Castelinho,Roubo de veículo,1,SSP-BA
+2026,2931350,Teixeira de Freitas,Centro,Furto de veículo,7,SSP-BA
+2026,2931350,Teixeira de Freitas,Colina Verde,Furto de veículo,3,SSP-BA
+2026,2931350,Teixeira de Freitas,Colina Verde,Roubo de veículo,1,SSP-BA
+2026,2931350,Teixeira de Freitas,Estancia Biquine,Furto de veículo,1,SSP-BA
+2026,2931350,Teixeira de Freitas,Jardim Caraipe,Furto de veículo,3,SSP-BA
+2026,2931350,Teixeira de Freitas,Jerusalem,Furto de veículo,2,SSP-BA
+2026,2931350,Teixeira de Freitas,Liberdade,Furto de veículo,2,SSP-BA
+2026,2931350,Teixeira de Freitas,Liberdade II,Furto de veículo,2,SSP-BA
+2026,2931350,Teixeira de Freitas,Monte Castelo,Furto de veículo,4,SSP-BA
+2026,2931350,Teixeira de Freitas,Nova Teixeira,Furto de veículo,1,SSP-BA
+2026,2931350,Teixeira de Freitas,Ouro Verde,Furto de veículo,1,SSP-BA
+2026,2931350,Teixeira de Freitas,Ramalho,Furto de veículo,1,SSP-BA
+2026,2931350,Teixeira de Freitas,Redencao,Furto de veículo,1,SSP-BA
+2026,2931350,Teixeira de Freitas,Santa Rita,Furto de veículo,1,SSP-BA
+2026,2931350,Teixeira de Freitas,Sao Jose,Furto de veículo,3,SSP-BA
+2026,2931350,Teixeira de Freitas,Sao Lourenco,Furto de veículo,8,SSP-BA
+2026,2931350,Teixeira de Freitas,Sao Lourenco,Roubo de veículo,3,SSP-BA
+2026,2931350,Teixeira de Freitas,Tancredo Neves,Furto de veículo,6,SSP-BA
+2026,2931350,Teixeira de Freitas,Tancredo Neves,Roubo de veículo,2,SSP-BA
+2026,2931350,Teixeira de Freitas,Teixeirinha,Furto de veículo,1,SSP-BA
+2026,2931350,Teixeira de Freitas,Teixeirinha,Roubo de veículo,1,SSP-BA
+2026,2931350,Teixeira de Freitas,Universitarios,Furto de veículo,3,SSP-BA
+2026,2931350,Teixeira de Freitas,Vila Caraipe,Furto de veículo,4,SSP-BA
+2026,2931350,Teixeira de Freitas,Vila Vargas,Furto de veículo,4,SSP-BA
+2026,2931350,Teixeira de Freitas,Vila Verde,Furto de veículo,2,SSP-BA
+2026,2931350,Teixeira de Freitas,Wilson Brito,Furto de veículo,1,SSP-BA
+2026,2931400,Teodoro Sampaio,Avenida ¿Pau Brasil,Roubo de veículo,1,SSP-BA
+2026,2931400,Teodoro Sampaio,Centro,Furto de veículo,1,SSP-BA
+2026,2931400,Teodoro Sampaio,Distrito de Lustosa,Roubo de veículo,1,SSP-BA
+2026,2931400,Teodoro Sampaio,Pau-Brasil,Roubo de veículo,1,SSP-BA
+2026,2931509,Teofilândia,Centro,Furto de veículo,3,SSP-BA
+2026,2931509,Teofilândia,Centro,Roubo de veículo,2,SSP-BA
+2026,2931509,Teofilândia,Cidade Nova,Roubo de veículo,2,SSP-BA
+2026,2931509,Teofilândia,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2931509,Teofilândia,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2931608,Teolândia,Burieta,Roubo de veículo,1,SSP-BA
+2026,2931608,Teolândia,Matinha,Roubo de veículo,1,SSP-BA
+2026,2931608,Teolândia,Tanque Grande,Roubo de veículo,1,SSP-BA
+2026,2931608,Teolândia,Zona Rural,Roubo de veículo,3,SSP-BA
+2026,2931707,Terra Nova,Caipe,Roubo de veículo,1,SSP-BA
+2026,2931707,Terra Nova,Cambota,Roubo de veículo,1,SSP-BA
+2026,2931707,Terra Nova,Centro,Furto de veículo,2,SSP-BA
+2026,2931707,Terra Nova,Dornel,Furto de veículo,1,SSP-BA
+2026,2931707,Terra Nova,Entrada de Terra Nova,Roubo de veículo,1,SSP-BA
+2026,2931707,Terra Nova,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2931806,Tremedal,Centro,Furto de veículo,1,SSP-BA
+2026,2931806,Tremedal,Furado da Cancela,Furto de veículo,1,SSP-BA
+2026,2931806,Tremedal,Rural,Furto de veículo,1,SSP-BA
+2026,2931905,Tucano,Barracao,Furto de veículo,1,SSP-BA
+2026,2931905,Tucano,Centro,Furto de veículo,3,SSP-BA
+2026,2931905,Tucano,Centro,Roubo de veículo,1,SSP-BA
+2026,2931905,Tucano,Distrito de Caldas do Jorrro,Furto de veículo,1,SSP-BA
+2026,2931905,Tucano,Matadouro Velho,Furto de veículo,1,SSP-BA
+2026,2931905,Tucano,Zona Rural,Furto de veículo,2,SSP-BA
+2026,2932002,Uauá,Centro,Roubo de veículo,1,SSP-BA
+2026,2932002,Uauá,Povoado de Caldeirao da Serra,Furto de veículo,1,SSP-BA
+2026,2932002,Uauá,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2932200,Ubaitaba,Centro,Furto de veículo,2,SSP-BA
+2026,2932200,Ubaitaba,Centro,Roubo de veículo,1,SSP-BA
+2026,2932200,Ubaitaba,Novo Olimpia,Furto de veículo,1,SSP-BA
+2026,2932200,Ubaitaba,Ruinha Bomfim,Furto de veículo,1,SSP-BA
+2026,2932200,Ubaitaba,Via Periurbana,Roubo de veículo,1,SSP-BA
+2026,2932200,Ubaitaba,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2932200,Ubaitaba,Zona Rural,Roubo de veículo,4,SSP-BA
+2026,2932309,Ubatã,Reliquia,Roubo de veículo,1,SSP-BA
+2026,2932309,Ubatã,Zona Rural,Roubo de veículo,4,SSP-BA
+2026,2932101,Ubaíra,Zona Rural,Furto de veículo,1,SSP-BA
+2026,2932408,Uibaí,Centro,Furto de veículo,1,SSP-BA
+2026,2932408,Uibaí,Hidrolandia,Furto de veículo,1,SSP-BA
+2026,2932408,Uibaí,Povoado Hidrolandia,Furto de veículo,1,SSP-BA
+2026,2932507,Una,Centro,Furto de veículo,1,SSP-BA
+2026,2932507,Una,Centro,Roubo de veículo,1,SSP-BA
+2026,2932507,Una,Lencois,Furto de veículo,1,SSP-BA
+2026,2932507,Una,Marcel Ganem,Roubo de veículo,1,SSP-BA
+2026,2932507,Una,Regiao da Fortaleza,Roubo de veículo,2,SSP-BA
+2026,2932507,Una,Una,Furto de veículo,2,SSP-BA
+2026,2932606,Urandi,Zona Rural,Furto de veículo,2,SSP-BA
+2026,2932705,Uruçuca,Centro,Roubo de veículo,1,SSP-BA
+2026,2932705,Uruçuca,Novo,Furto de veículo,1,SSP-BA
+2026,2932705,Uruçuca,Pe de Serra,Roubo de veículo,1,SSP-BA
+2026,2932705,Uruçuca,Serra Grande,Furto de veículo,1,SSP-BA
+2026,2932705,Uruçuca,Urucuca,Furto de veículo,1,SSP-BA
+2026,2932705,Uruçuca,Venina Almeida,Furto de veículo,1,SSP-BA
+2026,2932804,Utinga,Centro,Furto de veículo,1,SSP-BA
+2026,2933000,Valente,Centro,Roubo de veículo,1,SSP-BA
+2026,2933000,Valente,Minacao,Roubo de veículo,1,SSP-BA
+2026,2933000,Valente,Rural,Roubo de veículo,1,SSP-BA
+2026,2932903,Valença,Aguazinha,Furto de veículo,1,SSP-BA
+2026,2932903,Valença,Alto Maron,Roubo de veículo,1,SSP-BA
+2026,2932903,Valença,Amparo,Furto de veículo,1,SSP-BA
+2026,2932903,Valença,Areal,Furto de veículo,1,SSP-BA
+2026,2932903,Valença,Bolivia,Furto de veículo,1,SSP-BA
+2026,2932903,Valença,Bolivia,Roubo de veículo,1,SSP-BA
+2026,2932903,Valença,Centro,Furto de veículo,3,SSP-BA
+2026,2932903,Valença,Centro,Roubo de veículo,1,SSP-BA
+2026,2932903,Valença,Estancia Azul,Roubo de veículo,1,SSP-BA
+2026,2932903,Valença,Graca,Furto de veículo,2,SSP-BA
+2026,2932903,Valença,Jardim Grimaldi,Furto de veículo,1,SSP-BA
+2026,2932903,Valença,Novo Horizonte,Furto de veículo,2,SSP-BA
+2026,2932903,Valença,Pitanga,Roubo de veículo,2,SSP-BA
+2026,2932903,Valença,Sao Felix,Furto de veículo,2,SSP-BA
+2026,2932903,Valença,Sao Felix,Roubo de veículo,1,SSP-BA
+2026,2933174,Varzedo,Rural,Furto de veículo,1,SSP-BA
+2026,2933174,Varzedo,Rural,Roubo de veículo,4,SSP-BA
+2026,2933208,Vera Cruz,Baiacu,Homicídio doloso,1,SSP-BA
+2026,2933208,Vera Cruz,Barra Grande,Roubo de veículo,1,SSP-BA
+2026,2933208,Vera Cruz,Barra do Gil,Homicídio doloso,1,SSP-BA
+2026,2933208,Vera Cruz,Bom Despacho,Furto de veículo,1,SSP-BA
+2026,2933208,Vera Cruz,Cacha Pregos,Homicídio doloso,1,SSP-BA
+2026,2933208,Vera Cruz,Centro,Furto de veículo,1,SSP-BA
+2026,2933208,Vera Cruz,Jeribatuba,Roubo de veículo,1,SSP-BA
+2026,2933208,Vera Cruz,Jiribatuba,Furto de veículo,1,SSP-BA
+2026,2933208,Vera Cruz,Jiribatuba,Roubo de veículo,1,SSP-BA
+2026,2933208,Vera Cruz,Nao Procede,Roubo de veículo,1,SSP-BA
+2026,2933208,Vera Cruz,Penha,Roubo de veículo,1,SSP-BA
+2026,2933208,Vera Cruz,Taipoca,Roubo de veículo,1,SSP-BA
+2026,2933208,Vera Cruz,Tairu,Homicídio doloso,1,SSP-BA
+2026,2933208,Vera Cruz,Tairu,Roubo de veículo,1,SSP-BA
+2026,2933307,Vitória da Conquista,Alto Maron,Furto de veículo,11,SSP-BA
+2026,2933307,Vitória da Conquista,Alto Maron,Roubo de veículo,2,SSP-BA
+2026,2933307,Vitória da Conquista,Bateias,Furto de veículo,7,SSP-BA
+2026,2933307,Vitória da Conquista,Bateias,Roubo de veículo,2,SSP-BA
+2026,2933307,Vitória da Conquista,Boa Vista,Furto de veículo,6,SSP-BA
+2026,2933307,Vitória da Conquista,Brasil,Furto de veículo,36,SSP-BA
+2026,2933307,Vitória da Conquista,Brasil,Roubo de veículo,3,SSP-BA
+2026,2933307,Vitória da Conquista,Campinhos,Furto de veículo,3,SSP-BA
+2026,2933307,Vitória da Conquista,Campinhos,Roubo de veículo,1,SSP-BA
+2026,2933307,Vitória da Conquista,Candeias,Furto de veículo,13,SSP-BA
+2026,2933307,Vitória da Conquista,Centro,Furto de veículo,51,SSP-BA
+2026,2933307,Vitória da Conquista,Centro,Roubo de veículo,2,SSP-BA
+2026,2933307,Vitória da Conquista,Cruzeiro,Furto de veículo,2,SSP-BA
+2026,2933307,Vitória da Conquista,Cruzeiro,Roubo de veículo,2,SSP-BA
+2026,2933307,Vitória da Conquista,Distrito Industrial,Furto de veículo,2,SSP-BA
+2026,2933307,Vitória da Conquista,Distrito Industrial,Roubo de veículo,1,SSP-BA
+2026,2933307,Vitória da Conquista,Espirito Santo,Furto de veículo,3,SSP-BA
+2026,2933307,Vitória da Conquista,Espirito Santo,Roubo de veículo,4,SSP-BA
+2026,2933307,Vitória da Conquista,Felicia,Furto de veículo,14,SSP-BA
+2026,2933307,Vitória da Conquista,Felicia,Roubo de veículo,2,SSP-BA
+2026,2933307,Vitória da Conquista,Guarani,Furto de veículo,12,SSP-BA
+2026,2933307,Vitória da Conquista,Guarani,Roubo de veículo,1,SSP-BA
+2026,2933307,Vitória da Conquista,Ibirapuera,Furto de veículo,20,SSP-BA
+2026,2933307,Vitória da Conquista,Ibirapuera,Roubo de veículo,3,SSP-BA
+2026,2933307,Vitória da Conquista,Jatoba,Furto de veículo,3,SSP-BA
+2026,2933307,Vitória da Conquista,Jatoba,Roubo de veículo,2,SSP-BA
+2026,2933307,Vitória da Conquista,Jurema,Furto de veículo,9,SSP-BA
+2026,2933307,Vitória da Conquista,Jurema,Roubo de veículo,3,SSP-BA
+2026,2933307,Vitória da Conquista,Lagoa das Flores,Furto de veículo,4,SSP-BA
+2026,2933307,Vitória da Conquista,Lagoa das Flores,Roubo de veículo,1,SSP-BA
+2026,2933307,Vitória da Conquista,Nossa Senhora Aparecida,Furto de veículo,3,SSP-BA
+2026,2933307,Vitória da Conquista,Patagonia,Furto de veículo,14,SSP-BA
+2026,2933307,Vitória da Conquista,Patagonia,Roubo de veículo,4,SSP-BA
+2026,2933307,Vitória da Conquista,Primavera,Furto de veículo,10,SSP-BA
+2026,2933307,Vitória da Conquista,Primavera,Roubo de veículo,1,SSP-BA
+2026,2933307,Vitória da Conquista,Recreio,Furto de veículo,8,SSP-BA
+2026,2933307,Vitória da Conquista,Recreio,Roubo de veículo,2,SSP-BA
+2026,2933307,Vitória da Conquista,Sao Pedro,Furto de veículo,1,SSP-BA
+2026,2933307,Vitória da Conquista,Sao Pedro,Roubo de veículo,4,SSP-BA
+2026,2933307,Vitória da Conquista,Universidade,Roubo de veículo,2,SSP-BA
+2026,2933307,Vitória da Conquista,Vitoria da Conquista,Roubo de veículo,1,SSP-BA
+2026,2933307,Vitória da Conquista,Zabele,Furto de veículo,15,SSP-BA
+2026,2933307,Vitória da Conquista,Zabele,Roubo de veículo,10,SSP-BA
+2026,2933158,Várzea Nova,Centro,Furto de veículo,2,SSP-BA
+2026,2933158,Várzea Nova,Cidade Nova,Furto de veículo,1,SSP-BA
+2026,2933158,Várzea Nova,Populares,Furto de veículo,1,SSP-BA
+2026,2933059,Várzea da Roça,Zona Rural,Roubo de veículo,1,SSP-BA
+2026,2933109,Várzea do Poço,Centro,Furto de veículo,2,SSP-BA
+2026,2933109,Várzea do Poço,Varzea do Poco,Furto de veículo,1,SSP-BA
+2026,2933406,Wagner,Centro,Furto de veículo,1,SSP-BA
+2026,2933406,Wagner,Egito,Furto de veículo,1,SSP-BA
+2026,2933406,Wagner,Zeca Pereira,Furto de veículo,1,SSP-BA
+2026,2933455,Wanderley,Centro,Furto de veículo,1,SSP-BA
+2026,2933505,Wenceslau Guimarães,Centro,Furto de veículo,1,SSP-BA
+2026,2933505,Wenceslau Guimarães,Rio Preto,Furto de veículo,1,SSP-BA
+2026,2933505,Wenceslau Guimarães,Zona Rural,Roubo de veículo,4,SSP-BA
+2026,2933604,Xique-Xique,BNH Novo,Furto de veículo,1,SSP-BA
+2026,2933604,Xique-Xique,BNH Novo,Roubo de veículo,1,SSP-BA
+2026,2933604,Xique-Xique,Centro,Furto de veículo,2,SSP-BA
+2026,2933604,Xique-Xique,Invasao do BNH Velho,Roubo de veículo,1,SSP-BA
+2026,2933604,Xique-Xique,Pedrinhas,Roubo de veículo,1,SSP-BA
+2026,2933604,Xique-Xique,Polivante,Roubo de veículo,1,SSP-BA

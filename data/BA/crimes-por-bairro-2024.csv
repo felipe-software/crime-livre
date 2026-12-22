@@ -1,0 +1,335 @@
+ano,codigo,area,bairro,crime,total,fonte
+2024,2905701,Camaçari,Arembepe,Morte por intervenção policial,5,SSP-BA
+2024,2905701,Camaçari,Jacuipe,Homicídio doloso,1,SSP-BA
+2024,2905701,Camaçari,Jacuipe,Morte por intervenção policial,1,SSP-BA
+2024,2905701,Camaçari,Jaua,Morte por intervenção policial,4,SSP-BA
+2024,2905701,Camaçari,Limoeiro,Homicídio doloso,1,SSP-BA
+2024,2905701,Camaçari,Parque Verde II,Homicídio doloso,1,SSP-BA
+2024,2906501,Candeias,Bairro Malemba,Homicídio doloso,2,SSP-BA
+2024,2906501,Candeias,Bairro Santo Antonio,Morte por intervenção policial,3,SSP-BA
+2024,2906501,Candeias,Distrito Caboto,Homicídio doloso,1,SSP-BA
+2024,2906501,Candeias,Menino Jesus,Morte por intervenção policial,1,SSP-BA
+2024,2906501,Candeias,Pindoba,Homicídio doloso,1,SSP-BA
+2024,2910057,Dias d'Ávila,Biribeira,Homicídio doloso,1,SSP-BA
+2024,2910057,Dias d'Ávila,Centro,Morte por intervenção policial,1,SSP-BA
+2024,2910057,Dias d'Ávila,Cristo Rei,Homicídio doloso,1,SSP-BA
+2024,2910057,Dias d'Ávila,Imbassay,Homicídio doloso,1,SSP-BA
+2024,2910057,Dias d'Ávila,Isaura,Homicídio doloso,1,SSP-BA
+2024,2910057,Dias d'Ávila,Santa Helena,Homicídio doloso,1,SSP-BA
+2024,2916104,Itaparica,Alto das Pombas,Homicídio doloso,1,SSP-BA
+2024,2916104,Itaparica,Conjunto Habitacional Bom Despacho,Morte por intervenção policial,1,SSP-BA
+2024,2916104,Itaparica,Loteamento Nova Itaparica,Morte por intervenção policial,1,SSP-BA
+2024,2916104,Itaparica,Misericordia,Morte por intervenção policial,4,SSP-BA
+2024,2919207,Lauro de Freitas,Areia Branca,Homicídio doloso,1,SSP-BA
+2024,2919207,Lauro de Freitas,Areia Branca,Morte por intervenção policial,3,SSP-BA
+2024,2919207,Lauro de Freitas,Caji,Feminicídio,1,SSP-BA
+2024,2919207,Lauro de Freitas,Caji,Lesão corporal seguida de morte,1,SSP-BA
+2024,2919207,Lauro de Freitas,Caji,Morte por intervenção policial,5,SSP-BA
+2024,2919207,Lauro de Freitas,Centro,Homicídio doloso,3,SSP-BA
+2024,2919207,Lauro de Freitas,Centro,Morte por intervenção policial,1,SSP-BA
+2024,2919207,Lauro de Freitas,Ipitanga,Morte por intervenção policial,1,SSP-BA
+2024,2919207,Lauro de Freitas,Itinga,Homicídio doloso,1,SSP-BA
+2024,2919207,Lauro de Freitas,Itinga,Morte por intervenção policial,6,SSP-BA
+2024,2919207,Lauro de Freitas,Jambeiro,Morte por intervenção policial,2,SSP-BA
+2024,2919207,Lauro de Freitas,Portao,Homicídio doloso,1,SSP-BA
+2024,2919207,Lauro de Freitas,Portao,Morte por intervenção policial,2,SSP-BA
+2024,2919207,Lauro de Freitas,Vida Nova,Morte por intervenção policial,1,SSP-BA
+2024,2919207,Lauro de Freitas,Vila Praiana,Homicídio doloso,3,SSP-BA
+2024,2919207,Lauro de Freitas,Vila Praiana,Morte por intervenção policial,1,SSP-BA
+2024,2921005,Mata de São João,Acu da Torre,Morte por intervenção policial,1,SSP-BA
+2024,2921005,Mata de São João,Amado Bahia,Lesão corporal seguida de morte,1,SSP-BA
+2024,2921005,Mata de São João,Amado Bahia,Morte por intervenção policial,4,SSP-BA
+2024,2921005,Mata de São João,Centro,Morte por intervenção policial,1,SSP-BA
+2024,2925204,Pojuca,Pojuca,Homicídio doloso,1,SSP-BA
+2024,2925204,Pojuca,Pojuca Nova,Homicídio doloso,1,SSP-BA
+2024,2927309,Salinas da Margarida,Encarnação de Salinas,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Aeroporto,Morte por intervenção policial,3,SSP-BA
+2024,2927408,Salvador,Aguas Claras,Feminicídio,1,SSP-BA
+2024,2927408,Salvador,Aguas Claras,Homicídio doloso,17,SSP-BA
+2024,2927408,Salvador,Aguas Claras,Lesão corporal seguida de morte,2,SSP-BA
+2024,2927408,Salvador,Aguas Claras,Morte por intervenção policial,5,SSP-BA
+2024,2927408,Salvador,Alto da Terezinha,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Alto da Terezinha,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Alto do Cabrito,Homicídio doloso,11,SSP-BA
+2024,2927408,Salvador,Alto do Cabrito,Morte por intervenção policial,2,SSP-BA
+2024,2927408,Salvador,Alto do Coqueirinho,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Amaralina,Homicídio doloso,2,SSP-BA
+2024,2927408,Salvador,Arenoso,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Arenoso,Morte por intervenção policial,12,SSP-BA
+2024,2927408,Salvador,Arraial do Retiro,Homicídio doloso,6,SSP-BA
+2024,2927408,Salvador,Arraial do Retiro,Morte por intervenção policial,4,SSP-BA
+2024,2927408,Salvador,Bairro da Paz,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Bairro da Paz,Lesão corporal seguida de morte,1,SSP-BA
+2024,2927408,Salvador,Bairro da Paz,Morte por intervenção policial,14,SSP-BA
+2024,2927408,Salvador,Baixa de Quintas,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Barbalho,Homicídio doloso,4,SSP-BA
+2024,2927408,Salvador,Barbalho,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Barbalho,Roubo seguido de morte (latrocínio),1,SSP-BA
+2024,2927408,Salvador,Barra,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Barra,Lesão corporal seguida de morte,1,SSP-BA
+2024,2927408,Salvador,Barra,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Barreiras,Homicídio doloso,9,SSP-BA
+2024,2927408,Salvador,Barris,Homicídio doloso,2,SSP-BA
+2024,2927408,Salvador,Beiru/Tancredo Neves,Feminicídio,1,SSP-BA
+2024,2927408,Salvador,Beiru/Tancredo Neves,Homicídio doloso,17,SSP-BA
+2024,2927408,Salvador,Beiru/Tancredo Neves,Morte por intervenção policial,9,SSP-BA
+2024,2927408,Salvador,Boa Vista de Brotas,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Boa Vista de Sao Caetano,Homicídio doloso,9,SSP-BA
+2024,2927408,Salvador,Boca da Mata,Homicídio doloso,6,SSP-BA
+2024,2927408,Salvador,Boca do Rio,Homicídio doloso,9,SSP-BA
+2024,2927408,Salvador,Boca do Rio,Morte por intervenção policial,9,SSP-BA
+2024,2927408,Salvador,Bom Jua,Homicídio doloso,2,SSP-BA
+2024,2927408,Salvador,Bom Jua,Morte por intervenção policial,2,SSP-BA
+2024,2927408,Salvador,Bonfim,Feminicídio,1,SSP-BA
+2024,2927408,Salvador,Brotas,Homicídio doloso,7,SSP-BA
+2024,2927408,Salvador,Brotas,Morte por intervenção policial,13,SSP-BA
+2024,2927408,Salvador,Cabula,Homicídio doloso,8,SSP-BA
+2024,2927408,Salvador,Cabula,Morte por intervenção policial,8,SSP-BA
+2024,2927408,Salvador,Cabula VI,Homicídio doloso,6,SSP-BA
+2024,2927408,Salvador,Caixa D´Agua,Homicídio doloso,2,SSP-BA
+2024,2927408,Salvador,Cajazeiras II,Homicídio doloso,3,SSP-BA
+2024,2927408,Salvador,Cajazeiras IV,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Cajazeiras IV,Morte por intervenção policial,3,SSP-BA
+2024,2927408,Salvador,Cajazeiras V,Homicídio doloso,3,SSP-BA
+2024,2927408,Salvador,Cajazeiras V,Morte por intervenção policial,2,SSP-BA
+2024,2927408,Salvador,Cajazeiras VI,Homicídio doloso,3,SSP-BA
+2024,2927408,Salvador,Cajazeiras VI,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Cajazeiras VII,Homicídio doloso,2,SSP-BA
+2024,2927408,Salvador,Cajazeiras VIII,Homicídio doloso,4,SSP-BA
+2024,2927408,Salvador,Cajazeiras VIII,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Cajazeiras X,Homicídio doloso,7,SSP-BA
+2024,2927408,Salvador,Cajazeiras X,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Cajazeiras XI,Homicídio doloso,6,SSP-BA
+2024,2927408,Salvador,Cajazeiras XI,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Calabar,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Calabetao,Homicídio doloso,2,SSP-BA
+2024,2927408,Salvador,Calcada,Homicídio doloso,10,SSP-BA
+2024,2927408,Salvador,Caminho das Arvores,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Caminho de Areia,Homicídio doloso,4,SSP-BA
+2024,2927408,Salvador,Caminho de Areia,Morte por intervenção policial,2,SSP-BA
+2024,2927408,Salvador,Campinas de Piraja,Homicídio doloso,5,SSP-BA
+2024,2927408,Salvador,Campinas de Piraja,Lesão corporal seguida de morte,1,SSP-BA
+2024,2927408,Salvador,Campinas de Piraja,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Canabrava,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Candeal,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Canela,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Capelinha,Homicídio doloso,4,SSP-BA
+2024,2927408,Salvador,Capelinha,Morte por intervenção policial,5,SSP-BA
+2024,2927408,Salvador,Cassange,Homicídio doloso,9,SSP-BA
+2024,2927408,Salvador,Cassange,Morte por intervenção policial,8,SSP-BA
+2024,2927408,Salvador,Castelo Branco,Homicídio doloso,17,SSP-BA
+2024,2927408,Salvador,Castelo Branco,Morte por intervenção policial,9,SSP-BA
+2024,2927408,Salvador,Castelo Branco,Roubo seguido de morte (latrocínio),2,SSP-BA
+2024,2927408,Salvador,Centro,Homicídio doloso,6,SSP-BA
+2024,2927408,Salvador,Centro,Lesão corporal seguida de morte,1,SSP-BA
+2024,2927408,Salvador,Centro,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Centro Administrativo da Bahia,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Centro Historico,Homicídio doloso,4,SSP-BA
+2024,2927408,Salvador,Centro Historico,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Chame Chame,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Chapada do Rio Vermelho,Homicídio doloso,2,SSP-BA
+2024,2927408,Salvador,Chapada do Rio Vermelho,Morte por intervenção policial,2,SSP-BA
+2024,2927408,Salvador,Cidade Nova,Homicídio doloso,11,SSP-BA
+2024,2927408,Salvador,Cidade Nova,Morte por intervenção policial,3,SSP-BA
+2024,2927408,Salvador,Colinas de Periperi,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Comercio,Homicídio doloso,11,SSP-BA
+2024,2927408,Salvador,Comercio,Morte por intervenção policial,3,SSP-BA
+2024,2927408,Salvador,Cosme de Farias,Homicídio doloso,10,SSP-BA
+2024,2927408,Salvador,Cosme de Farias,Morte por intervenção policial,14,SSP-BA
+2024,2927408,Salvador,Costa Azul,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Costa Azul,Morte por intervenção policial,2,SSP-BA
+2024,2927408,Salvador,Coutos,Homicídio doloso,7,SSP-BA
+2024,2927408,Salvador,Coutos,Morte por intervenção policial,5,SSP-BA
+2024,2927408,Salvador,Coutos,Roubo seguido de morte (latrocínio),1,SSP-BA
+2024,2927408,Salvador,Curuzu,Homicídio doloso,3,SSP-BA
+2024,2927408,Salvador,Curuzu,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Curuzu,Roubo seguido de morte (latrocínio),1,SSP-BA
+2024,2927408,Salvador,Dois de Julho,Homicídio doloso,5,SSP-BA
+2024,2927408,Salvador,Dom Avelar,Homicídio doloso,4,SSP-BA
+2024,2927408,Salvador,Doron,Feminicídio,1,SSP-BA
+2024,2927408,Salvador,Doron,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Engenho Velho da Federacao,Homicídio doloso,8,SSP-BA
+2024,2927408,Salvador,Engenho Velho da Federacao,Morte por intervenção policial,8,SSP-BA
+2024,2927408,Salvador,Engenho Velho de Brotas,Homicídio doloso,3,SSP-BA
+2024,2927408,Salvador,Engenho Velho de Brotas,Morte por intervenção policial,2,SSP-BA
+2024,2927408,Salvador,Engomadeira,Morte por intervenção policial,2,SSP-BA
+2024,2927408,Salvador,Fazenda Coutos,Homicídio doloso,15,SSP-BA
+2024,2927408,Salvador,Fazenda Coutos,Morte por intervenção policial,9,SSP-BA
+2024,2927408,Salvador,Fazenda Grande I,Homicídio doloso,4,SSP-BA
+2024,2927408,Salvador,Fazenda Grande II,Homicídio doloso,4,SSP-BA
+2024,2927408,Salvador,Fazenda Grande II,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Fazenda Grande IV,Homicídio doloso,8,SSP-BA
+2024,2927408,Salvador,Fazenda Grande do Retiro,Homicídio doloso,18,SSP-BA
+2024,2927408,Salvador,Fazenda Grande do Retiro,Morte por intervenção policial,21,SSP-BA
+2024,2927408,Salvador,Fazenda Grande do Retiro,Roubo seguido de morte (latrocínio),1,SSP-BA
+2024,2927408,Salvador,Federacao,Homicídio doloso,12,SSP-BA
+2024,2927408,Salvador,Federacao,Morte por intervenção policial,10,SSP-BA
+2024,2927408,Salvador,Garcia,Homicídio doloso,3,SSP-BA
+2024,2927408,Salvador,Garcia,Morte por intervenção policial,3,SSP-BA
+2024,2927408,Salvador,Granjas Rurais Presidente Vargas,Homicídio doloso,6,SSP-BA
+2024,2927408,Salvador,IAPI,Homicídio doloso,10,SSP-BA
+2024,2927408,Salvador,IAPI,Morte por intervenção policial,6,SSP-BA
+2024,2927408,Salvador,Imbui,Homicídio doloso,2,SSP-BA
+2024,2927408,Salvador,Imbui,Lesão corporal seguida de morte,1,SSP-BA
+2024,2927408,Salvador,Imbui,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Itacaranha,Homicídio doloso,11,SSP-BA
+2024,2927408,Salvador,Itaigara,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Itapua,Feminicídio,1,SSP-BA
+2024,2927408,Salvador,Itapua,Homicídio doloso,20,SSP-BA
+2024,2927408,Salvador,Itapua,Lesão corporal seguida de morte,1,SSP-BA
+2024,2927408,Salvador,Itapua,Morte por intervenção policial,4,SSP-BA
+2024,2927408,Salvador,Jaguaripe I,Homicídio doloso,2,SSP-BA
+2024,2927408,Salvador,Jardim Cajazeiras,Homicídio doloso,7,SSP-BA
+2024,2927408,Salvador,Jardim Cajazeiras,Morte por intervenção policial,2,SSP-BA
+2024,2927408,Salvador,Jardim Nova Esperanca,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Jardim Santo Inacio,Homicídio doloso,6,SSP-BA
+2024,2927408,Salvador,Jardim Santo Inacio,Lesão corporal seguida de morte,1,SSP-BA
+2024,2927408,Salvador,Jardim das Margaridas,Homicídio doloso,2,SSP-BA
+2024,2927408,Salvador,Jardim das Margaridas,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Lapinha,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Lapinha,Lesão corporal seguida de morte,1,SSP-BA
+2024,2927408,Salvador,Lapinha,Roubo seguido de morte (latrocínio),1,SSP-BA
+2024,2927408,Salvador,Liberdade,Homicídio doloso,17,SSP-BA
+2024,2927408,Salvador,Liberdade,Morte por intervenção policial,7,SSP-BA
+2024,2927408,Salvador,Lobato,Homicídio doloso,27,SSP-BA
+2024,2927408,Salvador,Lobato,Morte por intervenção policial,13,SSP-BA
+2024,2927408,Salvador,Luiz Anselmo,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Macaubas,Homicídio doloso,3,SSP-BA
+2024,2927408,Salvador,Macaubas,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Mangueira,Homicídio doloso,4,SSP-BA
+2024,2927408,Salvador,Marechal Rondon,Homicídio doloso,2,SSP-BA
+2024,2927408,Salvador,Marechal Rondon,Morte por intervenção policial,3,SSP-BA
+2024,2927408,Salvador,Massaranduba,Homicídio doloso,3,SSP-BA
+2024,2927408,Salvador,Massaranduba,Morte por intervenção policial,2,SSP-BA
+2024,2927408,Salvador,Massaranduba,Roubo seguido de morte (latrocínio),1,SSP-BA
+2024,2927408,Salvador,Mata Escura,Feminicídio,1,SSP-BA
+2024,2927408,Salvador,Mata Escura,Homicídio doloso,6,SSP-BA
+2024,2927408,Salvador,Mata Escura,Lesão corporal seguida de morte,1,SSP-BA
+2024,2927408,Salvador,Mata Escura,Morte por intervenção policial,6,SSP-BA
+2024,2927408,Salvador,Monte Serrat,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Monte Serrat,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Moradas da Lagoa,Homicídio doloso,7,SSP-BA
+2024,2927408,Salvador,Mussurunga,Homicídio doloso,10,SSP-BA
+2024,2927408,Salvador,Mussurunga,Morte por intervenção policial,4,SSP-BA
+2024,2927408,Salvador,Narandiba,Homicídio doloso,9,SSP-BA
+2024,2927408,Salvador,Narandiba,Lesão corporal seguida de morte,1,SSP-BA
+2024,2927408,Salvador,Narandiba,Morte por intervenção policial,5,SSP-BA
+2024,2927408,Salvador,Nazare,Homicídio doloso,2,SSP-BA
+2024,2927408,Salvador,Nazare,Lesão corporal seguida de morte,1,SSP-BA
+2024,2927408,Salvador,Nazare,Roubo seguido de morte (latrocínio),1,SSP-BA
+2024,2927408,Salvador,Nordeste de Amaralina,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Nordeste de Amaralina,Lesão corporal seguida de morte,1,SSP-BA
+2024,2927408,Salvador,Nordeste de Amaralina,Morte por intervenção policial,9,SSP-BA
+2024,2927408,Salvador,Nova Brasilia,Homicídio doloso,7,SSP-BA
+2024,2927408,Salvador,Nova Brasilia,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Nova Brasilia,Roubo seguido de morte (latrocínio),1,SSP-BA
+2024,2927408,Salvador,Nova Constituinte,Homicídio doloso,2,SSP-BA
+2024,2927408,Salvador,Nova Esperanca,Homicídio doloso,5,SSP-BA
+2024,2927408,Salvador,Nova Esperanca,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Nova Sussuarana,Homicídio doloso,4,SSP-BA
+2024,2927408,Salvador,Nova Sussuarana,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Novo Horizonte,Homicídio doloso,2,SSP-BA
+2024,2927408,Salvador,Novo Horizonte,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Novo Marotinho,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Ondina,Homicídio doloso,4,SSP-BA
+2024,2927408,Salvador,Ondina,Lesão corporal seguida de morte,1,SSP-BA
+2024,2927408,Salvador,Ondina,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Palestina,Feminicídio,1,SSP-BA
+2024,2927408,Salvador,Palestina,Homicídio doloso,3,SSP-BA
+2024,2927408,Salvador,Paralela Trecho Bairro da Paz,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Paralela Trecho Cabula,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Paralela Trecho Piata,Roubo seguido de morte (latrocínio),1,SSP-BA
+2024,2927408,Salvador,Paralela Trecho Sao Cristovao,Morte por intervenção policial,2,SSP-BA
+2024,2927408,Salvador,Paripe,Homicídio doloso,22,SSP-BA
+2024,2927408,Salvador,Paripe,Morte por intervenção policial,8,SSP-BA
+2024,2927408,Salvador,Patamares,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Pau Miudo,Homicídio doloso,4,SSP-BA
+2024,2927408,Salvador,Pau Miudo,Lesão corporal seguida de morte,3,SSP-BA
+2024,2927408,Salvador,Pau Miudo,Morte por intervenção policial,5,SSP-BA
+2024,2927408,Salvador,Pau da Lima,Homicídio doloso,14,SSP-BA
+2024,2927408,Salvador,Pau da Lima,Morte por intervenção policial,5,SSP-BA
+2024,2927408,Salvador,Periperi,Homicídio doloso,22,SSP-BA
+2024,2927408,Salvador,Periperi,Morte por intervenção policial,3,SSP-BA
+2024,2927408,Salvador,Periperi,Roubo seguido de morte (latrocínio),1,SSP-BA
+2024,2927408,Salvador,Pernambues,Homicídio doloso,30,SSP-BA
+2024,2927408,Salvador,Pernambues,Morte por intervenção policial,16,SSP-BA
+2024,2927408,Salvador,Pero Vaz,Homicídio doloso,16,SSP-BA
+2024,2927408,Salvador,Pero Vaz,Lesão corporal seguida de morte,2,SSP-BA
+2024,2927408,Salvador,Pero Vaz,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Pero Vaz,Roubo seguido de morte (latrocínio),1,SSP-BA
+2024,2927408,Salvador,Piata,Homicídio doloso,3,SSP-BA
+2024,2927408,Salvador,Piraja,Homicídio doloso,13,SSP-BA
+2024,2927408,Salvador,Piraja,Morte por intervenção policial,4,SSP-BA
+2024,2927408,Salvador,Pituacu,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Pituacu,Morte por intervenção policial,2,SSP-BA
+2024,2927408,Salvador,Plataforma,Homicídio doloso,6,SSP-BA
+2024,2927408,Salvador,Plataforma,Morte por intervenção policial,5,SSP-BA
+2024,2927408,Salvador,Porto Seco Piraja,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Porto Seco Piraja,Roubo seguido de morte (latrocínio),1,SSP-BA
+2024,2927408,Salvador,Praia Grande,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Praia Grande,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Retiro,Homicídio doloso,3,SSP-BA
+2024,2927408,Salvador,Retiro,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Ribeira,Homicídio doloso,6,SSP-BA
+2024,2927408,Salvador,Ribeira,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Rio Sena,Homicídio doloso,5,SSP-BA
+2024,2927408,Salvador,Rio Sena,Morte por intervenção policial,4,SSP-BA
+2024,2927408,Salvador,Rio Vermelho,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Rio Vermelho,Lesão corporal seguida de morte,1,SSP-BA
+2024,2927408,Salvador,Rio Vermelho,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Saboeiro,Homicídio doloso,11,SSP-BA
+2024,2927408,Salvador,Santa Cruz,Homicídio doloso,3,SSP-BA
+2024,2927408,Salvador,Santa Cruz,Morte por intervenção policial,8,SSP-BA
+2024,2927408,Salvador,Santa Luzia,Homicídio doloso,11,SSP-BA
+2024,2927408,Salvador,Santa Monica,Feminicídio,1,SSP-BA
+2024,2927408,Salvador,Santa Monica,Homicídio doloso,2,SSP-BA
+2024,2927408,Salvador,Santa Monica,Morte por intervenção policial,4,SSP-BA
+2024,2927408,Salvador,Sao Caetano,Homicídio doloso,17,SSP-BA
+2024,2927408,Salvador,Sao Caetano,Morte por intervenção policial,7,SSP-BA
+2024,2927408,Salvador,Sao Cristovao,Homicídio doloso,14,SSP-BA
+2024,2927408,Salvador,Sao Cristovao,Lesão corporal seguida de morte,1,SSP-BA
+2024,2927408,Salvador,Sao Cristovao,Morte por intervenção policial,14,SSP-BA
+2024,2927408,Salvador,Sao Cristovao,Roubo seguido de morte (latrocínio),2,SSP-BA
+2024,2927408,Salvador,Sao Goncalo,Homicídio doloso,7,SSP-BA
+2024,2927408,Salvador,Sao Goncalo,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Sao Joao do Cabrito,Homicídio doloso,13,SSP-BA
+2024,2927408,Salvador,Sao Marcos,Homicídio doloso,6,SSP-BA
+2024,2927408,Salvador,Sao Marcos,Morte por intervenção policial,6,SSP-BA
+2024,2927408,Salvador,Sao Rafael,Homicídio doloso,7,SSP-BA
+2024,2927408,Salvador,Sao Tome,Homicídio doloso,2,SSP-BA
+2024,2927408,Salvador,Sao Tome,Morte por intervenção policial,3,SSP-BA
+2024,2927408,Salvador,Saramandaia,Homicídio doloso,3,SSP-BA
+2024,2927408,Salvador,Saramandaia,Morte por intervenção policial,6,SSP-BA
+2024,2927408,Salvador,Sete de Abril,Feminicídio,1,SSP-BA
+2024,2927408,Salvador,Sete de Abril,Homicídio doloso,9,SSP-BA
+2024,2927408,Salvador,Sete de Abril,Morte por intervenção policial,3,SSP-BA
+2024,2927408,Salvador,Stella Maris,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Stella Maris,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Sussuarana,Homicídio doloso,14,SSP-BA
+2024,2927408,Salvador,Sussuarana,Lesão corporal seguida de morte,1,SSP-BA
+2024,2927408,Salvador,Sussuarana,Morte por intervenção policial,9,SSP-BA
+2024,2927408,Salvador,Tororo,Homicídio doloso,6,SSP-BA
+2024,2927408,Salvador,Trobogy,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Uruguai,Homicídio doloso,6,SSP-BA
+2024,2927408,Salvador,Uruguai,Morte por intervenção policial,4,SSP-BA
+2024,2927408,Salvador,Uruguai,Roubo seguido de morte (latrocínio),1,SSP-BA
+2024,2927408,Salvador,Vale das Pedrinhas,Homicídio doloso,1,SSP-BA
+2024,2927408,Salvador,Vale das Pedrinhas,Morte por intervenção policial,1,SSP-BA
+2024,2927408,Salvador,Vale dos Lagos,Homicídio doloso,2,SSP-BA
+2024,2927408,Salvador,Valeria,Homicídio doloso,27,SSP-BA
+2024,2927408,Salvador,Valeria,Morte por intervenção policial,10,SSP-BA
+2024,2927408,Salvador,Vila Canaria,Homicídio doloso,11,SSP-BA
+2024,2927408,Salvador,Vila Canaria,Morte por intervenção policial,3,SSP-BA
+2024,2927408,Salvador,Vila Canaria,Roubo seguido de morte (latrocínio),1,SSP-BA
+2024,2927408,Salvador,Vila Ruy Barbosa/Jadim Cruzeiro,Homicídio doloso,3,SSP-BA
+2024,2927408,Salvador,Vista Alegre,Homicídio doloso,2,SSP-BA
+2024,2927408,Salvador,Vitoria,Lesão corporal seguida de morte,1,SSP-BA
+2024,2930709,Simões Filho,Pitanguinha Velha,Morte por intervenção policial,1,SSP-BA
+2024,2929206,São Francisco do Conde,Caipe,Homicídio doloso,1,SSP-BA
+2024,2929206,São Francisco do Conde,Ilha das Fontes,Homicídio doloso,1,SSP-BA
+2024,2929206,São Francisco do Conde,Santo Estevao,Homicídio doloso,1,SSP-BA
+2024,2933208,Vera Cruz,Barra do Gil,Morte por intervenção policial,2,SSP-BA
+2024,2933208,Vera Cruz,Berlinque,Morte por intervenção policial,2,SSP-BA
+2024,2933208,Vera Cruz,Jiribatuba,Homicídio doloso,2,SSP-BA
+2024,2933208,Vera Cruz,Mar Grande/Centro,Homicídio doloso,1,SSP-BA
+2024,2933208,Vera Cruz,Tairu,Morte por intervenção policial,2,SSP-BA
