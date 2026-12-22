@@ -507,6 +507,7 @@ ano,codigo,area,crime,total,fonte
 2010,1302504,Manacapuru,Mortes por agressão (saúde),24,DATASUS/SIM
 2010,1302553,Manaquiri,Mortes por agressão (saúde),2,DATASUS/SIM
 2010,1302603,Manaus,Mortes por agressão (saúde),843,DATASUS/SIM
+2010,1302603,Manaus,Mortes violentas (CVLI),804,SSP-AM
 2010,1302702,Manicoré,Mortes por agressão (saúde),6,DATASUS/SIM
 2010,1302801,Maraã,Mortes por agressão (saúde),1,DATASUS/SIM
 2010,1302900,Maués,Mortes por agressão (saúde),14,DATASUS/SIM
@@ -554,6 +555,7 @@ ano,codigo,area,crime,total,fonte
 2011,1302504,Manacapuru,Mortes por agressão (saúde),26,DATASUS/SIM
 2011,1302553,Manaquiri,Mortes por agressão (saúde),2,DATASUS/SIM
 2011,1302603,Manaus,Mortes por agressão (saúde),1029,DATASUS/SIM
+2011,1302603,Manaus,Mortes violentas (CVLI),981,SSP-AM
 2011,1302702,Manicoré,Mortes por agressão (saúde),7,DATASUS/SIM
 2011,1302801,Maraã,Mortes por agressão (saúde),1,DATASUS/SIM
 2011,1302900,Maués,Mortes por agressão (saúde),13,DATASUS/SIM
@@ -604,6 +606,7 @@ ano,codigo,area,crime,total,fonte
 2012,1302504,Manacapuru,Mortes por agressão (saúde),15,DATASUS/SIM
 2012,1302553,Manaquiri,Mortes por agressão (saúde),3,DATASUS/SIM
 2012,1302603,Manaus,Mortes por agressão (saúde),1052,DATASUS/SIM
+2012,1302603,Manaus,Mortes violentas (CVLI),1009,SSP-AM
 2012,1302702,Manicoré,Mortes por agressão (saúde),11,DATASUS/SIM
 2012,1302900,Maués,Mortes por agressão (saúde),10,DATASUS/SIM
 2012,1303106,Nova Olinda do Norte,Mortes por agressão (saúde),3,DATASUS/SIM
@@ -650,6 +653,7 @@ ano,codigo,area,crime,total,fonte
 2013,1302405,Lábrea,Mortes por agressão (saúde),5,DATASUS/SIM
 2013,1302504,Manacapuru,Mortes por agressão (saúde),24,DATASUS/SIM
 2013,1302603,Manaus,Mortes por agressão (saúde),861,DATASUS/SIM
+2013,1302603,Manaus,Mortes violentas (CVLI),784,SSP-AM
 2013,1302702,Manicoré,Mortes por agressão (saúde),15,DATASUS/SIM
 2013,1302900,Maués,Mortes por agressão (saúde),13,DATASUS/SIM
 2013,1303106,Nova Olinda do Norte,Mortes por agressão (saúde),7,DATASUS/SIM
@@ -700,6 +704,7 @@ ano,codigo,area,crime,total,fonte
 2014,1302504,Manacapuru,Mortes por agressão (saúde),31,DATASUS/SIM
 2014,1302553,Manaquiri,Mortes por agressão (saúde),3,DATASUS/SIM
 2014,1302603,Manaus,Mortes por agressão (saúde),921,DATASUS/SIM
+2014,1302603,Manaus,Mortes violentas (CVLI),845,SSP-AM
 2014,1302702,Manicoré,Mortes por agressão (saúde),8,DATASUS/SIM
 2014,1302801,Maraã,Mortes por agressão (saúde),1,DATASUS/SIM
 2014,1302900,Maués,Mortes por agressão (saúde),5,DATASUS/SIM

@@ -1,0 +1,212 @@
+ano,codigo,area,bairro,crime,total,fonte
+2025,1300029,Alvarães,Santa Luzia,Homicídio doloso,2,SSP-AM
+2025,1300086,Anamã,Centro,Homicídio doloso,1,SSP-AM
+2025,1300102,Anori,Centro,Homicídio doloso,1,SSP-AM
+2025,1300102,Anori,Sao Carlos,Homicídio doloso,1,SSP-AM
+2025,1300144,Apuí,Centro,Homicídio doloso,1,SSP-AM
+2025,1300144,Apuí,JK,Homicídio doloso,1,SSP-AM
+2025,1300144,Apuí,Liberdade,Homicídio doloso,1,SSP-AM
+2025,1300144,Apuí,Vila Rica,Homicídio doloso,1,SSP-AM
+2025,1300300,Autazes,Cidade Nova I,Homicídio doloso,1,SSP-AM
+2025,1300508,Barreirinha,Centro,Homicídio doloso,1,SSP-AM
+2025,1300508,Barreirinha,Cometa,Homicídio doloso,1,SSP-AM
+2025,1300508,Barreirinha,Parana do Ramos,Homicídio doloso,1,SSP-AM
+2025,1300607,Benjamin Constant,Centro,Homicídio doloso,1,SSP-AM
+2025,1300631,Beruri,Sao Pedro,Homicídio doloso,1,SSP-AM
+2025,1300680,Boa Vista do Ramos,Santa Luzia,Homicídio doloso,2,SSP-AM
+2025,1300706,Boca do Acre,Centro,Homicídio doloso,2,SSP-AM
+2025,1300706,Boca do Acre,Praia do Gado,Homicídio doloso,1,SSP-AM
+2025,1300805,Borba,Bela Vista,Homicídio doloso,1,SSP-AM
+2025,1301001,Carauari,Centro,Homicídio doloso,1,SSP-AM
+2025,1301001,Carauari,Memoria,Homicídio doloso,1,SSP-AM
+2025,1301100,Careiro,Centro,Homicídio doloso,1,SSP-AM
+2025,1301209,Coari,Campo do Oriente,Homicídio doloso,1,SSP-AM
+2025,1301209,Coari,Centro,Homicídio doloso,6,SSP-AM
+2025,1301209,Coari,Chagas Aguiar,Homicídio doloso,3,SSP-AM
+2025,1301209,Coari,Ciganopolis,Homicídio doloso,2,SSP-AM
+2025,1301209,Coari,Duque de Caxias,Homicídio doloso,3,SSP-AM
+2025,1301209,Coari,Espirito Santo,Homicídio doloso,1,SSP-AM
+2025,1301209,Coari,Grande Vitoria,Homicídio doloso,2,SSP-AM
+2025,1301209,Coari,Itamarati,Homicídio doloso,2,SSP-AM
+2025,1301209,Coari,Itapeua,Homicídio doloso,1,SSP-AM
+2025,1301209,Coari,Pera,Homicídio doloso,1,SSP-AM
+2025,1301209,Coari,Pera 1,Homicídio doloso,1,SSP-AM
+2025,1301209,Coari,Pera City,Homicídio doloso,1,SSP-AM
+2025,1301209,Coari,Pera IV,Homicídio doloso,2,SSP-AM
+2025,1301209,Coari,Santa Efigenia,Homicídio doloso,1,SSP-AM
+2025,1301209,Coari,Santa Helena,Homicídio doloso,4,SSP-AM
+2025,1301209,Coari,Taua Mirim,Homicídio doloso,1,SSP-AM
+2025,1301209,Coari,Uniao,Homicídio doloso,2,SSP-AM
+2025,1301209,Coari,Urucu,Homicídio doloso,1,SSP-AM
+2025,1301407,Eirunepé,Fatima,Homicídio doloso,1,SSP-AM
+2025,1301407,Eirunepé,Nossa Senhora do Perpetuo Socorro,Homicídio doloso,1,SSP-AM
+2025,1301407,Eirunepé,Santo Antonio,Homicídio doloso,1,SSP-AM
+2025,1301407,Eirunepé,Sao Jose,Homicídio doloso,1,SSP-AM
+2025,1301506,Envira,Acaizal,Homicídio doloso,1,SSP-AM
+2025,1301506,Envira,Portelinha,Homicídio doloso,1,SSP-AM
+2025,1301506,Envira,Rodoviario,Homicídio doloso,1,SSP-AM
+2025,1301506,Envira,Santa Rita,Homicídio doloso,2,SSP-AM
+2025,1301605,Fonte Boa,Acacu,Homicídio doloso,1,SSP-AM
+2025,1301654,Guajará,Centro,Homicídio doloso,1,SSP-AM
+2025,1301704,Humaitá,Centro,Homicídio doloso,1,SSP-AM
+2025,1301704,Humaitá,Nossa Senhora do Carmo,Homicídio doloso,1,SSP-AM
+2025,1301704,Humaitá,Nova Esperanca,Homicídio doloso,1,SSP-AM
+2025,1301852,Iranduba,Alto,Homicídio doloso,1,SSP-AM
+2025,1301852,Iranduba,Cacau Pirera,Homicídio doloso,2,SSP-AM
+2025,1301852,Iranduba,Centro,Homicídio doloso,2,SSP-AM
+2025,1301852,Iranduba,Cidade Nova,Homicídio doloso,1,SSP-AM
+2025,1301852,Iranduba,Lago do Cacau,Homicídio doloso,1,SSP-AM
+2025,1301852,Iranduba,Novo Amanhecer,Homicídio doloso,1,SSP-AM
+2025,1301852,Iranduba,Sao Jose,Homicídio doloso,1,SSP-AM
+2025,1301902,Itacoatiara,Centro,Homicídio doloso,1,SSP-AM
+2025,1301902,Itacoatiara,Da Paz,Homicídio doloso,2,SSP-AM
+2025,1301902,Itacoatiara,Eduardo Braga I,Homicídio doloso,1,SSP-AM
+2025,1301902,Itacoatiara,Eduardo Braga II,Homicídio doloso,1,SSP-AM
+2025,1301902,Itacoatiara,Jacarezinho,Homicídio doloso,1,SSP-AM
+2025,1301902,Itacoatiara,Jardim Florestal,Homicídio doloso,1,SSP-AM
+2025,1301902,Itacoatiara,Jauary I,Homicídio doloso,1,SSP-AM
+2025,1301902,Itacoatiara,Jauary II,Homicídio doloso,1,SSP-AM
+2025,1301902,Itacoatiara,Mamoud Amed,Homicídio doloso,1,SSP-AM
+2025,1301902,Itacoatiara,Multirao,Homicídio doloso,1,SSP-AM
+2025,1301902,Itacoatiara,Mutirao,Homicídio doloso,1,SSP-AM
+2025,1301902,Itacoatiara,Nogueira Junior,Homicídio doloso,1,SSP-AM
+2025,1301902,Itacoatiara,Piquia,Homicídio doloso,1,SSP-AM
+2025,1301902,Itacoatiara,Sao Jorge,Homicídio doloso,1,SSP-AM
+2025,1301902,Itacoatiara,Vila do Engenho,Homicídio doloso,1,SSP-AM
+2025,1301951,Itamarati,Centro,Homicídio doloso,1,SSP-AM
+2025,1302009,Itapiranga,Centro,Homicídio doloso,1,SSP-AM
+2025,1302207,Juruá,Tancredo Neves II,Homicídio doloso,1,SSP-AM
+2025,1302306,Jutaí,Centro,Homicídio doloso,1,SSP-AM
+2025,1302306,Jutaí,Plinio Coelho,Homicídio doloso,1,SSP-AM
+2025,1302306,Jutaí,Santo Antonio,Homicídio doloso,1,SSP-AM
+2025,1302306,Jutaí,Sao Pedro,Homicídio doloso,2,SSP-AM
+2025,1302405,Lábrea,Centro,Homicídio doloso,2,SSP-AM
+2025,1302405,Lábrea,Sao Jose,Homicídio doloso,1,SSP-AM
+2025,1302405,Lábrea,Vila Falcão,Homicídio doloso,1,SSP-AM
+2025,1302504,Manacapuru,Aparecida,Homicídio doloso,1,SSP-AM
+2025,1302504,Manacapuru,Biri Biri,Homicídio doloso,1,SSP-AM
+2025,1302504,Manacapuru,Centro,Homicídio doloso,1,SSP-AM
+2025,1302504,Manacapuru,Cohaban,Homicídio doloso,1,SSP-AM
+2025,1302504,Manacapuru,Correnteza,Homicídio doloso,1,SSP-AM
+2025,1302504,Manacapuru,Liberdade,Homicídio doloso,1,SSP-AM
+2025,1302504,Manacapuru,Sao Joao do Miriti,Homicídio doloso,1,SSP-AM
+2025,1302504,Manacapuru,Sao Jose,Homicídio doloso,4,SSP-AM
+2025,1302504,Manacapuru,Terra Preta,Homicídio doloso,2,SSP-AM
+2025,1302504,Manacapuru,Vale Verde,Homicídio doloso,1,SSP-AM
+2025,1302603,Manaus,Adrianopolis,Homicídio doloso,1,SSP-AM
+2025,1302603,Manaus,Aleixo,Homicídio doloso,1,SSP-AM
+2025,1302603,Manaus,Alvorada,Homicídio doloso,7,SSP-AM
+2025,1302603,Manaus,Alvorada I,Homicídio doloso,1,SSP-AM
+2025,1302603,Manaus,Cachoeirinha,Homicídio doloso,4,SSP-AM
+2025,1302603,Manaus,Centro,Homicídio doloso,16,SSP-AM
+2025,1302603,Manaus,Chapada,Homicídio doloso,2,SSP-AM
+2025,1302603,Manaus,Cidade Nova,Homicídio doloso,15,SSP-AM
+2025,1302603,Manaus,Cidade de Deus,Homicídio doloso,12,SSP-AM
+2025,1302603,Manaus,Colonia Antonio Aleixo,Homicídio doloso,1,SSP-AM
+2025,1302603,Manaus,Colonia Santo Antonio,Homicídio doloso,6,SSP-AM
+2025,1302603,Manaus,Colonia Terra Nova,Homicídio doloso,11,SSP-AM
+2025,1302603,Manaus,Compensa,Homicídio doloso,22,SSP-AM
+2025,1302603,Manaus,Coroado,Homicídio doloso,10,SSP-AM
+2025,1302603,Manaus,Crespo,Homicídio doloso,1,SSP-AM
+2025,1302603,Manaus,Da Paz,Homicídio doloso,1,SSP-AM
+2025,1302603,Manaus,Distrito Indistrial II,Homicídio doloso,1,SSP-AM
+2025,1302603,Manaus,Distrito Industrial I,Homicídio doloso,3,SSP-AM
+2025,1302603,Manaus,Distrito Industrial II,Homicídio doloso,4,SSP-AM
+2025,1302603,Manaus,Dom Pedro I,Homicídio doloso,2,SSP-AM
+2025,1302603,Manaus,Educandos,Homicídio doloso,1,SSP-AM
+2025,1302603,Manaus,Flores,Homicídio doloso,7,SSP-AM
+2025,1302603,Manaus,Gilberto Mestrinho,Homicídio doloso,8,SSP-AM
+2025,1302603,Manaus,Japiim,Homicídio doloso,5,SSP-AM
+2025,1302603,Manaus,Jorge Teixeira,Homicídio doloso,38,SSP-AM
+2025,1302603,Manaus,Lago Azul,Homicídio doloso,3,SSP-AM
+2025,1302603,Manaus,Lirio do Vale,Homicídio doloso,4,SSP-AM
+2025,1302603,Manaus,Mauazinho,Homicídio doloso,1,SSP-AM
+2025,1302603,Manaus,Monte das Oliveiras,Homicídio doloso,20,SSP-AM
+2025,1302603,Manaus,Monte das Olivieras,Homicídio doloso,1,SSP-AM
+2025,1302603,Manaus,Morro da Liberdade,Homicídio doloso,2,SSP-AM
+2025,1302603,Manaus,Morro da Liberdae,Homicídio doloso,1,SSP-AM
+2025,1302603,Manaus,Nossa Senhora das Gracas,Homicídio doloso,3,SSP-AM
+2025,1302603,Manaus,Nova Cidade,Homicídio doloso,7,SSP-AM
+2025,1302603,Manaus,Nova Esperanca,Homicídio doloso,1,SSP-AM
+2025,1302603,Manaus,Novo Aleixo,Homicídio doloso,21,SSP-AM
+2025,1302603,Manaus,Novo Israel,Homicídio doloso,2,SSP-AM
+2025,1302603,Manaus,Parque Dez de Novembro,Homicídio doloso,4,SSP-AM
+2025,1302603,Manaus,Petropolis,Homicídio doloso,5,SSP-AM
+2025,1302603,Manaus,Planalto,Homicídio doloso,2,SSP-AM
+2025,1302603,Manaus,Ponta Negra,Homicídio doloso,5,SSP-AM
+2025,1302603,Manaus,Praca 14 de Janeiro,Homicídio doloso,1,SSP-AM
+2025,1302603,Manaus,Presidente Vargas,Homicídio doloso,1,SSP-AM
+2025,1302603,Manaus,Puraquequara,Homicídio doloso,3,SSP-AM
+2025,1302603,Manaus,Raiz,Homicídio doloso,2,SSP-AM
+2025,1302603,Manaus,Redencao,Homicídio doloso,1,SSP-AM
+2025,1302603,Manaus,Rural,Homicídio doloso,10,SSP-AM
+2025,1302603,Manaus,Santa Etelvina,Homicídio doloso,6,SSP-AM
+2025,1302603,Manaus,Santa Luzia,Homicídio doloso,2,SSP-AM
+2025,1302603,Manaus,Santo Agostinho,Homicídio doloso,4,SSP-AM
+2025,1302603,Manaus,Santo Antonio,Homicídio doloso,1,SSP-AM
+2025,1302603,Manaus,Sao Francisco,Homicídio doloso,1,SSP-AM
+2025,1302603,Manaus,Sao Geraldo,Homicídio doloso,2,SSP-AM
+2025,1302603,Manaus,Sao Jorge,Homicídio doloso,5,SSP-AM
+2025,1302603,Manaus,Sao Jose Operario,Homicídio doloso,10,SSP-AM
+2025,1302603,Manaus,Sao Raimundo,Homicídio doloso,3,SSP-AM
+2025,1302603,Manaus,Tancredo Neves,Homicídio doloso,5,SSP-AM
+2025,1302603,Manaus,Taruma,Homicídio doloso,7,SSP-AM
+2025,1302603,Manaus,Taruma-Acu,Homicídio doloso,15,SSP-AM
+2025,1302603,Manaus,Vila Buriti,Homicídio doloso,2,SSP-AM
+2025,1302603,Manaus,Zumbi dos Palmares,Homicídio doloso,3,SSP-AM
+2025,1302702,Manicoré,Manicorezinho,Homicídio doloso,1,SSP-AM
+2025,1302702,Manicoré,Rosario,Homicídio doloso,1,SSP-AM
+2025,1302702,Manicoré,Santo Antonio,Homicídio doloso,1,SSP-AM
+2025,1302702,Manicoré,Santo Antonio do Matupi,Homicídio doloso,1,SSP-AM
+2025,1302801,Maraã,Centro,Homicídio doloso,2,SSP-AM
+2025,1302900,Maués,Apoquitaua Mirim,Homicídio doloso,1,SSP-AM
+2025,1302900,Maués,Centro,Homicídio doloso,1,SSP-AM
+2025,1302900,Maués,Donga Michiles,Homicídio doloso,3,SSP-AM
+2025,1302900,Maués,Maresia,Homicídio doloso,1,SSP-AM
+2025,1302900,Maués,Mario Fonseca,Homicídio doloso,1,SSP-AM
+2025,1302900,Maués,Santa Luzia,Homicídio doloso,1,SSP-AM
+2025,1302900,Maués,Senador Jose Esteves,Homicídio doloso,1,SSP-AM
+2025,1303205,Novo Airão,Bairro do Alemao,Homicídio doloso,1,SSP-AM
+2025,1303205,Novo Airão,Chico,Homicídio doloso,1,SSP-AM
+2025,1303304,Novo Aripuanã,Sao Pedro,Homicídio doloso,1,SSP-AM
+2025,1303403,Parintins,Centro,Homicídio doloso,1,SSP-AM
+2025,1303403,Parintins,Sao Vicente,Homicídio doloso,1,SSP-AM
+2025,1303403,Parintins,Uniao,Homicídio doloso,1,SSP-AM
+2025,1303502,Pauini,Morro da Liberdae,Homicídio doloso,1,SSP-AM
+2025,1303502,Pauini,Pantanal,Homicídio doloso,1,SSP-AM
+2025,1303536,Presidente Figueiredo,Aida Mendonca,Homicídio doloso,1,SSP-AM
+2025,1303536,Presidente Figueiredo,Centro,Homicídio doloso,1,SSP-AM
+2025,1303536,Presidente Figueiredo,Maruaga,Homicídio doloso,1,SSP-AM
+2025,1303601,Santa Isabel do Rio Negro,Rio Jurubaxi,Homicídio doloso,1,SSP-AM
+2025,1304005,Silves,Mucajatuba,Homicídio doloso,1,SSP-AM
+2025,1303908,São Paulo de Olivença,Sao Joao,Homicídio doloso,1,SSP-AM
+2025,1304062,Tabatinga,Centro,Homicídio doloso,4,SSP-AM
+2025,1304062,Tabatinga,Comunicacoes,Homicídio doloso,5,SSP-AM
+2025,1304062,Tabatinga,Dom Pedro,Homicídio doloso,1,SSP-AM
+2025,1304062,Tabatinga,Dom Pedro I,Homicídio doloso,2,SSP-AM
+2025,1304062,Tabatinga,Guadalupe,Homicídio doloso,1,SSP-AM
+2025,1304062,Tabatinga,Ibirapuera,Homicídio doloso,1,SSP-AM
+2025,1304062,Tabatinga,Novo Progresso,Homicídio doloso,1,SSP-AM
+2025,1304062,Tabatinga,Portobras,Homicídio doloso,2,SSP-AM
+2025,1304062,Tabatinga,Sao Francisco,Homicídio doloso,6,SSP-AM
+2025,1304062,Tabatinga,Sao Jose,Homicídio doloso,1,SSP-AM
+2025,1304062,Tabatinga,Vila Nobre,Homicídio doloso,1,SSP-AM
+2025,1304062,Tabatinga,Vila Paraiso,Homicídio doloso,5,SSP-AM
+2025,1304062,Tabatinga,Vila Verde,Homicídio doloso,2,SSP-AM
+2025,1304104,Tapauá,Acai,Homicídio doloso,1,SSP-AM
+2025,1304104,Tapauá,Manoel Costa,Homicídio doloso,3,SSP-AM
+2025,1304104,Tapauá,Nova Esperanca,Homicídio doloso,1,SSP-AM
+2025,1304203,Tefé,Abial,Homicídio doloso,1,SSP-AM
+2025,1304203,Tefé,Centro,Homicídio doloso,4,SSP-AM
+2025,1304203,Tefé,Colonia Ventura,Homicídio doloso,2,SSP-AM
+2025,1304203,Tefé,Conjunto Castanheiras,Homicídio doloso,1,SSP-AM
+2025,1304203,Tefé,Deus e Fiel,Homicídio doloso,2,SSP-AM
+2025,1304203,Tefé,Jerusalem,Homicídio doloso,2,SSP-AM
+2025,1304203,Tefé,Jurua,Homicídio doloso,2,SSP-AM
+2025,1304203,Tefé,Santa Luzia,Homicídio doloso,1,SSP-AM
+2025,1304203,Tefé,Santa Rosa,Homicídio doloso,1,SSP-AM
+2025,1304203,Tefé,Santo Antonio,Homicídio doloso,1,SSP-AM
+2025,1304203,Tefé,Sao Francisco,Homicídio doloso,1,SSP-AM
+2025,1304237,Tonantins,Santo Antonio,Homicídio doloso,1,SSP-AM
+2025,1304260,Uarini,Centro,Homicídio doloso,2,SSP-AM
+2025,1304401,Urucurituba,Centro,Homicídio doloso,1,SSP-AM
