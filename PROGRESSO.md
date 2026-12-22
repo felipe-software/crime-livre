@@ -18,7 +18,7 @@ Dos 194 painéis Power BI, 178 abriram. Os outros 16 foram removidos ou pedem lo
 | Estado | Dado | Anos | Situação |
 | --- | --- | --- | --- |
 | MG | Furto (3.972.933), lesão corporal (991.997), furto de veículo (301.628), roubo de veículo (122.438), furto por lugar e homicídio (47.643 vítimas), por bairro | 2012 a 2026; veículo e lugar desde 2015 | entrou |
-| SP | Celulares e veículos, por bairro | 2017 a 2026 | em andamento |
+| SP | Furto e roubo de celular (3.089.017), furto e roubo de veículo (608.826), bicicleta, fios e cabos (295.965), por bairro; morte por intervenção policial (10.349) por cidade | 2013 a 2026 | entrou |
 | ES | Furtos e estelionato (282.531), roubos por lugar (145.054), violência doméstica (154.142) e crimes contra a mulher (179.754), por bairro | 2018 a 2026 | entrou |
 | RO | Furto, roubo, ameaça, lesão e outros (632.832, com roubo) e violência doméstica da PM (36.068), por bairro | 2015 a 2026 | entrou |
 | SE | Crimes com vítima mulher (301.906) e feminicídio, por bairro | 2021 a 2026; feminicídio desde 2017 | entrou |
@@ -62,9 +62,11 @@ Com o Scrape.do: 992 créditos no início, em 22/12/2026.
 - **ES, violência doméstica:** 2022 e 2026 contavam toda violência contra a mulher, e 2023 a 2025 só a Lei Maria da Penha. A queda de 31 mil para 20 mil entre 2022 e 2023 não existiu. A série de 2019 a 2026 agora usa uma regra só.
 - **MG, furto de 2026 por cidade:** ia até julho, agora vai até novembro.
 - **MT, violência contra a mulher de 2026:** ia até março, agora vai até outubro.
+- **Endereço no campo de bairro:** 422 linhas de MG, PR, RS e SP traziam número de casa ou de apartamento. Saíram dos arquivos por bairro e continuam no total da cidade.
 
 ## O que foi descartado
 
+- **SP, roubo de veículo de 2017:** falta 12% no estado e 19% na capital, porque a planilha não traz a Delegacia Eletrônica.
 - **AC, roubos do Ministério Público em 2018:** a base tem só 65% do que o estado publica em 2019.
 - **RN, painéis da PM e por localidade:** a PM cobre 20 cidades em 2025 e 109 em 2026; o outro repete o Ministério da Justiça.
 - **MG, furto por lugar "Outros" e "Instituição Financeira":** sem definição clara.
