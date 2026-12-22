@@ -43,7 +43,7 @@ Campo vazio quer dizer que a fonte não informou.
 
 - `brasil/cidades.csv`: roubos e latrocínios por cidade e ano. Vazio quer dizer sem número na fonte, não zero.
 - `brasil/roubos-de-veiculo.csv`: total por estado e ano.
-- `brasil/populacao.csv`: população estimada pelo IBGE.
+- `brasil/populacao.csv` e `brasil/populacao-cidades.csv`: população estimada pelo IBGE em 2026, por estado e por cidade.
 - `brasil/fontes.csv`: de onde veio cada dado.
 
 Em `cidades.csv`, a Paraíba só tem 7 cidades e o Piauí só tem Teresina, porque a fonte não separa as outras. No Amazonas, na Bahia e no Paraná o número é o total da cidade publicado pelo estado, não a soma dos arquivos `roubos-<ano>.csv`.
