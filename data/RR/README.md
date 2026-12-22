@@ -5,6 +5,12 @@
 - Roubos de celular e de veículo: [Polícia Civil de Roraima](https://policiacivil.rr.gov.br/estatisticas/). Só roubo de celular e de veículo. Um mesmo roubo pode aparecer nos dois arquivos e contar duas vezes.
 - Roubo seguido de morte (latrocínio): [Ministério da Justiça, SINESP VDE](https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1). Número de vítimas.
 
+### Outros crimes
+
+- Estelionato, Tráfico de drogas (2019 a 2025): [Polícia Civil de Roraima](https://policiacivil.rr.gov.br/estatisticas/).
+- Feminicídio, Homicídio doloso, Lesão corporal seguida de morte, Roubo seguido de morte (latrocínio), Tentativa de homicídio (2015 a 2026); Tentativa de feminicídio (2016, 2018 a 2026): [Ministério da Justiça, SINESP VDE](https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1). Número de vítimas. 2026 vai até nov.
+- Mortes por agressão (saúde) (1996 a 2025): [DATASUS, SIM](http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sim/cnv/ext10rr.def). Mortes por agressão (saúde): vem dos atestados de óbito. Conta a morte onde ela aconteceu, por isso cidade com hospital grande pode ter número mais alto.
+
 ## Arquivos
 
 | Arquivo | Total |
@@ -17,5 +23,13 @@
 | [roubos-2024.csv](roubos-2024.csv) | 1.224 |
 | [roubos-2025.csv](roubos-2025.csv) | 861 |
 | [latrocinios-por-cidade.csv](latrocinios-por-cidade.csv) | 82 |
+| [crimes-por-cidade.csv](crimes-por-cidade.csv) | 43.304 |
+| [crimes-por-bairro-2019.csv](crimes-por-bairro-2019.csv) | 1.622 |
+| [crimes-por-bairro-2020.csv](crimes-por-bairro-2020.csv) | 2.750 |
+| [crimes-por-bairro-2021.csv](crimes-por-bairro-2021.csv) | 3.983 |
+| [crimes-por-bairro-2022.csv](crimes-por-bairro-2022.csv) | 5.447 |
+| [crimes-por-bairro-2023.csv](crimes-por-bairro-2023.csv) | 5.926 |
+| [crimes-por-bairro-2024.csv](crimes-por-bairro-2024.csv) | 5.978 |
+| [crimes-por-bairro-2025.csv](crimes-por-bairro-2025.csv) | 5.825 |
 
 Mais detalhes no [relatório do estado](../../relatorios/RR.md). As colunas estão explicadas em [data](../README.md).

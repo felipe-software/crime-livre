@@ -1,0 +1,1493 @@
+ano,codigo,area,bairro,crime,total,fonte
+2021,1200013,Acrelândia,Centro,Furto,7,SEJUSP-AC
+2021,1200013,Acrelândia,Centro,Furto de celular,1,SEJUSP-AC
+2021,1200013,Acrelândia,Zona Rural,Roubo de celular,1,SEJUSP-AC
+2021,1200013,Acrelândia,Zona Rural,Roubo de veículo,1,SEJUSP-AC
+2021,1200054,Assis Brasil,Bela Vista,Furto,11,SEJUSP-AC
+2021,1200054,Assis Brasil,Bela Vista,Furto de celular,5,SEJUSP-AC
+2021,1200054,Assis Brasil,Bela Vista,Furto de veículo,1,SEJUSP-AC
+2021,1200054,Assis Brasil,Cascata,Furto,16,SEJUSP-AC
+2021,1200054,Assis Brasil,Cascata,Furto de celular,4,SEJUSP-AC
+2021,1200054,Assis Brasil,Cascata,Furto de veículo,2,SEJUSP-AC
+2021,1200054,Assis Brasil,Centro,Furto,48,SEJUSP-AC
+2021,1200054,Assis Brasil,Centro,Furto de celular,12,SEJUSP-AC
+2021,1200054,Assis Brasil,Centro,Furto de veículo,3,SEJUSP-AC
+2021,1200054,Assis Brasil,Cidade Nova,Furto,1,SEJUSP-AC
+2021,1200054,Assis Brasil,Invasão do KM 02,Furto,12,SEJUSP-AC
+2021,1200054,Assis Brasil,Invasão do KM 02,Furto de celular,1,SEJUSP-AC
+2021,1200054,Assis Brasil,Invasão do KM 02,Furto de veículo,2,SEJUSP-AC
+2021,1200054,Assis Brasil,Plácido De Castro,Furto,7,SEJUSP-AC
+2021,1200054,Assis Brasil,Plácido De Castro,Furto de celular,4,SEJUSP-AC
+2021,1200054,Assis Brasil,Ramal da Bacia,Furto,1,SEJUSP-AC
+2021,1200054,Assis Brasil,Ramal da Bacia,Furto de veículo,1,SEJUSP-AC
+2021,1200054,Assis Brasil,Ramal do Erecê,Furto,2,SEJUSP-AC
+2021,1200054,Assis Brasil,Ramal do Icuriâ,Furto,7,SEJUSP-AC
+2021,1200054,Assis Brasil,Ramal do Icuriâ,Furto de celular,2,SEJUSP-AC
+2021,1200054,Assis Brasil,Ramal do KM 10,Furto,2,SEJUSP-AC
+2021,1200054,Assis Brasil,Ramal do Livramento,Furto,1,SEJUSP-AC
+2021,1200054,Assis Brasil,Ramal do Livramento,Furto de veículo,1,SEJUSP-AC
+2021,1200104,Brasiléia,Alberto Castro,Furto,24,SEJUSP-AC
+2021,1200104,Brasiléia,Alberto Castro,Furto de celular,2,SEJUSP-AC
+2021,1200104,Brasiléia,Alberto Castro,Furto de veículo,4,SEJUSP-AC
+2021,1200104,Brasiléia,Alberto Castro,Roubo de celular,4,SEJUSP-AC
+2021,1200104,Brasiléia,Alberto Castro,Roubo de veículo,2,SEJUSP-AC
+2021,1200104,Brasiléia,Beira Rio,Furto,1,SEJUSP-AC
+2021,1200104,Brasiléia,Centro,Furto,61,SEJUSP-AC
+2021,1200104,Brasiléia,Centro,Furto de celular,10,SEJUSP-AC
+2021,1200104,Brasiléia,Centro,Furto de veículo,7,SEJUSP-AC
+2021,1200104,Brasiléia,Centro,Roubo de celular,17,SEJUSP-AC
+2021,1200104,Brasiléia,Centro,Roubo de veículo,12,SEJUSP-AC
+2021,1200104,Brasiléia,Eldorado,Furto,65,SEJUSP-AC
+2021,1200104,Brasiléia,Eldorado,Furto de celular,10,SEJUSP-AC
+2021,1200104,Brasiléia,Eldorado,Furto de veículo,8,SEJUSP-AC
+2021,1200104,Brasiléia,Eldorado,Roubo de celular,15,SEJUSP-AC
+2021,1200104,Brasiléia,Eldorado,Roubo de veículo,5,SEJUSP-AC
+2021,1200104,Brasiléia,Ferreira Silva,Furto,41,SEJUSP-AC
+2021,1200104,Brasiléia,Ferreira Silva,Furto de celular,11,SEJUSP-AC
+2021,1200104,Brasiléia,Ferreira Silva,Furto de veículo,6,SEJUSP-AC
+2021,1200104,Brasiléia,Ferreira Silva,Roubo de celular,7,SEJUSP-AC
+2021,1200104,Brasiléia,Francisco Hosé Moreira,Furto,17,SEJUSP-AC
+2021,1200104,Brasiléia,Francisco Hosé Moreira,Furto de celular,6,SEJUSP-AC
+2021,1200104,Brasiléia,Francisco Hosé Moreira,Furto de veículo,3,SEJUSP-AC
+2021,1200104,Brasiléia,Francisco Hosé Moreira,Roubo de celular,2,SEJUSP-AC
+2021,1200104,Brasiléia,Francisco José Moreira,Furto,2,SEJUSP-AC
+2021,1200104,Brasiléia,Francisco José Moreira,Furto de veículo,1,SEJUSP-AC
+2021,1200104,Brasiléia,José Braúna,Furto,5,SEJUSP-AC
+2021,1200104,Brasiléia,José Braúna,Furto de celular,1,SEJUSP-AC
+2021,1200104,Brasiléia,José Braúna,Furto de veículo,1,SEJUSP-AC
+2021,1200104,Brasiléia,José Braúna,Roubo de celular,3,SEJUSP-AC
+2021,1200104,Brasiléia,José Braúna,Roubo de veículo,2,SEJUSP-AC
+2021,1200104,Brasiléia,José Peixoto (Atrás do Hospital Wyldy Viana,Furto,7,SEJUSP-AC
+2021,1200104,Brasiléia,José Peixoto (Atrás do Hospital Wyldy Viana,Furto de veículo,2,SEJUSP-AC
+2021,1200104,Brasiléia,Leonardo Barbosa,Furto,8,SEJUSP-AC
+2021,1200104,Brasiléia,Leonardo Barbosa,Roubo de celular,2,SEJUSP-AC
+2021,1200104,Brasiléia,Leonardo Barbosa,Roubo de veículo,1,SEJUSP-AC
+2021,1200104,Brasiléia,Marcos Galvão I,Furto,11,SEJUSP-AC
+2021,1200104,Brasiléia,Marcos Galvão I,Furto de celular,3,SEJUSP-AC
+2021,1200104,Brasiléia,Marcos Galvão I,Roubo de celular,1,SEJUSP-AC
+2021,1200104,Brasiléia,Marcos Galvão II,Furto,8,SEJUSP-AC
+2021,1200104,Brasiléia,Marcos Galvão II,Furto de celular,1,SEJUSP-AC
+2021,1200104,Brasiléia,Marcos Galvão II,Furto de veículo,1,SEJUSP-AC
+2021,1200104,Brasiléia,Não se aplica,Furto,68,SEJUSP-AC
+2021,1200104,Brasiléia,Não se aplica,Furto de celular,6,SEJUSP-AC
+2021,1200104,Brasiléia,Não se aplica,Furto de veículo,5,SEJUSP-AC
+2021,1200104,Brasiléia,Não se aplica,Roubo de celular,2,SEJUSP-AC
+2021,1200104,Brasiléia,Não se aplica,Roubo de veículo,1,SEJUSP-AC
+2021,1200104,Brasiléia,Raimundo Chaar,Furto,15,SEJUSP-AC
+2021,1200104,Brasiléia,Raimundo Chaar,Furto de celular,5,SEJUSP-AC
+2021,1200104,Brasiléia,Raimundo Chaar,Furto de veículo,1,SEJUSP-AC
+2021,1200104,Brasiléia,Raimundo Chaar,Roubo de celular,4,SEJUSP-AC
+2021,1200104,Brasiléia,Raimundo Chaar,Roubo de veículo,3,SEJUSP-AC
+2021,1200104,Brasiléia,Ramal 19,Furto,4,SEJUSP-AC
+2021,1200104,Brasiléia,Ramal 52,Furto,1,SEJUSP-AC
+2021,1200104,Brasiléia,Ramal 59,Furto,2,SEJUSP-AC
+2021,1200104,Brasiléia,Ramal 59,Furto de veículo,1,SEJUSP-AC
+2021,1200104,Brasiléia,Ramal 67,Furto,1,SEJUSP-AC
+2021,1200104,Brasiléia,Ramal 75,Furto,1,SEJUSP-AC
+2021,1200104,Brasiléia,Ramal do 10,Furto,1,SEJUSP-AC
+2021,1200104,Brasiléia,Ramal do 10,Furto de celular,1,SEJUSP-AC
+2021,1200104,Brasiléia,Ramal do 17,Furto,1,SEJUSP-AC
+2021,1200104,Brasiléia,Ramal do 26,Furto,4,SEJUSP-AC
+2021,1200104,Brasiléia,Ramal do 26,Furto de celular,1,SEJUSP-AC
+2021,1200104,Brasiléia,Ramal do 26,Furto de veículo,1,SEJUSP-AC
+2021,1200104,Brasiléia,Ramal do 35,Furto,1,SEJUSP-AC
+2021,1200104,Brasiléia,Ramal do 5,Furto,2,SEJUSP-AC
+2021,1200104,Brasiléia,Residencial Jatobá,Furto,2,SEJUSP-AC
+2021,1200104,Brasiléia,Residencial Jatobá,Furto de veículo,1,SEJUSP-AC
+2021,1200104,Brasiléia,Sumaúma,Furto,10,SEJUSP-AC
+2021,1200104,Brasiléia,Sumaúma,Furto de celular,5,SEJUSP-AC
+2021,1200104,Brasiléia,Sumaúma,Roubo de celular,3,SEJUSP-AC
+2021,1200104,Brasiléia,Três Botequins,Furto,20,SEJUSP-AC
+2021,1200104,Brasiléia,Três Botequins,Furto de celular,3,SEJUSP-AC
+2021,1200104,Brasiléia,Três Botequins,Furto de veículo,3,SEJUSP-AC
+2021,1200104,Brasiléia,Três Botequins,Roubo de celular,1,SEJUSP-AC
+2021,1200104,Brasiléia,Três Botequins,Roubo de veículo,1,SEJUSP-AC
+2021,1200138,Bujari,Assentamento Walterace,Furto,2,SEJUSP-AC
+2021,1200138,Bujari,Assentamento Walterace,Roubo de celular,2,SEJUSP-AC
+2021,1200138,Bujari,Assentamento Walterace,Roubo de veículo,1,SEJUSP-AC
+2021,1200138,Bujari,Centro,Furto,77,SEJUSP-AC
+2021,1200138,Bujari,Centro,Furto de celular,13,SEJUSP-AC
+2021,1200138,Bujari,Centro,Furto de veículo,6,SEJUSP-AC
+2021,1200138,Bujari,Centro,Roubo de celular,18,SEJUSP-AC
+2021,1200138,Bujari,Centro,Roubo de veículo,7,SEJUSP-AC
+2021,1200138,Bujari,Cohab,Furto,7,SEJUSP-AC
+2021,1200138,Bujari,Cohab,Furto de celular,1,SEJUSP-AC
+2021,1200138,Bujari,Cohab,Furto de veículo,1,SEJUSP-AC
+2021,1200138,Bujari,Loteamento Maia,Furto,7,SEJUSP-AC
+2021,1200138,Bujari,Loteamento Maia,Furto de celular,3,SEJUSP-AC
+2021,1200138,Bujari,Loteamento Maia,Roubo de celular,1,SEJUSP-AC
+2021,1200138,Bujari,Loteamento Manoel Leão,Furto,6,SEJUSP-AC
+2021,1200138,Bujari,Loteamento Manoel Leão,Furto de celular,1,SEJUSP-AC
+2021,1200138,Bujari,Loteamento Manoel Leão,Furto de veículo,1,SEJUSP-AC
+2021,1200138,Bujari,Ramal Abi bi Cure,Furto,3,SEJUSP-AC
+2021,1200138,Bujari,Ramal Abi bi Cure,Roubo de celular,1,SEJUSP-AC
+2021,1200138,Bujari,Ramal Bujari -Taboquinha,Furto,4,SEJUSP-AC
+2021,1200138,Bujari,Ramal Bujari -Taboquinha,Roubo de veículo,1,SEJUSP-AC
+2021,1200138,Bujari,Ramal Copaíba,Furto,3,SEJUSP-AC
+2021,1200138,Bujari,Ramal Espinhara,Furto,8,SEJUSP-AC
+2021,1200138,Bujari,Ramal Espinhara,Furto de celular,1,SEJUSP-AC
+2021,1200138,Bujari,Ramal Espinhara,Roubo de celular,1,SEJUSP-AC
+2021,1200138,Bujari,Ramal Espinhara,Roubo de veículo,2,SEJUSP-AC
+2021,1200138,Bujari,Ramal Gavião,Furto,1,SEJUSP-AC
+2021,1200138,Bujari,Ramal Jorge Viana do Pólo Dom Moacir,Furto,1,SEJUSP-AC
+2021,1200138,Bujari,Ramal Linha Nova,Furto,11,SEJUSP-AC
+2021,1200138,Bujari,Ramal Linha Nova,Furto de celular,2,SEJUSP-AC
+2021,1200138,Bujari,Ramal Linha Nova,Roubo de celular,1,SEJUSP-AC
+2021,1200138,Bujari,Ramal Linha Nova,Roubo de veículo,3,SEJUSP-AC
+2021,1200138,Bujari,Ramal Marizim,Furto,4,SEJUSP-AC
+2021,1200138,Bujari,Ramal Ponte Coberta I,Furto,1,SEJUSP-AC
+2021,1200138,Bujari,Ramal Ponte Coberta II,Roubo de veículo,1,SEJUSP-AC
+2021,1200138,Bujari,Ramal Pólo Antonio de Holanda,Furto,5,SEJUSP-AC
+2021,1200138,Bujari,Ramal Santa Luzia,Furto,2,SEJUSP-AC
+2021,1200138,Bujari,Ramal Santa Luzia,Furto de veículo,1,SEJUSP-AC
+2021,1200138,Bujari,Ramal da Brama,Furto,2,SEJUSP-AC
+2021,1200138,Bujari,Ramal da Brama,Roubo de celular,1,SEJUSP-AC
+2021,1200138,Bujari,Ramal da Brama,Roubo de veículo,2,SEJUSP-AC
+2021,1200138,Bujari,Ramal do Cacau,Furto,1,SEJUSP-AC
+2021,1200138,Bujari,Ramal do Cacau,Furto de veículo,1,SEJUSP-AC
+2021,1200138,Bujari,Ramal do Ouro Só o Final,Furto,2,SEJUSP-AC
+2021,1200138,Bujari,Ramal do Ouro Só o Final,Roubo de celular,1,SEJUSP-AC
+2021,1200138,Bujari,Ramal do Ouro Só o Final,Roubo de veículo,1,SEJUSP-AC
+2021,1200138,Bujari,Ramal do Pólo Dom Moacir I,Furto,2,SEJUSP-AC
+2021,1200138,Bujari,Ramal do Pólo Dom Moacir I,Furto de veículo,1,SEJUSP-AC
+2021,1200138,Bujari,Ramal do Pólo Dom Moacir I,Roubo de celular,3,SEJUSP-AC
+2021,1200138,Bujari,Residencial Açaí,Furto,1,SEJUSP-AC
+2021,1200138,Bujari,Residencial Açaí,Furto de celular,1,SEJUSP-AC
+2021,1200138,Bujari,segundo distrito,Furto,12,SEJUSP-AC
+2021,1200138,Bujari,segundo distrito,Furto de celular,1,SEJUSP-AC
+2021,1200138,Bujari,segundo distrito,Roubo de celular,6,SEJUSP-AC
+2021,1200138,Bujari,segundo distrito,Roubo de veículo,2,SEJUSP-AC
+2021,1200179,Capixaba,Quixadá Amorim,Roubo de celular,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Aabb,Furto,20,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Aabb,Furto de celular,4,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Aabb,Furto de veículo,3,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Aabb,Roubo de celular,4,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Aabb,Roubo de veículo,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Aeroporto Velho,Furto,30,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Aeroporto Velho,Furto de celular,6,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Aeroporto Velho,Furto de veículo,4,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Aeroporto Velho,Roubo de celular,9,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Aeroporto Velho,Roubo de veículo,3,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Arthur Maia,Furto,11,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Arthur Maia,Furto de celular,2,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Arthur Maia,Furto de veículo,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Arthur Maia,Roubo de celular,2,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Badejo de Baixo,Furto,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Badejo de Cima,Furto,2,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Badejo do Meio,Furto,2,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Baixa,Furto,18,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Baixa,Furto de celular,9,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Baixa,Roubo de celular,7,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Boca da Alemanha,Furto,9,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Boca da Alemanha,Roubo de celular,3,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Centrinho,Roubo de celular,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Centro,Furto,272,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Centro,Furto de celular,47,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Centro,Furto de veículo,15,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Centro,Roubo de celular,29,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Centro,Roubo de veículo,2,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Cobal,Furto,12,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Cobal,Furto de celular,3,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Cobal,Roubo de celular,5,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Cobal,Roubo de veículo,2,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Cohab,Furto,20,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Cohab,Furto de celular,5,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Cohab,Roubo de celular,6,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Colégio,Furto,13,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Colégio,Furto de celular,3,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Colégio,Furto de veículo,2,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Colégio,Roubo de celular,5,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Colégio,Roubo de veículo,2,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Conjunto Cumarú,Furto,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Conjunto Cumarú,Furto de celular,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Conjunto Cumarú,Furto de veículo,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Conjunto São Salvador,Furto,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Conjunto São Salvador,Roubo de celular,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Cruzeirinho,Furto,10,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Cruzeirinho,Furto de celular,6,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Cruzeirinho,Roubo de celular,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Cruzeirinho,Roubo de veículo,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Cruzeirão,Furto,22,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Cruzeirão,Furto de celular,6,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Cruzeirão,Furto de veículo,4,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Cruzeirão,Roubo de celular,4,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Cruzeirão,Roubo de veículo,3,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Deracre,Furto,8,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Deracre,Furto de celular,2,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Deracre,Furto de veículo,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Deracre,Roubo de veículo,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Divisor,Furto,3,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Divisor,Furto de celular,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Escola Técnica,Furto,26,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Escola Técnica,Furto de celular,3,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Escola Técnica,Furto de veículo,3,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Escola Técnica,Roubo de celular,3,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Floresta,Furto,27,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Floresta,Furto de celular,3,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Floresta,Furto de veículo,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Floresta,Roubo de celular,5,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Floresta,Roubo de veículo,2,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Formoso,Furto,22,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Formoso,Furto de celular,4,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Formoso,Furto de veículo,3,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Formoso,Roubo de celular,6,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Igarapé preto/Aeroporto,Furto,14,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Igarapé preto/Aeroporto,Furto de celular,4,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Igarapé preto/Aeroporto,Roubo de celular,3,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Igarapé preto/Aeroporto,Roubo de veículo,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,João Alves,Furto,54,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,João Alves,Furto de celular,12,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,João Alves,Furto de veículo,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,João Alves,Roubo de celular,11,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,João Alves,Roubo de veículo,2,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Lagoa,Furto,8,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Lagoa,Furto de celular,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Lagoinha,Furto,11,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Lagoinha,Furto de celular,3,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Manoel Terças,Furto,8,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Manoel Terças,Furto de celular,4,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Manoel Terças,Roubo de celular,2,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Manoel Terças,Roubo de veículo,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Miritizal,Furto,25,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Miritizal,Furto de celular,4,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Miritizal,Furto de veículo,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Miritizal,Roubo de celular,7,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Miritizal,Roubo de veículo,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Morro da Glória,Furto,9,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Morro da Glória,Furto de celular,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Morro da Glória,Furto de veículo,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Nossa Senhora das Graças,Furto,10,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Nossa Senhora das Graças,Furto de celular,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Nossa Senhora das Graças,Furto de veículo,2,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Nossa Senhora das Graças,Roubo de celular,2,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Não se aplica,Furto,50,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Não se aplica,Furto de celular,5,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Não se aplica,Furto de veículo,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Não se aplica,Roubo de celular,4,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Ramal 02,Furto,3,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Ramal 03,Furto,4,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Ramal da Mariana I,Furto,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Ramal da Mariana II,Furto,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Ramal dos Paulinos,Furto,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Remanso,Furto,18,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Remanso,Furto de celular,4,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Remanso,Furto de veículo,2,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Remanso,Roubo de celular,2,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Remanso,Roubo de veículo,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Saboeiro,Furto,5,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Saboeiro,Furto de celular,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Saboeiro,Roubo de celular,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Santa Luzia,Furto,4,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Santa Luzia,Furto de veículo,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Santa Luzia,Roubo de celular,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Santa Terezinha,Furto,5,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Santa Terezinha,Roubo de celular,5,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,São Francisco,Furto,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,São José,Furto,10,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,São José,Furto de veículo,2,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,São José,Roubo de celular,4,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Telégrafo,Furto,10,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Telégrafo,Furto de celular,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Telégrafo,Furto de veículo,3,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Telégrafo,Roubo de veículo,2,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Tiro ao Alvo,Furto,3,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Tiro ao Alvo,Furto de celular,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Vinte e Cinco de Agosto,Furto,43,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Vinte e Cinco de Agosto,Furto de celular,9,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Vinte e Cinco de Agosto,Furto de veículo,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Vinte e Cinco de Agosto,Roubo de celular,8,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Vinte e Cinco de Agosto,Roubo de veículo,3,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Várzea,Furto,10,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Várzea,Furto de celular,5,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Várzea,Roubo de celular,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Zona Rural,Furto,14,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Zona Rural,Furto de celular,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Zona Rural,Roubo de celular,1,SEJUSP-AC
+2021,1200203,Cruzeiro do Sul,Zona Rural,Roubo de veículo,2,SEJUSP-AC
+2021,1200252,Epitaciolândia,Aeroporto,Furto,16,SEJUSP-AC
+2021,1200252,Epitaciolândia,Aeroporto,Furto de celular,4,SEJUSP-AC
+2021,1200252,Epitaciolândia,Aeroporto,Furto de veículo,3,SEJUSP-AC
+2021,1200252,Epitaciolândia,Aeroporto,Roubo de celular,7,SEJUSP-AC
+2021,1200252,Epitaciolândia,Aeroporto,Roubo de veículo,4,SEJUSP-AC
+2021,1200252,Epitaciolândia,Beira Rio,Furto,10,SEJUSP-AC
+2021,1200252,Epitaciolândia,Beira Rio,Furto de celular,3,SEJUSP-AC
+2021,1200252,Epitaciolândia,Beira Rio,Furto de veículo,3,SEJUSP-AC
+2021,1200252,Epitaciolândia,Beira Rio,Roubo de celular,3,SEJUSP-AC
+2021,1200252,Epitaciolândia,Centro,Furto,96,SEJUSP-AC
+2021,1200252,Epitaciolândia,Centro,Furto de celular,10,SEJUSP-AC
+2021,1200252,Epitaciolândia,Centro,Furto de veículo,19,SEJUSP-AC
+2021,1200252,Epitaciolândia,Centro,Roubo de celular,9,SEJUSP-AC
+2021,1200252,Epitaciolândia,Centro,Roubo de veículo,4,SEJUSP-AC
+2021,1200252,Epitaciolândia,J. C. Mesquita (Atrás da Lubri Pneus),Furto,5,SEJUSP-AC
+2021,1200252,Epitaciolândia,J. C. Mesquita (Atrás da Lubri Pneus),Furto de celular,1,SEJUSP-AC
+2021,1200252,Epitaciolândia,J. C. Mesquita (Atrás da Lubri Pneus),Furto de veículo,1,SEJUSP-AC
+2021,1200252,Epitaciolândia,J. C. Mesquita (Atrás da Lubri Pneus),Roubo de celular,2,SEJUSP-AC
+2021,1200252,Epitaciolândia,J. C. Mesquita (Atrás da Lubri Pneus),Roubo de veículo,1,SEJUSP-AC
+2021,1200252,Epitaciolândia,José Hassem,Furto,40,SEJUSP-AC
+2021,1200252,Epitaciolândia,José Hassem,Furto de celular,2,SEJUSP-AC
+2021,1200252,Epitaciolândia,José Hassem,Furto de veículo,11,SEJUSP-AC
+2021,1200252,Epitaciolândia,José Hassem,Roubo de celular,2,SEJUSP-AC
+2021,1200252,Epitaciolândia,José Hassem,Roubo de veículo,2,SEJUSP-AC
+2021,1200252,Epitaciolândia,Liberdade,Furto,37,SEJUSP-AC
+2021,1200252,Epitaciolândia,Liberdade,Furto de celular,6,SEJUSP-AC
+2021,1200252,Epitaciolândia,Liberdade,Furto de veículo,2,SEJUSP-AC
+2021,1200252,Epitaciolândia,Liberdade,Roubo de celular,1,SEJUSP-AC
+2021,1200252,Epitaciolândia,Liberdade,Roubo de veículo,2,SEJUSP-AC
+2021,1200252,Epitaciolândia,Lírios dos Vales (Buraco do Tatú e Loteamento Gloria),Furto,4,SEJUSP-AC
+2021,1200252,Epitaciolândia,Lírios dos Vales (Buraco do Tatú e Loteamento Gloria),Furto de veículo,1,SEJUSP-AC
+2021,1200252,Epitaciolândia,Lírios dos Vales (Buraco do Tatú e Loteamento Gloria),Roubo de celular,1,SEJUSP-AC
+2021,1200252,Epitaciolândia,Não se aplica,Furto,45,SEJUSP-AC
+2021,1200252,Epitaciolândia,Não se aplica,Furto de celular,7,SEJUSP-AC
+2021,1200252,Epitaciolândia,Não se aplica,Furto de veículo,4,SEJUSP-AC
+2021,1200252,Epitaciolândia,Não se aplica,Roubo de celular,4,SEJUSP-AC
+2021,1200252,Epitaciolândia,Não se aplica,Roubo de veículo,11,SEJUSP-AC
+2021,1200252,Epitaciolândia,Por do Sol,Furto,8,SEJUSP-AC
+2021,1200252,Epitaciolândia,Por do Sol,Furto de celular,1,SEJUSP-AC
+2021,1200252,Epitaciolândia,Por do Sol,Roubo de veículo,2,SEJUSP-AC
+2021,1200252,Epitaciolândia,Ramal Fontenele,Furto,7,SEJUSP-AC
+2021,1200252,Epitaciolândia,Ramal Fontenele,Roubo de celular,1,SEJUSP-AC
+2021,1200252,Epitaciolândia,Ramal Fontenele,Roubo de veículo,1,SEJUSP-AC
+2021,1200252,Epitaciolândia,Ramal Porto Rico,Furto,1,SEJUSP-AC
+2021,1200252,Epitaciolândia,Ramal do km 15,Furto,2,SEJUSP-AC
+2021,1200252,Epitaciolândia,Ramal do km 32,Furto,2,SEJUSP-AC
+2021,1200252,Epitaciolândia,Satel,Furto,61,SEJUSP-AC
+2021,1200252,Epitaciolândia,Satel,Furto de celular,3,SEJUSP-AC
+2021,1200252,Epitaciolândia,Satel,Furto de veículo,14,SEJUSP-AC
+2021,1200252,Epitaciolândia,Satel,Roubo de celular,6,SEJUSP-AC
+2021,1200252,Epitaciolândia,Satel,Roubo de veículo,7,SEJUSP-AC
+2021,1200302,Feijó,2º Distrito,Furto,12,SEJUSP-AC
+2021,1200302,Feijó,2º Distrito,Furto de celular,5,SEJUSP-AC
+2021,1200302,Feijó,2º Distrito,Furto de veículo,2,SEJUSP-AC
+2021,1200302,Feijó,Aristides,Furto,2,SEJUSP-AC
+2021,1200302,Feijó,Aristides,Furto de celular,1,SEJUSP-AC
+2021,1200302,Feijó,Bairro do Hospital,Furto,5,SEJUSP-AC
+2021,1200302,Feijó,Bairro do Hospital,Furto de celular,2,SEJUSP-AC
+2021,1200302,Feijó,Bairro do terminal,Furto,2,SEJUSP-AC
+2021,1200302,Feijó,Bairro do terminal,Furto de veículo,1,SEJUSP-AC
+2021,1200302,Feijó,Bela Vista,Furto,4,SEJUSP-AC
+2021,1200302,Feijó,Bela Vista,Furto de celular,3,SEJUSP-AC
+2021,1200302,Feijó,Bela Vista,Roubo de celular,1,SEJUSP-AC
+2021,1200302,Feijó,Centro,Furto,92,SEJUSP-AC
+2021,1200302,Feijó,Centro,Furto de celular,13,SEJUSP-AC
+2021,1200302,Feijó,Centro,Furto de veículo,5,SEJUSP-AC
+2021,1200302,Feijó,Centro,Roubo de celular,3,SEJUSP-AC
+2021,1200302,Feijó,Cidade Nova,Furto,8,SEJUSP-AC
+2021,1200302,Feijó,Cidade Nova,Furto de celular,2,SEJUSP-AC
+2021,1200302,Feijó,Cidade Nova,Furto de veículo,1,SEJUSP-AC
+2021,1200302,Feijó,Cidade Nova,Roubo de celular,1,SEJUSP-AC
+2021,1200302,Feijó,Cohab,Furto,4,SEJUSP-AC
+2021,1200302,Feijó,Cohab,Furto de celular,1,SEJUSP-AC
+2021,1200302,Feijó,Cohab,Furto de veículo,1,SEJUSP-AC
+2021,1200302,Feijó,Conquista,Furto,3,SEJUSP-AC
+2021,1200302,Feijó,Conquista,Furto de celular,1,SEJUSP-AC
+2021,1200302,Feijó,Conquista,Roubo de veículo,1,SEJUSP-AC
+2021,1200302,Feijó,Eletroacre,Furto,1,SEJUSP-AC
+2021,1200302,Feijó,Esperança,Furto,16,SEJUSP-AC
+2021,1200302,Feijó,Esperança,Furto de celular,5,SEJUSP-AC
+2021,1200302,Feijó,Esperança,Furto de veículo,2,SEJUSP-AC
+2021,1200302,Feijó,Esperança,Roubo de celular,1,SEJUSP-AC
+2021,1200302,Feijó,Esperança,Roubo de veículo,1,SEJUSP-AC
+2021,1200302,Feijó,Genir Nunes,Furto,3,SEJUSP-AC
+2021,1200302,Feijó,Genir Nunes,Furto de celular,2,SEJUSP-AC
+2021,1200302,Feijó,Genir Nunes,Furto de veículo,1,SEJUSP-AC
+2021,1200302,Feijó,Nair Araújo,Furto,13,SEJUSP-AC
+2021,1200302,Feijó,Nair Araújo,Furto de celular,4,SEJUSP-AC
+2021,1200302,Feijó,Nair Araújo,Furto de veículo,2,SEJUSP-AC
+2021,1200302,Feijó,Não se aplica,Furto,76,SEJUSP-AC
+2021,1200302,Feijó,Não se aplica,Furto de celular,4,SEJUSP-AC
+2021,1200302,Feijó,Não se aplica,Furto de veículo,5,SEJUSP-AC
+2021,1200302,Feijó,Não se aplica,Roubo de celular,4,SEJUSP-AC
+2021,1200302,Feijó,Não se aplica,Roubo de veículo,2,SEJUSP-AC
+2021,1200302,Feijó,Ramal Assis Vasconcelos,Furto,1,SEJUSP-AC
+2021,1200302,Feijó,Ramal Assis Vasconcelos,Furto de veículo,1,SEJUSP-AC
+2021,1200302,Feijó,Ramal Maravilha,Furto,2,SEJUSP-AC
+2021,1200302,Feijó,Ramal Maravilha,Furto de celular,1,SEJUSP-AC
+2021,1200302,Feijó,Ramal da Divisa,Furto,2,SEJUSP-AC
+2021,1200302,Feijó,Ramal do Hebe,Furto,1,SEJUSP-AC
+2021,1200302,Feijó,Valmir Campos,Furto,1,SEJUSP-AC
+2021,1200302,Feijó,Zenaide Paiva,Furto,7,SEJUSP-AC
+2021,1200302,Feijó,Zenaide Paiva,Furto de celular,3,SEJUSP-AC
+2021,1200302,Feijó,Zenaide Paiva,Roubo de celular,1,SEJUSP-AC
+2021,1200302,Feijó,geni nunes,Furto,14,SEJUSP-AC
+2021,1200302,Feijó,geni nunes,Furto de celular,5,SEJUSP-AC
+2021,1200302,Feijó,geni nunes,Furto de veículo,3,SEJUSP-AC
+2021,1200302,Feijó,geni nunes,Roubo de celular,1,SEJUSP-AC
+2021,1200302,Feijó,segundo distrito,Furto,1,SEJUSP-AC
+2021,1200344,Manoel Urbano,Antonio Dias,Furto,1,SEJUSP-AC
+2021,1200344,Manoel Urbano,Centro,Furto,1,SEJUSP-AC
+2021,1200344,Manoel Urbano,Elshaday,Furto,1,SEJUSP-AC
+2021,1200344,Manoel Urbano,São Francisco,Furto,1,SEJUSP-AC
+2021,1200344,Manoel Urbano,São Francisco,Furto de veículo,1,SEJUSP-AC
+2021,1200344,Manoel Urbano,São Francisco,Roubo de celular,1,SEJUSP-AC
+2021,1200344,Manoel Urbano,Zona Rural,Furto,1,SEJUSP-AC
+2021,1200351,Marechal Thaumaturgo,Centro,Furto,34,SEJUSP-AC
+2021,1200351,Marechal Thaumaturgo,Centro,Furto de celular,6,SEJUSP-AC
+2021,1200351,Marechal Thaumaturgo,Mutirão,Furto,2,SEJUSP-AC
+2021,1200351,Marechal Thaumaturgo,Não se aplica,Furto,24,SEJUSP-AC
+2021,1200351,Marechal Thaumaturgo,Não se aplica,Furto de celular,2,SEJUSP-AC
+2021,1200351,Marechal Thaumaturgo,Ramal da Aparição,Furto,1,SEJUSP-AC
+2021,1200351,Marechal Thaumaturgo,Ramal da Aparição,Furto de celular,1,SEJUSP-AC
+2021,1200351,Marechal Thaumaturgo,Ramal da Olaria,Furto,3,SEJUSP-AC
+2021,1200351,Marechal Thaumaturgo,Ramal da Olaria,Furto de celular,1,SEJUSP-AC
+2021,1200351,Marechal Thaumaturgo,Ramal do Amônia,Furto,1,SEJUSP-AC
+2021,1200351,Marechal Thaumaturgo,Serraria,Furto,5,SEJUSP-AC
+2021,1200351,Marechal Thaumaturgo,Serraria,Furto de celular,1,SEJUSP-AC
+2021,1200351,Marechal Thaumaturgo,União,Furto,2,SEJUSP-AC
+2021,1200336,Mâncio Lima,Bandeirante,Roubo de celular,2,SEJUSP-AC
+2021,1200336,Mâncio Lima,Centro,Furto,7,SEJUSP-AC
+2021,1200336,Mâncio Lima,Centro,Roubo de veículo,2,SEJUSP-AC
+2021,1200336,Mâncio Lima,Cobal,Furto,1,SEJUSP-AC
+2021,1200336,Mâncio Lima,Cobal,Roubo de veículo,1,SEJUSP-AC
+2021,1200336,Mâncio Lima,Comunidade Paraná Pentecoste,Furto,1,SEJUSP-AC
+2021,1200336,Mâncio Lima,Comunidade Paraná Pentecoste,Furto de celular,1,SEJUSP-AC
+2021,1200336,Mâncio Lima,Comunidade Pé da Terra,Furto,1,SEJUSP-AC
+2021,1200336,Mâncio Lima,Iracema,Furto,1,SEJUSP-AC
+2021,1200336,Mâncio Lima,São Francisco,Furto,2,SEJUSP-AC
+2021,1200336,Mâncio Lima,São Vidal,Furto,1,SEJUSP-AC
+2021,1200385,Plácido de Castro,Centro,Furto,2,SEJUSP-AC
+2021,1200385,Plácido de Castro,Zona Rural,Roubo de veículo,1,SEJUSP-AC
+2021,1200807,Porto Acre,Centro,Furto,17,SEJUSP-AC
+2021,1200807,Porto Acre,Centro,Furto de celular,5,SEJUSP-AC
+2021,1200807,Porto Acre,Centro,Furto de veículo,1,SEJUSP-AC
+2021,1200807,Porto Acre,Centro,Roubo de celular,3,SEJUSP-AC
+2021,1200807,Porto Acre,Centro,Roubo de veículo,5,SEJUSP-AC
+2021,1200807,Porto Acre,Livramento,Furto,4,SEJUSP-AC
+2021,1200807,Porto Acre,Livramento,Roubo de celular,2,SEJUSP-AC
+2021,1200807,Porto Acre,Loteamento da Vaquejada,Furto,1,SEJUSP-AC
+2021,1200807,Porto Acre,Luiz Galvez,Furto,1,SEJUSP-AC
+2021,1200807,Porto Acre,Nova Porto Acre,Furto,7,SEJUSP-AC
+2021,1200807,Porto Acre,Nova Porto Acre,Furto de celular,2,SEJUSP-AC
+2021,1200807,Porto Acre,Nova Porto Acre,Furto de veículo,3,SEJUSP-AC
+2021,1200807,Porto Acre,Nova Porto Acre,Roubo de celular,1,SEJUSP-AC
+2021,1200807,Porto Acre,Ramal Linha 02,Furto,2,SEJUSP-AC
+2021,1200807,Porto Acre,Ramal Linha 05,Furto,1,SEJUSP-AC
+2021,1200807,Porto Acre,Ramal Linha 07,Furto,1,SEJUSP-AC
+2021,1200807,Porto Acre,Ramal Linha 10,Furto,1,SEJUSP-AC
+2021,1200807,Porto Acre,Ramal Linha 11,Roubo de celular,1,SEJUSP-AC
+2021,1200807,Porto Acre,Ramal Linha 11,Roubo de veículo,1,SEJUSP-AC
+2021,1200807,Porto Acre,Ramal Pique do Meio,Roubo de celular,1,SEJUSP-AC
+2021,1200807,Porto Acre,Ramal Pique do Meio,Roubo de veículo,1,SEJUSP-AC
+2021,1200807,Porto Acre,Ramal Pirapora,Furto,2,SEJUSP-AC
+2021,1200807,Porto Acre,Ramal Pirapora,Furto de celular,1,SEJUSP-AC
+2021,1200807,Porto Acre,Ramal dos Paulistas,Roubo de celular,1,SEJUSP-AC
+2021,1200807,Porto Acre,Ramal dos Paulistas,Roubo de veículo,1,SEJUSP-AC
+2021,1200807,Porto Acre,Ulisses Guimarães,Furto,2,SEJUSP-AC
+2021,1200807,Porto Acre,Ulisses Guimarães,Furto de celular,2,SEJUSP-AC
+2021,1200807,Porto Acre,Vila Caquetá,Furto,5,SEJUSP-AC
+2021,1200807,Porto Acre,Vila Caquetá,Roubo de celular,1,SEJUSP-AC
+2021,1200807,Porto Acre,Vila Caquetá,Roubo de veículo,1,SEJUSP-AC
+2021,1200807,Porto Acre,Vila Do V,Furto,8,SEJUSP-AC
+2021,1200807,Porto Acre,Vila Do V,Furto de veículo,1,SEJUSP-AC
+2021,1200807,Porto Acre,Vila Do V,Roubo de celular,6,SEJUSP-AC
+2021,1200807,Porto Acre,Vila Do V,Roubo de veículo,4,SEJUSP-AC
+2021,1200807,Porto Acre,Vila do Incra,Furto,26,SEJUSP-AC
+2021,1200807,Porto Acre,Vila do Incra,Furto de celular,4,SEJUSP-AC
+2021,1200807,Porto Acre,Vila do Incra,Roubo de celular,2,SEJUSP-AC
+2021,1200807,Porto Acre,Vila pia,Furto,2,SEJUSP-AC
+2021,1200807,Porto Acre,Vila pia,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,2º Distrito,Furto,65,SEJUSP-AC
+2021,1200401,Rio Branco,2º Distrito,Furto de celular,16,SEJUSP-AC
+2021,1200401,Rio Branco,2º Distrito,Furto de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,2º Distrito,Roubo de celular,41,SEJUSP-AC
+2021,1200401,Rio Branco,2º Distrito,Roubo de veículo,11,SEJUSP-AC
+2021,1200401,Rio Branco,6 De Agosto,Furto,74,SEJUSP-AC
+2021,1200401,Rio Branco,6 De Agosto,Furto de celular,8,SEJUSP-AC
+2021,1200401,Rio Branco,6 De Agosto,Furto de veículo,6,SEJUSP-AC
+2021,1200401,Rio Branco,6 De Agosto,Roubo de celular,75,SEJUSP-AC
+2021,1200401,Rio Branco,6 De Agosto,Roubo de veículo,10,SEJUSP-AC
+2021,1200401,Rio Branco,7º Bec,Furto,35,SEJUSP-AC
+2021,1200401,Rio Branco,7º Bec,Furto de celular,4,SEJUSP-AC
+2021,1200401,Rio Branco,7º Bec,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,7º Bec,Roubo de celular,10,SEJUSP-AC
+2021,1200401,Rio Branco,Abraão Alab,Furto,57,SEJUSP-AC
+2021,1200401,Rio Branco,Abraão Alab,Furto de celular,6,SEJUSP-AC
+2021,1200401,Rio Branco,Abraão Alab,Roubo de celular,28,SEJUSP-AC
+2021,1200401,Rio Branco,Abraão Alab,Roubo de veículo,8,SEJUSP-AC
+2021,1200401,Rio Branco,Adalberto Aragão,Furto,8,SEJUSP-AC
+2021,1200401,Rio Branco,Adalberto Aragão,Furto de celular,4,SEJUSP-AC
+2021,1200401,Rio Branco,Adalberto Aragão,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Adalberto Aragão,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Adalberto Sena,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Aeroporto Velho,Furto,40,SEJUSP-AC
+2021,1200401,Rio Branco,Aeroporto Velho,Furto de celular,11,SEJUSP-AC
+2021,1200401,Rio Branco,Aeroporto Velho,Roubo de celular,32,SEJUSP-AC
+2021,1200401,Rio Branco,Aeroporto Velho,Roubo de veículo,9,SEJUSP-AC
+2021,1200401,Rio Branco,Alberto Sampaio,Furto,4,SEJUSP-AC
+2021,1200401,Rio Branco,Alberto Sampaio,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Alberto Sampaio,Roubo de celular,6,SEJUSP-AC
+2021,1200401,Rio Branco,Alberto Sampaio,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Alto Alegre,Furto,67,SEJUSP-AC
+2021,1200401,Rio Branco,Alto Alegre,Furto de celular,11,SEJUSP-AC
+2021,1200401,Rio Branco,Alto Alegre,Furto de veículo,7,SEJUSP-AC
+2021,1200401,Rio Branco,Alto Alegre,Roubo de celular,21,SEJUSP-AC
+2021,1200401,Rio Branco,Alto Alegre,Roubo de veículo,11,SEJUSP-AC
+2021,1200401,Rio Branco,Amapá,Furto,43,SEJUSP-AC
+2021,1200401,Rio Branco,Amapá,Furto de celular,5,SEJUSP-AC
+2021,1200401,Rio Branco,Amapá,Furto de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Amapá,Roubo de celular,28,SEJUSP-AC
+2021,1200401,Rio Branco,Amapá,Roubo de veículo,23,SEJUSP-AC
+2021,1200401,Rio Branco,Apolônio Sales,Furto,34,SEJUSP-AC
+2021,1200401,Rio Branco,Apolônio Sales,Furto de celular,4,SEJUSP-AC
+2021,1200401,Rio Branco,Apolônio Sales,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Apolônio Sales,Roubo de celular,13,SEJUSP-AC
+2021,1200401,Rio Branco,Apolônio Sales,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Areal,Furto,34,SEJUSP-AC
+2021,1200401,Rio Branco,Areal,Furto de celular,6,SEJUSP-AC
+2021,1200401,Rio Branco,Areal,Furto de veículo,5,SEJUSP-AC
+2021,1200401,Rio Branco,Areal,Roubo de celular,62,SEJUSP-AC
+2021,1200401,Rio Branco,Areal,Roubo de veículo,19,SEJUSP-AC
+2021,1200401,Rio Branco,Aviário,Furto,50,SEJUSP-AC
+2021,1200401,Rio Branco,Aviário,Furto de celular,6,SEJUSP-AC
+2021,1200401,Rio Branco,Aviário,Furto de veículo,5,SEJUSP-AC
+2021,1200401,Rio Branco,Aviário,Roubo de celular,24,SEJUSP-AC
+2021,1200401,Rio Branco,Aviário,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ayrton Senna,Furto,22,SEJUSP-AC
+2021,1200401,Rio Branco,Ayrton Senna,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Ayrton Senna,Roubo de celular,19,SEJUSP-AC
+2021,1200401,Rio Branco,Bahia Nova,Furto,21,SEJUSP-AC
+2021,1200401,Rio Branco,Bahia Nova,Furto de celular,8,SEJUSP-AC
+2021,1200401,Rio Branco,Bahia Nova,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Bahia Nova,Roubo de celular,25,SEJUSP-AC
+2021,1200401,Rio Branco,Bahia Nova,Roubo de veículo,9,SEJUSP-AC
+2021,1200401,Rio Branco,Bahia Velha,Furto,18,SEJUSP-AC
+2021,1200401,Rio Branco,Bahia Velha,Furto de celular,4,SEJUSP-AC
+2021,1200401,Rio Branco,Bahia Velha,Roubo de celular,31,SEJUSP-AC
+2021,1200401,Rio Branco,Bahia Velha,Roubo de veículo,13,SEJUSP-AC
+2021,1200401,Rio Branco,Bairro Santa Helena,Furto,21,SEJUSP-AC
+2021,1200401,Rio Branco,Bairro Santa Helena,Furto de celular,7,SEJUSP-AC
+2021,1200401,Rio Branco,Bairro Santa Helena,Roubo de celular,19,SEJUSP-AC
+2021,1200401,Rio Branco,Bairro Santa Helena,Roubo de veículo,7,SEJUSP-AC
+2021,1200401,Rio Branco,Baixa Da Cadeia Velha,Furto,2,SEJUSP-AC
+2021,1200401,Rio Branco,Baixa Da Cadeia Velha,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Baixa Da Cadeia Velha,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Baixa Da Colina,Furto,14,SEJUSP-AC
+2021,1200401,Rio Branco,Baixa Da Colina,Furto de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Baixa Da Colina,Roubo de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Baixa Da Colina,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Baixa Da Habitasa,Furto,4,SEJUSP-AC
+2021,1200401,Rio Branco,Baixa Da Habitasa,Furto de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Baixa Da Habitasa,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Base,Furto,22,SEJUSP-AC
+2021,1200401,Rio Branco,Base,Furto de celular,4,SEJUSP-AC
+2021,1200401,Rio Branco,Base,Roubo de celular,5,SEJUSP-AC
+2021,1200401,Rio Branco,Bela Vista,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Bela Vista,Roubo de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Bela Vista,Roubo de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Belo Jardim,Furto,23,SEJUSP-AC
+2021,1200401,Rio Branco,Belo Jardim,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Belo Jardim,Roubo de celular,71,SEJUSP-AC
+2021,1200401,Rio Branco,Belo Jardim,Roubo de veículo,24,SEJUSP-AC
+2021,1200401,Rio Branco,Belo Jardim I,Furto,36,SEJUSP-AC
+2021,1200401,Rio Branco,Belo Jardim I,Furto de celular,5,SEJUSP-AC
+2021,1200401,Rio Branco,Belo Jardim I,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Belo Jardim I,Roubo de celular,57,SEJUSP-AC
+2021,1200401,Rio Branco,Belo Jardim I,Roubo de veículo,17,SEJUSP-AC
+2021,1200401,Rio Branco,Belo Jardim II,Furto,41,SEJUSP-AC
+2021,1200401,Rio Branco,Belo Jardim II,Furto de celular,6,SEJUSP-AC
+2021,1200401,Rio Branco,Belo Jardim II,Furto de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,Belo Jardim II,Roubo de celular,53,SEJUSP-AC
+2021,1200401,Rio Branco,Belo Jardim II,Roubo de veículo,29,SEJUSP-AC
+2021,1200401,Rio Branco,Benfica,Furto,7,SEJUSP-AC
+2021,1200401,Rio Branco,Benfica,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Benfica,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Benfica,Roubo de celular,8,SEJUSP-AC
+2021,1200401,Rio Branco,Benfica,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Boa Esperança,Furto,2,SEJUSP-AC
+2021,1200401,Rio Branco,Boa Esperança,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Boa Esperança,Roubo de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Boa União,Furto,36,SEJUSP-AC
+2021,1200401,Rio Branco,Boa União,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Boa União,Furto de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,Boa União,Roubo de celular,51,SEJUSP-AC
+2021,1200401,Rio Branco,Boa União,Roubo de veículo,9,SEJUSP-AC
+2021,1200401,Rio Branco,Boa Vista,Furto,5,SEJUSP-AC
+2021,1200401,Rio Branco,Boa Vista,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Boa Vista,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Boa Vista,Roubo de celular,16,SEJUSP-AC
+2021,1200401,Rio Branco,Boa Vista,Roubo de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Bosque,Furto,413,SEJUSP-AC
+2021,1200401,Rio Branco,Bosque,Furto de celular,66,SEJUSP-AC
+2021,1200401,Rio Branco,Bosque,Furto de veículo,26,SEJUSP-AC
+2021,1200401,Rio Branco,Bosque,Roubo de celular,117,SEJUSP-AC
+2021,1200401,Rio Branco,Bosque,Roubo de veículo,21,SEJUSP-AC
+2021,1200401,Rio Branco,Cadeia Velha,Furto,59,SEJUSP-AC
+2021,1200401,Rio Branco,Cadeia Velha,Furto de celular,6,SEJUSP-AC
+2021,1200401,Rio Branco,Cadeia Velha,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Cadeia Velha,Roubo de celular,12,SEJUSP-AC
+2021,1200401,Rio Branco,Cadeia Velha,Roubo de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Caladinho,Furto,5,SEJUSP-AC
+2021,1200401,Rio Branco,Caladinho,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Caladinho,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Calafate,Furto,64,SEJUSP-AC
+2021,1200401,Rio Branco,Calafate,Furto de celular,8,SEJUSP-AC
+2021,1200401,Rio Branco,Calafate,Furto de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,Calafate,Roubo de celular,33,SEJUSP-AC
+2021,1200401,Rio Branco,Calafate,Roubo de veículo,7,SEJUSP-AC
+2021,1200401,Rio Branco,Canaã,Furto,20,SEJUSP-AC
+2021,1200401,Rio Branco,Canaã,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Canaã,Roubo de celular,61,SEJUSP-AC
+2021,1200401,Rio Branco,Canaã,Roubo de veículo,24,SEJUSP-AC
+2021,1200401,Rio Branco,Capoeira,Furto,28,SEJUSP-AC
+2021,1200401,Rio Branco,Capoeira,Furto de celular,5,SEJUSP-AC
+2021,1200401,Rio Branco,Capoeira,Roubo de celular,14,SEJUSP-AC
+2021,1200401,Rio Branco,Castelo Branco,Furto,2,SEJUSP-AC
+2021,1200401,Rio Branco,Centro,Furto,463,SEJUSP-AC
+2021,1200401,Rio Branco,Centro,Furto de celular,80,SEJUSP-AC
+2021,1200401,Rio Branco,Centro,Furto de veículo,23,SEJUSP-AC
+2021,1200401,Rio Branco,Centro,Roubo de celular,178,SEJUSP-AC
+2021,1200401,Rio Branco,Centro,Roubo de veículo,13,SEJUSP-AC
+2021,1200401,Rio Branco,Cerâmica,Furto,34,SEJUSP-AC
+2021,1200401,Rio Branco,Cerâmica,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Cerâmica,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Cerâmica,Roubo de celular,6,SEJUSP-AC
+2021,1200401,Rio Branco,Cerâmica,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Chico Mendes,Furto,35,SEJUSP-AC
+2021,1200401,Rio Branco,Chico Mendes,Furto de celular,6,SEJUSP-AC
+2021,1200401,Rio Branco,Chico Mendes,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Chico Mendes,Roubo de celular,13,SEJUSP-AC
+2021,1200401,Rio Branco,Chico Mendes,Roubo de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Chácara Ipê,Furto,18,SEJUSP-AC
+2021,1200401,Rio Branco,Chácara Ipê,Furto de celular,4,SEJUSP-AC
+2021,1200401,Rio Branco,Chácara Ipê,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Chácara Ipê,Roubo de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Cidade Do Povo,Furto,53,SEJUSP-AC
+2021,1200401,Rio Branco,Cidade Do Povo,Furto de celular,10,SEJUSP-AC
+2021,1200401,Rio Branco,Cidade Do Povo,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Cidade Do Povo,Roubo de celular,30,SEJUSP-AC
+2021,1200401,Rio Branco,Cidade Do Povo,Roubo de veículo,9,SEJUSP-AC
+2021,1200401,Rio Branco,Cidade Nova,Furto,19,SEJUSP-AC
+2021,1200401,Rio Branco,Cidade Nova,Furto de celular,6,SEJUSP-AC
+2021,1200401,Rio Branco,Cidade Nova,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Cidade Nova,Roubo de celular,32,SEJUSP-AC
+2021,1200401,Rio Branco,Cidade Nova,Roubo de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Comara,Furto,20,SEJUSP-AC
+2021,1200401,Rio Branco,Comara,Furto de celular,4,SEJUSP-AC
+2021,1200401,Rio Branco,Comara,Roubo de celular,21,SEJUSP-AC
+2021,1200401,Rio Branco,Comara,Roubo de veículo,7,SEJUSP-AC
+2021,1200401,Rio Branco,Conj Habitacional Vila Betel 2,Furto,21,SEJUSP-AC
+2021,1200401,Rio Branco,Conj Habitacional Vila Betel 2,Furto de celular,5,SEJUSP-AC
+2021,1200401,Rio Branco,Conj Habitacional Vila Betel 2,Furto de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,Conj Habitacional Vila Betel 2,Roubo de celular,14,SEJUSP-AC
+2021,1200401,Rio Branco,Conj Habitacional Vila Betel 2,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Conj.Esperança III,Furto,8,SEJUSP-AC
+2021,1200401,Rio Branco,Conj.Esperança III,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Conj.Esperança III,Furto de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,Conj.Esperança III,Roubo de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Adalberto Sena,Furto,24,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Adalberto Sena,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Adalberto Sena,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Adalberto Sena,Roubo de celular,18,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Adalberto Sena,Roubo de veículo,6,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Bela Vista,Furto,23,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Bela Vista,Furto de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Bela Vista,Roubo de celular,9,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Bela Vista,Roubo de veículo,5,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Castelo Branco,Furto,18,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Castelo Branco,Furto de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Castelo Branco,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Castelo Branco,Roubo de celular,14,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Castelo Branco,Roubo de veículo,7,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Esperança,Furto,25,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Esperança,Furto de celular,5,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Esperança,Furto de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Esperança,Roubo de celular,25,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Esperança,Roubo de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Guiomard Santos,Furto,8,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Guiomard Santos,Roubo de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Habitar Brasil,Furto,3,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Habitar Brasil,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Habitar Brasil,Roubo de celular,5,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Habitar Brasil,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Jardim Tropical,Furto,7,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Jardim Tropical,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Jardim Tropical,Roubo de celular,10,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Jardim Tropical,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Jardim Universitário,Furto,2,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Laélia Alcântara,Furto,4,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Laélia Alcântara,Roubo de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Manoel Julião,Furto,51,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Manoel Julião,Furto de celular,11,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Manoel Julião,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Manoel Julião,Roubo de celular,37,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Manoel Julião,Roubo de veículo,12,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Mariana,Furto,5,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Mariana,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Mariana,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Oscar Passos,Furto,2,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Oscar Passos,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Oscar Passos,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Ouricuri/Jaguar,Furto,16,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Ouricuri/Jaguar,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Ouricuri/Jaguar,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Ouricuri/Jaguar,Roubo de celular,8,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Ouricuri/Jaguar,Roubo de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Paulo C De Oliveira,Furto,2,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Rui Lino,Furto,24,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Rui Lino,Furto de celular,5,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Rui Lino,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Rui Lino,Roubo de celular,7,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto São Francisco,Furto,3,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto São Francisco,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Tangará,Furto,29,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Tangará,Furto de celular,5,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Tangará,Furto de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Tangará,Roubo de celular,14,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Tangará,Roubo de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Tucumã,Furto,84,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Tucumã,Furto de celular,16,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Tucumã,Furto de veículo,5,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Tucumã,Roubo de celular,48,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Tucumã,Roubo de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Universitário,Furto,37,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Universitário,Furto de celular,7,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Universitário,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Universitário,Roubo de celular,8,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Universitário,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Xavier Maia,Furto,27,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Xavier Maia,Furto de celular,6,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Xavier Maia,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Xavier Maia,Roubo de celular,28,SEJUSP-AC
+2021,1200401,Rio Branco,Conjunto Xavier Maia,Roubo de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Conquista,Furto,54,SEJUSP-AC
+2021,1200401,Rio Branco,Conquista,Furto de celular,8,SEJUSP-AC
+2021,1200401,Rio Branco,Conquista,Furto de veículo,9,SEJUSP-AC
+2021,1200401,Rio Branco,Conquista,Roubo de celular,44,SEJUSP-AC
+2021,1200401,Rio Branco,Conquista,Roubo de veículo,8,SEJUSP-AC
+2021,1200401,Rio Branco,Corrente,Furto,19,SEJUSP-AC
+2021,1200401,Rio Branco,Corrente,Furto de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Corrente,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Corrente,Roubo de celular,8,SEJUSP-AC
+2021,1200401,Rio Branco,Corrente,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Custodio Freire,Furto,9,SEJUSP-AC
+2021,1200401,Rio Branco,Custodio Freire,Roubo de celular,5,SEJUSP-AC
+2021,1200401,Rio Branco,Custodio Freire,Roubo de veículo,5,SEJUSP-AC
+2021,1200401,Rio Branco,Da Paz,Furto,17,SEJUSP-AC
+2021,1200401,Rio Branco,Da Paz,Furto de celular,9,SEJUSP-AC
+2021,1200401,Rio Branco,Da Paz,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Da Paz,Roubo de celular,16,SEJUSP-AC
+2021,1200401,Rio Branco,Da Paz,Roubo de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Defesa Civil,Furto,8,SEJUSP-AC
+2021,1200401,Rio Branco,Defesa Civil,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Defesa Civil,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Defesa Civil,Roubo de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Defesa Civil,Roubo de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Distrito Industrial,Furto,62,SEJUSP-AC
+2021,1200401,Rio Branco,Distrito Industrial,Furto de celular,18,SEJUSP-AC
+2021,1200401,Rio Branco,Distrito Industrial,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Distrito Industrial,Roubo de celular,17,SEJUSP-AC
+2021,1200401,Rio Branco,Distrito Industrial,Roubo de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,Distrito Industrial I,Furto,7,SEJUSP-AC
+2021,1200401,Rio Branco,Distrito Industrial I,Furto de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Distrito Industrial I,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Distrito Industrial II,Furto,3,SEJUSP-AC
+2021,1200401,Rio Branco,Distrito Industrial II,Furto de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Distrito Industrial II,Roubo de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Distrito Industrial II,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Doca Furtado,Furto,10,SEJUSP-AC
+2021,1200401,Rio Branco,Doca Furtado,Furto de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Doca Furtado,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Doca Furtado,Roubo de celular,5,SEJUSP-AC
+2021,1200401,Rio Branco,Doca Furtado,Roubo de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Dom Giocondo,Furto,50,SEJUSP-AC
+2021,1200401,Rio Branco,Dom Giocondo,Furto de celular,5,SEJUSP-AC
+2021,1200401,Rio Branco,Dom Giocondo,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Dom Giocondo,Roubo de celular,13,SEJUSP-AC
+2021,1200401,Rio Branco,Dom Giocondo,Roubo de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Dos Engenheiros,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Eldorado,Furto,28,SEJUSP-AC
+2021,1200401,Rio Branco,Eldorado,Furto de celular,7,SEJUSP-AC
+2021,1200401,Rio Branco,Eldorado,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Eldorado,Roubo de celular,9,SEJUSP-AC
+2021,1200401,Rio Branco,Eldorado,Roubo de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,Esperança,Furto,6,SEJUSP-AC
+2021,1200401,Rio Branco,Esperança,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Esperança,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Estação Experimental,Furto,95,SEJUSP-AC
+2021,1200401,Rio Branco,Estação Experimental,Furto de celular,17,SEJUSP-AC
+2021,1200401,Rio Branco,Estação Experimental,Furto de veículo,8,SEJUSP-AC
+2021,1200401,Rio Branco,Estação Experimental,Roubo de celular,55,SEJUSP-AC
+2021,1200401,Rio Branco,Estação Experimental,Roubo de veículo,17,SEJUSP-AC
+2021,1200401,Rio Branco,Flor De Maio,Furto,3,SEJUSP-AC
+2021,1200401,Rio Branco,Floresta,Furto,52,SEJUSP-AC
+2021,1200401,Rio Branco,Floresta,Furto de celular,8,SEJUSP-AC
+2021,1200401,Rio Branco,Floresta,Furto de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,Floresta,Roubo de celular,38,SEJUSP-AC
+2021,1200401,Rio Branco,Floresta,Roubo de veículo,7,SEJUSP-AC
+2021,1200401,Rio Branco,Floresta Sul,Furto,93,SEJUSP-AC
+2021,1200401,Rio Branco,Floresta Sul,Furto de celular,18,SEJUSP-AC
+2021,1200401,Rio Branco,Floresta Sul,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Floresta Sul,Roubo de celular,49,SEJUSP-AC
+2021,1200401,Rio Branco,Floresta Sul,Roubo de veículo,17,SEJUSP-AC
+2021,1200401,Rio Branco,Geraldo Fleming,Furto,6,SEJUSP-AC
+2021,1200401,Rio Branco,Geraldo Fleming,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Geraldo Fleming,Roubo de celular,6,SEJUSP-AC
+2021,1200401,Rio Branco,Geraldo Fleming,Roubo de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Glória,Furto,14,SEJUSP-AC
+2021,1200401,Rio Branco,Glória,Furto de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Glória,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Glória,Roubo de celular,19,SEJUSP-AC
+2021,1200401,Rio Branco,Glória,Roubo de veículo,5,SEJUSP-AC
+2021,1200401,Rio Branco,Habitar Brasil,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Habitasa,Furto,18,SEJUSP-AC
+2021,1200401,Rio Branco,Habitasa,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Habitasa,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Habitasa,Roubo de celular,6,SEJUSP-AC
+2021,1200401,Rio Branco,Habitasa,Roubo de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,Horto Florestal,Roubo de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Horto Florestal,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ilson Ribeiro,Furto,2,SEJUSP-AC
+2021,1200401,Rio Branco,Ilson Ribeiro,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Invasão Da Sanacre,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ipase,Furto,35,SEJUSP-AC
+2021,1200401,Rio Branco,Ipase,Furto de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Ipase,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Ipase,Roubo de celular,6,SEJUSP-AC
+2021,1200401,Rio Branco,Irineu Serra,Furto,10,SEJUSP-AC
+2021,1200401,Rio Branco,Irineu Serra,Furto de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Irineu Serra,Roubo de celular,5,SEJUSP-AC
+2021,1200401,Rio Branco,Irineu Serra,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Isaura Parente,Furto,50,SEJUSP-AC
+2021,1200401,Rio Branco,Isaura Parente,Furto de celular,11,SEJUSP-AC
+2021,1200401,Rio Branco,Isaura Parente,Furto de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Isaura Parente,Roubo de celular,18,SEJUSP-AC
+2021,1200401,Rio Branco,Isaura Parente,Roubo de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,Itucumã,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Itucumã,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Itucumã,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ivete Vargas,Furto,29,SEJUSP-AC
+2021,1200401,Rio Branco,Ivete Vargas,Furto de celular,4,SEJUSP-AC
+2021,1200401,Rio Branco,Ivete Vargas,Furto de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,Ivete Vargas,Roubo de celular,17,SEJUSP-AC
+2021,1200401,Rio Branco,Ivete Vargas,Roubo de veículo,10,SEJUSP-AC
+2021,1200401,Rio Branco,Jarbas Passarinho,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim América,Furto,3,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim América,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim América,Roubo de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim Brasil,Furto,4,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim Brasil,Roubo de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim De Alah,Furto,19,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim De Alah,Furto de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim De Alah,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim De Alah,Roubo de celular,9,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim Europa,Furto,11,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim Europa,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim Europa,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim Europa,Roubo de celular,10,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim Europa,Roubo de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim Manoel Julião,Furto,4,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim Manoel Julião,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim Manoel Julião,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim Nazle,Furto,10,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim Nazle,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim Nazle,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim Nazle,Roubo de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim Primavera,Furto,37,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim Primavera,Furto de celular,8,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim Primavera,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Jardim Primavera,Roubo de celular,14,SEJUSP-AC
+2021,1200401,Rio Branco,Jorge Lavocat,Furto,8,SEJUSP-AC
+2021,1200401,Rio Branco,Jorge Lavocat,Furto de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,José Augusto,Furto,14,SEJUSP-AC
+2021,1200401,Rio Branco,José Augusto,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,José Augusto,Roubo de celular,9,SEJUSP-AC
+2021,1200401,Rio Branco,José Augusto,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,João Eduardo I,Furto,38,SEJUSP-AC
+2021,1200401,Rio Branco,João Eduardo I,Furto de celular,5,SEJUSP-AC
+2021,1200401,Rio Branco,João Eduardo I,Furto de veículo,6,SEJUSP-AC
+2021,1200401,Rio Branco,João Eduardo I,Roubo de celular,29,SEJUSP-AC
+2021,1200401,Rio Branco,João Eduardo I,Roubo de veículo,5,SEJUSP-AC
+2021,1200401,Rio Branco,João Eduardo II,Furto,20,SEJUSP-AC
+2021,1200401,Rio Branco,João Eduardo II,Furto de celular,6,SEJUSP-AC
+2021,1200401,Rio Branco,João Eduardo II,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,João Eduardo II,Roubo de celular,16,SEJUSP-AC
+2021,1200401,Rio Branco,João Eduardo II,Roubo de veículo,9,SEJUSP-AC
+2021,1200401,Rio Branco,João Paulo II,Furto,10,SEJUSP-AC
+2021,1200401,Rio Branco,João Paulo II,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,João Paulo II,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,João Paulo II,Roubo de celular,26,SEJUSP-AC
+2021,1200401,Rio Branco,João Paulo II,Roubo de veículo,5,SEJUSP-AC
+2021,1200401,Rio Branco,LBA Vila Betel,Furto,4,SEJUSP-AC
+2021,1200401,Rio Branco,LBA Vila Betel,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,LBA Vila Betel,Roubo de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,LBA Vila Betel,Roubo de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Laélia Alcântara,Furto,2,SEJUSP-AC
+2021,1200401,Rio Branco,Liberdade,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Liberdade,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Liberdade,Roubo de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Liberdade,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Lot. Dr. Ilson Alves Ribeiro,Furto,8,SEJUSP-AC
+2021,1200401,Rio Branco,Lot. Dr. Ilson Alves Ribeiro,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Lot. Dr. Ilson Alves Ribeiro,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Lot. Dr. Ilson Alves Ribeiro,Roubo de celular,5,SEJUSP-AC
+2021,1200401,Rio Branco,Lot. Dr. Ilson Alves Ribeiro,Roubo de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,Loteam. Jardim São Francisco,Furto,5,SEJUSP-AC
+2021,1200401,Rio Branco,Loteam. Jardim São Francisco,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Loteam. Jardim São Francisco,Roubo de celular,4,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Dos Engenheiros,Furto,2,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Isaura Parente,Furto,9,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Isaura Parente,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Isaura Parente,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Jaguar,Furto,2,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Jaguar,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Jaguar,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Jarbas Passarinho,Furto,2,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Jarbas Passarinho,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Jarbas Passarinho,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Joafra,Furto,12,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Joafra,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Joafra,Roubo de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Joafra,Roubo de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Novo Horizonte,Furto,20,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Novo Horizonte,Furto de celular,4,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Novo Horizonte,Furto de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Novo Horizonte,Roubo de celular,5,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Novo Horizonte,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Praia Do Amapá,Furto,23,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Praia Do Amapá,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Praia Do Amapá,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Praia Do Amapá,Roubo de celular,11,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Praia Do Amapá,Roubo de veículo,5,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Santa Luzia,Furto,8,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Santa Luzia,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Santa Luzia,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Santa Luzia,Roubo de celular,6,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Santo Afonso,Furto,15,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Santo Afonso,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Santo Afonso,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Santo Afonso,Roubo de celular,47,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Santo Afonso,Roubo de veículo,23,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Santo Antonio,Furto,2,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Santo Antonio,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Santo Antonio,Roubo de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento São José,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento São José,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Vila Maria,Furto,7,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Village Maciel,Furto,7,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Village Maciel,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Village Maciel,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Loteamento Village Maciel,Roubo de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Manoel Julião,Furto,6,SEJUSP-AC
+2021,1200401,Rio Branco,Manoel Julião,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Manoel Julião,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Mariana,Furto,2,SEJUSP-AC
+2021,1200401,Rio Branco,Mariana,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Mascarenhas De Morais,Furto,22,SEJUSP-AC
+2021,1200401,Rio Branco,Mascarenhas De Morais,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Mascarenhas De Morais,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Mascarenhas De Morais,Roubo de celular,6,SEJUSP-AC
+2021,1200401,Rio Branco,Mascarenhas De Morais,Roubo de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Mocinha Magalhães,Furto,35,SEJUSP-AC
+2021,1200401,Rio Branco,Mocinha Magalhães,Furto de celular,10,SEJUSP-AC
+2021,1200401,Rio Branco,Mocinha Magalhães,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Mocinha Magalhães,Roubo de celular,13,SEJUSP-AC
+2021,1200401,Rio Branco,Mocinha Magalhães,Roubo de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,Montanhês,Furto,35,SEJUSP-AC
+2021,1200401,Rio Branco,Montanhês,Furto de celular,7,SEJUSP-AC
+2021,1200401,Rio Branco,Montanhês,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Montanhês,Roubo de celular,8,SEJUSP-AC
+2021,1200401,Rio Branco,Morada Do Sol,Furto,37,SEJUSP-AC
+2021,1200401,Rio Branco,Morada Do Sol,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Morada Do Sol,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Morada Do Sol,Roubo de celular,17,SEJUSP-AC
+2021,1200401,Rio Branco,Morada Do Sol,Roubo de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,Nova Esperança,Furto,43,SEJUSP-AC
+2021,1200401,Rio Branco,Nova Esperança,Furto de celular,5,SEJUSP-AC
+2021,1200401,Rio Branco,Nova Esperança,Furto de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,Nova Esperança,Roubo de celular,22,SEJUSP-AC
+2021,1200401,Rio Branco,Nova Esperança,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Nova Esperança (Fragmento),Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Nova Esperança (Fragmento),Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Nova Estação,Furto,30,SEJUSP-AC
+2021,1200401,Rio Branco,Nova Estação,Furto de celular,7,SEJUSP-AC
+2021,1200401,Rio Branco,Nova Estação,Furto de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Nova Estação,Roubo de celular,29,SEJUSP-AC
+2021,1200401,Rio Branco,Nova Estação,Roubo de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Novo Calafate,Furto,5,SEJUSP-AC
+2021,1200401,Rio Branco,Novo Calafate,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Novo Calafate,Roubo de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Novo Eldorado,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Novo Eldorado,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Novo Horizonte,Furto,10,SEJUSP-AC
+2021,1200401,Rio Branco,Novo Horizonte,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Novo Horizonte,Roubo de celular,6,SEJUSP-AC
+2021,1200401,Rio Branco,Novo Horizonte,Roubo de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Não se aplica,Furto,15,SEJUSP-AC
+2021,1200401,Rio Branco,Não se aplica,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Não se aplica,Roubo de celular,10,SEJUSP-AC
+2021,1200401,Rio Branco,Não se aplica,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Oscar Passos,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Oscar Passos,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Palheral,Furto,16,SEJUSP-AC
+2021,1200401,Rio Branco,Palheral,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Palheral,Roubo de celular,7,SEJUSP-AC
+2021,1200401,Rio Branco,Palheral,Roubo de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Panorama,Furto,2,SEJUSP-AC
+2021,1200401,Rio Branco,Panorama,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Panorama,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Papoco,Furto,6,SEJUSP-AC
+2021,1200401,Rio Branco,Papoco,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Papoco,Roubo de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Parque Das Palmeiras,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Parque Das Palmeiras,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Parque Das Palmeiras,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Parque Das Palmeiras,Roubo de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Parque Das Palmeiras,Roubo de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Parque Dos Sabiás,Furto,4,SEJUSP-AC
+2021,1200401,Rio Branco,Parque Dos Sabiás,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Parque Dos Sabiás,Roubo de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Paz,Furto,7,SEJUSP-AC
+2021,1200401,Rio Branco,Paz,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Paz,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Pedro Roseno,Furto,32,SEJUSP-AC
+2021,1200401,Rio Branco,Pedro Roseno,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Pedro Roseno,Roubo de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Pista,Furto,7,SEJUSP-AC
+2021,1200401,Rio Branco,Pista,Furto de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Pista,Roubo de celular,9,SEJUSP-AC
+2021,1200401,Rio Branco,Pista,Roubo de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Placas,Furto,47,SEJUSP-AC
+2021,1200401,Rio Branco,Placas,Furto de celular,7,SEJUSP-AC
+2021,1200401,Rio Branco,Placas,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Placas,Roubo de celular,23,SEJUSP-AC
+2021,1200401,Rio Branco,Placas,Roubo de veículo,5,SEJUSP-AC
+2021,1200401,Rio Branco,Plácido De Castro,Furto,9,SEJUSP-AC
+2021,1200401,Rio Branco,Plácido De Castro,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Plácido De Castro,Furto de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Plácido De Castro,Roubo de celular,26,SEJUSP-AC
+2021,1200401,Rio Branco,Plácido De Castro,Roubo de veículo,7,SEJUSP-AC
+2021,1200401,Rio Branco,Portal Da Amazônia,Furto,49,SEJUSP-AC
+2021,1200401,Rio Branco,Portal Da Amazônia,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Portal Da Amazônia,Furto de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Portal Da Amazônia,Roubo de celular,11,SEJUSP-AC
+2021,1200401,Rio Branco,Portal Da Amazônia,Roubo de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Preventório,Furto,28,SEJUSP-AC
+2021,1200401,Rio Branco,Preventório,Furto de celular,7,SEJUSP-AC
+2021,1200401,Rio Branco,Preventório,Roubo de celular,8,SEJUSP-AC
+2021,1200401,Rio Branco,Preventório,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Quinze,Furto,38,SEJUSP-AC
+2021,1200401,Rio Branco,Quinze,Furto de celular,6,SEJUSP-AC
+2021,1200401,Rio Branco,Quinze,Furto de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Quinze,Roubo de celular,35,SEJUSP-AC
+2021,1200401,Rio Branco,Quinze,Roubo de veículo,7,SEJUSP-AC
+2021,1200401,Rio Branco,Raimundo Melo,Furto,14,SEJUSP-AC
+2021,1200401,Rio Branco,Raimundo Melo,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Raimundo Melo,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Raimundo Melo,Roubo de celular,10,SEJUSP-AC
+2021,1200401,Rio Branco,Raimundo Melo,Roubo de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Agua Preta,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Baixa Verde,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Baixa Verde,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Baixa Verde,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Barro Alto,Furto,2,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Beija Flor,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Bela Vista,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Caipora,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Calafate,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Castanheira,Furto,3,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Do Gurgel,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Do Gurgel,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal João Paulino,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Limoeiro,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Mutum,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Nova Olinda,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Pantanal,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Piçarreira,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Polo 02,Furto,2,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Polo 02,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Santa Luzia,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Santa Maria,Furto,14,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Santa Maria,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Santa Maria,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Santa Maria,Roubo de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal Santa Maria,Roubo de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal São Francisco,Furto,2,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal São Francisco,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal do Centrinho,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal do Pólo Benfica,Furto,5,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal do Pólo Benfica,Roubo de celular,7,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal do Pólo Benfica,Roubo de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal do Riozinho do Rola,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal dos 10,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Ramal dos 10,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Recanto Dos Buritís,Furto,11,SEJUSP-AC
+2021,1200401,Rio Branco,Recanto Dos Buritís,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Recanto Dos Buritís,Roubo de celular,19,SEJUSP-AC
+2021,1200401,Rio Branco,Recanto Dos Buritís,Roubo de veículo,7,SEJUSP-AC
+2021,1200401,Rio Branco,Residencial Iolanda,Furto,6,SEJUSP-AC
+2021,1200401,Rio Branco,Residencial Iolanda,Roubo de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Residencial Macauã,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Residencial Petrópolis,Furto,2,SEJUSP-AC
+2021,1200401,Rio Branco,Residencial Petrópolis,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Residencial Rosa Linda,Furto,19,SEJUSP-AC
+2021,1200401,Rio Branco,Residencial Rosa Linda,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Residencial Rosa Linda,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Residencial Rosa Linda,Roubo de celular,64,SEJUSP-AC
+2021,1200401,Rio Branco,Residencial Rosa Linda,Roubo de veículo,33,SEJUSP-AC
+2021,1200401,Rio Branco,Residencial Rosa Linda III,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Residencial Santa Cruz,Roubo de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Residencial Santa Cruz,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Rodovia AC-010,Furto,2,SEJUSP-AC
+2021,1200401,Rio Branco,Rodovia AC-010,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Rodovia AC-010,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Rodovia AC-090,Furto,17,SEJUSP-AC
+2021,1200401,Rio Branco,Rodovia AC-090,Furto de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Rodovia BR-364,Furto,5,SEJUSP-AC
+2021,1200401,Rio Branco,Rodovia BR-364,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Rodovia BR-364,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Rodovia BR-364,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Rui Lino,Furto,12,SEJUSP-AC
+2021,1200401,Rio Branco,Rui Lino,Furto de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Rui Lino,Roubo de celular,11,SEJUSP-AC
+2021,1200401,Rio Branco,Rui Lino,Roubo de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Rui Lino II,Furto,5,SEJUSP-AC
+2021,1200401,Rio Branco,Rui Lino II,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Rui Lino II,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Rural,Furto,21,SEJUSP-AC
+2021,1200401,Rio Branco,Rural,Furto de celular,4,SEJUSP-AC
+2021,1200401,Rio Branco,Rural,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Rural,Roubo de celular,4,SEJUSP-AC
+2021,1200401,Rio Branco,Rural,Roubo de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Santa Cecília,Furto,5,SEJUSP-AC
+2021,1200401,Rio Branco,Santa Cecília,Roubo de celular,10,SEJUSP-AC
+2021,1200401,Rio Branco,Santa Cecília,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Santa Helena,Furto,5,SEJUSP-AC
+2021,1200401,Rio Branco,Santa Helena,Roubo de celular,6,SEJUSP-AC
+2021,1200401,Rio Branco,Santa Helena,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Santa Inês,Furto,53,SEJUSP-AC
+2021,1200401,Rio Branco,Santa Inês,Furto de celular,9,SEJUSP-AC
+2021,1200401,Rio Branco,Santa Inês,Furto de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,Santa Inês,Roubo de celular,53,SEJUSP-AC
+2021,1200401,Rio Branco,Santa Inês,Roubo de veículo,12,SEJUSP-AC
+2021,1200401,Rio Branco,Santa Quitéria,Furto,8,SEJUSP-AC
+2021,1200401,Rio Branco,Santa Quitéria,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Santa Quitéria,Roubo de celular,9,SEJUSP-AC
+2021,1200401,Rio Branco,Santa Quitéria,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Santa Terezinha,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Santo Afonso III,Roubo de celular,8,SEJUSP-AC
+2021,1200401,Rio Branco,Santo Afonso III,Roubo de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Sobral,Furto,80,SEJUSP-AC
+2021,1200401,Rio Branco,Sobral,Furto de celular,18,SEJUSP-AC
+2021,1200401,Rio Branco,Sobral,Furto de veículo,5,SEJUSP-AC
+2021,1200401,Rio Branco,Sobral,Roubo de celular,110,SEJUSP-AC
+2021,1200401,Rio Branco,Sobral,Roubo de veículo,27,SEJUSP-AC
+2021,1200401,Rio Branco,São Francisco,Furto,38,SEJUSP-AC
+2021,1200401,Rio Branco,São Francisco,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,São Francisco,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,São Francisco,Roubo de celular,29,SEJUSP-AC
+2021,1200401,Rio Branco,São Francisco,Roubo de veículo,5,SEJUSP-AC
+2021,1200401,Rio Branco,Tancredo Neves,Furto,34,SEJUSP-AC
+2021,1200401,Rio Branco,Tancredo Neves,Furto de celular,13,SEJUSP-AC
+2021,1200401,Rio Branco,Tancredo Neves,Furto de veículo,5,SEJUSP-AC
+2021,1200401,Rio Branco,Tancredo Neves,Roubo de celular,21,SEJUSP-AC
+2021,1200401,Rio Branco,Tancredo Neves,Roubo de veículo,5,SEJUSP-AC
+2021,1200401,Rio Branco,Tangará,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Tangará,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Taquari,Furto,37,SEJUSP-AC
+2021,1200401,Rio Branco,Taquari,Furto de celular,4,SEJUSP-AC
+2021,1200401,Rio Branco,Taquari,Furto de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,Taquari,Roubo de celular,48,SEJUSP-AC
+2021,1200401,Rio Branco,Taquari,Roubo de veículo,23,SEJUSP-AC
+2021,1200401,Rio Branco,Trancredo Neves,Furto,1,SEJUSP-AC
+2021,1200401,Rio Branco,Trancredo Neves,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Triângulo,Furto,21,SEJUSP-AC
+2021,1200401,Rio Branco,Triângulo,Furto de celular,4,SEJUSP-AC
+2021,1200401,Rio Branco,Triângulo,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Triângulo,Roubo de celular,21,SEJUSP-AC
+2021,1200401,Rio Branco,Triângulo,Roubo de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Triângulo Novo,Furto,12,SEJUSP-AC
+2021,1200401,Rio Branco,Triângulo Novo,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Triângulo Novo,Roubo de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Triângulo Velho,Furto,25,SEJUSP-AC
+2021,1200401,Rio Branco,Triângulo Velho,Furto de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Triângulo Velho,Roubo de celular,14,SEJUSP-AC
+2021,1200401,Rio Branco,Triângulo Velho,Roubo de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Universitário - II,Furto,7,SEJUSP-AC
+2021,1200401,Rio Branco,Universitário - II,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Acre,Furto,97,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Acre,Furto de celular,21,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Acre,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Acre,Roubo de celular,96,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Acre,Roubo de veículo,22,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Custódio Freire,Furto,9,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Custódio Freire,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Custódio Freire,Roubo de celular,2,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Custódio Freire,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Da Amizade,Furto,4,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Do Dner,Furto,9,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Do Dner,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Do Dner,Roubo de celular,5,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Ivonete,Furto,7,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Ivonete,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Ivonete,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Ivonete,Roubo de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Ivonete/Procom/Solar,Furto,68,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Ivonete/Procom/Solar,Furto de celular,7,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Ivonete/Procom/Solar,Furto de veículo,5,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Ivonete/Procom/Solar,Roubo de celular,24,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Ivonete/Procom/Solar,Roubo de veículo,4,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Nova,Furto,20,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Nova,Furto de celular,5,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Nova,Furto de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Vila Nova,Roubo de celular,6,SEJUSP-AC
+2021,1200401,Rio Branco,Vilage Tiradentes,Furto,7,SEJUSP-AC
+2021,1200401,Rio Branco,Vilage Tiradentes,Furto de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Vilage Tiradentes,Roubo de celular,3,SEJUSP-AC
+2021,1200401,Rio Branco,Vilage Tiradentes,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Vitória,Furto,47,SEJUSP-AC
+2021,1200401,Rio Branco,Vitória,Furto de celular,4,SEJUSP-AC
+2021,1200401,Rio Branco,Vitória,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Vitória,Roubo de celular,16,SEJUSP-AC
+2021,1200401,Rio Branco,Vitória,Roubo de veículo,2,SEJUSP-AC
+2021,1200401,Rio Branco,Volta Seca,Furto,7,SEJUSP-AC
+2021,1200401,Rio Branco,Volta Seca,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Volta Seca,Furto de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Volta Seca,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Waldemar Maciel,Furto,3,SEJUSP-AC
+2021,1200401,Rio Branco,Waldemar Maciel,Furto de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Waldemar Maciel,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Waldemar Maciel,Roubo de veículo,1,SEJUSP-AC
+2021,1200401,Rio Branco,Wanderlei Dantas,Furto,28,SEJUSP-AC
+2021,1200401,Rio Branco,Wanderlei Dantas,Furto de celular,7,SEJUSP-AC
+2021,1200401,Rio Branco,Wanderlei Dantas,Furto de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Wanderlei Dantas,Roubo de celular,14,SEJUSP-AC
+2021,1200401,Rio Branco,Wanderlei Dantas,Roubo de veículo,3,SEJUSP-AC
+2021,1200401,Rio Branco,Xavier Maia,Furto,3,SEJUSP-AC
+2021,1200401,Rio Branco,Xavier Maia,Roubo de celular,1,SEJUSP-AC
+2021,1200401,Rio Branco,Zona Rural,Furto,139,SEJUSP-AC
+2021,1200401,Rio Branco,Zona Rural,Furto de celular,9,SEJUSP-AC
+2021,1200401,Rio Branco,Zona Rural,Furto de veículo,11,SEJUSP-AC
+2021,1200401,Rio Branco,Zona Rural,Roubo de celular,57,SEJUSP-AC
+2021,1200401,Rio Branco,Zona Rural,Roubo de veículo,37,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Centro,Furto,6,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Centro,Furto de celular,2,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Centro,Roubo de celular,4,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Dário Pereira,Furto,1,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Dário Pereira,Roubo de celular,1,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Manoel Gomes,Furto,1,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Não de Aplica,Furto,4,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Não de Aplica,Furto de veículo,2,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Ramal 13 de Maio,Furto,3,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Ramal Bananeira,Furto,1,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Ramal Nova Cintra,Furto,5,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Ramal Nova Cintra,Furto de veículo,1,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Ramal São Jerônimo,Furto,1,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Ramal da Agrovila do Muju,Furto,2,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Ramal da Agrovila do Muju,Furto de veículo,1,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Ramal do Avaí,Furto,1,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Ramal do Luzeiro III,Furto,1,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Ramal do Paraná,Furto,2,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Ramal do Pavão,Furto,1,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Ramal do Profeta,Furto,5,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Ramal do Profeta,Furto de celular,2,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Ramal do Profeta,Roubo de veículo,1,SEJUSP-AC
+2021,1200427,Rodrigues Alves,Ramal do Pucalpa II,Furto,2,SEJUSP-AC
+2021,1200427,Rodrigues Alves,São Francisco,Furto,2,SEJUSP-AC
+2021,1200427,Rodrigues Alves,São Francisco,Furto de celular,2,SEJUSP-AC
+2021,1200427,Rodrigues Alves,São Francisco,Roubo de celular,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Ana Vieira,Furto,6,SEJUSP-AC
+2021,1200500,Sena Madureira,Ana Vieira,Furto de celular,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Ana Vieira,Roubo de celular,2,SEJUSP-AC
+2021,1200500,Sena Madureira,Bom sucesso,Roubo de celular,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Bosque,Furto,6,SEJUSP-AC
+2021,1200500,Sena Madureira,Bosque,Furto de celular,2,SEJUSP-AC
+2021,1200500,Sena Madureira,Bosque,Roubo de celular,2,SEJUSP-AC
+2021,1200500,Sena Madureira,Cafezal,Furto,4,SEJUSP-AC
+2021,1200500,Sena Madureira,Cafezal,Furto de celular,2,SEJUSP-AC
+2021,1200500,Sena Madureira,Cafezal,Roubo de celular,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Centro,Furto,59,SEJUSP-AC
+2021,1200500,Sena Madureira,Centro,Furto de celular,9,SEJUSP-AC
+2021,1200500,Sena Madureira,Centro,Furto de veículo,2,SEJUSP-AC
+2021,1200500,Sena Madureira,Centro,Roubo de celular,10,SEJUSP-AC
+2021,1200500,Sena Madureira,Cidade Nova,Furto,5,SEJUSP-AC
+2021,1200500,Sena Madureira,Cohab,Furto,3,SEJUSP-AC
+2021,1200500,Sena Madureira,Cohab,Furto de celular,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Cristo Libertador,Furto,8,SEJUSP-AC
+2021,1200500,Sena Madureira,Cristo Libertador,Furto de celular,3,SEJUSP-AC
+2021,1200500,Sena Madureira,Cristo Libertador,Furto de veículo,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Csu,Furto,3,SEJUSP-AC
+2021,1200500,Sena Madureira,Eugenio Augusto Areal,Furto,12,SEJUSP-AC
+2021,1200500,Sena Madureira,Eugenio Augusto Areal,Furto de celular,3,SEJUSP-AC
+2021,1200500,Sena Madureira,Eugenio Augusto Areal,Roubo de celular,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Jardim Primavera,Furto,5,SEJUSP-AC
+2021,1200500,Sena Madureira,Jardim Primavera,Furto de celular,2,SEJUSP-AC
+2021,1200500,Sena Madureira,Jorge Alves Junior,Furto,5,SEJUSP-AC
+2021,1200500,Sena Madureira,Jorge Alves Junior,Roubo de celular,1,SEJUSP-AC
+2021,1200500,Sena Madureira,José Nogueira Sobrinho,Furto,4,SEJUSP-AC
+2021,1200500,Sena Madureira,José Nogueira Sobrinho,Furto de celular,3,SEJUSP-AC
+2021,1200500,Sena Madureira,Linha Seca,Furto,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Mario Lobão,Furto,3,SEJUSP-AC
+2021,1200500,Sena Madureira,Mario Lobão,Furto de celular,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Mario Lobão,Furto de veículo,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Nenem das Neves,Furto,3,SEJUSP-AC
+2021,1200500,Sena Madureira,Nenem das Neves,Roubo de celular,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Niterói,Furto,3,SEJUSP-AC
+2021,1200500,Sena Madureira,Niterói,Furto de celular,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Niterói,Furto de veículo,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Niterói,Roubo de celular,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Não se aplica,Furto,22,SEJUSP-AC
+2021,1200500,Sena Madureira,Não se aplica,Furto de celular,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Não se aplica,Roubo de celular,3,SEJUSP-AC
+2021,1200500,Sena Madureira,Não se aplica,Roubo de veículo,2,SEJUSP-AC
+2021,1200500,Sena Madureira,Pista,Furto,5,SEJUSP-AC
+2021,1200500,Sena Madureira,Pista,Furto de celular,2,SEJUSP-AC
+2021,1200500,Sena Madureira,Raimundo Gomes de Freitas,Furto,2,SEJUSP-AC
+2021,1200500,Sena Madureira,Ramal 20,Furto,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Ramal Toco Preto,Furto,2,SEJUSP-AC
+2021,1200500,Sena Madureira,Ramal Toco Preto,Furto de celular,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Ramal do 16,Furto,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Ramal do 17 - Cassirian,Furto,2,SEJUSP-AC
+2021,1200500,Sena Madureira,Ramal do 20,Furto,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Ramal do 25 - Cassirian,Furto,4,SEJUSP-AC
+2021,1200500,Sena Madureira,Ramal do 25 - Cassirian,Roubo de celular,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Ramal do 34,Furto,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Ramal do 45,Furto,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Ramal do ouro,Furto,2,SEJUSP-AC
+2021,1200500,Sena Madureira,Ramal dos terçados,Furto,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Ramal dos terçados,Furto de celular,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Rosa Gonçalves,Furto,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Rosa Gonçalves,Furto de veículo,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Taboca,Furto,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Triângulo,Furto,2,SEJUSP-AC
+2021,1200500,Sena Madureira,Triângulo,Furto de celular,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Vila Militar,Furto,6,SEJUSP-AC
+2021,1200500,Sena Madureira,Vila Militar,Furto de celular,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Vila Militar,Roubo de celular,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Vitória,Furto,6,SEJUSP-AC
+2021,1200500,Sena Madureira,Vitória,Roubo de celular,1,SEJUSP-AC
+2021,1200500,Sena Madureira,Xiburema,Furto,2,SEJUSP-AC
+2021,1200450,Senador Guiomard,18 de Setembro,Furto,2,SEJUSP-AC
+2021,1200450,Senador Guiomard,Amoty Pascoal,Furto,3,SEJUSP-AC
+2021,1200450,Senador Guiomard,Amoty Pascoal,Furto de celular,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Amoty Pascoal,Furto de veículo,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Centro,Furto,78,SEJUSP-AC
+2021,1200450,Senador Guiomard,Centro,Furto de celular,15,SEJUSP-AC
+2021,1200450,Senador Guiomard,Centro,Furto de veículo,3,SEJUSP-AC
+2021,1200450,Senador Guiomard,Centro,Roubo de celular,22,SEJUSP-AC
+2021,1200450,Senador Guiomard,Centro,Roubo de veículo,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Chico Paulo,Furto,13,SEJUSP-AC
+2021,1200450,Senador Guiomard,Chico Paulo,Furto de celular,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Chico Paulo,Furto de veículo,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Chico Paulo,Roubo de celular,10,SEJUSP-AC
+2021,1200450,Senador Guiomard,Chico Paulo,Roubo de veículo,3,SEJUSP-AC
+2021,1200450,Senador Guiomard,Cohab,Furto,2,SEJUSP-AC
+2021,1200450,Senador Guiomard,Cohab,Furto de celular,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Cohab,Roubo de celular,3,SEJUSP-AC
+2021,1200450,Senador Guiomard,Cohab,Roubo de veículo,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Democracia,Furto,5,SEJUSP-AC
+2021,1200450,Senador Guiomard,Democracia,Furto de veículo,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Democracia,Roubo de celular,2,SEJUSP-AC
+2021,1200450,Senador Guiomard,Democracia,Roubo de veículo,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Edilo Rodrigues,Furto,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Jardim Botânico,Furto,6,SEJUSP-AC
+2021,1200450,Senador Guiomard,Jardim Botânico,Furto de celular,2,SEJUSP-AC
+2021,1200450,Senador Guiomard,Jardim Botânico,Furto de veículo,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Jardim Botânico,Roubo de celular,6,SEJUSP-AC
+2021,1200450,Senador Guiomard,Jardim Botânico,Roubo de veículo,2,SEJUSP-AC
+2021,1200450,Senador Guiomard,Loteamento Huck,Roubo de celular,2,SEJUSP-AC
+2021,1200450,Senador Guiomard,Loteamento Jardim,Furto,4,SEJUSP-AC
+2021,1200450,Senador Guiomard,Loteamento Jardim,Furto de celular,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Loteamento Jardim,Roubo de celular,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Loteamento Jardim,Roubo de veículo,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Loteamento Primavera,Furto,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Maria Fernandes,Furto,2,SEJUSP-AC
+2021,1200450,Senador Guiomard,Maria Fernandes,Roubo de celular,2,SEJUSP-AC
+2021,1200450,Senador Guiomard,Naire Leite I,Furto,8,SEJUSP-AC
+2021,1200450,Senador Guiomard,Naire Leite I,Furto de celular,2,SEJUSP-AC
+2021,1200450,Senador Guiomard,Naire Leite I,Furto de veículo,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Naire Leite I,Roubo de celular,2,SEJUSP-AC
+2021,1200450,Senador Guiomard,Não se aplica,Furto,59,SEJUSP-AC
+2021,1200450,Senador Guiomard,Não se aplica,Furto de celular,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Não se aplica,Furto de veículo,6,SEJUSP-AC
+2021,1200450,Senador Guiomard,Não se aplica,Roubo de celular,32,SEJUSP-AC
+2021,1200450,Senador Guiomard,Não se aplica,Roubo de veículo,19,SEJUSP-AC
+2021,1200450,Senador Guiomard,Ramal Catinga,Furto,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Ramal Nova Aldeia,Roubo de celular,2,SEJUSP-AC
+2021,1200450,Senador Guiomard,Ramal Nova Aldeia,Roubo de veículo,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Ramal Nova União,Roubo de celular,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Ramal Nova União,Roubo de veículo,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Ramal Santa Maria,Furto,2,SEJUSP-AC
+2021,1200450,Senador Guiomard,Ramal do 53,Roubo de veículo,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Ramal do 84,Furto,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Ramal do Gadelha,Roubo de celular,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,São Francisco,Furto,6,SEJUSP-AC
+2021,1200450,Senador Guiomard,São Francisco,Furto de celular,3,SEJUSP-AC
+2021,1200450,Senador Guiomard,São Francisco,Roubo de celular,4,SEJUSP-AC
+2021,1200450,Senador Guiomard,São Francisco,Roubo de veículo,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Travessa Ramal Sapucaia p/o 55,Furto,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Triunfo,Furto,21,SEJUSP-AC
+2021,1200450,Senador Guiomard,Triunfo,Furto de celular,1,SEJUSP-AC
+2021,1200450,Senador Guiomard,Triunfo,Furto de veículo,2,SEJUSP-AC
+2021,1200450,Senador Guiomard,Triunfo,Roubo de celular,11,SEJUSP-AC
+2021,1200450,Senador Guiomard,Triunfo,Roubo de veículo,1,SEJUSP-AC
+2021,1200609,Tarauacá,Avelino Leal,Furto,8,SEJUSP-AC
+2021,1200609,Tarauacá,Avelino Leal,Furto de celular,1,SEJUSP-AC
+2021,1200609,Tarauacá,Avelino Leal,Furto de veículo,1,SEJUSP-AC
+2021,1200609,Tarauacá,Bairro das Flores,Furto,3,SEJUSP-AC
+2021,1200609,Tarauacá,Centro,Furto,127,SEJUSP-AC
+2021,1200609,Tarauacá,Centro,Furto de celular,24,SEJUSP-AC
+2021,1200609,Tarauacá,Centro,Furto de veículo,2,SEJUSP-AC
+2021,1200609,Tarauacá,Centro,Roubo de celular,6,SEJUSP-AC
+2021,1200609,Tarauacá,Cohab,Furto,7,SEJUSP-AC
+2021,1200609,Tarauacá,Cohab,Furto de celular,4,SEJUSP-AC
+2021,1200609,Tarauacá,Cohab,Roubo de celular,1,SEJUSP-AC
+2021,1200609,Tarauacá,Comunidade Itamati - Entre os Rios Tarauacá e Murú,Furto,3,SEJUSP-AC
+2021,1200609,Tarauacá,Copacabana,Furto,6,SEJUSP-AC
+2021,1200609,Tarauacá,Corcovado,Furto,5,SEJUSP-AC
+2021,1200609,Tarauacá,Corcovado,Furto de celular,1,SEJUSP-AC
+2021,1200609,Tarauacá,Corcovado,Furto de veículo,1,SEJUSP-AC
+2021,1200609,Tarauacá,Esperança,Furto,1,SEJUSP-AC
+2021,1200609,Tarauacá,Ipepaconha,Furto,6,SEJUSP-AC
+2021,1200609,Tarauacá,Ipepaconha,Furto de celular,1,SEJUSP-AC
+2021,1200609,Tarauacá,Não se aplica,Furto,47,SEJUSP-AC
+2021,1200609,Tarauacá,Não se aplica,Furto de celular,4,SEJUSP-AC
+2021,1200609,Tarauacá,Não se aplica,Furto de veículo,1,SEJUSP-AC
+2021,1200609,Tarauacá,Não se aplica,Roubo de celular,1,SEJUSP-AC
+2021,1200609,Tarauacá,Ramal TA,Furto,1,SEJUSP-AC
+2021,1200609,Tarauacá,Ramal do Acuraua,Furto,1,SEJUSP-AC
+2021,1200609,Tarauacá,Senador Pompeu,Furto,34,SEJUSP-AC
+2021,1200609,Tarauacá,Senador Pompeu,Furto de celular,8,SEJUSP-AC
+2021,1200609,Tarauacá,Senador Pompeu,Furto de veículo,1,SEJUSP-AC
+2021,1200609,Tarauacá,Senador Pompeu,Roubo de celular,2,SEJUSP-AC
+2021,1200609,Tarauacá,Triângulo,Furto,13,SEJUSP-AC
+2021,1200609,Tarauacá,Triângulo,Furto de celular,4,SEJUSP-AC
+2021,1200609,Tarauacá,Triângulo,Roubo de celular,1,SEJUSP-AC
+2021,1200708,Xapuri,Bolívia,Furto,9,SEJUSP-AC
+2021,1200708,Xapuri,Bolívia,Furto de celular,3,SEJUSP-AC
+2021,1200708,Xapuri,Bolívia,Furto de veículo,3,SEJUSP-AC
+2021,1200708,Xapuri,Cageacre,Furto,2,SEJUSP-AC
+2021,1200708,Xapuri,Cageacre,Furto de veículo,1,SEJUSP-AC
+2021,1200708,Xapuri,Centro,Furto,29,SEJUSP-AC
+2021,1200708,Xapuri,Centro,Furto de celular,7,SEJUSP-AC
+2021,1200708,Xapuri,Centro,Furto de veículo,3,SEJUSP-AC
+2021,1200708,Xapuri,Centro,Roubo de celular,1,SEJUSP-AC
+2021,1200708,Xapuri,Cerâmica,Furto,5,SEJUSP-AC
+2021,1200708,Xapuri,Cerâmica,Furto de celular,2,SEJUSP-AC
+2021,1200708,Xapuri,Cerâmica,Furto de veículo,1,SEJUSP-AC
+2021,1200708,Xapuri,Constantino,Furto,5,SEJUSP-AC
+2021,1200708,Xapuri,Constantino,Furto de veículo,2,SEJUSP-AC
+2021,1200708,Xapuri,Constantino,Roubo de celular,1,SEJUSP-AC
+2021,1200708,Xapuri,Hermínio de Melo,Furto,9,SEJUSP-AC
+2021,1200708,Xapuri,Hermínio de Melo,Furto de celular,3,SEJUSP-AC
+2021,1200708,Xapuri,Hermínio de Melo,Furto de veículo,2,SEJUSP-AC
+2021,1200708,Xapuri,Hermínio de Melo,Roubo de celular,1,SEJUSP-AC
+2021,1200708,Xapuri,Laranjal,Furto,19,SEJUSP-AC
+2021,1200708,Xapuri,Laranjal,Furto de celular,4,SEJUSP-AC
+2021,1200708,Xapuri,Laranjal,Furto de veículo,4,SEJUSP-AC
+2021,1200708,Xapuri,Laranjal,Roubo de celular,2,SEJUSP-AC
+2021,1200708,Xapuri,Laranjal,Roubo de veículo,1,SEJUSP-AC
+2021,1200708,Xapuri,Mutirão,Furto,6,SEJUSP-AC
+2021,1200708,Xapuri,Mutirão,Furto de veículo,2,SEJUSP-AC
+2021,1200708,Xapuri,Não se aplica,Furto,11,SEJUSP-AC
+2021,1200708,Xapuri,Não se aplica,Furto de celular,1,SEJUSP-AC
+2021,1200708,Xapuri,Não se aplica,Furto de veículo,2,SEJUSP-AC
+2021,1200708,Xapuri,Não se aplica,Roubo de veículo,2,SEJUSP-AC
+2021,1200708,Xapuri,Pantanal,Furto,9,SEJUSP-AC
+2021,1200708,Xapuri,Pantanal,Furto de celular,3,SEJUSP-AC
+2021,1200708,Xapuri,Pantanal,Furto de veículo,3,SEJUSP-AC
+2021,1200708,Xapuri,Ramal Dois Irmãos,Furto,1,SEJUSP-AC
+2021,1200708,Xapuri,Ramal da Pimenteira,Furto,3,SEJUSP-AC
+2021,1200708,Xapuri,Ramal do Cachoeira,Roubo de celular,1,SEJUSP-AC
+2021,1200708,Xapuri,Seringal,Furto,6,SEJUSP-AC
+2021,1200708,Xapuri,Seringal,Furto de celular,1,SEJUSP-AC
+2021,1200708,Xapuri,Sibéria,Furto,11,SEJUSP-AC
+2021,1200708,Xapuri,Sibéria,Furto de celular,2,SEJUSP-AC

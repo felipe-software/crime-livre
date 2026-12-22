@@ -1,0 +1,161 @@
+ano,codigo,area,bairro,crime,total,fonte
+2022,1400050,Alto Alegre,Centro,Estelionato,1,Polícia Civil de Roraima
+2022,1400050,Alto Alegre,Centro,Tráfico de drogas,2,Polícia Civil de Roraima
+2022,1400050,Alto Alegre,Zona Rural,Estelionato,2,Polícia Civil de Roraima
+2022,1400050,Alto Alegre,Zona Rural,Tráfico de drogas,1,Polícia Civil de Roraima
+2022,1400050,Alto Alegre,rural,Estelionato,1,Polícia Civil de Roraima
+2022,1400027,Amajari,Modestino Galvão,Estelionato,1,Polícia Civil de Roraima
+2022,1400027,Amajari,Paulo Matos,Estelionato,1,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Aeroporto,Estelionato,85,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Aeroporto,Tráfico de drogas,2,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Alvorada,Estelionato,107,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Alvorada,Tráfico de drogas,7,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Asa Branca,Estelionato,178,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Asa Branca,Tráfico de drogas,11,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Bela Vista,Estelionato,34,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Bela Vista,Tráfico de drogas,8,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Buritis,Estelionato,115,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Buritis,Tráfico de drogas,7,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Caimbé,Estelionato,107,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Caimbé,Tráfico de drogas,7,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Calunga,Estelionato,38,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Calunga,Tráfico de drogas,6,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Cambará,Estelionato,56,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Cambará,Tráfico de drogas,4,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Canarinho,Estelionato,24,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Canarinho,Tráfico de drogas,1,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Caranã,Estelionato,149,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Caranã,Tráfico de drogas,9,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Cauamé,Estelionato,129,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Cauamé,Tráfico de drogas,7,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Caçari,Estelionato,131,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Centenário,Estelionato,120,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Centenário,Tráfico de drogas,2,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Centro,Estelionato,361,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Centro,Tráfico de drogas,24,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Cidade Satélite,Estelionato,303,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Cidade Satélite,Tráfico de drogas,34,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Cidade Universitária,Estelionato,4,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Cinco de Outubro,Estelionato,1,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Cinco de Outubro,Tráfico de drogas,1,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Cinturão Verde,Estelionato,103,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Cinturão Verde,Tráfico de drogas,3,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Conjunto Cidadão,Estelionato,20,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Conjunto Cidadão,Tráfico de drogas,2,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Dos Estados,Estelionato,81,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Dos Estados,Tráfico de drogas,1,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),Estelionato,49,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Dr. Airton Rocha (Pérola do Rio Branco),Tráfico de drogas,9,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Dr. Silvio Botelho,Estelionato,53,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Dr. Silvio Botelho,Tráfico de drogas,10,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Dr. Silvio Leite,Estelionato,99,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Dr. Silvio Leite,Tráfico de drogas,12,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Equatorial,Estelionato,92,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Equatorial,Tráfico de drogas,4,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Governador Aquilino Mota Duarte (Distrito Industrial),Estelionato,21,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Jardim Caranã,Estelionato,37,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Jardim Caranã,Tráfico de drogas,1,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Jardim Floresta,Estelionato,103,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Jardim Floresta,Tráfico de drogas,1,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Jardim Primavera,Estelionato,66,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Jardim Primavera,Tráfico de drogas,12,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Jardim Tropical,Estelionato,56,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Jardim Tropical,Tráfico de drogas,3,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Jóquei Clube,Estelionato,87,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Jóquei Clube,Tráfico de drogas,4,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Laura Moreira (Cruviana),Estelionato,45,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Laura Moreira (Cruviana),Tráfico de drogas,7,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Liberdade,Estelionato,111,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Liberdade,Tráfico de drogas,4,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Marechal Rondon,Estelionato,3,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Mecejana,Estelionato,140,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Mecejana,Tráfico de drogas,5,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Murilo Teixeira Cidade (Satélite City),Estelionato,28,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Murilo Teixeira Cidade (Satélite City),Tráfico de drogas,8,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Nossa Senhora Aparecida (Aparecida),Estelionato,94,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Nossa Senhora Aparecida (Aparecida),Tráfico de drogas,8,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Nova Canaã,Estelionato,43,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Nova Canaã,Tráfico de drogas,3,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Nova Cidade,Estelionato,56,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Nova Cidade,Tráfico de drogas,11,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Não se Aplica,Estelionato,61,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Não se Aplica,Tráfico de drogas,1,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Olímpico,Estelionato,11,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Operário,Estelionato,34,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Operário,Tráfico de drogas,1,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Paraviana,Estelionato,140,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Paraviana,Tráfico de drogas,1,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Pedra Pintada,Estelionato,1,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Pintolândia,Estelionato,90,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Pintolândia,Tráfico de drogas,13,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Piscicultura,Estelionato,7,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Piscicultura,Tráfico de drogas,1,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Pricumã,Estelionato,143,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Pricumã,Tráfico de drogas,6,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Professora Araceli Souto Maior,Estelionato,68,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Professora Araceli Souto Maior,Tráfico de drogas,8,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Pérola,Estelionato,9,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Pérola,Tráfico de drogas,1,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Raiar do Sol,Estelionato,87,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Raiar do Sol,Tráfico de drogas,7,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Said Salomão,Estelionato,24,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Santa Cecília,Estelionato,4,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Santa Luzia,Estelionato,52,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Santa Luzia,Tráfico de drogas,4,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Santa Tereza,Estelionato,95,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Santa Tereza,Tráfico de drogas,12,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Senador Hélio Campos,Estelionato,183,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Senador Hélio Campos,Tráfico de drogas,24,Polícia Civil de Roraima
+2022,1400100,Boa Vista,São Bento,Estelionato,80,Polícia Civil de Roraima
+2022,1400100,Boa Vista,São Bento,Tráfico de drogas,17,Polícia Civil de Roraima
+2022,1400100,Boa Vista,São Francisco,Estelionato,131,Polícia Civil de Roraima
+2022,1400100,Boa Vista,São Pedro,Estelionato,34,Polícia Civil de Roraima
+2022,1400100,Boa Vista,São Pedro,Tráfico de drogas,2,Polícia Civil de Roraima
+2022,1400100,Boa Vista,São Vicente,Estelionato,130,Polícia Civil de Roraima
+2022,1400100,Boa Vista,São Vicente,Tráfico de drogas,8,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Tancredo Neves,Estelionato,102,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Tancredo Neves,Tráfico de drogas,13,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Treze de Setembro,Estelionato,65,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Treze de Setembro,Tráfico de drogas,18,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Trinta e um de Março,Estelionato,37,Polícia Civil de Roraima
+2022,1400100,Boa Vista,União,Estelionato,42,Polícia Civil de Roraima
+2022,1400100,Boa Vista,União,Tráfico de drogas,4,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Zona Rural,Estelionato,37,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Zona Rural,Tráfico de drogas,5,Polícia Civil de Roraima
+2022,1400159,Bonfim,Centro,Estelionato,1,Polícia Civil de Roraima
+2022,1400159,Bonfim,Zona Rural,Estelionato,2,Polícia Civil de Roraima
+2022,1400175,Cantá,Centro,Estelionato,1,Polícia Civil de Roraima
+2022,1400175,Cantá,Santa Cecília,Estelionato,1,Polícia Civil de Roraima
+2022,1400175,Cantá,Zona Rural,Estelionato,1,Polícia Civil de Roraima
+2022,1400209,Caracaraí,Centro,Estelionato,5,Polícia Civil de Roraima
+2022,1400209,Caracaraí,Petrolina- Zona Rural,Estelionato,1,Polícia Civil de Roraima
+2022,1400233,Caroebe,Centro,Estelionato,2,Polícia Civil de Roraima
+2022,1400282,Iracema,Alvorada,Estelionato,2,Polícia Civil de Roraima
+2022,1400282,Iracema,Área Rural,Estelionato,1,Polícia Civil de Roraima
+2022,1400308,Mucajaí,Centro,Estelionato,6,Polícia Civil de Roraima
+2022,1400308,Mucajaí,Dos Estados,Estelionato,4,Polícia Civil de Roraima
+2022,1400308,Mucajaí,Nova Jerusalém,Estelionato,1,Polícia Civil de Roraima
+2022,1400308,Mucajaí,Pa Samauma,Estelionato,1,Polícia Civil de Roraima
+2022,1400308,Mucajaí,São Raimundo,Estelionato,2,Polícia Civil de Roraima
+2022,1400308,Mucajaí,Vila Da Penha,Estelionato,1,Polícia Civil de Roraima
+2022,1400407,Normandia,Centro,Estelionato,2,Polícia Civil de Roraima
+2022,1400407,Normandia,Centro,Tráfico de drogas,1,Polícia Civil de Roraima
+2022,1400407,Normandia,outro,Estelionato,1,Polícia Civil de Roraima
+2022,1400456,Pacaraima,Centro,Estelionato,1,Polícia Civil de Roraima
+2022,1400456,Pacaraima,Ilzo Montenegro,Tráfico de drogas,1,Polícia Civil de Roraima
+2022,1400456,Pacaraima,Suapi,Estelionato,1,Polícia Civil de Roraima
+2022,1400456,Pacaraima,Vila Nova,Estelionato,3,Polícia Civil de Roraima
+2022,1400472,Rorainópolis,Andaraí,Estelionato,1,Polícia Civil de Roraima
+2022,1400472,Rorainópolis,Area Rural,Estelionato,1,Polícia Civil de Roraima
+2022,1400472,Rorainópolis,Campolândia,Estelionato,1,Polícia Civil de Roraima
+2022,1400472,Rorainópolis,Centro,Estelionato,2,Polícia Civil de Roraima
+2022,1400472,Rorainópolis,Gentil Carneiro Brito,Estelionato,1,Polícia Civil de Roraima
+2022,1400472,Rorainópolis,Novo Brasil,Estelionato,2,Polícia Civil de Roraima
+2022,1400472,Rorainópolis,Osmar Pereira,Estelionato,1,Polícia Civil de Roraima
+2022,1400472,Rorainópolis,"Portelinha, Vila Colina",Estelionato,1,Polícia Civil de Roraima
+2022,1400472,Rorainópolis,Suelandia,Estelionato,1,Polícia Civil de Roraima
+2022,1400506,São João da Baliza,Centro,Estelionato,1,Polícia Civil de Roraima
+2022,1400605,São Luiz do Anauá,Castelo Branco,Estelionato,1,Polícia Civil de Roraima
+2022,1400605,São Luiz do Anauá,Centro,Estelionato,1,Polícia Civil de Roraima
+2022,1400704,Uiramutã,Centro,Estelionato,1,Polícia Civil de Roraima
+2022,1400704,Uiramutã,Zona Rural,Estelionato,1,Polícia Civil de Roraima

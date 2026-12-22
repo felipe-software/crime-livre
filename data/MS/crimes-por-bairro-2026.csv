@@ -1,0 +1,1034 @@
+ano,codigo,area,bairro,crime,total,fonte
+2026,5000609,Amambai,Centro,Furto de veículo,7,SEJUSP-MS
+2026,5000609,Amambai,Centro,Tráfico de drogas,4,SEJUSP-MS
+2026,5000609,Amambai,Vila Claudia,Furto de veículo,1,SEJUSP-MS
+2026,5000609,Amambai,Vila Copacabana,Tráfico de drogas,1,SEJUSP-MS
+2026,5000609,Amambai,Vila Cristina,Tráfico de drogas,2,SEJUSP-MS
+2026,5000609,Amambai,Vila Graciela,Furto de veículo,1,SEJUSP-MS
+2026,5000609,Amambai,Vila Jucara,Furto de veículo,1,SEJUSP-MS
+2026,5000609,Amambai,Vila Pazeto,Furto de veículo,1,SEJUSP-MS
+2026,5000609,Amambai,Vila Vilarinho,Furto de veículo,1,SEJUSP-MS
+2026,5000609,Amambai,Zona Rural,Furto de veículo,2,SEJUSP-MS
+2026,5000609,Amambai,Zona Rural,Mortes violentas (CVLI),3,SEJUSP-MS
+2026,5000609,Amambai,Zona Rural,Tráfico de drogas,10,SEJUSP-MS
+2026,5000708,Anastácio,Afonso Paim,Roubo de veículo,1,SEJUSP-MS
+2026,5000708,Anastácio,Altos Da Cidade,Tráfico de drogas,1,SEJUSP-MS
+2026,5000708,Anastácio,Bem Te Vi,Tráfico de drogas,1,SEJUSP-MS
+2026,5000708,Anastácio,Centro,Furto de veículo,3,SEJUSP-MS
+2026,5000708,Anastácio,Centro,Roubo de veículo,1,SEJUSP-MS
+2026,5000708,Anastácio,Cristo Rei,Tráfico de drogas,3,SEJUSP-MS
+2026,5000708,Anastácio,Jardim Campanario,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5000708,Anastácio,Jardim Campanario,Tráfico de drogas,1,SEJUSP-MS
+2026,5000708,Anastácio,Jardim Independencia,Furto de veículo,1,SEJUSP-MS
+2026,5000708,Anastácio,Vila Humbelina,Furto de veículo,1,SEJUSP-MS
+2026,5000708,Anastácio,Vila Jui,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5000807,Anaurilândia,Centro,Furto de veículo,1,SEJUSP-MS
+2026,5000807,Anaurilândia,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5000807,Anaurilândia,Jardim Agua Amarela,Tráfico de drogas,1,SEJUSP-MS
+2026,5000807,Anaurilândia,Vila Januaria,Furto de veículo,1,SEJUSP-MS
+2026,5000807,Anaurilândia,Zona Rural,Contrabando,1,SEJUSP-MS
+2026,5000807,Anaurilândia,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2026,5000856,Angélica,Centro,Furto de veículo,6,SEJUSP-MS
+2026,5000856,Angélica,Centro,Roubo de veículo,1,SEJUSP-MS
+2026,5000906,Antônio João,Vila Penzo,Furto de veículo,1,SEJUSP-MS
+2026,5001003,Aparecida do Taboado,Centro,Furto de veículo,1,SEJUSP-MS
+2026,5001003,Aparecida do Taboado,Jardim Ipacarai,Furto de veículo,1,SEJUSP-MS
+2026,5001003,Aparecida do Taboado,Jardim Redentora,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5001003,Aparecida do Taboado,Jardim Redentora,Roubo de veículo,1,SEJUSP-MS
+2026,5001003,Aparecida do Taboado,Jardim Samara,Furto de veículo,1,SEJUSP-MS
+2026,5001003,Aparecida do Taboado,Santa Luzia,Furto de veículo,1,SEJUSP-MS
+2026,5001003,Aparecida do Taboado,Vila Barbosa,Furto de veículo,2,SEJUSP-MS
+2026,5001003,Aparecida do Taboado,Vila Barbosa,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5001003,Aparecida do Taboado,Vila Barbosa,Roubo de veículo,1,SEJUSP-MS
+2026,5001003,Aparecida do Taboado,Vila Gloria,Furto de veículo,1,SEJUSP-MS
+2026,5001003,Aparecida do Taboado,Vila Pereira,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5001003,Aparecida do Taboado,Vila Sao Jeronimo,Furto de veículo,1,SEJUSP-MS
+2026,5001102,Aquidauana,Alto,Furto de veículo,1,SEJUSP-MS
+2026,5001102,Aquidauana,Alto,Tráfico de drogas,4,SEJUSP-MS
+2026,5001102,Aquidauana,Centro,Tráfico de drogas,1,SEJUSP-MS
+2026,5001102,Aquidauana,Cidade Nova,Tráfico de drogas,3,SEJUSP-MS
+2026,5001102,Aquidauana,Conjunto Jose Rodrigues Soares,Tráfico de drogas,1,SEJUSP-MS
+2026,5001102,Aquidauana,Dona Nene,Tráfico de drogas,1,SEJUSP-MS
+2026,5001102,Aquidauana,Jardim Aeroporto,Tráfico de drogas,1,SEJUSP-MS
+2026,5001102,Aquidauana,Nova Aquidauana,Tráfico de drogas,2,SEJUSP-MS
+2026,5001102,Aquidauana,Ovidio Costa Dois,Furto de veículo,1,SEJUSP-MS
+2026,5001102,Aquidauana,Santa Terezinha,Furto de veículo,2,SEJUSP-MS
+2026,5001102,Aquidauana,Santa Terezinha,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5001102,Aquidauana,Sao Cristovao,Tráfico de drogas,1,SEJUSP-MS
+2026,5001102,Aquidauana,Sao Francisco,Furto de veículo,1,SEJUSP-MS
+2026,5001102,Aquidauana,Vila Pinheiro,Furto de veículo,1,SEJUSP-MS
+2026,5001102,Aquidauana,Vila Pinheiro,Tráfico de drogas,4,SEJUSP-MS
+2026,5001102,Aquidauana,Vila Toledo,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5001102,Aquidauana,Zona Rural,Furto de veículo,1,SEJUSP-MS
+2026,5001243,Aral Moreira,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5001243,Aral Moreira,Vila Satelite,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5001243,Aral Moreira,Zona Rural,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5001508,Bandeirantes,Silvino De Barros,Furto de veículo,2,SEJUSP-MS
+2026,5001508,Bandeirantes,Silvino De Barros,Tráfico de drogas,1,SEJUSP-MS
+2026,5001904,Bataguassu,Centro,Furto de veículo,2,SEJUSP-MS
+2026,5001904,Bataguassu,Centro,Tráfico de drogas,1,SEJUSP-MS
+2026,5001904,Bataguassu,Jardim Campo Grande,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5001904,Bataguassu,Nova Porto Xv,Tráfico de drogas,2,SEJUSP-MS
+2026,5001904,Bataguassu,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2026,5002001,Batayporã,Nidio Boffo,Furto de veículo,1,SEJUSP-MS
+2026,5002100,Bela Vista,Agua Doce,Roubo de veículo,1,SEJUSP-MS
+2026,5002100,Bela Vista,Centro,Furto de veículo,1,SEJUSP-MS
+2026,5002100,Bela Vista,Centro,Tráfico de drogas,1,SEJUSP-MS
+2026,5002100,Bela Vista,Serradinho,Furto de veículo,1,SEJUSP-MS
+2026,5002159,Bodoquena,Vila Morro Verde,Tráfico de drogas,1,SEJUSP-MS
+2026,5002209,Bonito,Centro Velho,Furto de veículo,1,SEJUSP-MS
+2026,5002209,Bonito,Vila Machado,Tráfico de drogas,1,SEJUSP-MS
+2026,5002308,Brasilândia,Centro,Contrabando,1,SEJUSP-MS
+2026,5002308,Brasilândia,Flavio Derzi,Furto de veículo,1,SEJUSP-MS
+2026,5002308,Brasilândia,Jardim Primavera,Contrabando,1,SEJUSP-MS
+2026,5002308,Brasilândia,Jardim Primavera,Descaminho,1,SEJUSP-MS
+2026,5002308,Brasilândia,Jose Inacio Batista,Furto de veículo,1,SEJUSP-MS
+2026,5002308,Brasilândia,Jose Rodrigues Da Silva,Furto de veículo,1,SEJUSP-MS
+2026,5002308,Brasilândia,Novo Reassentamento Porto Joao Andre,Contrabando,1,SEJUSP-MS
+2026,5002308,Brasilândia,Novo Reassentamento Porto Joao Andre,Descaminho,1,SEJUSP-MS
+2026,5002308,Brasilândia,Parque J.A. Ii,Tráfico de drogas,1,SEJUSP-MS
+2026,5002407,Caarapó,Centro,Furto de veículo,3,SEJUSP-MS
+2026,5002407,Caarapó,Centro,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5002407,Caarapó,Vila Sao Jorge,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002407,Caarapó,Vila Setenta,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002605,Camapuã,Centro,Furto de veículo,1,SEJUSP-MS
+2026,5002605,Camapuã,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002605,Camapuã,Pontinha Do Cocho,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002605,Camapuã,Vila Diamantina,Furto de veículo,1,SEJUSP-MS
+2026,5002605,Camapuã,Vila Joao Leite De Barros,Tráfico de drogas,1,SEJUSP-MS
+2026,5002605,Camapuã,Zona Rural,Furto de veículo,1,SEJUSP-MS
+2026,5002605,Camapuã,Zona Rural,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Aero Rancho,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Aero Rancho,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Almeida Lima,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Amambai,Contrabando,1,SEJUSP-MS
+2026,5002704,Campo Grande,Amambai,Furto de veículo,22,SEJUSP-MS
+2026,5002704,Campo Grande,Amambai,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Amambai,Roubo de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Amambai,Tráfico de drogas,6,SEJUSP-MS
+2026,5002704,Campo Grande,America,Furto de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Anhandui,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Bela Laguna,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Cabreuva,Contrabando,1,SEJUSP-MS
+2026,5002704,Campo Grande,Cabreuva,Descaminho,1,SEJUSP-MS
+2026,5002704,Campo Grande,Cabreuva,Furto de veículo,5,SEJUSP-MS
+2026,5002704,Campo Grande,Caicara,Furto de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Caicara,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Caranda Bosque,Furto de veículo,5,SEJUSP-MS
+2026,5002704,Campo Grande,Caranda Bosque,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Caranda Bosque Dois,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Centenario,Furto de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Centenario,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Centenario,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Center Park,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Centro,Contrabando,1,SEJUSP-MS
+2026,5002704,Campo Grande,Centro,Descaminho,2,SEJUSP-MS
+2026,5002704,Campo Grande,Centro,Furto de veículo,226,SEJUSP-MS
+2026,5002704,Campo Grande,Centro,Mortes violentas (CVLI),6,SEJUSP-MS
+2026,5002704,Campo Grande,Centro,Roubo de veículo,7,SEJUSP-MS
+2026,5002704,Campo Grande,Centro,Tráfico de drogas,7,SEJUSP-MS
+2026,5002704,Campo Grande,Centro Oeste,Mortes violentas (CVLI),4,SEJUSP-MS
+2026,5002704,Campo Grande,Centro Oeste,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Chacara Cachoeira,Furto de veículo,20,SEJUSP-MS
+2026,5002704,Campo Grande,Chacara Das Mansoes,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Chacara Dos Poderes,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Chacara Dos Poderes,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Cidade Jardim,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Cidade Jardim,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Conjunto Aero Rancho,Furto de veículo,6,SEJUSP-MS
+2026,5002704,Campo Grande,Conjunto Aero Rancho,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Conjunto Aero Rancho,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Conjunto Habitacional Estrela D Alva I,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Conjunto Habitacional Nascente Segredo,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Conjunto Residencial Botafogo,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Conjunto Residencial Estrela Do Sul,Furto de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Conjunto Residencial Estrela Do Sul,Tráfico de drogas,2,SEJUSP-MS
+2026,5002704,Campo Grande,Conjunto Residencial Mata Do Jacinto,Furto de veículo,5,SEJUSP-MS
+2026,5002704,Campo Grande,Conjunto Residencial Mata Do Jacinto,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Conjunto Residencial Mata Do Jacinto,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Conjunto Residencial Mata Do Jacinto,Tráfico de drogas,2,SEJUSP-MS
+2026,5002704,Campo Grande,Coophafe,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Coopharadio,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Coophatrabalho,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Coophatrabalho,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Coophavila Ii,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Coophavila Ii,Roubo de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Coronel Antonino,Furto de veículo,5,SEJUSP-MS
+2026,5002704,Campo Grande,Coronel Antonino,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Coronel Antonino,Tráfico de drogas,3,SEJUSP-MS
+2026,5002704,Campo Grande,Costa Verde,Tráfico de drogas,2,SEJUSP-MS
+2026,5002704,Campo Grande,Dom Antonio,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Guanandi,Furto de veículo,7,SEJUSP-MS
+2026,5002704,Campo Grande,Guanandi,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5002704,Campo Grande,Guanandi,Roubo de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Guanandi,Tráfico de drogas,4,SEJUSP-MS
+2026,5002704,Campo Grande,Guanandi Ii,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Guanandi Ii,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Itanhanga Park,Furto de veículo,15,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Aero Rancho,Contrabando,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Aero Rancho,Furto de veículo,5,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Aero Rancho,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Aero Rancho,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Aero Rancho,Tráfico de drogas,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Aeroporto,Contrabando,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Aeroporto,Furto de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Aeroporto,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim America,Furto de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Anache,Furto de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Anache,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Auxiliadora,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Batistao,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Bela Vista,Furto de veículo,6,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Botanico Ii,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Campo Alto,Roubo de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Campo Belo,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Campo Nobre,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Canguru,Furto de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Canguru,Roubo de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Canguru,Tráfico de drogas,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Centenario,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Centro Oeste,Descaminho,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Centro Oeste,Furto de veículo,11,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Centro Oeste,Mortes violentas (CVLI),3,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Centro Oeste,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Colibri,Furto de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Colibri,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Colorado,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Columbia,Furto de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Columbia,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Corcovado,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Das Macaubas,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Das Macaubas,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Das Virtudes,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Dos Estados,Furto de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Dos Estados,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Ima,Furto de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Ima,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Inapolis,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Italia,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Itamaraca,Furto de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Itamaraca,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Itamaraca,Tráfico de drogas,3,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Itatiaia,Furto de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Itatiaia,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Itatiaia,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Jacy,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Jacy,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Jacy,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Joquei Club,Furto de veículo,6,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Joquei Club,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Joquei Club,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Leblon,Furto de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Leblon,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Los Angeles,Furto de veículo,7,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Los Angeles,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Los Angeles,Tráfico de drogas,3,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Mansur,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Moema,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Monte Alegre,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Monte Libano,Furto de veículo,5,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Monte Libano,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Montevideu,Furto de veículo,7,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Montevideu,Roubo de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Monumento,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Monumento,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Monumento,Tráfico de drogas,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Morenao,Contrabando,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Morenao,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Nhanha,Contrabando,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Nhanha,Furto de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Nhanha,Mortes violentas (CVLI),3,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Nhanha,Tráfico de drogas,3,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Noroeste,Furto de veículo,9,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Noroeste,Mortes violentas (CVLI),12,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Noroeste,Roubo de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Noroeste,Tráfico de drogas,21,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Nossa Senhora Do Perpetuo Socorro,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Panama,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Parati,Furto de veículo,5,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Paulista,Furto de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Paulista,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Paulo Coelho Machado,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Paulo Coelho Machado,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Penfigo,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Presidente,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Presidente,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Presidente,Tráfico de drogas,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Santa Emilia,Furto de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Santa Emilia,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Santa Emilia,Tráfico de drogas,3,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Santa Felicidade,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Santa Felicidade,Tráfico de drogas,3,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Sao Bento,Furto de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Sao Conrado,Furto de veículo,9,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Sao Conrado,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Sao Conrado,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Sao Lourenco,Furto de veículo,7,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Sao Lourenco,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Sayonara,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Sayonara,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Seminario,Furto de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Sumatra,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Taruma,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Taruma,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Taruma,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Taruma,Tráfico de drogas,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Tijuca,Furto de veículo,17,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Tijuca,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Tijuca,Tráfico de drogas,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Tv Morena,Furto de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Veraneio,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Veraneio,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Ze Pereira,Furto de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Ze Pereira,Tráfico de drogas,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jockey Club,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jose Abrao,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jose Teruel Filho,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Lageado,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Lageado,Tráfico de drogas,2,SEJUSP-MS
+2026,5002704,Campo Grande,Lagoa Park,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Lar Do Trabalhador,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Los Angeles,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Loteamento Bosque Da Esperanca,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Loteamento Costa Verde,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Loteamento Cristo Redentor,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Loteamento Cristo Redentor,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Loteamento Vespasiano Martins,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Loteamento Vespasiano Martins,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Maria Aparecida,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Mata Do Jacinto,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Mata Do Jacinto,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Mata Do Jacinto,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Mata Do Segredo,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Monte Carlo,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Monte Castelo,Contrabando,1,SEJUSP-MS
+2026,5002704,Campo Grande,Monte Castelo,Furto de veículo,12,SEJUSP-MS
+2026,5002704,Campo Grande,Monte Castelo,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5002704,Campo Grande,Monte Castelo,Roubo de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Monte Castelo,Tráfico de drogas,3,SEJUSP-MS
+2026,5002704,Campo Grande,Monte Libano,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Monte Rei,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Morada Do Sossego,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Morada Verde,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Moreninha,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Moreninha,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Nasser,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Nasser,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Nasser,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Nova Campo Grande,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Nova Campo Grande,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Nova Jerusalem,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Nova Lima,Contrabando,1,SEJUSP-MS
+2026,5002704,Campo Grande,Nova Lima,Descaminho,1,SEJUSP-MS
+2026,5002704,Campo Grande,Nova Lima,Furto de veículo,16,SEJUSP-MS
+2026,5002704,Campo Grande,Nova Lima,Mortes violentas (CVLI),3,SEJUSP-MS
+2026,5002704,Campo Grande,Nova Lima,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Nova Lima,Tráfico de drogas,2,SEJUSP-MS
+2026,5002704,Campo Grande,Novos Estados,Furto de veículo,8,SEJUSP-MS
+2026,5002704,Campo Grande,Novos Estados,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Nucleo Habitacional Buriti,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Nucleo Habitacional Buriti,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Nucleo Habitacional Universitarias,Furto de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Nucleo Habitacional Universitarias,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Nucleo Industrial,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Oliveira Iii,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Oscar Salazar Moura Da Cruz,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Panorama,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Panorama,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Panorama,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Paraiso Do Lageado,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Dallas,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Do Lageado,Furto de veículo,9,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Do Lageado,Mortes violentas (CVLI),6,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Do Lageado,Roubo de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Do Lageado,Tráfico de drogas,9,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Do Sol,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Dos Laranjais,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Dos Novos Estados,Furto de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Dos Novos Estados,Mortes violentas (CVLI),3,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Dos Novos Estados,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Dos Poderes,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Dos Poderes,Roubo de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Isabel Gardens,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Nacoes Indigenas,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Novo Seculo,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Novo Seculo,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Residencial Iracy Coelho Netto,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Residencial Maria Aparecida Pedrossian,Furto de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Residencial Rita Vieira,Contrabando,1,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Residencial Rita Vieira,Descaminho,1,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Residencial Rita Vieira,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Residencial Rita Vieira,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Parque Residencial Uniao,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Paulo Coelho Machado,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Paulo Coelho Machado,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Pioneiros,Furto de veículo,5,SEJUSP-MS
+2026,5002704,Campo Grande,Pioneiros,Roubo de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Piratininga,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Popular,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Portal Caioba,Contrabando,1,SEJUSP-MS
+2026,5002704,Campo Grande,Portal Caioba,Furto de veículo,5,SEJUSP-MS
+2026,5002704,Campo Grande,Portal Caioba,Mortes violentas (CVLI),3,SEJUSP-MS
+2026,5002704,Campo Grande,Portal Caioba,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Portal Caioba,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Portal Caioba Ii,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Portal Caioba Ii,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Portal Da Lagoa,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Recanto Das Paineiras,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Residencial Betaville,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Residencial Betaville,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Residencial Betaville,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Residencial Buzios,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Residencial Buzios,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Residencial Buzios,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Residencial Damha,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Residencial Estrela Park,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Residencial Oliveira,Descaminho,1,SEJUSP-MS
+2026,5002704,Campo Grande,Residencial Oliveira,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Residencial Vila Bela,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Rita Vieira,Furto de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Royal Park,Furto de veículo,9,SEJUSP-MS
+2026,5002704,Campo Grande,Santa Fe,Furto de veículo,36,SEJUSP-MS
+2026,5002704,Campo Grande,Santa Fe,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Santo Amaro,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Santo Antonio,Furto de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Santo Antonio,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Santo Antonio,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Sao Francisco,Furto de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Sao Francisco,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Sao Francisco,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Sao Lourenco,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Seminario,Tráfico de drogas,2,SEJUSP-MS
+2026,5002704,Campo Grande,Sobrinho,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Tarcila Do Amaral,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Taruma,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Taruma,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Tijuca,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Tiradentes,Furto de veículo,17,SEJUSP-MS
+2026,5002704,Campo Grande,Tiradentes,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5002704,Campo Grande,Tiradentes,Tráfico de drogas,3,SEJUSP-MS
+2026,5002704,Campo Grande,Universitario,Furto de veículo,16,SEJUSP-MS
+2026,5002704,Campo Grande,Universitario,Roubo de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Universitario,Tráfico de drogas,5,SEJUSP-MS
+2026,5002704,Campo Grande,Vida Nova Iii,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Adelina,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Aimore,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Alba,Contrabando,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Alba,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Alba,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Albuquerque,Furto de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Albuquerque,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Almeida,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Almeida,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Anahy,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Antonio Vendas,Furto de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Bandeirante,Furto de veículo,5,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Bandeirante,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Bandeirante,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Belo Horizonte,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Belo Horizonte,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Bordon,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Carlota,Furto de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Carlota,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Carvalho,Furto de veículo,12,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Carvalho,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Cidade Morena,Furto de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Do Polones,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Duque De Caxias,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Entroncamento,Tráfico de drogas,2,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Fernanda,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Florio,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Florio,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Gloria,Furto de veículo,6,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Gloria,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Gomes,Furto de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Ieda,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Ipiranga,Furto de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Ipiranga,Roubo de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Julieta,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Maciel,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Manoel Da Costa Lima,Furto de veículo,9,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Manoel Secco Thome,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Manoel Taveira,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Marcos Roberto,Furto de veículo,6,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Marcos Roberto,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Marli,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Marli,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Marli,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Moreninha Ii,Furto de veículo,5,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Moreninha Ii,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Moreninha Ii,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Moreninha Iii,Furto de veículo,6,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Moreninha Iii,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Moreninha Iv,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Morumbi,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Nascente,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Nasser,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Nasser,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Neusa,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Neusa,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Nossa Senhora Das Gracas,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Nossa Senhora Das Gracas,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Nova Campo Grande,Furto de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Nova Campo Grande,Tráfico de drogas,2,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Nova Capital,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Olinda,Furto de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Palmira,Furto de veículo,6,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Piratininga,Furto de veículo,5,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Piratininga,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Planalto,Furto de veículo,10,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Planalto,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Planalto,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Popular,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Popular,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Progresso,Furto de veículo,5,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Progresso,Roubo de veículo,4,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Progresso,Tráfico de drogas,2,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Rica,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Rica,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Rosa,Furto de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Santa Luzia,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Santa Luzia,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Santo Amaro,Furto de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Santo Amaro,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Santo Eugenio,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Sao Jorge Da Lagoa,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Sao Jorge Da Lagoa,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Sao Jorge Da Lagoa,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Serradinho,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Serradinho,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Silvia Regina,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Silvia Regina,Roubo de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Sobrinho,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Taquarussu,Furto de veículo,6,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Taquarussu,Mortes violentas (CVLI),3,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Taveiropolis,Furto de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Vilas Boas,Furto de veículo,10,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Vilas Boas,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vilas Boas,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Vilas Lobos,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vivenda Do Bosque,Furto de veículo,5,SEJUSP-MS
+2026,5002704,Campo Grande,Vivendas Do Parque,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Vivendas Do Parque,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Zona Rural,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Zona Rural,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Zona Rural,Tráfico de drogas,2,SEJUSP-MS
+2026,5002704,Campo Grande,Zona Rural Area 2 - Ru Do Segredo,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5002704,Campo Grande,Zona Rural Area 2 - Ru Do Segredo,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Zona Rural Area 2 - Ru Do Segredo,Tráfico de drogas,2,SEJUSP-MS
+2026,5002704,Campo Grande,Zona Rural Area 4 - Ru Do Bandeira,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Zona Rural Area 5 - Do Anhanduizinho,Descaminho,1,SEJUSP-MS
+2026,5002704,Campo Grande,Zona Rural Area 5 - Do Anhanduizinho,Furto de veículo,1,SEJUSP-MS
+2026,5002902,Cassilândia,Centro,Furto de veículo,9,SEJUSP-MS
+2026,5002902,Cassilândia,Centro,Mortes violentas (CVLI),5,SEJUSP-MS
+2026,5002902,Cassilândia,Laranjeiras V,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002951,Chapadão do Sul,Centro,Mortes violentas (CVLI),3,SEJUSP-MS
+2026,5002951,Chapadão do Sul,Centro,Tráfico de drogas,5,SEJUSP-MS
+2026,5002951,Chapadão do Sul,Espatodia,Furto de veículo,1,SEJUSP-MS
+2026,5002951,Chapadão do Sul,Espatodia,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002951,Chapadão do Sul,Esplanada,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002951,Chapadão do Sul,Esplanada,Tráfico de drogas,1,SEJUSP-MS
+2026,5002951,Chapadão do Sul,Esplanada Ii,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002951,Chapadão do Sul,Esplanada Ii,Tráfico de drogas,1,SEJUSP-MS
+2026,5002951,Chapadão do Sul,Flamboyant,Furto de veículo,1,SEJUSP-MS
+2026,5002951,Chapadão do Sul,Flamboyant,Tráfico de drogas,1,SEJUSP-MS
+2026,5002951,Chapadão do Sul,Palmeiras,Tráfico de drogas,1,SEJUSP-MS
+2026,5002951,Chapadão do Sul,Parque Uniao,Furto de veículo,1,SEJUSP-MS
+2026,5002951,Chapadão do Sul,Sibipiruna,Roubo de veículo,1,SEJUSP-MS
+2026,5002951,Chapadão do Sul,Sibipiruna,Tráfico de drogas,2,SEJUSP-MS
+2026,5002951,Chapadão do Sul,Zona Rural,Furto de veículo,1,SEJUSP-MS
+2026,5002951,Chapadão do Sul,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2026,5003157,Coronel Sapucaia,Centro,Tráfico de drogas,2,SEJUSP-MS
+2026,5003157,Coronel Sapucaia,Jardim Ipê,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003157,Coronel Sapucaia,Jardim Tremembé,Tráfico de drogas,1,SEJUSP-MS
+2026,5003157,Coronel Sapucaia,Vila Nova,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5003157,Coronel Sapucaia,Zona Rural,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003157,Coronel Sapucaia,Zona Rural,Tráfico de drogas,2,SEJUSP-MS
+2026,5003207,Corumbá,Aeroporto,Furto de veículo,3,SEJUSP-MS
+2026,5003207,Corumbá,Aeroporto,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003207,Corumbá,Aeroporto,Roubo de veículo,2,SEJUSP-MS
+2026,5003207,Corumbá,Aeroporto,Tráfico de drogas,2,SEJUSP-MS
+2026,5003207,Corumbá,Centro,Furto de veículo,8,SEJUSP-MS
+2026,5003207,Corumbá,Centro,Mortes violentas (CVLI),3,SEJUSP-MS
+2026,5003207,Corumbá,Centro,Roubo de veículo,2,SEJUSP-MS
+2026,5003207,Corumbá,Centro America,Furto de veículo,2,SEJUSP-MS
+2026,5003207,Corumbá,Conjunto Guatos,Furto de veículo,1,SEJUSP-MS
+2026,5003207,Corumbá,Cristo Redentor,Furto de veículo,2,SEJUSP-MS
+2026,5003207,Corumbá,Cristo Redentor,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003207,Corumbá,Cristo Redentor,Roubo de veículo,1,SEJUSP-MS
+2026,5003207,Corumbá,Cristo Redentor,Tráfico de drogas,1,SEJUSP-MS
+2026,5003207,Corumbá,Dom Bosco,Furto de veículo,1,SEJUSP-MS
+2026,5003207,Corumbá,Dom Bosco,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003207,Corumbá,Dom Bosco,Tráfico de drogas,1,SEJUSP-MS
+2026,5003207,Corumbá,Loteamento Pantanal,Tráfico de drogas,1,SEJUSP-MS
+2026,5003207,Corumbá,Maria Leite,Furto de veículo,1,SEJUSP-MS
+2026,5003207,Corumbá,Maria Leite,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5003207,Corumbá,Maria Leite,Roubo de veículo,1,SEJUSP-MS
+2026,5003207,Corumbá,Maria Leite,Tráfico de drogas,1,SEJUSP-MS
+2026,5003207,Corumbá,Nova Corumba,Descaminho,1,SEJUSP-MS
+2026,5003207,Corumbá,Nova Corumba,Furto de veículo,1,SEJUSP-MS
+2026,5003207,Corumbá,Nova Corumba,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003207,Corumbá,Popular Nova,Furto de veículo,2,SEJUSP-MS
+2026,5003207,Corumbá,Popular Nova,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003207,Corumbá,Popular Nova,Roubo de veículo,1,SEJUSP-MS
+2026,5003207,Corumbá,Popular Nova,Tráfico de drogas,1,SEJUSP-MS
+2026,5003207,Corumbá,Popular Velha,Furto de veículo,2,SEJUSP-MS
+2026,5003207,Corumbá,Universitario,Roubo de veículo,1,SEJUSP-MS
+2026,5003207,Corumbá,Vila Guarani,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003207,Corumbá,Vila Mamona,Furto de veículo,2,SEJUSP-MS
+2026,5003207,Corumbá,Vila Mamona,Tráfico de drogas,1,SEJUSP-MS
+2026,5003256,Costa Rica,Centro,Furto de veículo,3,SEJUSP-MS
+2026,5003256,Costa Rica,Centro,Mortes violentas (CVLI),5,SEJUSP-MS
+2026,5003256,Costa Rica,Centro,Tráfico de drogas,1,SEJUSP-MS
+2026,5003256,Costa Rica,Vale Do Amanhecer,Tráfico de drogas,1,SEJUSP-MS
+2026,5003306,Coxim,Centro,Furto de veículo,3,SEJUSP-MS
+2026,5003306,Coxim,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003306,Coxim,Centro,Tráfico de drogas,1,SEJUSP-MS
+2026,5003306,Coxim,Conjunto Residencial Taquari,Tráfico de drogas,1,SEJUSP-MS
+2026,5003306,Coxim,Flavio Garcia,Furto de veículo,1,SEJUSP-MS
+2026,5003306,Coxim,Jardim Das Estrelas,Furto de veículo,1,SEJUSP-MS
+2026,5003306,Coxim,Jardim Das Estrelas,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003306,Coxim,Lagoa Dourada (Bnh),Furto de veículo,1,SEJUSP-MS
+2026,5003306,Coxim,Loteamento Nova Coxim,Tráfico de drogas,1,SEJUSP-MS
+2026,5003306,Coxim,Morada Altos De Sao Pedro,Furto de veículo,1,SEJUSP-MS
+2026,5003306,Coxim,Senhor Divino,Furto de veículo,1,SEJUSP-MS
+2026,5003306,Coxim,Senhor Divino,Mortes violentas (CVLI),4,SEJUSP-MS
+2026,5003306,Coxim,Senhor Divino,Tráfico de drogas,1,SEJUSP-MS
+2026,5003306,Coxim,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2026,5003454,Deodápolis,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003454,Deodápolis,Centro,Tráfico de drogas,1,SEJUSP-MS
+2026,5003454,Deodápolis,Zona Rural,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003488,Dois Irmãos do Buriti,Centro,Furto de veículo,1,SEJUSP-MS
+2026,5003504,Douradina,Centro,Furto de veículo,2,SEJUSP-MS
+2026,5003702,Dourados,Aldeia Jaguapiru,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Aldeia Jaguapiru,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003702,Dourados,Aldeia Jaguapiru,Roubo de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Alto Do Indaia,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Altos Do Indaia,Furto de veículo,2,SEJUSP-MS
+2026,5003702,Dourados,Cabeceira Alegre,Tráfico de drogas,1,SEJUSP-MS
+2026,5003702,Dourados,Canaa Iii,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Canaa Iii,Tráfico de drogas,1,SEJUSP-MS
+2026,5003702,Dourados,Centro,Furto de veículo,14,SEJUSP-MS
+2026,5003702,Dourados,Centro,Tráfico de drogas,3,SEJUSP-MS
+2026,5003702,Dourados,Chacara California,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Chacara Flora,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Chacaras Caiuas,Tráfico de drogas,1,SEJUSP-MS
+2026,5003702,Dourados,Conj. Hab. Eulalia Pires (Cohab Ii),Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003702,Dourados,Conjunto Habitacional Izidro Pedroso,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Esplanada,Contrabando,1,SEJUSP-MS
+2026,5003702,Dourados,Esplanada,Furto de veículo,3,SEJUSP-MS
+2026,5003702,Dourados,Esplanada,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003702,Dourados,Harrison Figueiredo Ii,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Agua Boa,Furto de veículo,3,SEJUSP-MS
+2026,5003702,Dourados,Jardim Agua Boa,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5003702,Dourados,Jardim Alhambra,Tráfico de drogas,1,SEJUSP-MS
+2026,5003702,Dourados,Jardim America,Furto de veículo,2,SEJUSP-MS
+2026,5003702,Dourados,Jardim Canaa V - Residencial Pantanal,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Caramuru,Furto de veículo,3,SEJUSP-MS
+2026,5003702,Dourados,Jardim Caramuru,Tráfico de drogas,1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Carisma,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Central,Furto de veículo,5,SEJUSP-MS
+2026,5003702,Dourados,Jardim Climax,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Cristhais I,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Das Primaveras,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Europa,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Flamboyant,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Guaicurus,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Guaicurus,Roubo de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Guanabara,Furto de veículo,2,SEJUSP-MS
+2026,5003702,Dourados,Jardim Independencia,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Itaipu,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Italia,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Marcia,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Marcia,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Monte Alegre,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Monte Libano,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Novo Horizonte,Furto de veículo,4,SEJUSP-MS
+2026,5003702,Dourados,Jardim Paulista,Furto de veículo,4,SEJUSP-MS
+2026,5003702,Dourados,Jardim Rasslem,Furto de veículo,4,SEJUSP-MS
+2026,5003702,Dourados,Jardim Santa Maria,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Sao Pedro,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Tropical,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Tropical,Tráfico de drogas,1,SEJUSP-MS
+2026,5003702,Dourados,Jardim Universitario,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003702,Dourados,Mutirao Da Moradia,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Panambi Vera,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003702,Dourados,Parque Alvorada,Furto de veículo,5,SEJUSP-MS
+2026,5003702,Dourados,Parque Alvorada,Tráfico de drogas,1,SEJUSP-MS
+2026,5003702,Dourados,Parque Das Nacoes I,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003702,Dourados,Parque Das Nacoes Ii,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Parque Das Nacoes Ii,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003702,Dourados,Parque Das Nacoes Ii,Tráfico de drogas,1,SEJUSP-MS
+2026,5003702,Dourados,Parque Dos Jequitibas,Tráfico de drogas,2,SEJUSP-MS
+2026,5003702,Dourados,Phac,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003702,Dourados,Phac,Tráfico de drogas,5,SEJUSP-MS
+2026,5003702,Dourados,Pora,Tráfico de drogas,1,SEJUSP-MS
+2026,5003702,Dourados,Residencial Dioclécio Artuzi 2,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Residencial Parque Do Lago,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Sitioca Alvorada,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003702,Dourados,Sitioca Campina Verde,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Sitiocas Campina Verde,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Vila Alba,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Vila Almeida,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Vila Almeida,Tráfico de drogas,1,SEJUSP-MS
+2026,5003702,Dourados,Vila Cachoeirinha,Furto de veículo,2,SEJUSP-MS
+2026,5003702,Dourados,Vila Cachoeirinha,Tráfico de drogas,2,SEJUSP-MS
+2026,5003702,Dourados,Vila Cuiaba,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Vila Dona Erondina,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Vila Hilda,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003702,Dourados,Vila Industrial,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Vila Industrial,Tráfico de drogas,1,SEJUSP-MS
+2026,5003702,Dourados,Vila Planalto,Descaminho,1,SEJUSP-MS
+2026,5003702,Dourados,Vila Planalto,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Vila Progresso,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Vila Roma,Tráfico de drogas,1,SEJUSP-MS
+2026,5003702,Dourados,Vila Ubiratan,Tráfico de drogas,1,SEJUSP-MS
+2026,5003702,Dourados,Zona Rural,Descaminho,1,SEJUSP-MS
+2026,5003702,Dourados,Zona Rural,Furto de veículo,1,SEJUSP-MS
+2026,5003702,Dourados,Zona Rural,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003702,Dourados,Zona Rural,Tráfico de drogas,4,SEJUSP-MS
+2026,5003751,Eldorado,Centro,Furto de veículo,6,SEJUSP-MS
+2026,5003751,Eldorado,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003751,Eldorado,Centro,Tráfico de drogas,2,SEJUSP-MS
+2026,5003751,Eldorado,Jardim Das Camelias,Furto de veículo,1,SEJUSP-MS
+2026,5003751,Eldorado,Jardim Novo Eldorado,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003751,Eldorado,Zona Rural,Contrabando,1,SEJUSP-MS
+2026,5003801,Fátima do Sul,Centro,Furto de veículo,1,SEJUSP-MS
+2026,5003801,Fátima do Sul,Jardim Katira,Tráfico de drogas,1,SEJUSP-MS
+2026,5003801,Fátima do Sul,Jardim Pioneiro,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5003801,Fátima do Sul,Jardim Sao Paulo,Furto de veículo,1,SEJUSP-MS
+2026,5004007,Glória de Dourados,Centro,Furto de veículo,4,SEJUSP-MS
+2026,5004007,Glória de Dourados,Zona Rural,Furto de veículo,1,SEJUSP-MS
+2026,5004007,Glória de Dourados,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2026,5004106,Guia Lopes da Laguna,Centro,Furto de veículo,2,SEJUSP-MS
+2026,5004106,Guia Lopes da Laguna,Centro,Mortes violentas (CVLI),3,SEJUSP-MS
+2026,5004106,Guia Lopes da Laguna,Centro,Roubo de veículo,1,SEJUSP-MS
+2026,5004304,Iguatemi,Centro,Furto de veículo,2,SEJUSP-MS
+2026,5004304,Iguatemi,Jardim Dos Eucaliptos,Furto de veículo,1,SEJUSP-MS
+2026,5004304,Iguatemi,Vila Operaria,Furto de veículo,1,SEJUSP-MS
+2026,5004304,Iguatemi,Vila Operaria,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5004304,Iguatemi,Waloszek Konrad,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5004403,Inocência,Area Rural,Tráfico de drogas,1,SEJUSP-MS
+2026,5004403,Inocência,Centro,Descaminho,1,SEJUSP-MS
+2026,5004403,Inocência,Centro,Furto de veículo,1,SEJUSP-MS
+2026,5004403,Inocência,Centro,Mortes violentas (CVLI),3,SEJUSP-MS
+2026,5004403,Inocência,Centro,Tráfico de drogas,4,SEJUSP-MS
+2026,5004403,Inocência,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2026,5004601,Itaquiraí,Centro,Descaminho,1,SEJUSP-MS
+2026,5004601,Itaquiraí,Centro,Furto de veículo,6,SEJUSP-MS
+2026,5004601,Itaquiraí,Centro,Roubo de veículo,1,SEJUSP-MS
+2026,5004601,Itaquiraí,Jardim Primavera,Furto de veículo,1,SEJUSP-MS
+2026,5004700,Ivinhema,Centro,Furto de veículo,1,SEJUSP-MS
+2026,5004700,Ivinhema,Centro,Tráfico de drogas,1,SEJUSP-MS
+2026,5004700,Ivinhema,Guiray,Furto de veículo,7,SEJUSP-MS
+2026,5004700,Ivinhema,Piraveve,Furto de veículo,3,SEJUSP-MS
+2026,5004700,Ivinhema,Piraveve,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5004700,Ivinhema,Triguina,Furto de veículo,1,SEJUSP-MS
+2026,5004700,Ivinhema,Triguina,Tráfico de drogas,1,SEJUSP-MS
+2026,5004700,Ivinhema,Zona Rural,Furto de veículo,1,SEJUSP-MS
+2026,5004809,Japorã,Centro,Furto de veículo,1,SEJUSP-MS
+2026,5004809,Japorã,Zona Rural,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5004908,Jaraguari,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5004908,Jaraguari,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2026,5005004,Jardim,Centro,Furto de veículo,2,SEJUSP-MS
+2026,5005004,Jardim,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5005004,Jardim,Centro,Tráfico de drogas,2,SEJUSP-MS
+2026,5005004,Jardim,Major Costa,Furto de veículo,1,SEJUSP-MS
+2026,5005004,Jardim,Vila Angelica,Furto de veículo,1,SEJUSP-MS
+2026,5005004,Jardim,Vila Angelica,Tráfico de drogas,1,SEJUSP-MS
+2026,5005004,Jardim,Vila Angelica Dois,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5005103,Jateí,Centro,Furto de veículo,1,SEJUSP-MS
+2026,5005103,Jateí,Centro,Tráfico de drogas,1,SEJUSP-MS
+2026,5005152,Juti,Centro,Furto de veículo,1,SEJUSP-MS
+2026,5005202,Ladário,Almirante Tamandare,Furto de veículo,1,SEJUSP-MS
+2026,5005202,Ladário,Centro,Furto de veículo,1,SEJUSP-MS
+2026,5005202,Ladário,Mangueiral,Furto de veículo,1,SEJUSP-MS
+2026,5005202,Ladário,Santo Antonio,Furto de veículo,1,SEJUSP-MS
+2026,5005202,Ladário,Santo Antonio,Roubo de veículo,1,SEJUSP-MS
+2026,5005400,Maracaju,Alto Maracaju,Furto de veículo,1,SEJUSP-MS
+2026,5005400,Maracaju,Bairro San Raphael,Tráfico de drogas,1,SEJUSP-MS
+2026,5005400,Maracaju,Conjunto Olidia Rocha,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5005400,Maracaju,Ilha Bela,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5005400,Maracaju,Jardim Leonardo,Furto de veículo,1,SEJUSP-MS
+2026,5005400,Maracaju,Loteamento Fortaleza I,Tráfico de drogas,1,SEJUSP-MS
+2026,5005400,Maracaju,Paraguai,Tráfico de drogas,1,SEJUSP-MS
+2026,5005400,Maracaju,Vila Adrien,Furto de veículo,1,SEJUSP-MS
+2026,5005400,Maracaju,Vila Adrien,Tráfico de drogas,1,SEJUSP-MS
+2026,5005400,Maracaju,Vila Juquita,Mortes violentas (CVLI),4,SEJUSP-MS
+2026,5005400,Maracaju,Vila Juquita,Tráfico de drogas,3,SEJUSP-MS
+2026,5005400,Maracaju,Vila Margarida,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5005400,Maracaju,Vila Margarida,Tráfico de drogas,1,SEJUSP-MS
+2026,5005400,Maracaju,Zona Rural,Tráfico de drogas,3,SEJUSP-MS
+2026,5005608,Miranda,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5005608,Miranda,Centro,Roubo de veículo,1,SEJUSP-MS
+2026,5005608,Miranda,Centro,Tráfico de drogas,4,SEJUSP-MS
+2026,5005608,Miranda,Jardim Caranda,Furto de veículo,1,SEJUSP-MS
+2026,5005608,Miranda,Nossa Senhora Aparecida,Tráfico de drogas,1,SEJUSP-MS
+2026,5005608,Miranda,Zona Rural,Furto de veículo,1,SEJUSP-MS
+2026,5005608,Miranda,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2026,5005681,Mundo Novo,Berneck,Furto de veículo,5,SEJUSP-MS
+2026,5005681,Mundo Novo,Berneck,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5005681,Mundo Novo,Berneck,Tráfico de drogas,1,SEJUSP-MS
+2026,5005681,Mundo Novo,Centro,Contrabando,2,SEJUSP-MS
+2026,5005681,Mundo Novo,Centro,Furto de veículo,7,SEJUSP-MS
+2026,5005681,Mundo Novo,Centro,Mortes violentas (CVLI),3,SEJUSP-MS
+2026,5005681,Mundo Novo,Centro,Roubo de veículo,1,SEJUSP-MS
+2026,5005681,Mundo Novo,Copagril,Furto de veículo,1,SEJUSP-MS
+2026,5005681,Mundo Novo,Fleck,Furto de veículo,1,SEJUSP-MS
+2026,5005681,Mundo Novo,Itaipu,Roubo de veículo,1,SEJUSP-MS
+2026,5005681,Mundo Novo,Sao Jorge,Furto de veículo,1,SEJUSP-MS
+2026,5005681,Mundo Novo,Tapajos,Furto de veículo,2,SEJUSP-MS
+2026,5005681,Mundo Novo,Vila Nova,Tráfico de drogas,1,SEJUSP-MS
+2026,5005681,Mundo Novo,Zona Rural,Descaminho,1,SEJUSP-MS
+2026,5005681,Mundo Novo,Zona Rural,Roubo de veículo,1,SEJUSP-MS
+2026,5005681,Mundo Novo,Zona Rural,Tráfico de drogas,2,SEJUSP-MS
+2026,5005707,Naviraí,BELO HORIZONTE 1º PLANO,Furto de veículo,1,SEJUSP-MS
+2026,5005707,Naviraí,Centro,Furto de veículo,1,SEJUSP-MS
+2026,5005707,Naviraí,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5005707,Naviraí,Centro Setor 1,Furto de veículo,4,SEJUSP-MS
+2026,5005707,Naviraí,Centro Setor 1,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5005707,Naviraí,Centro Setor 2,Furto de veículo,3,SEJUSP-MS
+2026,5005707,Naviraí,Centro Setor 2,Tráfico de drogas,1,SEJUSP-MS
+2026,5005707,Naviraí,Centro Setor 3,Furto de veículo,9,SEJUSP-MS
+2026,5005707,Naviraí,Centro Setor 3,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5005707,Naviraí,Centro Setor 3,Tráfico de drogas,1,SEJUSP-MS
+2026,5005707,Naviraí,Centro Setor 4,Furto de veículo,6,SEJUSP-MS
+2026,5005707,Naviraí,Cojunto Habitacional Harry Amorim Costa,Roubo de veículo,1,SEJUSP-MS
+2026,5005707,Naviraí,Jardim Oasis,Furto de veículo,1,SEJUSP-MS
+2026,5005707,Naviraí,Jardim Paraiso,Furto de veículo,4,SEJUSP-MS
+2026,5005707,Naviraí,Jardim Paraiso,Tráfico de drogas,1,SEJUSP-MS
+2026,5005707,Naviraí,Jardim Paraiso Iv,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5005707,Naviraí,Jardim Taruma,Furto de veículo,1,SEJUSP-MS
+2026,5005707,Naviraí,Parque Industrial I,Furto de veículo,1,SEJUSP-MS
+2026,5005707,Naviraí,Parque Sucupira,Furto de veículo,1,SEJUSP-MS
+2026,5005707,Naviraí,Portal Residence,Furto de veículo,1,SEJUSP-MS
+2026,5005707,Naviraí,Portal Residence Ii,Furto de veículo,1,SEJUSP-MS
+2026,5005707,Naviraí,Residencial Cidade Jardim,Furto de veículo,1,SEJUSP-MS
+2026,5005707,Naviraí,Residencial Ipe,Furto de veículo,2,SEJUSP-MS
+2026,5005707,Naviraí,Residencial Ipe,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5005707,Naviraí,Residencial Monaco,Furto de veículo,1,SEJUSP-MS
+2026,5005707,Naviraí,Residencial Morumbi,Furto de veículo,2,SEJUSP-MS
+2026,5005707,Naviraí,Residencial Sol Nascente,Furto de veículo,2,SEJUSP-MS
+2026,5005707,Naviraí,Vila Nova,Furto de veículo,2,SEJUSP-MS
+2026,5005707,Naviraí,Vila Nova,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5005806,Nioaque,Centro,Tráfico de drogas,1,SEJUSP-MS
+2026,5005806,Nioaque,Sao Miguel,Furto de veículo,1,SEJUSP-MS
+2026,5005806,Nioaque,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2026,5006002,Nova Alvorada do Sul,Centro,Furto de veículo,3,SEJUSP-MS
+2026,5006002,Nova Alvorada do Sul,Jaime Medeiros,Tráfico de drogas,1,SEJUSP-MS
+2026,5006002,Nova Alvorada do Sul,Vila Zulu,Contrabando,1,SEJUSP-MS
+2026,5006002,Nova Alvorada do Sul,Vila Zulu,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5006002,Nova Alvorada do Sul,Vila Zulu,Tráfico de drogas,1,SEJUSP-MS
+2026,5006200,Nova Andradina,Argemiro Ortega,Furto de veículo,2,SEJUSP-MS
+2026,5006200,Nova Andradina,Centro,Furto de veículo,7,SEJUSP-MS
+2026,5006200,Nova Andradina,Centro,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5006200,Nova Andradina,Centro,Tráfico de drogas,1,SEJUSP-MS
+2026,5006200,Nova Andradina,Centro Educacional,Furto de veículo,3,SEJUSP-MS
+2026,5006200,Nova Andradina,Centro Educacional,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5006200,Nova Andradina,Centro Educacional,Tráfico de drogas,1,SEJUSP-MS
+2026,5006200,Nova Andradina,Cristo Rei,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5006200,Nova Andradina,Cristo Rei,Tráfico de drogas,1,SEJUSP-MS
+2026,5006200,Nova Andradina,Durval Andrade Filho,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5006200,Nova Andradina,Durval Andrade Filho,Tráfico de drogas,1,SEJUSP-MS
+2026,5006200,Nova Andradina,Guiomar Soares Andrade,Furto de veículo,1,SEJUSP-MS
+2026,5006200,Nova Andradina,Guiomar Soares Andrade,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5006200,Nova Andradina,Morada Do Sol,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5006200,Nova Andradina,Residencial Jardim Imperial,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5006200,Nova Andradina,Residencial Portal Do Parque,Furto de veículo,1,SEJUSP-MS
+2026,5006200,Nova Andradina,Sao Vicente De Paula,Furto de veículo,2,SEJUSP-MS
+2026,5006200,Nova Andradina,Vila Operaria,Tráfico de drogas,1,SEJUSP-MS
+2026,5006309,Paranaíba,Centro,Furto de veículo,5,SEJUSP-MS
+2026,5006309,Paranaíba,Centro,Tráfico de drogas,3,SEJUSP-MS
+2026,5006309,Paranaíba,De Lourdes,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5006309,Paranaíba,Jardim Alvorada,Furto de veículo,1,SEJUSP-MS
+2026,5006309,Paranaíba,Jardim America,Furto de veículo,1,SEJUSP-MS
+2026,5006309,Paranaíba,Jardim America,Tráfico de drogas,5,SEJUSP-MS
+2026,5006309,Paranaíba,Jardim Brasilia,Furto de veículo,1,SEJUSP-MS
+2026,5006309,Paranaíba,Jardim Brasilia,Tráfico de drogas,1,SEJUSP-MS
+2026,5006309,Paranaíba,Jardim Karina,Furto de veículo,1,SEJUSP-MS
+2026,5006309,Paranaíba,Santa Rita De Cassia,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5006309,Paranaíba,Santo Antonio,Furto de veículo,1,SEJUSP-MS
+2026,5006309,Paranaíba,Santo Antonio,Roubo de veículo,1,SEJUSP-MS
+2026,5006309,Paranaíba,Zona Rural,Roubo de veículo,1,SEJUSP-MS
+2026,5006358,Paranhos,Centro,Furto de veículo,1,SEJUSP-MS
+2026,5006408,Pedro Gomes,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5006408,Pedro Gomes,Centro,Tráfico de drogas,1,SEJUSP-MS
+2026,5006408,Pedro Gomes,São Luis,Furto de veículo,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Centro,Contrabando,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Centro,Furto de veículo,18,SEJUSP-MS
+2026,5006606,Ponta Porã,Centro,Mortes violentas (CVLI),6,SEJUSP-MS
+2026,5006606,Ponta Porã,Centro,Roubo de veículo,7,SEJUSP-MS
+2026,5006606,Ponta Porã,Centro,Tráfico de drogas,2,SEJUSP-MS
+2026,5006606,Ponta Porã,Coophafronteira,Furto de veículo,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Coophafronteira,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5006606,Ponta Porã,Da Granja,Furto de veículo,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Jardim Aeroporto,Furto de veículo,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Jardim Altos Da Gloria,Tráfico de drogas,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Jardim America,Furto de veículo,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Jardim Das Flores,Tráfico de drogas,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Jardim Independencia,Roubo de veículo,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Jardim Marambaia,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5006606,Ponta Porã,Jardim Nova Pora Pora,Furto de veículo,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Jardim Panambi,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5006606,Ponta Porã,Jardim Parque Eucaliptos,Roubo de veículo,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Jardim Planalto,Roubo de veículo,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Jardim Primor,Roubo de veículo,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Jardim Universitario,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5006606,Ponta Porã,Jardim Universitario,Tráfico de drogas,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Parque Jardim Exposicoes,Furto de veículo,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Residencial Julia O. Cardinal,Roubo de veículo,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Residencial Manoel Padial Urel,Furto de veículo,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Residencial Ponta Pora Hum,Furto de veículo,3,SEJUSP-MS
+2026,5006606,Ponta Porã,Residencial Ponta Pora Hum,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5006606,Ponta Porã,Residencial Sao Rafael,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5006606,Ponta Porã,Sao Domingos,Roubo de veículo,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Vila Aurea,Tráfico de drogas,2,SEJUSP-MS
+2026,5006606,Ponta Porã,Vila Cohab,Tráfico de drogas,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Vila Reno,Furto de veículo,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Vila Reno,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5006606,Ponta Porã,Vila Saldanha,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5006606,Ponta Porã,Zona Rural,Contrabando,1,SEJUSP-MS
+2026,5006606,Ponta Porã,Zona Rural,Furto de veículo,2,SEJUSP-MS
+2026,5006606,Ponta Porã,Zona Rural,Roubo de veículo,2,SEJUSP-MS
+2026,5006606,Ponta Porã,Zona Rural,Tráfico de drogas,13,SEJUSP-MS
+2026,5006903,Porto Murtinho,Centro,Furto de veículo,1,SEJUSP-MS
+2026,5006903,Porto Murtinho,Centro,Tráfico de drogas,2,SEJUSP-MS
+2026,5006903,Porto Murtinho,Che Roga Mi,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5006903,Porto Murtinho,Jockey Clube,Furto de veículo,1,SEJUSP-MS
+2026,5006903,Porto Murtinho,Jockey Clube,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5007109,Ribas do Rio Pardo,Bairro Parque Estoril Iv,Furto de veículo,1,SEJUSP-MS
+2026,5007109,Ribas do Rio Pardo,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5007109,Ribas do Rio Pardo,Centro,Tráfico de drogas,2,SEJUSP-MS
+2026,5007109,Ribas do Rio Pardo,Nova Noroeste,Tráfico de drogas,1,SEJUSP-MS
+2026,5007109,Ribas do Rio Pardo,Parque Estoril Iii,Furto de veículo,1,SEJUSP-MS
+2026,5007109,Ribas do Rio Pardo,Santos Dumont,Furto de veículo,1,SEJUSP-MS
+2026,5007109,Ribas do Rio Pardo,Sao Joaquim,Furto de veículo,1,SEJUSP-MS
+2026,5007109,Ribas do Rio Pardo,Sao Joaquim,Tráfico de drogas,1,SEJUSP-MS
+2026,5007109,Ribas do Rio Pardo,Vista Alegre,Furto de veículo,1,SEJUSP-MS
+2026,5007109,Ribas do Rio Pardo,Zona Urbana,Roubo de veículo,1,SEJUSP-MS
+2026,5007208,Rio Brilhante,Bairro Pro-Moradia Xiv,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5007208,Rio Brilhante,Benedito Rondon,Roubo de veículo,1,SEJUSP-MS
+2026,5007208,Rio Brilhante,Benedito Rondon,Tráfico de drogas,1,SEJUSP-MS
+2026,5007208,Rio Brilhante,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5007208,Rio Brilhante,Centro,Tráfico de drogas,1,SEJUSP-MS
+2026,5007208,Rio Brilhante,Neri Lima,Furto de veículo,1,SEJUSP-MS
+2026,5007208,Rio Brilhante,Pro Moradia Quatorze,Tráfico de drogas,1,SEJUSP-MS
+2026,5007208,Rio Brilhante,Pro Moradia Sete,Furto de veículo,1,SEJUSP-MS
+2026,5007208,Rio Brilhante,Pro Moradia Xv,Furto de veículo,1,SEJUSP-MS
+2026,5007208,Rio Brilhante,Progresso,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5007208,Rio Brilhante,Vila Nova Esperanca,Contrabando,1,SEJUSP-MS
+2026,5007208,Rio Brilhante,Vila Nova Esperanca,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5007208,Rio Brilhante,Zona Rural,Furto de veículo,1,SEJUSP-MS
+2026,5007208,Rio Brilhante,Zona Rural,Roubo de veículo,1,SEJUSP-MS
+2026,5007208,Rio Brilhante,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2026,5007307,Rio Negro,Colonia Sao Francisco,Tráfico de drogas,1,SEJUSP-MS
+2026,5007406,Rio Verde de Mato Grosso,Centro,Furto de veículo,1,SEJUSP-MS
+2026,5007406,Rio Verde de Mato Grosso,Centro,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5007406,Rio Verde de Mato Grosso,Cohab,Tráfico de drogas,1,SEJUSP-MS
+2026,5007406,Rio Verde de Mato Grosso,Coronel Manoel Mariano,Tráfico de drogas,1,SEJUSP-MS
+2026,5007406,Rio Verde de Mato Grosso,Jardim Jose Antonio,Tráfico de drogas,1,SEJUSP-MS
+2026,5007406,Rio Verde de Mato Grosso,Nova Rio Verde,Tráfico de drogas,1,SEJUSP-MS
+2026,5007406,Rio Verde de Mato Grosso,Santa Ines,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5007406,Rio Verde de Mato Grosso,Santa Terezinha,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5007554,Santa Rita do Pardo,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5007554,Santa Rita do Pardo,Centro,Tráfico de drogas,1,SEJUSP-MS
+2026,5007802,Selvíria,Centro,Furto de veículo,2,SEJUSP-MS
+2026,5007802,Selvíria,Centro,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5007703,Sete Quedas,Centro,Furto de veículo,1,SEJUSP-MS
+2026,5007703,Sete Quedas,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5007703,Sete Quedas,Zona Rural,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5007901,Sidrolândia,Centro,Furto de veículo,1,SEJUSP-MS
+2026,5007901,Sidrolândia,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5007901,Sidrolândia,Distrito Industrial,Tráfico de drogas,2,SEJUSP-MS
+2026,5007901,Sidrolândia,Residencial Cascatinha,Furto de veículo,1,SEJUSP-MS
+2026,5007901,Sidrolândia,Residencial Cascatinha Dois,Furto de veículo,1,SEJUSP-MS
+2026,5007901,Sidrolândia,Residencial Cascatinha Dois,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5007901,Sidrolândia,Residencial Pindorama,Furto de veículo,1,SEJUSP-MS
+2026,5007901,Sidrolândia,Sao Bento,Furto de veículo,2,SEJUSP-MS
+2026,5007901,Sidrolândia,Sao Bento,Mortes violentas (CVLI),6,SEJUSP-MS
+2026,5007901,Sidrolândia,Sao Bento,Tráfico de drogas,2,SEJUSP-MS
+2026,5007901,Sidrolândia,Sitiolandia,Contrabando,1,SEJUSP-MS
+2026,5007901,Sidrolândia,Sitiolandia,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5007901,Sidrolândia,Vila Terere,Tráfico de drogas,1,SEJUSP-MS
+2026,5007901,Sidrolândia,Zona Rural,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5007935,Sonora,Centro,Furto de veículo,2,SEJUSP-MS
+2026,5007935,Sonora,Centro,Tráfico de drogas,4,SEJUSP-MS
+2026,5007695,São Gabriel do Oeste,Centro,Furto de veículo,4,SEJUSP-MS
+2026,5007695,São Gabriel do Oeste,Centro,Mortes violentas (CVLI),3,SEJUSP-MS
+2026,5007695,São Gabriel do Oeste,Centro,Tráfico de drogas,2,SEJUSP-MS
+2026,5007695,São Gabriel do Oeste,Milani,Furto de veículo,1,SEJUSP-MS
+2026,5007950,Tacuru,Centro,Furto de veículo,1,SEJUSP-MS
+2026,5007950,Tacuru,Zona Rural,Furto de veículo,1,SEJUSP-MS
+2026,5007950,Tacuru,Zona Rural,Tráfico de drogas,3,SEJUSP-MS
+2026,5008008,Terenos,Centro,Furto de veículo,1,SEJUSP-MS
+2026,5008008,Terenos,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5008008,Terenos,Centro,Roubo de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Carioca,Contrabando,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Carioca,Furto de veículo,3,SEJUSP-MS
+2026,5008305,Três Lagoas,Centro,Furto de veículo,9,SEJUSP-MS
+2026,5008305,Três Lagoas,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5008305,Três Lagoas,Centro,Tráfico de drogas,5,SEJUSP-MS
+2026,5008305,Três Lagoas,Conjunto Habitacional Imperial,Furto de veículo,4,SEJUSP-MS
+2026,5008305,Três Lagoas,Interlagos,Furto de veículo,4,SEJUSP-MS
+2026,5008305,Três Lagoas,Interlagos,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Alvorada,Furto de veículo,4,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Alvorada,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Alvorada,Tráfico de drogas,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Cangalha,Furto de veículo,5,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Cangalha,Tráfico de drogas,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Das Oliveiras,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Das Violetas,Furto de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Das Violetas,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Flamboyant,Furto de veículo,4,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Flamboyant,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Flamboyant,Tráfico de drogas,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Maristela,Furto de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Maristela,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Mocambique,Furto de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Nova Ipanema,Furto de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Novo Aeroporto,Tráfico de drogas,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Paranapunga,Furto de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Planalto,Furto de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Primavera,Furto de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Primaveril,Furto de veículo,2,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Primaveril,Roubo de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Progresso,Furto de veículo,2,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Progresso,Tráfico de drogas,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Rodrigues,Furto de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jardim Vila Verde,Furto de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Jupia,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5008305,Três Lagoas,Lapa,Tráfico de drogas,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Nova Europa,Furto de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Nova Tres Lagoas,Furto de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Novo Oeste,Furto de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Novo Oeste,Tráfico de drogas,2,SEJUSP-MS
+2026,5008305,Três Lagoas,Novo Oeste 2,Furto de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Novo Oeste 2,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5008305,Três Lagoas,Novo Oeste 2,Tráfico de drogas,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Parque Sao Carlos,Furto de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Portal Da Araras,Furto de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Quinta Da Lagoa,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5008305,Três Lagoas,Santos Dumont,Furto de veículo,2,SEJUSP-MS
+2026,5008305,Três Lagoas,Sao Jorge,Furto de veículo,2,SEJUSP-MS
+2026,5008305,Três Lagoas,Sao Jorge,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5008305,Três Lagoas,Sao Jorge,Roubo de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Setsul,Furto de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Setsul,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5008305,Três Lagoas,Vila Haro,Furto de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Vila Haro,Tráfico de drogas,2,SEJUSP-MS
+2026,5008305,Três Lagoas,Vila Nova,Furto de veículo,3,SEJUSP-MS
+2026,5008305,Três Lagoas,Vila Sao Joao,Furto de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Vila Sao Joao,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5008305,Três Lagoas,Vila Sao Joao,Roubo de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Vila Terezinha,Furto de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Vila Terezinha,Tráfico de drogas,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Zona Rural,Contrabando,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Zona Rural,Furto de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Zona Rural,Roubo de veículo,1,SEJUSP-MS
+2026,5008305,Três Lagoas,Zona Rural,Tráfico de drogas,2,SEJUSP-MS
+2026,5008404,Vicentina,Centro,Tráfico de drogas,1,SEJUSP-MS
+2026,5000203,Água Clara,Jardim Das Palmeiras,Furto de veículo,1,SEJUSP-MS
+2026,5000203,Água Clara,Jardim Das Palmeiras,Tráfico de drogas,2,SEJUSP-MS
+2026,5000203,Água Clara,Jardim Nova Agua Clara,Furto de veículo,1,SEJUSP-MS
+2026,5000203,Água Clara,Jardim Nova Agua Clara,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5000203,Água Clara,Jardim Nova Agua Clara,Tráfico de drogas,1,SEJUSP-MS

@@ -1,0 +1,931 @@
+ano,codigo,area,crime,total,fonte
+1996,1400050,Alto Alegre,Mortes por agressão (saúde),2,DATASUS/SIM
+1996,1400100,Boa Vista,Mortes por agressão (saúde),83,DATASUS/SIM
+1996,1400159,Bonfim,Mortes por agressão (saúde),7,DATASUS/SIM
+1996,1400209,Caracaraí,Mortes por agressão (saúde),6,DATASUS/SIM
+1996,1400308,Mucajaí,Mortes por agressão (saúde),5,DATASUS/SIM
+1996,1400407,Normandia,Mortes por agressão (saúde),2,DATASUS/SIM
+1996,1400605,São Luiz do Anauá,Mortes por agressão (saúde),2,DATASUS/SIM
+1997,1400050,Alto Alegre,Mortes por agressão (saúde),2,DATASUS/SIM
+1997,1400027,Amajari,Mortes por agressão (saúde),1,DATASUS/SIM
+1997,1400100,Boa Vista,Mortes por agressão (saúde),55,DATASUS/SIM
+1997,1400159,Bonfim,Mortes por agressão (saúde),4,DATASUS/SIM
+1997,1400175,Cantá,Mortes por agressão (saúde),5,DATASUS/SIM
+1997,1400209,Caracaraí,Mortes por agressão (saúde),8,DATASUS/SIM
+1997,1400233,Caroebe,Mortes por agressão (saúde),3,DATASUS/SIM
+1997,1400308,Mucajaí,Mortes por agressão (saúde),4,DATASUS/SIM
+1997,1400456,Pacaraima,Mortes por agressão (saúde),1,DATASUS/SIM
+1997,1400472,Rorainópolis,Mortes por agressão (saúde),2,DATASUS/SIM
+1997,1400506,São João da Baliza,Mortes por agressão (saúde),3,DATASUS/SIM
+1997,1400605,São Luiz do Anauá,Mortes por agressão (saúde),1,DATASUS/SIM
+1997,1400704,Uiramutã,Mortes por agressão (saúde),1,DATASUS/SIM
+1998,1400050,Alto Alegre,Mortes por agressão (saúde),3,DATASUS/SIM
+1998,1400027,Amajari,Mortes por agressão (saúde),2,DATASUS/SIM
+1998,1400100,Boa Vista,Mortes por agressão (saúde),84,DATASUS/SIM
+1998,1400159,Bonfim,Mortes por agressão (saúde),8,DATASUS/SIM
+1998,1400175,Cantá,Mortes por agressão (saúde),7,DATASUS/SIM
+1998,1400209,Caracaraí,Mortes por agressão (saúde),9,DATASUS/SIM
+1998,1400233,Caroebe,Mortes por agressão (saúde),2,DATASUS/SIM
+1998,1400308,Mucajaí,Mortes por agressão (saúde),11,DATASUS/SIM
+1998,1400456,Pacaraima,Mortes por agressão (saúde),2,DATASUS/SIM
+1998,1400472,Rorainópolis,Mortes por agressão (saúde),1,DATASUS/SIM
+1998,1400506,São João da Baliza,Mortes por agressão (saúde),3,DATASUS/SIM
+1999,1400050,Alto Alegre,Mortes por agressão (saúde),28,DATASUS/SIM
+1999,1400027,Amajari,Mortes por agressão (saúde),2,DATASUS/SIM
+1999,1400100,Boa Vista,Mortes por agressão (saúde),86,DATASUS/SIM
+1999,1400159,Bonfim,Mortes por agressão (saúde),1,DATASUS/SIM
+1999,1400175,Cantá,Mortes por agressão (saúde),8,DATASUS/SIM
+1999,1400209,Caracaraí,Mortes por agressão (saúde),17,DATASUS/SIM
+1999,1400282,Iracema,Mortes por agressão (saúde),2,DATASUS/SIM
+1999,1400308,Mucajaí,Mortes por agressão (saúde),3,DATASUS/SIM
+1999,1400407,Normandia,Mortes por agressão (saúde),2,DATASUS/SIM
+1999,1400472,Rorainópolis,Mortes por agressão (saúde),2,DATASUS/SIM
+1999,1400605,São Luiz do Anauá,Mortes por agressão (saúde),2,DATASUS/SIM
+1999,1400704,Uiramutã,Mortes por agressão (saúde),1,DATASUS/SIM
+2000,1400050,Alto Alegre,Mortes por agressão (saúde),12,DATASUS/SIM
+2000,1400027,Amajari,Mortes por agressão (saúde),3,DATASUS/SIM
+2000,1400100,Boa Vista,Mortes por agressão (saúde),81,DATASUS/SIM
+2000,1400159,Bonfim,Mortes por agressão (saúde),4,DATASUS/SIM
+2000,1400175,Cantá,Mortes por agressão (saúde),6,DATASUS/SIM
+2000,1400209,Caracaraí,Mortes por agressão (saúde),4,DATASUS/SIM
+2000,1400282,Iracema,Mortes por agressão (saúde),2,DATASUS/SIM
+2000,1400308,Mucajaí,Mortes por agressão (saúde),6,DATASUS/SIM
+2000,1400407,Normandia,Mortes por agressão (saúde),2,DATASUS/SIM
+2000,1400456,Pacaraima,Mortes por agressão (saúde),2,DATASUS/SIM
+2000,1400472,Rorainópolis,Mortes por agressão (saúde),1,DATASUS/SIM
+2000,1400506,São João da Baliza,Mortes por agressão (saúde),1,DATASUS/SIM
+2000,1400704,Uiramutã,Mortes por agressão (saúde),4,DATASUS/SIM
+2001,1400050,Alto Alegre,Mortes por agressão (saúde),8,DATASUS/SIM
+2001,1400100,Boa Vista,Mortes por agressão (saúde),67,DATASUS/SIM
+2001,1400159,Bonfim,Mortes por agressão (saúde),1,DATASUS/SIM
+2001,1400175,Cantá,Mortes por agressão (saúde),4,DATASUS/SIM
+2001,1400209,Caracaraí,Mortes por agressão (saúde),8,DATASUS/SIM
+2001,1400233,Caroebe,Mortes por agressão (saúde),1,DATASUS/SIM
+2001,1400282,Iracema,Mortes por agressão (saúde),1,DATASUS/SIM
+2001,1400308,Mucajaí,Mortes por agressão (saúde),10,DATASUS/SIM
+2001,1400472,Rorainópolis,Mortes por agressão (saúde),4,DATASUS/SIM
+2001,1400605,São Luiz do Anauá,Mortes por agressão (saúde),3,DATASUS/SIM
+2002,1400050,Alto Alegre,Mortes por agressão (saúde),7,DATASUS/SIM
+2002,1400100,Boa Vista,Mortes por agressão (saúde),82,DATASUS/SIM
+2002,1400159,Bonfim,Mortes por agressão (saúde),3,DATASUS/SIM
+2002,1400175,Cantá,Mortes por agressão (saúde),4,DATASUS/SIM
+2002,1400209,Caracaraí,Mortes por agressão (saúde),5,DATASUS/SIM
+2002,1400233,Caroebe,Mortes por agressão (saúde),1,DATASUS/SIM
+2002,1400282,Iracema,Mortes por agressão (saúde),1,DATASUS/SIM
+2002,1400308,Mucajaí,Mortes por agressão (saúde),10,DATASUS/SIM
+2002,1400407,Normandia,Mortes por agressão (saúde),1,DATASUS/SIM
+2002,1400456,Pacaraima,Mortes por agressão (saúde),2,DATASUS/SIM
+2002,1400472,Rorainópolis,Mortes por agressão (saúde),5,DATASUS/SIM
+2003,1400050,Alto Alegre,Mortes por agressão (saúde),3,DATASUS/SIM
+2003,1400027,Amajari,Mortes por agressão (saúde),1,DATASUS/SIM
+2003,1400100,Boa Vista,Mortes por agressão (saúde),73,DATASUS/SIM
+2003,1400159,Bonfim,Mortes por agressão (saúde),2,DATASUS/SIM
+2003,1400175,Cantá,Mortes por agressão (saúde),5,DATASUS/SIM
+2003,1400209,Caracaraí,Mortes por agressão (saúde),4,DATASUS/SIM
+2003,1400233,Caroebe,Mortes por agressão (saúde),1,DATASUS/SIM
+2003,1400282,Iracema,Mortes por agressão (saúde),2,DATASUS/SIM
+2003,1400308,Mucajaí,Mortes por agressão (saúde),9,DATASUS/SIM
+2003,1400407,Normandia,Mortes por agressão (saúde),1,DATASUS/SIM
+2003,1400472,Rorainópolis,Mortes por agressão (saúde),2,DATASUS/SIM
+2003,1400605,São Luiz do Anauá,Mortes por agressão (saúde),3,DATASUS/SIM
+2004,1400050,Alto Alegre,Mortes por agressão (saúde),6,DATASUS/SIM
+2004,1400100,Boa Vista,Mortes por agressão (saúde),49,DATASUS/SIM
+2004,1400159,Bonfim,Mortes por agressão (saúde),4,DATASUS/SIM
+2004,1400175,Cantá,Mortes por agressão (saúde),2,DATASUS/SIM
+2004,1400209,Caracaraí,Mortes por agressão (saúde),2,DATASUS/SIM
+2004,1400233,Caroebe,Mortes por agressão (saúde),2,DATASUS/SIM
+2004,1400282,Iracema,Mortes por agressão (saúde),5,DATASUS/SIM
+2004,1400308,Mucajaí,Mortes por agressão (saúde),6,DATASUS/SIM
+2004,1400456,Pacaraima,Mortes por agressão (saúde),2,DATASUS/SIM
+2004,1400472,Rorainópolis,Mortes por agressão (saúde),4,DATASUS/SIM
+2004,1400605,São Luiz do Anauá,Mortes por agressão (saúde),1,DATASUS/SIM
+2005,1400050,Alto Alegre,Mortes por agressão (saúde),5,DATASUS/SIM
+2005,1400100,Boa Vista,Mortes por agressão (saúde),56,DATASUS/SIM
+2005,1400159,Bonfim,Mortes por agressão (saúde),2,DATASUS/SIM
+2005,1400175,Cantá,Mortes por agressão (saúde),2,DATASUS/SIM
+2005,1400209,Caracaraí,Mortes por agressão (saúde),5,DATASUS/SIM
+2005,1400233,Caroebe,Mortes por agressão (saúde),1,DATASUS/SIM
+2005,1400282,Iracema,Mortes por agressão (saúde),3,DATASUS/SIM
+2005,1400308,Mucajaí,Mortes por agressão (saúde),5,DATASUS/SIM
+2005,1400407,Normandia,Mortes por agressão (saúde),4,DATASUS/SIM
+2005,1400472,Rorainópolis,Mortes por agressão (saúde),9,DATASUS/SIM
+2005,1400506,São João da Baliza,Mortes por agressão (saúde),1,DATASUS/SIM
+2005,1400704,Uiramutã,Mortes por agressão (saúde),1,DATASUS/SIM
+2006,1400050,Alto Alegre,Mortes por agressão (saúde),24,DATASUS/SIM
+2006,1400027,Amajari,Mortes por agressão (saúde),2,DATASUS/SIM
+2006,1400100,Boa Vista,Mortes por agressão (saúde),55,DATASUS/SIM
+2006,1400159,Bonfim,Mortes por agressão (saúde),3,DATASUS/SIM
+2006,1400175,Cantá,Mortes por agressão (saúde),3,DATASUS/SIM
+2006,1400209,Caracaraí,Mortes por agressão (saúde),9,DATASUS/SIM
+2006,1400308,Mucajaí,Mortes por agressão (saúde),5,DATASUS/SIM
+2006,1400456,Pacaraima,Mortes por agressão (saúde),2,DATASUS/SIM
+2006,1400472,Rorainópolis,Mortes por agressão (saúde),5,DATASUS/SIM
+2006,1400506,São João da Baliza,Mortes por agressão (saúde),1,DATASUS/SIM
+2006,1400605,São Luiz do Anauá,Mortes por agressão (saúde),1,DATASUS/SIM
+2007,1400050,Alto Alegre,Mortes por agressão (saúde),7,DATASUS/SIM
+2007,1400027,Amajari,Mortes por agressão (saúde),2,DATASUS/SIM
+2007,1400100,Boa Vista,Mortes por agressão (saúde),66,DATASUS/SIM
+2007,1400159,Bonfim,Mortes por agressão (saúde),5,DATASUS/SIM
+2007,1400209,Caracaraí,Mortes por agressão (saúde),9,DATASUS/SIM
+2007,1400233,Caroebe,Mortes por agressão (saúde),4,DATASUS/SIM
+2007,1400282,Iracema,Mortes por agressão (saúde),2,DATASUS/SIM
+2007,1400308,Mucajaí,Mortes por agressão (saúde),8,DATASUS/SIM
+2007,1400407,Normandia,Mortes por agressão (saúde),1,DATASUS/SIM
+2007,1400456,Pacaraima,Mortes por agressão (saúde),3,DATASUS/SIM
+2007,1400472,Rorainópolis,Mortes por agressão (saúde),6,DATASUS/SIM
+2007,1400506,São João da Baliza,Mortes por agressão (saúde),1,DATASUS/SIM
+2007,1400605,São Luiz do Anauá,Mortes por agressão (saúde),2,DATASUS/SIM
+2008,1400050,Alto Alegre,Mortes por agressão (saúde),1,DATASUS/SIM
+2008,1400100,Boa Vista,Mortes por agressão (saúde),65,DATASUS/SIM
+2008,1400159,Bonfim,Mortes por agressão (saúde),2,DATASUS/SIM
+2008,1400175,Cantá,Mortes por agressão (saúde),10,DATASUS/SIM
+2008,1400209,Caracaraí,Mortes por agressão (saúde),10,DATASUS/SIM
+2008,1400233,Caroebe,Mortes por agressão (saúde),2,DATASUS/SIM
+2008,1400282,Iracema,Mortes por agressão (saúde),3,DATASUS/SIM
+2008,1400308,Mucajaí,Mortes por agressão (saúde),3,DATASUS/SIM
+2008,1400456,Pacaraima,Mortes por agressão (saúde),3,DATASUS/SIM
+2008,1400472,Rorainópolis,Mortes por agressão (saúde),3,DATASUS/SIM
+2008,1400506,São João da Baliza,Mortes por agressão (saúde),3,DATASUS/SIM
+2009,1400050,Alto Alegre,Mortes por agressão (saúde),10,DATASUS/SIM
+2009,1400027,Amajari,Mortes por agressão (saúde),4,DATASUS/SIM
+2009,1400100,Boa Vista,Mortes por agressão (saúde),73,DATASUS/SIM
+2009,1400159,Bonfim,Mortes por agressão (saúde),2,DATASUS/SIM
+2009,1400175,Cantá,Mortes por agressão (saúde),2,DATASUS/SIM
+2009,1400209,Caracaraí,Mortes por agressão (saúde),10,DATASUS/SIM
+2009,1400233,Caroebe,Mortes por agressão (saúde),4,DATASUS/SIM
+2009,1400282,Iracema,Mortes por agressão (saúde),1,DATASUS/SIM
+2009,1400308,Mucajaí,Mortes por agressão (saúde),4,DATASUS/SIM
+2009,1400456,Pacaraima,Mortes por agressão (saúde),3,DATASUS/SIM
+2009,1400472,Rorainópolis,Mortes por agressão (saúde),1,DATASUS/SIM
+2009,1400506,São João da Baliza,Mortes por agressão (saúde),1,DATASUS/SIM
+2009,1400605,São Luiz do Anauá,Mortes por agressão (saúde),2,DATASUS/SIM
+2010,1400050,Alto Alegre,Mortes por agressão (saúde),2,DATASUS/SIM
+2010,1400027,Amajari,Mortes por agressão (saúde),2,DATASUS/SIM
+2010,1400100,Boa Vista,Mortes por agressão (saúde),81,DATASUS/SIM
+2010,1400159,Bonfim,Mortes por agressão (saúde),2,DATASUS/SIM
+2010,1400175,Cantá,Mortes por agressão (saúde),5,DATASUS/SIM
+2010,1400209,Caracaraí,Mortes por agressão (saúde),5,DATASUS/SIM
+2010,1400233,Caroebe,Mortes por agressão (saúde),3,DATASUS/SIM
+2010,1400282,Iracema,Mortes por agressão (saúde),2,DATASUS/SIM
+2010,1400308,Mucajaí,Mortes por agressão (saúde),6,DATASUS/SIM
+2010,1400472,Rorainópolis,Mortes por agressão (saúde),11,DATASUS/SIM
+2010,1400506,São João da Baliza,Mortes por agressão (saúde),2,DATASUS/SIM
+2010,1400605,São Luiz do Anauá,Mortes por agressão (saúde),1,DATASUS/SIM
+2010,1400704,Uiramutã,Mortes por agressão (saúde),1,DATASUS/SIM
+2011,1400050,Alto Alegre,Mortes por agressão (saúde),5,DATASUS/SIM
+2011,1400027,Amajari,Mortes por agressão (saúde),1,DATASUS/SIM
+2011,1400100,Boa Vista,Mortes por agressão (saúde),61,DATASUS/SIM
+2011,1400159,Bonfim,Mortes por agressão (saúde),2,DATASUS/SIM
+2011,1400175,Cantá,Mortes por agressão (saúde),3,DATASUS/SIM
+2011,1400209,Caracaraí,Mortes por agressão (saúde),7,DATASUS/SIM
+2011,1400282,Iracema,Mortes por agressão (saúde),2,DATASUS/SIM
+2011,1400308,Mucajaí,Mortes por agressão (saúde),6,DATASUS/SIM
+2011,1400456,Pacaraima,Mortes por agressão (saúde),1,DATASUS/SIM
+2011,1400472,Rorainópolis,Mortes por agressão (saúde),4,DATASUS/SIM
+2011,1400605,São Luiz do Anauá,Mortes por agressão (saúde),2,DATASUS/SIM
+2011,1400704,Uiramutã,Mortes por agressão (saúde),1,DATASUS/SIM
+2012,1400050,Alto Alegre,Mortes por agressão (saúde),15,DATASUS/SIM
+2012,1400027,Amajari,Mortes por agressão (saúde),3,DATASUS/SIM
+2012,1400100,Boa Vista,Mortes por agressão (saúde),83,DATASUS/SIM
+2012,1400175,Cantá,Mortes por agressão (saúde),4,DATASUS/SIM
+2012,1400209,Caracaraí,Mortes por agressão (saúde),40,DATASUS/SIM
+2012,1400233,Caroebe,Mortes por agressão (saúde),2,DATASUS/SIM
+2012,1400282,Iracema,Mortes por agressão (saúde),1,DATASUS/SIM
+2012,1400308,Mucajaí,Mortes por agressão (saúde),4,DATASUS/SIM
+2012,1400407,Normandia,Mortes por agressão (saúde),1,DATASUS/SIM
+2012,1400472,Rorainópolis,Mortes por agressão (saúde),10,DATASUS/SIM
+2012,1400506,São João da Baliza,Mortes por agressão (saúde),2,DATASUS/SIM
+2012,1400605,São Luiz do Anauá,Mortes por agressão (saúde),1,DATASUS/SIM
+2013,1400050,Alto Alegre,Mortes por agressão (saúde),25,DATASUS/SIM
+2013,1400027,Amajari,Mortes por agressão (saúde),6,DATASUS/SIM
+2013,1400100,Boa Vista,Mortes por agressão (saúde),134,DATASUS/SIM
+2013,1400159,Bonfim,Mortes por agressão (saúde),1,DATASUS/SIM
+2013,1400175,Cantá,Mortes por agressão (saúde),4,DATASUS/SIM
+2013,1400209,Caracaraí,Mortes por agressão (saúde),21,DATASUS/SIM
+2013,1400233,Caroebe,Mortes por agressão (saúde),4,DATASUS/SIM
+2013,1400282,Iracema,Mortes por agressão (saúde),3,DATASUS/SIM
+2013,1400308,Mucajaí,Mortes por agressão (saúde),7,DATASUS/SIM
+2013,1400407,Normandia,Mortes por agressão (saúde),1,DATASUS/SIM
+2013,1400456,Pacaraima,Mortes por agressão (saúde),1,DATASUS/SIM
+2013,1400472,Rorainópolis,Mortes por agressão (saúde),5,DATASUS/SIM
+2013,1400506,São João da Baliza,Mortes por agressão (saúde),2,DATASUS/SIM
+2014,1400050,Alto Alegre,Mortes por agressão (saúde),12,DATASUS/SIM
+2014,1400027,Amajari,Mortes por agressão (saúde),3,DATASUS/SIM
+2014,1400100,Boa Vista,Mortes por agressão (saúde),89,DATASUS/SIM
+2014,1400159,Bonfim,Mortes por agressão (saúde),1,DATASUS/SIM
+2014,1400175,Cantá,Mortes por agressão (saúde),6,DATASUS/SIM
+2014,1400209,Caracaraí,Mortes por agressão (saúde),21,DATASUS/SIM
+2014,1400233,Caroebe,Mortes por agressão (saúde),2,DATASUS/SIM
+2014,1400282,Iracema,Mortes por agressão (saúde),12,DATASUS/SIM
+2014,1400308,Mucajaí,Mortes por agressão (saúde),6,DATASUS/SIM
+2014,1400456,Pacaraima,Mortes por agressão (saúde),3,DATASUS/SIM
+2014,1400472,Rorainópolis,Mortes por agressão (saúde),4,DATASUS/SIM
+2014,1400506,São João da Baliza,Mortes por agressão (saúde),1,DATASUS/SIM
+2015,1400050,Alto Alegre,Mortes por agressão (saúde),19,DATASUS/SIM
+2015,1400027,Amajari,Mortes por agressão (saúde),5,DATASUS/SIM
+2015,1400100,Boa Vista,Mortes por agressão (saúde),124,DATASUS/SIM
+2015,1400159,Bonfim,Mortes por agressão (saúde),2,DATASUS/SIM
+2015,1400175,Cantá,Mortes por agressão (saúde),7,DATASUS/SIM
+2015,1400209,Caracaraí,Mortes por agressão (saúde),19,DATASUS/SIM
+2015,1400233,Caroebe,Mortes por agressão (saúde),5,DATASUS/SIM
+2015,,Cidade não informada,Feminicídio,6,Ministério da Justiça
+2015,,Cidade não informada,Homicídio doloso,83,Ministério da Justiça
+2015,,Cidade não informada,Lesão corporal seguida de morte,5,Ministério da Justiça
+2015,,Cidade não informada,Roubo seguido de morte (latrocínio),9,Ministério da Justiça
+2015,,Cidade não informada,Tentativa de homicídio,125,Ministério da Justiça
+2015,1400282,Iracema,Mortes por agressão (saúde),8,DATASUS/SIM
+2015,1400308,Mucajaí,Mortes por agressão (saúde),4,DATASUS/SIM
+2015,1400407,Normandia,Mortes por agressão (saúde),1,DATASUS/SIM
+2015,1400456,Pacaraima,Mortes por agressão (saúde),1,DATASUS/SIM
+2015,1400472,Rorainópolis,Mortes por agressão (saúde),10,DATASUS/SIM
+2015,1400605,São Luiz do Anauá,Mortes por agressão (saúde),1,DATASUS/SIM
+2015,1400704,Uiramutã,Mortes por agressão (saúde),1,DATASUS/SIM
+2016,1400050,Alto Alegre,Mortes por agressão (saúde),16,DATASUS/SIM
+2016,1400027,Amajari,Mortes por agressão (saúde),6,DATASUS/SIM
+2016,1400100,Boa Vista,Mortes por agressão (saúde),113,DATASUS/SIM
+2016,1400100,Boa Vista,Tentativa de feminicídio,1,Ministério da Justiça
+2016,1400159,Bonfim,Mortes por agressão (saúde),4,DATASUS/SIM
+2016,1400175,Cantá,Mortes por agressão (saúde),14,DATASUS/SIM
+2016,1400209,Caracaraí,Mortes por agressão (saúde),22,DATASUS/SIM
+2016,1400233,Caroebe,Mortes por agressão (saúde),2,DATASUS/SIM
+2016,,Cidade não informada,Feminicídio,3,Ministério da Justiça
+2016,,Cidade não informada,Homicídio doloso,87,Ministério da Justiça
+2016,,Cidade não informada,Lesão corporal seguida de morte,5,Ministério da Justiça
+2016,,Cidade não informada,Roubo seguido de morte (latrocínio),5,Ministério da Justiça
+2016,,Cidade não informada,Tentativa de homicídio,111,Ministério da Justiça
+2016,1400282,Iracema,Mortes por agressão (saúde),4,DATASUS/SIM
+2016,1400308,Mucajaí,Mortes por agressão (saúde),9,DATASUS/SIM
+2016,1400407,Normandia,Mortes por agressão (saúde),1,DATASUS/SIM
+2016,1400472,Rorainópolis,Mortes por agressão (saúde),10,DATASUS/SIM
+2016,1400605,São Luiz do Anauá,Mortes por agressão (saúde),1,DATASUS/SIM
+2016,1400704,Uiramutã,Mortes por agressão (saúde),1,DATASUS/SIM
+2017,1400050,Alto Alegre,Mortes por agressão (saúde),38,DATASUS/SIM
+2017,1400027,Amajari,Mortes por agressão (saúde),7,DATASUS/SIM
+2017,1400100,Boa Vista,Mortes por agressão (saúde),158,DATASUS/SIM
+2017,1400159,Bonfim,Mortes por agressão (saúde),1,DATASUS/SIM
+2017,1400175,Cantá,Mortes por agressão (saúde),4,DATASUS/SIM
+2017,1400209,Caracaraí,Mortes por agressão (saúde),11,DATASUS/SIM
+2017,1400233,Caroebe,Mortes por agressão (saúde),3,DATASUS/SIM
+2017,,Cidade não informada,Feminicídio,3,Ministério da Justiça
+2017,,Cidade não informada,Homicídio doloso,212,Ministério da Justiça
+2017,,Cidade não informada,Lesão corporal seguida de morte,6,Ministério da Justiça
+2017,,Cidade não informada,Roubo seguido de morte (latrocínio),7,Ministério da Justiça
+2017,,Cidade não informada,Tentativa de homicídio,146,Ministério da Justiça
+2017,1400282,Iracema,Mortes por agressão (saúde),3,DATASUS/SIM
+2017,1400308,Mucajaí,Mortes por agressão (saúde),11,DATASUS/SIM
+2017,1400407,Normandia,Mortes por agressão (saúde),1,DATASUS/SIM
+2017,1400456,Pacaraima,Mortes por agressão (saúde),2,DATASUS/SIM
+2017,1400472,Rorainópolis,Mortes por agressão (saúde),16,DATASUS/SIM
+2017,1400506,São João da Baliza,Mortes por agressão (saúde),2,DATASUS/SIM
+2017,1400605,São Luiz do Anauá,Mortes por agressão (saúde),2,DATASUS/SIM
+2018,1400050,Alto Alegre,Mortes por agressão (saúde),29,DATASUS/SIM
+2018,1400050,Alto Alegre,Tentativa de feminicídio,1,Ministério da Justiça
+2018,1400027,Amajari,Mortes por agressão (saúde),5,DATASUS/SIM
+2018,1400100,Boa Vista,Mortes por agressão (saúde),265,DATASUS/SIM
+2018,1400159,Bonfim,Mortes por agressão (saúde),8,DATASUS/SIM
+2018,1400175,Cantá,Mortes por agressão (saúde),7,DATASUS/SIM
+2018,1400209,Caracaraí,Mortes por agressão (saúde),26,DATASUS/SIM
+2018,1400233,Caroebe,Mortes por agressão (saúde),6,DATASUS/SIM
+2018,,Cidade não informada,Feminicídio,4,Ministério da Justiça
+2018,,Cidade não informada,Homicídio doloso,336,Ministério da Justiça
+2018,,Cidade não informada,Lesão corporal seguida de morte,9,Ministério da Justiça
+2018,,Cidade não informada,Roubo seguido de morte (latrocínio),14,Ministério da Justiça
+2018,,Cidade não informada,Tentativa de homicídio,193,Ministério da Justiça
+2018,1400282,Iracema,Mortes por agressão (saúde),6,DATASUS/SIM
+2018,1400308,Mucajaí,Mortes por agressão (saúde),16,DATASUS/SIM
+2018,1400456,Pacaraima,Mortes por agressão (saúde),5,DATASUS/SIM
+2018,1400472,Rorainópolis,Mortes por agressão (saúde),25,DATASUS/SIM
+2018,1400506,São João da Baliza,Mortes por agressão (saúde),11,DATASUS/SIM
+2018,1400605,São Luiz do Anauá,Mortes por agressão (saúde),5,DATASUS/SIM
+2018,1400704,Uiramutã,Mortes por agressão (saúde),1,DATASUS/SIM
+2019,1400050,Alto Alegre,Estelionato,12,Polícia Civil de Roraima
+2019,1400050,Alto Alegre,Homicídio doloso,9,Ministério da Justiça
+2019,1400050,Alto Alegre,Mortes por agressão (saúde),23,DATASUS/SIM
+2019,1400050,Alto Alegre,Tentativa de feminicídio,1,Ministério da Justiça
+2019,1400050,Alto Alegre,Tentativa de homicídio,1,Ministério da Justiça
+2019,1400050,Alto Alegre,Tráfico de drogas,2,Polícia Civil de Roraima
+2019,1400027,Amajari,Estelionato,1,Polícia Civil de Roraima
+2019,1400027,Amajari,Homicídio doloso,2,Ministério da Justiça
+2019,1400027,Amajari,Mortes por agressão (saúde),6,DATASUS/SIM
+2019,1400027,Amajari,Tentativa de homicídio,1,Ministério da Justiça
+2019,1400100,Boa Vista,Estelionato,1187,Polícia Civil de Roraima
+2019,1400100,Boa Vista,Feminicídio,4,Ministério da Justiça
+2019,1400100,Boa Vista,Homicídio doloso,114,Ministério da Justiça
+2019,1400100,Boa Vista,Lesão corporal seguida de morte,7,Ministério da Justiça
+2019,1400100,Boa Vista,Mortes por agressão (saúde),141,DATASUS/SIM
+2019,1400100,Boa Vista,Roubo seguido de morte (latrocínio),14,Ministério da Justiça
+2019,1400100,Boa Vista,Tentativa de feminicídio,8,Ministério da Justiça
+2019,1400100,Boa Vista,Tentativa de homicídio,97,Ministério da Justiça
+2019,1400100,Boa Vista,Tráfico de drogas,343,Polícia Civil de Roraima
+2019,1400159,Bonfim,Estelionato,8,Polícia Civil de Roraima
+2019,1400159,Bonfim,Homicídio doloso,7,Ministério da Justiça
+2019,1400159,Bonfim,Mortes por agressão (saúde),5,DATASUS/SIM
+2019,1400159,Bonfim,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2019,1400159,Bonfim,Tentativa de homicídio,2,Ministério da Justiça
+2019,1400159,Bonfim,Tráfico de drogas,1,Polícia Civil de Roraima
+2019,1400175,Cantá,Estelionato,10,Polícia Civil de Roraima
+2019,1400175,Cantá,Homicídio doloso,3,Ministério da Justiça
+2019,1400175,Cantá,Mortes por agressão (saúde),7,DATASUS/SIM
+2019,1400175,Cantá,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2019,1400175,Cantá,Tentativa de homicídio,1,Ministério da Justiça
+2019,1400209,Caracaraí,Estelionato,40,Polícia Civil de Roraima
+2019,1400209,Caracaraí,Homicídio doloso,14,Ministério da Justiça
+2019,1400209,Caracaraí,Mortes por agressão (saúde),20,DATASUS/SIM
+2019,1400209,Caracaraí,Tentativa de feminicídio,1,Ministério da Justiça
+2019,1400209,Caracaraí,Tentativa de homicídio,10,Ministério da Justiça
+2019,1400209,Caracaraí,Tráfico de drogas,12,Polícia Civil de Roraima
+2019,1400233,Caroebe,Estelionato,1,Polícia Civil de Roraima
+2019,1400233,Caroebe,Homicídio doloso,1,Ministério da Justiça
+2019,1400233,Caroebe,Mortes por agressão (saúde),2,DATASUS/SIM
+2019,1400233,Caroebe,Tentativa de homicídio,1,Ministério da Justiça
+2019,1400282,Iracema,Estelionato,3,Polícia Civil de Roraima
+2019,1400282,Iracema,Homicídio doloso,1,Ministério da Justiça
+2019,1400282,Iracema,Mortes por agressão (saúde),2,DATASUS/SIM
+2019,1400282,Iracema,Tentativa de homicídio,1,Ministério da Justiça
+2019,1400282,Iracema,Tráfico de drogas,1,Polícia Civil de Roraima
+2019,1400308,Mucajaí,Estelionato,4,Polícia Civil de Roraima
+2019,1400308,Mucajaí,Homicídio doloso,11,Ministério da Justiça
+2019,1400308,Mucajaí,Lesão corporal seguida de morte,2,Ministério da Justiça
+2019,1400308,Mucajaí,Mortes por agressão (saúde),13,DATASUS/SIM
+2019,1400308,Mucajaí,Tentativa de homicídio,1,Ministério da Justiça
+2019,1400407,Normandia,Estelionato,2,Polícia Civil de Roraima
+2019,1400407,Normandia,Feminicídio,1,Ministério da Justiça
+2019,1400407,Normandia,Homicídio doloso,1,Ministério da Justiça
+2019,1400407,Normandia,Mortes por agressão (saúde),2,DATASUS/SIM
+2019,1400407,Normandia,Tentativa de homicídio,1,Ministério da Justiça
+2019,1400456,Pacaraima,Estelionato,1,Polícia Civil de Roraima
+2019,1400456,Pacaraima,Homicídio doloso,6,Ministério da Justiça
+2019,1400456,Pacaraima,Mortes por agressão (saúde),4,DATASUS/SIM
+2019,1400456,Pacaraima,Tentativa de homicídio,2,Ministério da Justiça
+2019,1400456,Pacaraima,Tráfico de drogas,1,Polícia Civil de Roraima
+2019,1400472,Rorainópolis,Estelionato,6,Polícia Civil de Roraima
+2019,1400472,Rorainópolis,Feminicídio,1,Ministério da Justiça
+2019,1400472,Rorainópolis,Homicídio doloso,2,Ministério da Justiça
+2019,1400472,Rorainópolis,Mortes por agressão (saúde),3,DATASUS/SIM
+2019,1400472,Rorainópolis,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2019,1400472,Rorainópolis,Tráfico de drogas,2,Polícia Civil de Roraima
+2019,1400506,São João da Baliza,Estelionato,2,Polícia Civil de Roraima
+2019,1400506,São João da Baliza,Homicídio doloso,1,Ministério da Justiça
+2019,1400506,São João da Baliza,Mortes por agressão (saúde),3,DATASUS/SIM
+2019,1400605,São Luiz do Anauá,Homicídio doloso,2,Ministério da Justiça
+2019,1400605,São Luiz do Anauá,Mortes por agressão (saúde),1,DATASUS/SIM
+2019,1400704,Uiramutã,Estelionato,2,Polícia Civil de Roraima
+2020,1400050,Alto Alegre,Estelionato,24,Polícia Civil de Roraima
+2020,1400050,Alto Alegre,Feminicídio,2,Ministério da Justiça
+2020,1400050,Alto Alegre,Homicídio doloso,12,Ministério da Justiça
+2020,1400050,Alto Alegre,Mortes por agressão (saúde),31,DATASUS/SIM
+2020,1400050,Alto Alegre,Tentativa de homicídio,3,Ministério da Justiça
+2020,1400050,Alto Alegre,Tráfico de drogas,6,Polícia Civil de Roraima
+2020,1400027,Amajari,Estelionato,5,Polícia Civil de Roraima
+2020,1400027,Amajari,Homicídio doloso,6,Ministério da Justiça
+2020,1400027,Amajari,Mortes por agressão (saúde),7,DATASUS/SIM
+2020,1400027,Amajari,Tentativa de homicídio,19,Ministério da Justiça
+2020,1400100,Boa Vista,Estelionato,2307,Polícia Civil de Roraima
+2020,1400100,Boa Vista,Feminicídio,5,Ministério da Justiça
+2020,1400100,Boa Vista,Homicídio doloso,91,Ministério da Justiça
+2020,1400100,Boa Vista,Lesão corporal seguida de morte,5,Ministério da Justiça
+2020,1400100,Boa Vista,Mortes por agressão (saúde),131,DATASUS/SIM
+2020,1400100,Boa Vista,Roubo seguido de morte (latrocínio),14,Ministério da Justiça
+2020,1400100,Boa Vista,Tentativa de feminicídio,5,Ministério da Justiça
+2020,1400100,Boa Vista,Tentativa de homicídio,89,Ministério da Justiça
+2020,1400100,Boa Vista,Tráfico de drogas,378,Polícia Civil de Roraima
+2020,1400159,Bonfim,Estelionato,7,Polícia Civil de Roraima
+2020,1400159,Bonfim,Homicídio doloso,8,Ministério da Justiça
+2020,1400159,Bonfim,Mortes por agressão (saúde),6,DATASUS/SIM
+2020,1400159,Bonfim,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2020,1400159,Bonfim,Tentativa de homicídio,1,Ministério da Justiça
+2020,1400159,Bonfim,Tráfico de drogas,6,Polícia Civil de Roraima
+2020,1400175,Cantá,Estelionato,11,Polícia Civil de Roraima
+2020,1400175,Cantá,Feminicídio,1,Ministério da Justiça
+2020,1400175,Cantá,Homicídio doloso,11,Ministério da Justiça
+2020,1400175,Cantá,Mortes por agressão (saúde),15,DATASUS/SIM
+2020,1400175,Cantá,Tentativa de homicídio,1,Ministério da Justiça
+2020,1400175,Cantá,Tráfico de drogas,2,Polícia Civil de Roraima
+2020,1400209,Caracaraí,Estelionato,59,Polícia Civil de Roraima
+2020,1400209,Caracaraí,Homicídio doloso,4,Ministério da Justiça
+2020,1400209,Caracaraí,Mortes por agressão (saúde),20,DATASUS/SIM
+2020,1400209,Caracaraí,Tentativa de homicídio,7,Ministério da Justiça
+2020,1400209,Caracaraí,Tráfico de drogas,17,Polícia Civil de Roraima
+2020,1400233,Caroebe,Estelionato,2,Polícia Civil de Roraima
+2020,1400233,Caroebe,Homicídio doloso,4,Ministério da Justiça
+2020,1400233,Caroebe,Mortes por agressão (saúde),2,DATASUS/SIM
+2020,,Cidade não informada,Homicídio doloso,2,Ministério da Justiça
+2020,1400282,Iracema,Estelionato,13,Polícia Civil de Roraima
+2020,1400282,Iracema,Homicídio doloso,3,Ministério da Justiça
+2020,1400282,Iracema,Mortes por agressão (saúde),2,DATASUS/SIM
+2020,1400282,Iracema,Tentativa de homicídio,5,Ministério da Justiça
+2020,1400282,Iracema,Tráfico de drogas,3,Polícia Civil de Roraima
+2020,1400308,Mucajaí,Estelionato,27,Polícia Civil de Roraima
+2020,1400308,Mucajaí,Homicídio doloso,9,Ministério da Justiça
+2020,1400308,Mucajaí,Mortes por agressão (saúde),10,DATASUS/SIM
+2020,1400308,Mucajaí,Tentativa de feminicídio,2,Ministério da Justiça
+2020,1400308,Mucajaí,Tentativa de homicídio,2,Ministério da Justiça
+2020,1400308,Mucajaí,Tráfico de drogas,8,Polícia Civil de Roraima
+2020,1400407,Normandia,Estelionato,2,Polícia Civil de Roraima
+2020,1400407,Normandia,Homicídio doloso,1,Ministério da Justiça
+2020,1400407,Normandia,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1400407,Normandia,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2020,1400407,Normandia,Tentativa de homicídio,2,Ministério da Justiça
+2020,1400456,Pacaraima,Estelionato,45,Polícia Civil de Roraima
+2020,1400456,Pacaraima,Homicídio doloso,5,Ministério da Justiça
+2020,1400456,Pacaraima,Mortes por agressão (saúde),5,DATASUS/SIM
+2020,1400456,Pacaraima,Tentativa de homicídio,2,Ministério da Justiça
+2020,1400456,Pacaraima,Tráfico de drogas,2,Polícia Civil de Roraima
+2020,1400472,Rorainópolis,Estelionato,53,Polícia Civil de Roraima
+2020,1400472,Rorainópolis,Homicídio doloso,7,Ministério da Justiça
+2020,1400472,Rorainópolis,Lesão corporal seguida de morte,1,Ministério da Justiça
+2020,1400472,Rorainópolis,Mortes por agressão (saúde),4,DATASUS/SIM
+2020,1400472,Rorainópolis,Tentativa de feminicídio,1,Ministério da Justiça
+2020,1400472,Rorainópolis,Tráfico de drogas,7,Polícia Civil de Roraima
+2020,1400506,São João da Baliza,Estelionato,4,Polícia Civil de Roraima
+2020,1400506,São João da Baliza,Feminicídio,1,Ministério da Justiça
+2020,1400506,São João da Baliza,Homicídio doloso,2,Ministério da Justiça
+2020,1400506,São João da Baliza,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1400605,São Luiz do Anauá,Estelionato,2,Polícia Civil de Roraima
+2020,1400605,São Luiz do Anauá,Homicídio doloso,1,Ministério da Justiça
+2020,1400605,São Luiz do Anauá,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1400704,Uiramutã,Estelionato,2,Polícia Civil de Roraima
+2020,1400704,Uiramutã,Homicídio doloso,1,Ministério da Justiça
+2020,1400704,Uiramutã,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1400704,Uiramutã,Tentativa de homicídio,2,Ministério da Justiça
+2021,1400050,Alto Alegre,Estelionato,34,Polícia Civil de Roraima
+2021,1400050,Alto Alegre,Feminicídio,1,Ministério da Justiça
+2021,1400050,Alto Alegre,Homicídio doloso,19,Ministério da Justiça
+2021,1400050,Alto Alegre,Mortes por agressão (saúde),29,DATASUS/SIM
+2021,1400050,Alto Alegre,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2021,1400050,Alto Alegre,Tentativa de homicídio,7,Ministério da Justiça
+2021,1400050,Alto Alegre,Tráfico de drogas,10,Polícia Civil de Roraima
+2021,1400027,Amajari,Estelionato,18,Polícia Civil de Roraima
+2021,1400027,Amajari,Homicídio doloso,2,Ministério da Justiça
+2021,1400027,Amajari,Lesão corporal seguida de morte,1,Ministério da Justiça
+2021,1400027,Amajari,Mortes por agressão (saúde),5,DATASUS/SIM
+2021,1400027,Amajari,Tentativa de homicídio,5,Ministério da Justiça
+2021,1400027,Amajari,Tráfico de drogas,1,Polícia Civil de Roraima
+2021,1400100,Boa Vista,Estelionato,3669,Polícia Civil de Roraima
+2021,1400100,Boa Vista,Feminicídio,2,Ministério da Justiça
+2021,1400100,Boa Vista,Homicídio doloso,127,Ministério da Justiça
+2021,1400100,Boa Vista,Lesão corporal seguida de morte,6,Ministério da Justiça
+2021,1400100,Boa Vista,Mortes por agressão (saúde),158,DATASUS/SIM
+2021,1400100,Boa Vista,Roubo seguido de morte (latrocínio),9,Ministério da Justiça
+2021,1400100,Boa Vista,Tentativa de feminicídio,2,Ministério da Justiça
+2021,1400100,Boa Vista,Tentativa de homicídio,147,Ministério da Justiça
+2021,1400100,Boa Vista,Tráfico de drogas,312,Polícia Civil de Roraima
+2021,1400159,Bonfim,Estelionato,11,Polícia Civil de Roraima
+2021,1400159,Bonfim,Homicídio doloso,3,Ministério da Justiça
+2021,1400159,Bonfim,Mortes por agressão (saúde),5,DATASUS/SIM
+2021,1400159,Bonfim,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2021,1400159,Bonfim,Tentativa de homicídio,4,Ministério da Justiça
+2021,1400159,Bonfim,Tráfico de drogas,4,Polícia Civil de Roraima
+2021,1400175,Cantá,Estelionato,21,Polícia Civil de Roraima
+2021,1400175,Cantá,Feminicídio,1,Ministério da Justiça
+2021,1400175,Cantá,Homicídio doloso,11,Ministério da Justiça
+2021,1400175,Cantá,Mortes por agressão (saúde),11,DATASUS/SIM
+2021,1400175,Cantá,Tentativa de homicídio,5,Ministério da Justiça
+2021,1400175,Cantá,Tráfico de drogas,2,Polícia Civil de Roraima
+2021,1400209,Caracaraí,Estelionato,75,Polícia Civil de Roraima
+2021,1400209,Caracaraí,Homicídio doloso,3,Ministério da Justiça
+2021,1400209,Caracaraí,Mortes por agressão (saúde),9,DATASUS/SIM
+2021,1400209,Caracaraí,Tentativa de homicídio,11,Ministério da Justiça
+2021,1400209,Caracaraí,Tráfico de drogas,12,Polícia Civil de Roraima
+2021,1400233,Caroebe,Estelionato,23,Polícia Civil de Roraima
+2021,1400233,Caroebe,Feminicídio,1,Ministério da Justiça
+2021,1400233,Caroebe,Homicídio doloso,1,Ministério da Justiça
+2021,1400233,Caroebe,Mortes por agressão (saúde),2,DATASUS/SIM
+2021,1400233,Caroebe,Tentativa de homicídio,2,Ministério da Justiça
+2021,1400233,Caroebe,Tráfico de drogas,8,Polícia Civil de Roraima
+2021,,Cidade não informada,Homicídio doloso,1,Ministério da Justiça
+2021,1400282,Iracema,Estelionato,10,Polícia Civil de Roraima
+2021,1400282,Iracema,Homicídio doloso,3,Ministério da Justiça
+2021,1400282,Iracema,Mortes por agressão (saúde),11,DATASUS/SIM
+2021,1400282,Iracema,Tentativa de homicídio,6,Ministério da Justiça
+2021,1400282,Iracema,Tráfico de drogas,3,Polícia Civil de Roraima
+2021,1400308,Mucajaí,Estelionato,37,Polícia Civil de Roraima
+2021,1400308,Mucajaí,Homicídio doloso,11,Ministério da Justiça
+2021,1400308,Mucajaí,Mortes por agressão (saúde),15,DATASUS/SIM
+2021,1400308,Mucajaí,Tentativa de homicídio,6,Ministério da Justiça
+2021,1400308,Mucajaí,Tráfico de drogas,10,Polícia Civil de Roraima
+2021,1400407,Normandia,Estelionato,11,Polícia Civil de Roraima
+2021,1400407,Normandia,Homicídio doloso,1,Ministério da Justiça
+2021,1400407,Normandia,Tentativa de homicídio,1,Ministério da Justiça
+2021,1400407,Normandia,Tráfico de drogas,5,Polícia Civil de Roraima
+2021,1400456,Pacaraima,Estelionato,57,Polícia Civil de Roraima
+2021,1400456,Pacaraima,Homicídio doloso,4,Ministério da Justiça
+2021,1400456,Pacaraima,Mortes por agressão (saúde),1,DATASUS/SIM
+2021,1400456,Pacaraima,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2021,1400456,Pacaraima,Tentativa de feminicídio,1,Ministério da Justiça
+2021,1400456,Pacaraima,Tentativa de homicídio,7,Ministério da Justiça
+2021,1400456,Pacaraima,Tráfico de drogas,5,Polícia Civil de Roraima
+2021,1400472,Rorainópolis,Estelionato,110,Polícia Civil de Roraima
+2021,1400472,Rorainópolis,Homicídio doloso,8,Ministério da Justiça
+2021,1400472,Rorainópolis,Mortes por agressão (saúde),6,DATASUS/SIM
+2021,1400472,Rorainópolis,Tentativa de feminicídio,1,Ministério da Justiça
+2021,1400472,Rorainópolis,Tentativa de homicídio,2,Ministério da Justiça
+2021,1400472,Rorainópolis,Tráfico de drogas,22,Polícia Civil de Roraima
+2021,1400506,São João da Baliza,Estelionato,23,Polícia Civil de Roraima
+2021,1400506,São João da Baliza,Homicídio doloso,2,Ministério da Justiça
+2021,1400506,São João da Baliza,Mortes por agressão (saúde),1,DATASUS/SIM
+2021,1400506,São João da Baliza,Tentativa de homicídio,1,Ministério da Justiça
+2021,1400506,São João da Baliza,Tráfico de drogas,7,Polícia Civil de Roraima
+2021,1400605,São Luiz do Anauá,Estelionato,13,Polícia Civil de Roraima
+2021,1400605,São Luiz do Anauá,Homicídio doloso,2,Ministério da Justiça
+2021,1400605,São Luiz do Anauá,Mortes por agressão (saúde),2,DATASUS/SIM
+2021,1400605,São Luiz do Anauá,Tráfico de drogas,1,Polícia Civil de Roraima
+2021,1400704,Uiramutã,Estelionato,5,Polícia Civil de Roraima
+2021,1400704,Uiramutã,Homicídio doloso,1,Ministério da Justiça
+2021,1400704,Uiramutã,Mortes por agressão (saúde),3,DATASUS/SIM
+2021,1400704,Uiramutã,Tentativa de homicídio,1,Ministério da Justiça
+2022,1400050,Alto Alegre,Estelionato,58,Polícia Civil de Roraima
+2022,1400050,Alto Alegre,Homicídio doloso,7,Ministério da Justiça
+2022,1400050,Alto Alegre,Mortes por agressão (saúde),31,DATASUS/SIM
+2022,1400050,Alto Alegre,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2022,1400050,Alto Alegre,Tentativa de homicídio,9,Ministério da Justiça
+2022,1400050,Alto Alegre,Tráfico de drogas,10,Polícia Civil de Roraima
+2022,1400027,Amajari,Estelionato,12,Polícia Civil de Roraima
+2022,1400027,Amajari,Homicídio doloso,4,Ministério da Justiça
+2022,1400027,Amajari,Mortes por agressão (saúde),7,DATASUS/SIM
+2022,1400027,Amajari,Tentativa de homicídio,4,Ministério da Justiça
+2022,1400027,Amajari,Tráfico de drogas,2,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Estelionato,5034,Polícia Civil de Roraima
+2022,1400100,Boa Vista,Feminicídio,3,Ministério da Justiça
+2022,1400100,Boa Vista,Homicídio doloso,92,Ministério da Justiça
+2022,1400100,Boa Vista,Lesão corporal seguida de morte,3,Ministério da Justiça
+2022,1400100,Boa Vista,Mortes por agressão (saúde),126,DATASUS/SIM
+2022,1400100,Boa Vista,Roubo seguido de morte (latrocínio),4,Ministério da Justiça
+2022,1400100,Boa Vista,Tentativa de feminicídio,12,Ministério da Justiça
+2022,1400100,Boa Vista,Tentativa de homicídio,141,Ministério da Justiça
+2022,1400100,Boa Vista,Tráfico de drogas,384,Polícia Civil de Roraima
+2022,1400159,Bonfim,Estelionato,28,Polícia Civil de Roraima
+2022,1400159,Bonfim,Homicídio doloso,5,Ministério da Justiça
+2022,1400159,Bonfim,Mortes por agressão (saúde),4,DATASUS/SIM
+2022,1400159,Bonfim,Tentativa de homicídio,4,Ministério da Justiça
+2022,1400159,Bonfim,Tráfico de drogas,1,Polícia Civil de Roraima
+2022,1400175,Cantá,Estelionato,26,Polícia Civil de Roraima
+2022,1400175,Cantá,Homicídio doloso,11,Ministério da Justiça
+2022,1400175,Cantá,Mortes por agressão (saúde),10,DATASUS/SIM
+2022,1400175,Cantá,Tentativa de homicídio,4,Ministério da Justiça
+2022,1400175,Cantá,Tráfico de drogas,10,Polícia Civil de Roraima
+2022,1400209,Caracaraí,Estelionato,98,Polícia Civil de Roraima
+2022,1400209,Caracaraí,Homicídio doloso,7,Ministério da Justiça
+2022,1400209,Caracaraí,Mortes por agressão (saúde),8,DATASUS/SIM
+2022,1400209,Caracaraí,Tentativa de homicídio,9,Ministério da Justiça
+2022,1400209,Caracaraí,Tráfico de drogas,10,Polícia Civil de Roraima
+2022,1400233,Caroebe,Estelionato,27,Polícia Civil de Roraima
+2022,1400233,Caroebe,Homicídio doloso,5,Ministério da Justiça
+2022,1400233,Caroebe,Mortes por agressão (saúde),4,DATASUS/SIM
+2022,1400233,Caroebe,Tentativa de homicídio,4,Ministério da Justiça
+2022,1400233,Caroebe,Tráfico de drogas,4,Polícia Civil de Roraima
+2022,,Cidade não informada,Homicídio doloso,3,Ministério da Justiça
+2022,1400282,Iracema,Estelionato,16,Polícia Civil de Roraima
+2022,1400282,Iracema,Homicídio doloso,9,Ministério da Justiça
+2022,1400282,Iracema,Mortes por agressão (saúde),4,DATASUS/SIM
+2022,1400282,Iracema,Tentativa de homicídio,5,Ministério da Justiça
+2022,1400308,Mucajaí,Estelionato,60,Polícia Civil de Roraima
+2022,1400308,Mucajaí,Homicídio doloso,13,Ministério da Justiça
+2022,1400308,Mucajaí,Mortes por agressão (saúde),15,DATASUS/SIM
+2022,1400308,Mucajaí,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2022,1400308,Mucajaí,Tentativa de feminicídio,1,Ministério da Justiça
+2022,1400308,Mucajaí,Tentativa de homicídio,7,Ministério da Justiça
+2022,1400308,Mucajaí,Tráfico de drogas,9,Polícia Civil de Roraima
+2022,1400407,Normandia,Estelionato,28,Polícia Civil de Roraima
+2022,1400407,Normandia,Homicídio doloso,4,Ministério da Justiça
+2022,1400407,Normandia,Mortes por agressão (saúde),4,DATASUS/SIM
+2022,1400407,Normandia,Tentativa de homicídio,1,Ministério da Justiça
+2022,1400407,Normandia,Tráfico de drogas,8,Polícia Civil de Roraima
+2022,1400456,Pacaraima,Estelionato,66,Polícia Civil de Roraima
+2022,1400456,Pacaraima,Homicídio doloso,4,Ministério da Justiça
+2022,1400456,Pacaraima,Mortes por agressão (saúde),3,DATASUS/SIM
+2022,1400456,Pacaraima,Tentativa de feminicídio,1,Ministério da Justiça
+2022,1400456,Pacaraima,Tentativa de homicídio,6,Ministério da Justiça
+2022,1400456,Pacaraima,Tráfico de drogas,11,Polícia Civil de Roraima
+2022,1400472,Rorainópolis,Estelionato,164,Polícia Civil de Roraima
+2022,1400472,Rorainópolis,Homicídio doloso,10,Ministério da Justiça
+2022,1400472,Rorainópolis,Mortes por agressão (saúde),12,DATASUS/SIM
+2022,1400472,Rorainópolis,Tentativa de feminicídio,1,Ministério da Justiça
+2022,1400472,Rorainópolis,Tentativa de homicídio,4,Ministério da Justiça
+2022,1400472,Rorainópolis,Tráfico de drogas,17,Polícia Civil de Roraima
+2022,1400506,São João da Baliza,Estelionato,25,Polícia Civil de Roraima
+2022,1400506,São João da Baliza,Tentativa de homicídio,1,Ministério da Justiça
+2022,1400506,São João da Baliza,Tráfico de drogas,1,Polícia Civil de Roraima
+2022,1400605,São Luiz do Anauá,Estelionato,20,Polícia Civil de Roraima
+2022,1400605,São Luiz do Anauá,Tráfico de drogas,4,Polícia Civil de Roraima
+2022,1400704,Uiramutã,Estelionato,4,Polícia Civil de Roraima
+2022,1400704,Uiramutã,Homicídio doloso,1,Ministério da Justiça
+2022,1400704,Uiramutã,Lesão corporal seguida de morte,1,Ministério da Justiça
+2022,1400704,Uiramutã,Mortes por agressão (saúde),1,DATASUS/SIM
+2022,1400704,Uiramutã,Tentativa de homicídio,3,Ministério da Justiça
+2022,1400704,Uiramutã,Tráfico de drogas,1,Polícia Civil de Roraima
+2023,1400050,Alto Alegre,Estelionato,49,Polícia Civil de Roraima
+2023,1400050,Alto Alegre,Homicídio doloso,16,Ministério da Justiça
+2023,1400050,Alto Alegre,Mortes por agressão (saúde),38,DATASUS/SIM
+2023,1400050,Alto Alegre,Roubo seguido de morte (latrocínio),3,Ministério da Justiça
+2023,1400050,Alto Alegre,Tentativa de homicídio,9,Ministério da Justiça
+2023,1400050,Alto Alegre,Tráfico de drogas,8,Polícia Civil de Roraima
+2023,1400027,Amajari,Estelionato,12,Polícia Civil de Roraima
+2023,1400027,Amajari,Homicídio doloso,5,Ministério da Justiça
+2023,1400027,Amajari,Mortes por agressão (saúde),11,DATASUS/SIM
+2023,1400027,Amajari,Tentativa de homicídio,2,Ministério da Justiça
+2023,1400027,Amajari,Tráfico de drogas,1,Polícia Civil de Roraima
+2023,1400100,Boa Vista,Estelionato,4936,Polícia Civil de Roraima
+2023,1400100,Boa Vista,Feminicídio,4,Ministério da Justiça
+2023,1400100,Boa Vista,Homicídio doloso,65,Ministério da Justiça
+2023,1400100,Boa Vista,Lesão corporal seguida de morte,6,Ministério da Justiça
+2023,1400100,Boa Vista,Mortes por agressão (saúde),110,DATASUS/SIM
+2023,1400100,Boa Vista,Roubo seguido de morte (latrocínio),6,Ministério da Justiça
+2023,1400100,Boa Vista,Tentativa de feminicídio,20,Ministério da Justiça
+2023,1400100,Boa Vista,Tentativa de homicídio,140,Ministério da Justiça
+2023,1400100,Boa Vista,Tráfico de drogas,430,Polícia Civil de Roraima
+2023,1400159,Bonfim,Estelionato,33,Polícia Civil de Roraima
+2023,1400159,Bonfim,Homicídio doloso,4,Ministério da Justiça
+2023,1400159,Bonfim,Mortes por agressão (saúde),4,DATASUS/SIM
+2023,1400159,Bonfim,Tentativa de feminicídio,2,Ministério da Justiça
+2023,1400159,Bonfim,Tentativa de homicídio,1,Ministério da Justiça
+2023,1400159,Bonfim,Tráfico de drogas,2,Polícia Civil de Roraima
+2023,1400175,Cantá,Estelionato,54,Polícia Civil de Roraima
+2023,1400175,Cantá,Homicídio doloso,5,Ministério da Justiça
+2023,1400175,Cantá,Mortes por agressão (saúde),2,DATASUS/SIM
+2023,1400175,Cantá,Tentativa de homicídio,2,Ministério da Justiça
+2023,1400175,Cantá,Tráfico de drogas,10,Polícia Civil de Roraima
+2023,1400209,Caracaraí,Estelionato,112,Polícia Civil de Roraima
+2023,1400209,Caracaraí,Homicídio doloso,4,Ministério da Justiça
+2023,1400209,Caracaraí,Mortes por agressão (saúde),7,DATASUS/SIM
+2023,1400209,Caracaraí,Tentativa de feminicídio,1,Ministério da Justiça
+2023,1400209,Caracaraí,Tentativa de homicídio,10,Ministério da Justiça
+2023,1400209,Caracaraí,Tráfico de drogas,10,Polícia Civil de Roraima
+2023,1400233,Caroebe,Estelionato,21,Polícia Civil de Roraima
+2023,1400233,Caroebe,Mortes por agressão (saúde),2,DATASUS/SIM
+2023,1400233,Caroebe,Tentativa de homicídio,3,Ministério da Justiça
+2023,1400233,Caroebe,Tráfico de drogas,3,Polícia Civil de Roraima
+2023,,Cidade não informada,Homicídio doloso,7,Ministério da Justiça
+2023,1400282,Iracema,Estelionato,19,Polícia Civil de Roraima
+2023,1400282,Iracema,Homicídio doloso,5,Ministério da Justiça
+2023,1400282,Iracema,Mortes por agressão (saúde),4,DATASUS/SIM
+2023,1400282,Iracema,Tentativa de homicídio,4,Ministério da Justiça
+2023,1400282,Iracema,Tráfico de drogas,5,Polícia Civil de Roraima
+2023,1400308,Mucajaí,Estelionato,67,Polícia Civil de Roraima
+2023,1400308,Mucajaí,Homicídio doloso,14,Ministério da Justiça
+2023,1400308,Mucajaí,Mortes por agressão (saúde),17,DATASUS/SIM
+2023,1400308,Mucajaí,Tentativa de homicídio,5,Ministério da Justiça
+2023,1400308,Mucajaí,Tráfico de drogas,19,Polícia Civil de Roraima
+2023,1400407,Normandia,Estelionato,29,Polícia Civil de Roraima
+2023,1400407,Normandia,Homicídio doloso,2,Ministério da Justiça
+2023,1400407,Normandia,Mortes por agressão (saúde),1,DATASUS/SIM
+2023,1400407,Normandia,Tentativa de feminicídio,2,Ministério da Justiça
+2023,1400407,Normandia,Tentativa de homicídio,5,Ministério da Justiça
+2023,1400407,Normandia,Tráfico de drogas,5,Polícia Civil de Roraima
+2023,1400456,Pacaraima,Estelionato,73,Polícia Civil de Roraima
+2023,1400456,Pacaraima,Feminicídio,1,Ministério da Justiça
+2023,1400456,Pacaraima,Homicídio doloso,3,Ministério da Justiça
+2023,1400456,Pacaraima,Mortes por agressão (saúde),2,DATASUS/SIM
+2023,1400456,Pacaraima,Tentativa de homicídio,5,Ministério da Justiça
+2023,1400456,Pacaraima,Tráfico de drogas,6,Polícia Civil de Roraima
+2023,1400472,Rorainópolis,Estelionato,166,Polícia Civil de Roraima
+2023,1400472,Rorainópolis,Feminicídio,1,Ministério da Justiça
+2023,1400472,Rorainópolis,Homicídio doloso,4,Ministério da Justiça
+2023,1400472,Rorainópolis,Mortes por agressão (saúde),3,DATASUS/SIM
+2023,1400472,Rorainópolis,Tentativa de feminicídio,1,Ministério da Justiça
+2023,1400472,Rorainópolis,Tentativa de homicídio,18,Ministério da Justiça
+2023,1400472,Rorainópolis,Tráfico de drogas,24,Polícia Civil de Roraima
+2023,1400506,São João da Baliza,Estelionato,37,Polícia Civil de Roraima
+2023,1400506,São João da Baliza,Homicídio doloso,6,Ministério da Justiça
+2023,1400506,São João da Baliza,Lesão corporal seguida de morte,1,Ministério da Justiça
+2023,1400506,São João da Baliza,Mortes por agressão (saúde),1,DATASUS/SIM
+2023,1400506,São João da Baliza,Tentativa de homicídio,1,Ministério da Justiça
+2023,1400506,São João da Baliza,Tráfico de drogas,2,Polícia Civil de Roraima
+2023,1400605,São Luiz do Anauá,Estelionato,19,Polícia Civil de Roraima
+2023,1400605,São Luiz do Anauá,Homicídio doloso,1,Ministério da Justiça
+2023,1400605,São Luiz do Anauá,Mortes por agressão (saúde),2,DATASUS/SIM
+2023,1400605,São Luiz do Anauá,Tentativa de homicídio,4,Ministério da Justiça
+2023,1400605,São Luiz do Anauá,Tráfico de drogas,6,Polícia Civil de Roraima
+2023,1400704,Uiramutã,Estelionato,26,Polícia Civil de Roraima
+2023,1400704,Uiramutã,Homicídio doloso,1,Ministério da Justiça
+2023,1400704,Uiramutã,Mortes por agressão (saúde),3,DATASUS/SIM
+2023,1400704,Uiramutã,Tentativa de homicídio,2,Ministério da Justiça
+2023,1400704,Uiramutã,Tráfico de drogas,1,Polícia Civil de Roraima
+2024,1400050,Alto Alegre,Estelionato,89,Polícia Civil de Roraima
+2024,1400050,Alto Alegre,Feminicídio,1,Ministério da Justiça
+2024,1400050,Alto Alegre,Homicídio doloso,7,Ministério da Justiça
+2024,1400050,Alto Alegre,Mortes por agressão (saúde),27,DATASUS/SIM
+2024,1400050,Alto Alegre,Tentativa de feminicídio,2,Ministério da Justiça
+2024,1400050,Alto Alegre,Tentativa de homicídio,15,Ministério da Justiça
+2024,1400050,Alto Alegre,Tráfico de drogas,7,Polícia Civil de Roraima
+2024,1400027,Amajari,Estelionato,21,Polícia Civil de Roraima
+2024,1400027,Amajari,Homicídio doloso,3,Ministério da Justiça
+2024,1400027,Amajari,Mortes por agressão (saúde),1,DATASUS/SIM
+2024,1400027,Amajari,Tentativa de feminicídio,1,Ministério da Justiça
+2024,1400027,Amajari,Tentativa de homicídio,6,Ministério da Justiça
+2024,1400027,Amajari,Tráfico de drogas,2,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Estelionato,4987,Polícia Civil de Roraima
+2024,1400100,Boa Vista,Feminicídio,3,Ministério da Justiça
+2024,1400100,Boa Vista,Homicídio doloso,59,Ministério da Justiça
+2024,1400100,Boa Vista,Lesão corporal seguida de morte,3,Ministério da Justiça
+2024,1400100,Boa Vista,Mortes por agressão (saúde),73,DATASUS/SIM
+2024,1400100,Boa Vista,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2024,1400100,Boa Vista,Tentativa de feminicídio,15,Ministério da Justiça
+2024,1400100,Boa Vista,Tentativa de homicídio,122,Ministério da Justiça
+2024,1400100,Boa Vista,Tráfico de drogas,342,Polícia Civil de Roraima
+2024,1400159,Bonfim,Estelionato,43,Polícia Civil de Roraima
+2024,1400159,Bonfim,Homicídio doloso,1,Ministério da Justiça
+2024,1400159,Bonfim,Mortes por agressão (saúde),4,DATASUS/SIM
+2024,1400159,Bonfim,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2024,1400159,Bonfim,Tentativa de feminicídio,1,Ministério da Justiça
+2024,1400159,Bonfim,Tentativa de homicídio,5,Ministério da Justiça
+2024,1400175,Cantá,Estelionato,90,Polícia Civil de Roraima
+2024,1400175,Cantá,Homicídio doloso,5,Ministério da Justiça
+2024,1400175,Cantá,Mortes por agressão (saúde),2,DATASUS/SIM
+2024,1400175,Cantá,Tentativa de feminicídio,3,Ministério da Justiça
+2024,1400175,Cantá,Tentativa de homicídio,12,Ministério da Justiça
+2024,1400175,Cantá,Tráfico de drogas,9,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Estelionato,66,Polícia Civil de Roraima
+2024,1400209,Caracaraí,Feminicídio,1,Ministério da Justiça
+2024,1400209,Caracaraí,Homicídio doloso,5,Ministério da Justiça
+2024,1400209,Caracaraí,Lesão corporal seguida de morte,1,Ministério da Justiça
+2024,1400209,Caracaraí,Mortes por agressão (saúde),24,DATASUS/SIM
+2024,1400209,Caracaraí,Tentativa de feminicídio,2,Ministério da Justiça
+2024,1400209,Caracaraí,Tentativa de homicídio,21,Ministério da Justiça
+2024,1400209,Caracaraí,Tráfico de drogas,7,Polícia Civil de Roraima
+2024,1400233,Caroebe,Estelionato,31,Polícia Civil de Roraima
+2024,1400233,Caroebe,Homicídio doloso,1,Ministério da Justiça
+2024,1400233,Caroebe,Mortes por agressão (saúde),1,DATASUS/SIM
+2024,1400233,Caroebe,Tentativa de homicídio,7,Ministério da Justiça
+2024,1400233,Caroebe,Tráfico de drogas,5,Polícia Civil de Roraima
+2024,,Cidade não informada,Homicídio doloso,2,Ministério da Justiça
+2024,,Cidade não informada,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2024,1400282,Iracema,Estelionato,30,Polícia Civil de Roraima
+2024,1400282,Iracema,Homicídio doloso,5,Ministério da Justiça
+2024,1400282,Iracema,Mortes por agressão (saúde),9,DATASUS/SIM
+2024,1400282,Iracema,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2024,1400282,Iracema,Tentativa de homicídio,8,Ministério da Justiça
+2024,1400282,Iracema,Tráfico de drogas,5,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Estelionato,82,Polícia Civil de Roraima
+2024,1400308,Mucajaí,Feminicídio,1,Ministério da Justiça
+2024,1400308,Mucajaí,Homicídio doloso,5,Ministério da Justiça
+2024,1400308,Mucajaí,Mortes por agressão (saúde),11,DATASUS/SIM
+2024,1400308,Mucajaí,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2024,1400308,Mucajaí,Tentativa de homicídio,7,Ministério da Justiça
+2024,1400308,Mucajaí,Tráfico de drogas,17,Polícia Civil de Roraima
+2024,1400407,Normandia,Estelionato,20,Polícia Civil de Roraima
+2024,1400407,Normandia,Homicídio doloso,2,Ministério da Justiça
+2024,1400407,Normandia,Mortes por agressão (saúde),2,DATASUS/SIM
+2024,1400407,Normandia,Tentativa de homicídio,4,Ministério da Justiça
+2024,1400407,Normandia,Tráfico de drogas,5,Polícia Civil de Roraima
+2024,1400456,Pacaraima,Estelionato,61,Polícia Civil de Roraima
+2024,1400456,Pacaraima,Homicídio doloso,1,Ministério da Justiça
+2024,1400456,Pacaraima,Tentativa de homicídio,5,Ministério da Justiça
+2024,1400456,Pacaraima,Tráfico de drogas,13,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Estelionato,191,Polícia Civil de Roraima
+2024,1400472,Rorainópolis,Feminicídio,1,Ministério da Justiça
+2024,1400472,Rorainópolis,Homicídio doloso,9,Ministério da Justiça
+2024,1400472,Rorainópolis,Mortes por agressão (saúde),10,DATASUS/SIM
+2024,1400472,Rorainópolis,Tentativa de feminicídio,2,Ministério da Justiça
+2024,1400472,Rorainópolis,Tentativa de homicídio,36,Ministério da Justiça
+2024,1400472,Rorainópolis,Tráfico de drogas,37,Polícia Civil de Roraima
+2024,1400506,São João da Baliza,Estelionato,51,Polícia Civil de Roraima
+2024,1400506,São João da Baliza,Homicídio doloso,4,Ministério da Justiça
+2024,1400506,São João da Baliza,Mortes por agressão (saúde),2,DATASUS/SIM
+2024,1400506,São João da Baliza,Tentativa de feminicídio,1,Ministério da Justiça
+2024,1400506,São João da Baliza,Tentativa de homicídio,10,Ministério da Justiça
+2024,1400506,São João da Baliza,Tráfico de drogas,4,Polícia Civil de Roraima
+2024,1400605,São Luiz do Anauá,Estelionato,28,Polícia Civil de Roraima
+2024,1400605,São Luiz do Anauá,Tentativa de homicídio,4,Ministério da Justiça
+2024,1400605,São Luiz do Anauá,Tráfico de drogas,4,Polícia Civil de Roraima
+2024,1400704,Uiramutã,Estelionato,9,Polícia Civil de Roraima
+2024,1400704,Uiramutã,Homicídio doloso,2,Ministério da Justiça
+2024,1400704,Uiramutã,Mortes por agressão (saúde),1,DATASUS/SIM
+2024,1400704,Uiramutã,Tentativa de homicídio,5,Ministério da Justiça
+2025,1400050,Alto Alegre,Estelionato,71,Polícia Civil de Roraima
+2025,1400050,Alto Alegre,Feminicídio,1,Ministério da Justiça
+2025,1400050,Alto Alegre,Homicídio doloso,5,Ministério da Justiça
+2025,1400050,Alto Alegre,Lesão corporal seguida de morte,1,Ministério da Justiça
+2025,1400050,Alto Alegre,Mortes por agressão (saúde),49,DATASUS/SIM
+2025,1400050,Alto Alegre,Tentativa de feminicídio,1,Ministério da Justiça
+2025,1400050,Alto Alegre,Tentativa de homicídio,6,Ministério da Justiça
+2025,1400050,Alto Alegre,Tráfico de drogas,9,Polícia Civil de Roraima
+2025,1400027,Amajari,Estelionato,23,Polícia Civil de Roraima
+2025,1400027,Amajari,Feminicídio,1,Ministério da Justiça
+2025,1400027,Amajari,Homicídio doloso,2,Ministério da Justiça
+2025,1400027,Amajari,Mortes por agressão (saúde),5,DATASUS/SIM
+2025,1400027,Amajari,Tentativa de homicídio,1,Ministério da Justiça
+2025,1400027,Amajari,Tráfico de drogas,3,Polícia Civil de Roraima
+2025,1400100,Boa Vista,Estelionato,4741,Polícia Civil de Roraima
+2025,1400100,Boa Vista,Feminicídio,3,Ministério da Justiça
+2025,1400100,Boa Vista,Homicídio doloso,88,Ministério da Justiça
+2025,1400100,Boa Vista,Lesão corporal seguida de morte,6,Ministério da Justiça
+2025,1400100,Boa Vista,Mortes por agressão (saúde),98,DATASUS/SIM
+2025,1400100,Boa Vista,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2025,1400100,Boa Vista,Tentativa de feminicídio,17,Ministério da Justiça
+2025,1400100,Boa Vista,Tentativa de homicídio,165,Ministério da Justiça
+2025,1400100,Boa Vista,Tráfico de drogas,341,Polícia Civil de Roraima
+2025,1400159,Bonfim,Estelionato,47,Polícia Civil de Roraima
+2025,1400159,Bonfim,Homicídio doloso,1,Ministério da Justiça
+2025,1400159,Bonfim,Mortes por agressão (saúde),1,DATASUS/SIM
+2025,1400159,Bonfim,Tentativa de homicídio,8,Ministério da Justiça
+2025,1400159,Bonfim,Tráfico de drogas,4,Polícia Civil de Roraima
+2025,1400175,Cantá,Estelionato,72,Polícia Civil de Roraima
+2025,1400175,Cantá,Homicídio doloso,4,Ministério da Justiça
+2025,1400175,Cantá,Mortes por agressão (saúde),4,DATASUS/SIM
+2025,1400175,Cantá,Tentativa de homicídio,2,Ministério da Justiça
+2025,1400175,Cantá,Tráfico de drogas,10,Polícia Civil de Roraima
+2025,1400209,Caracaraí,Estelionato,109,Polícia Civil de Roraima
+2025,1400209,Caracaraí,Lesão corporal seguida de morte,1,Ministério da Justiça
+2025,1400209,Caracaraí,Mortes por agressão (saúde),17,DATASUS/SIM
+2025,1400209,Caracaraí,Tentativa de feminicídio,2,Ministério da Justiça
+2025,1400209,Caracaraí,Tentativa de homicídio,8,Ministério da Justiça
+2025,1400209,Caracaraí,Tráfico de drogas,23,Polícia Civil de Roraima
+2025,1400233,Caroebe,Estelionato,38,Polícia Civil de Roraima
+2025,1400233,Caroebe,Homicídio doloso,2,Ministério da Justiça
+2025,1400233,Caroebe,Mortes por agressão (saúde),2,DATASUS/SIM
+2025,1400233,Caroebe,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2025,1400233,Caroebe,Tentativa de feminicídio,1,Ministério da Justiça
+2025,1400233,Caroebe,Tentativa de homicídio,6,Ministério da Justiça
+2025,1400233,Caroebe,Tráfico de drogas,7,Polícia Civil de Roraima
+2025,,Cidade não informada,Homicídio doloso,3,Ministério da Justiça
+2025,1400282,Iracema,Estelionato,23,Polícia Civil de Roraima
+2025,1400282,Iracema,Homicídio doloso,4,Ministério da Justiça
+2025,1400282,Iracema,Mortes por agressão (saúde),15,DATASUS/SIM
+2025,1400282,Iracema,Tentativa de feminicídio,1,Ministério da Justiça
+2025,1400282,Iracema,Tentativa de homicídio,3,Ministério da Justiça
+2025,1400282,Iracema,Tráfico de drogas,3,Polícia Civil de Roraima
+2025,1400308,Mucajaí,Estelionato,71,Polícia Civil de Roraima
+2025,1400308,Mucajaí,Homicídio doloso,7,Ministério da Justiça
+2025,1400308,Mucajaí,Mortes por agressão (saúde),12,DATASUS/SIM
+2025,1400308,Mucajaí,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2025,1400308,Mucajaí,Tentativa de feminicídio,2,Ministério da Justiça
+2025,1400308,Mucajaí,Tentativa de homicídio,14,Ministério da Justiça
+2025,1400308,Mucajaí,Tráfico de drogas,11,Polícia Civil de Roraima
+2025,1400407,Normandia,Estelionato,20,Polícia Civil de Roraima
+2025,1400407,Normandia,Homicídio doloso,2,Ministério da Justiça
+2025,1400407,Normandia,Mortes por agressão (saúde),1,DATASUS/SIM
+2025,1400407,Normandia,Tentativa de feminicídio,1,Ministério da Justiça
+2025,1400407,Normandia,Tentativa de homicídio,5,Ministério da Justiça
+2025,1400407,Normandia,Tráfico de drogas,6,Polícia Civil de Roraima
+2025,1400456,Pacaraima,Estelionato,72,Polícia Civil de Roraima
+2025,1400456,Pacaraima,Homicídio doloso,1,Ministério da Justiça
+2025,1400456,Pacaraima,Tentativa de homicídio,7,Ministério da Justiça
+2025,1400456,Pacaraima,Tráfico de drogas,7,Polícia Civil de Roraima
+2025,1400472,Rorainópolis,Estelionato,206,Polícia Civil de Roraima
+2025,1400472,Rorainópolis,Feminicídio,1,Ministério da Justiça
+2025,1400472,Rorainópolis,Homicídio doloso,6,Ministério da Justiça
+2025,1400472,Rorainópolis,Mortes por agressão (saúde),11,DATASUS/SIM
+2025,1400472,Rorainópolis,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2025,1400472,Rorainópolis,Tentativa de feminicídio,6,Ministério da Justiça
+2025,1400472,Rorainópolis,Tentativa de homicídio,21,Ministério da Justiça
+2025,1400472,Rorainópolis,Tráfico de drogas,46,Polícia Civil de Roraima
+2025,1400506,São João da Baliza,Estelionato,35,Polícia Civil de Roraima
+2025,1400506,São João da Baliza,Homicídio doloso,1,Ministério da Justiça
+2025,1400506,São João da Baliza,Mortes por agressão (saúde),1,DATASUS/SIM
+2025,1400506,São João da Baliza,Tentativa de feminicídio,1,Ministério da Justiça
+2025,1400506,São João da Baliza,Tentativa de homicídio,3,Ministério da Justiça
+2025,1400506,São João da Baliza,Tráfico de drogas,9,Polícia Civil de Roraima
+2025,1400605,São Luiz do Anauá,Estelionato,26,Polícia Civil de Roraima
+2025,1400605,São Luiz do Anauá,Homicídio doloso,1,Ministério da Justiça
+2025,1400605,São Luiz do Anauá,Tentativa de feminicídio,3,Ministério da Justiça
+2025,1400605,São Luiz do Anauá,Tráfico de drogas,9,Polícia Civil de Roraima
+2025,1400704,Uiramutã,Estelionato,14,Polícia Civil de Roraima
+2025,1400704,Uiramutã,Tentativa de homicídio,3,Ministério da Justiça
+2026,1400050,Alto Alegre,Homicídio doloso,4,Ministério da Justiça
+2026,1400050,Alto Alegre,Tentativa de feminicídio,3,Ministério da Justiça
+2026,1400050,Alto Alegre,Tentativa de homicídio,12,Ministério da Justiça
+2026,1400027,Amajari,Homicídio doloso,1,Ministério da Justiça
+2026,1400027,Amajari,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2026,1400027,Amajari,Tentativa de homicídio,2,Ministério da Justiça
+2026,1400100,Boa Vista,Feminicídio,2,Ministério da Justiça
+2026,1400100,Boa Vista,Homicídio doloso,65,Ministério da Justiça
+2026,1400100,Boa Vista,Lesão corporal seguida de morte,6,Ministério da Justiça
+2026,1400100,Boa Vista,Roubo seguido de morte (latrocínio),9,Ministério da Justiça
+2026,1400100,Boa Vista,Tentativa de feminicídio,18,Ministério da Justiça
+2026,1400100,Boa Vista,Tentativa de homicídio,160,Ministério da Justiça
+2026,1400159,Bonfim,Feminicídio,1,Ministério da Justiça
+2026,1400159,Bonfim,Homicídio doloso,1,Ministério da Justiça
+2026,1400159,Bonfim,Lesão corporal seguida de morte,1,Ministério da Justiça
+2026,1400159,Bonfim,Tentativa de feminicídio,3,Ministério da Justiça
+2026,1400159,Bonfim,Tentativa de homicídio,8,Ministério da Justiça
+2026,1400175,Cantá,Homicídio doloso,6,Ministério da Justiça
+2026,1400175,Cantá,Tentativa de feminicídio,1,Ministério da Justiça
+2026,1400175,Cantá,Tentativa de homicídio,9,Ministério da Justiça
+2026,1400209,Caracaraí,Homicídio doloso,8,Ministério da Justiça
+2026,1400209,Caracaraí,Lesão corporal seguida de morte,2,Ministério da Justiça
+2026,1400209,Caracaraí,Tentativa de feminicídio,3,Ministério da Justiça
+2026,1400209,Caracaraí,Tentativa de homicídio,9,Ministério da Justiça
+2026,1400233,Caroebe,Homicídio doloso,1,Ministério da Justiça
+2026,1400233,Caroebe,Tentativa de homicídio,8,Ministério da Justiça
+2026,,Cidade não informada,Homicídio doloso,2,Ministério da Justiça
+2026,,Cidade não informada,Tentativa de homicídio,1,Ministério da Justiça
+2026,1400282,Iracema,Homicídio doloso,2,Ministério da Justiça
+2026,1400282,Iracema,Tentativa de feminicídio,2,Ministério da Justiça
+2026,1400282,Iracema,Tentativa de homicídio,3,Ministério da Justiça
+2026,1400308,Mucajaí,Homicídio doloso,3,Ministério da Justiça
+2026,1400308,Mucajaí,Tentativa de homicídio,12,Ministério da Justiça
+2026,1400407,Normandia,Feminicídio,1,Ministério da Justiça
+2026,1400407,Normandia,Homicídio doloso,1,Ministério da Justiça
+2026,1400407,Normandia,Tentativa de homicídio,2,Ministério da Justiça
+2026,1400456,Pacaraima,Homicídio doloso,2,Ministério da Justiça
+2026,1400472,Rorainópolis,Homicídio doloso,3,Ministério da Justiça
+2026,1400472,Rorainópolis,Tentativa de feminicídio,2,Ministério da Justiça
+2026,1400472,Rorainópolis,Tentativa de homicídio,29,Ministério da Justiça
+2026,1400506,São João da Baliza,Feminicídio,1,Ministério da Justiça
+2026,1400506,São João da Baliza,Homicídio doloso,3,Ministério da Justiça
+2026,1400506,São João da Baliza,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2026,1400506,São João da Baliza,Tentativa de homicídio,2,Ministério da Justiça
+2026,1400605,São Luiz do Anauá,Homicídio doloso,1,Ministério da Justiça
+2026,1400704,Uiramutã,Homicídio doloso,1,Ministério da Justiça
+2026,1400704,Uiramutã,Tentativa de homicídio,3,Ministério da Justiça

@@ -1,0 +1,1848 @@
+ano,codigo,area,bairro,crime,total,fonte
+2026,3200102,Afonso Cláudio,Alto Graminha,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200102,Afonso Cláudio,Alto Guandu,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200102,Afonso Cláudio,Alto Rio Do Peixe,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200102,Afonso Cláudio,Centro,Violência doméstica contra a mulher,33,SESP-ES
+2026,3200102,Afonso Cláudio,Empossado,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200102,Afonso Cláudio,Fazenda Guandu,Violência doméstica contra a mulher,5,SESP-ES
+2026,3200102,Afonso Cláudio,Grama,Violência doméstica contra a mulher,11,SESP-ES
+2026,3200102,Afonso Cláudio,Ibicaba,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200102,Afonso Cláudio,Joao Duarte Manso,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200102,Afonso Cláudio,Joao Valim,Violência doméstica contra a mulher,7,SESP-ES
+2026,3200102,Afonso Cláudio,Jose Valim,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200102,Afonso Cláudio,Leni Alves De Lima,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200102,Afonso Cláudio,Maria Valim,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200102,Afonso Cláudio,Piracema,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200102,Afonso Cláudio,Pontoes,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200102,Afonso Cláudio,Ribeirao Do Costa,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200102,Afonso Cláudio,Santa Luzia,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200102,Afonso Cláudio,Sao Domingos De Bicaba,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200102,Afonso Cláudio,Sao Francisco,Violência doméstica contra a mulher,7,SESP-ES
+2026,3200102,Afonso Cláudio,Sao Luiz Da Boa Sorte,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200102,Afonso Cláudio,Sao Pedro,Violência doméstica contra a mulher,4,SESP-ES
+2026,3200102,Afonso Cláudio,Sao Tarcisio,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200102,Afonso Cláudio,Sao Vicente,Violência doméstica contra a mulher,19,SESP-ES
+2026,3200102,Afonso Cláudio,Serra Pelada,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200102,Afonso Cláudio,Tres Pontoes,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200102,Afonso Cláudio,Vila Nova,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200102,Afonso Cláudio,Zona Rural,Violência doméstica contra a mulher,5,SESP-ES
+2026,3200201,Alegre,Agua Limpa,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200201,Alegre,Antonio Lemos Junior,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200201,Alegre,Anutiba,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200201,Alegre,Cachoeira Da Fumaca,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200201,Alegre,Cafe,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200201,Alegre,Campo Aviacao,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200201,Alegre,Celina,Violência doméstica contra a mulher,7,SESP-ES
+2026,3200201,Alegre,Centro,Violência doméstica contra a mulher,52,SESP-ES
+2026,3200201,Alegre,Charqueada,Violência doméstica contra a mulher,7,SESP-ES
+2026,3200201,Alegre,Clerio Moulim,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200201,Alegre,Colina,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200201,Alegre,Conceicao,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200201,Alegre,Guararema,Violência doméstica contra a mulher,8,SESP-ES
+2026,3200201,Alegre,Lagoa Seca,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200201,Alegre,Monte Cristo,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200201,Alegre,Nova Alegre,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200201,Alegre,Pavuna,Violência doméstica contra a mulher,4,SESP-ES
+2026,3200201,Alegre,Prainha,Violência doméstica contra a mulher,4,SESP-ES
+2026,3200201,Alegre,Rive,Violência doméstica contra a mulher,4,SESP-ES
+2026,3200201,Alegre,Roseira,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200201,Alegre,Sao Bartolomeu,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200201,Alegre,Tres De Maio,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200201,Alegre,Triangulo,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200201,Alegre,Vila Alta,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200201,Alegre,Vila Do Sul,Violência doméstica contra a mulher,27,SESP-ES
+2026,3200201,Alegre,Zona Rural,Violência doméstica contra a mulher,4,SESP-ES
+2026,3200300,Alfredo Chaves,Araponga,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200300,Alfredo Chaves,Cachoeira Alta,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200300,Alfredo Chaves,Centro,Violência doméstica contra a mulher,12,SESP-ES
+2026,3200300,Alfredo Chaves,Ibitirui,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200300,Alfredo Chaves,Imigrante,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200300,Alfredo Chaves,Macrina,Violência doméstica contra a mulher,4,SESP-ES
+2026,3200300,Alfredo Chaves,Matilde,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200300,Alfredo Chaves,Ouro Branco,Violência doméstica contra a mulher,6,SESP-ES
+2026,3200300,Alfredo Chaves,Parque Residencial Alfredo Chaves,Violência doméstica contra a mulher,4,SESP-ES
+2026,3200300,Alfredo Chaves,Sagrada Familia,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200300,Alfredo Chaves,Sao Marcos,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200300,Alfredo Chaves,Siribeira,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200300,Alfredo Chaves,Urania,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200300,Alfredo Chaves,Zona Rural,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200359,Alto Rio Novo,Alto Rio Novo,Violência doméstica contra a mulher,16,SESP-ES
+2026,3200359,Alto Rio Novo,Beija Flor,Violência doméstica contra a mulher,4,SESP-ES
+2026,3200359,Alto Rio Novo,Cabeceira Sao Lourenco,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200359,Alto Rio Novo,Chacara Sao Joao,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200359,Alto Rio Novo,Corrego Paraiso,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200359,Alto Rio Novo,Monte Carmelo,Violência doméstica contra a mulher,5,SESP-ES
+2026,3200359,Alto Rio Novo,Palmerino,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200359,Alto Rio Novo,Santa Barbara Ii,Violência doméstica contra a mulher,9,SESP-ES
+2026,3200359,Alto Rio Novo,Zona Rural,Violência doméstica contra a mulher,11,SESP-ES
+2026,3200409,Anchieta,Alvorada,Violência doméstica contra a mulher,10,SESP-ES
+2026,3200409,Anchieta,Anchieta,Violência doméstica contra a mulher,5,SESP-ES
+2026,3200409,Anchieta,Bairro Dos Castelhanos,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200409,Anchieta,Boa Vista,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200409,Anchieta,Cantagalo,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200409,Anchieta,Centro,Violência doméstica contra a mulher,22,SESP-ES
+2026,3200409,Anchieta,Dois Irmaos,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200409,Anchieta,Dois Irmaos Do Corindiba,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200409,Anchieta,Emboacica Ou Saci,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200409,Anchieta,Goembe,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200409,Anchieta,Inhauma,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200409,Anchieta,Iriri,Violência doméstica contra a mulher,17,SESP-ES
+2026,3200409,Anchieta,Itajubaia,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200409,Anchieta,Jabaquara,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200409,Anchieta,Jaqueira,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200409,Anchieta,Joao Xxiii,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200409,Anchieta,Justica,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200409,Anchieta,Justica Ii,Violência doméstica contra a mulher,8,SESP-ES
+2026,3200409,Anchieta,Maimba,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200409,Anchieta,Oliveira,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200409,Anchieta,Ponta Dos Castelhanos,Violência doméstica contra a mulher,6,SESP-ES
+2026,3200409,Anchieta,Portal De Anchieta,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200409,Anchieta,Praia De Guanabara,Violência doméstica contra a mulher,11,SESP-ES
+2026,3200409,Anchieta,Praia De Parati,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200409,Anchieta,Praia De Ubu,Violência doméstica contra a mulher,8,SESP-ES
+2026,3200409,Anchieta,Praia Do Coqueiro,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200409,Anchieta,Praia Dos Castelhanos,Violência doméstica contra a mulher,5,SESP-ES
+2026,3200409,Anchieta,Prata,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200409,Anchieta,Recanto Do Sol,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200409,Anchieta,Samarco,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200409,Anchieta,Subaia,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200409,Anchieta,Vila Residencial Anchieta,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200409,Anchieta,Zona Rural,Violência doméstica contra a mulher,6,SESP-ES
+2026,3200508,Apiacá,Batatal,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200508,Apiacá,Boa Vista,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200508,Apiacá,Centro,Violência doméstica contra a mulher,20,SESP-ES
+2026,3200508,Apiacá,Francisco Jorge Da Silva,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200508,Apiacá,Jose Henriques,Violência doméstica contra a mulher,7,SESP-ES
+2026,3200508,Apiacá,Santa Fe,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200508,Apiacá,Zona Rural,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200607,Aracruz,Aldeia,Violência doméstica contra a mulher,13,SESP-ES
+2026,3200607,Aracruz,Aldeia Boa Esperanca,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200607,Aracruz,Barra Do Riacho,Violência doméstica contra a mulher,47,SESP-ES
+2026,3200607,Aracruz,Barra Do Sahy,Violência doméstica contra a mulher,9,SESP-ES
+2026,3200607,Aracruz,Bela Vista,Violência doméstica contra a mulher,39,SESP-ES
+2026,3200607,Aracruz,Caieira Velha,Violência doméstica contra a mulher,17,SESP-ES
+2026,3200607,Aracruz,Centro,Violência doméstica contra a mulher,22,SESP-ES
+2026,3200607,Aracruz,Centro Empresarial,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200607,Aracruz,Cohab,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200607,Aracruz,Cohab Ii,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200607,Aracruz,Coqueiral,Violência doméstica contra a mulher,20,SESP-ES
+2026,3200607,Aracruz,Corrego Do Indio,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200607,Aracruz,Cupido,Violência doméstica contra a mulher,11,SESP-ES
+2026,3200607,Aracruz,Decarli,Violência doméstica contra a mulher,14,SESP-ES
+2026,3200607,Aracruz,Fatima,Violência doméstica contra a mulher,25,SESP-ES
+2026,3200607,Aracruz,Guanabara,Violência doméstica contra a mulher,16,SESP-ES
+2026,3200607,Aracruz,Guarana,Violência doméstica contra a mulher,41,SESP-ES
+2026,3200607,Aracruz,Guaxindiba,Violência doméstica contra a mulher,8,SESP-ES
+2026,3200607,Aracruz,Iraja,Violência doméstica contra a mulher,18,SESP-ES
+2026,3200607,Aracruz,Itaparica,Violência doméstica contra a mulher,7,SESP-ES
+2026,3200607,Aracruz,Itaputera,Violência doméstica contra a mulher,12,SESP-ES
+2026,3200607,Aracruz,Jacupemba,Violência doméstica contra a mulher,34,SESP-ES
+2026,3200607,Aracruz,Jequitiba,Violência doméstica contra a mulher,8,SESP-ES
+2026,3200607,Aracruz,Limao,Violência doméstica contra a mulher,5,SESP-ES
+2026,3200607,Aracruz,Mar Azul,Violência doméstica contra a mulher,6,SESP-ES
+2026,3200607,Aracruz,Moroba,Violência doméstica contra a mulher,14,SESP-ES
+2026,3200607,Aracruz,Mucurata,Violência doméstica contra a mulher,4,SESP-ES
+2026,3200607,Aracruz,Nova Conquista,Violência doméstica contra a mulher,13,SESP-ES
+2026,3200607,Aracruz,Novo Jequitiba,Violência doméstica contra a mulher,6,SESP-ES
+2026,3200607,Aracruz,Pelados,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200607,Aracruz,Planalto,Violência doméstica contra a mulher,14,SESP-ES
+2026,3200607,Aracruz,Polivalente,Violência doméstica contra a mulher,9,SESP-ES
+2026,3200607,Aracruz,Praia Dos Padres,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200607,Aracruz,Praia Formosa,Violência doméstica contra a mulher,9,SESP-ES
+2026,3200607,Aracruz,Praia Saue,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200607,Aracruz,Primavera,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200607,Aracruz,Recanto Feliz,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200607,Aracruz,Santa Cruz,Violência doméstica contra a mulher,21,SESP-ES
+2026,3200607,Aracruz,Santa Luzia,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200607,Aracruz,Santa Rosa,Violência doméstica contra a mulher,9,SESP-ES
+2026,3200607,Aracruz,Sao Camilo,Violência doméstica contra a mulher,7,SESP-ES
+2026,3200607,Aracruz,Sao Clemente,Violência doméstica contra a mulher,29,SESP-ES
+2026,3200607,Aracruz,Sao Francisco,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200607,Aracruz,Sao Jose,Violência doméstica contra a mulher,7,SESP-ES
+2026,3200607,Aracruz,Sao Marcos,Violência doméstica contra a mulher,22,SESP-ES
+2026,3200607,Aracruz,Sao Pedro,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200607,Aracruz,Sauacu,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200607,Aracruz,Saue,Violência doméstica contra a mulher,5,SESP-ES
+2026,3200607,Aracruz,Segato,Violência doméstica contra a mulher,10,SESP-ES
+2026,3200607,Aracruz,Vila Do Riacho,Violência doméstica contra a mulher,37,SESP-ES
+2026,3200607,Aracruz,Vila Guarana,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200607,Aracruz,Vila Nova,Violência doméstica contra a mulher,28,SESP-ES
+2026,3200607,Aracruz,Vila Rica,Violência doméstica contra a mulher,23,SESP-ES
+2026,3200607,Aracruz,Zona Rural,Violência doméstica contra a mulher,7,SESP-ES
+2026,3200706,Atílio Vivácqua,Alto Niteroi,Violência doméstica contra a mulher,7,SESP-ES
+2026,3200706,Atílio Vivácqua,Centro,Violência doméstica contra a mulher,8,SESP-ES
+2026,3200706,Atílio Vivácqua,Corrego Da Fama,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200706,Atílio Vivácqua,Deserto Feliz,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200706,Atílio Vivácqua,Milagres,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200706,Atílio Vivácqua,Niteroi,Violência doméstica contra a mulher,8,SESP-ES
+2026,3200706,Atílio Vivácqua,Praca Do Oriente,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200706,Atílio Vivácqua,Saibreira,Violência doméstica contra a mulher,6,SESP-ES
+2026,3200706,Atílio Vivácqua,Sao Pedro,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200706,Atílio Vivácqua,Vendinha,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200706,Atílio Vivácqua,Zona Rural,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200805,Baixo Guandu,Alto Guandu,Violência doméstica contra a mulher,7,SESP-ES
+2026,3200805,Baixo Guandu,Alto Mutum Preto,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200805,Baixo Guandu,Centro,Violência doméstica contra a mulher,16,SESP-ES
+2026,3200805,Baixo Guandu,Corrego Queixadao,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200805,Baixo Guandu,Corrego Queixadinha,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200805,Baixo Guandu,Ibituba,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200805,Baixo Guandu,Mascarenhas,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200805,Baixo Guandu,Maua,Violência doméstica contra a mulher,10,SESP-ES
+2026,3200805,Baixo Guandu,Mutum Claro,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200805,Baixo Guandu,Rosario I,Violência doméstica contra a mulher,7,SESP-ES
+2026,3200805,Baixo Guandu,Rosario Ii,Violência doméstica contra a mulher,11,SESP-ES
+2026,3200805,Baixo Guandu,Santa Monica,Violência doméstica contra a mulher,10,SESP-ES
+2026,3200805,Baixo Guandu,Sao Jose,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200805,Baixo Guandu,Sao Pedro,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200805,Baixo Guandu,Sao Vicente,Violência doméstica contra a mulher,4,SESP-ES
+2026,3200805,Baixo Guandu,Sapucaia,Violência doméstica contra a mulher,19,SESP-ES
+2026,3200805,Baixo Guandu,Valparaiso,Violência doméstica contra a mulher,7,SESP-ES
+2026,3200805,Baixo Guandu,Vila Kennedy,Violência doméstica contra a mulher,5,SESP-ES
+2026,3200805,Baixo Guandu,Vila Nova Do Bananal,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200805,Baixo Guandu,Zona Rural,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200904,Barra de São Francisco,Bairro Alvorada,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200904,Barra de São Francisco,Bairro Bambe,Violência doméstica contra a mulher,7,SESP-ES
+2026,3200904,Barra de São Francisco,Bairro Campo Novo,Violência doméstica contra a mulher,12,SESP-ES
+2026,3200904,Barra de São Francisco,Bairro Colina,Violência doméstica contra a mulher,26,SESP-ES
+2026,3200904,Barra de São Francisco,Bairro Cruzeiro,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200904,Barra de São Francisco,Bairro Irmaos Fernandes,Violência doméstica contra a mulher,17,SESP-ES
+2026,3200904,Barra de São Francisco,Bairro Nova Barra,Violência doméstica contra a mulher,11,SESP-ES
+2026,3200904,Barra de São Francisco,Bairro Vila Landinha,Violência doméstica contra a mulher,15,SESP-ES
+2026,3200904,Barra de São Francisco,Bairro Vila Luciene,Violência doméstica contra a mulher,9,SESP-ES
+2026,3200904,Barra de São Francisco,Bairro Vila Vicente,Violência doméstica contra a mulher,7,SESP-ES
+2026,3200904,Barra de São Francisco,Centro,Violência doméstica contra a mulher,35,SESP-ES
+2026,3200904,Barra de São Francisco,Corrego Aventureiro,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200904,Barra de São Francisco,Corrego Da Penha,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200904,Barra de São Francisco,Corrego Do Ouro,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200904,Barra de São Francisco,Corrego Itaunas,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200904,Barra de São Francisco,Estrela,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200904,Barra de São Francisco,Fervedouro,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200904,Barra de São Francisco,Itaperuna,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200904,Barra de São Francisco,Miracema,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200904,Barra de São Francisco,Monte Senir,Violência doméstica contra a mulher,4,SESP-ES
+2026,3200904,Barra de São Francisco,Monte Sinai,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200904,Barra de São Francisco,Morro Da Colina,Violência doméstica contra a mulher,5,SESP-ES
+2026,3200904,Barra de São Francisco,Panorama,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200904,Barra de São Francisco,Paulista,Violência doméstica contra a mulher,12,SESP-ES
+2026,3200904,Barra de São Francisco,Paulistinha,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200904,Barra de São Francisco,Santo Antonio,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200904,Barra de São Francisco,Valao Fundo,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200904,Barra de São Francisco,Vargem Alegre,Violência doméstica contra a mulher,4,SESP-ES
+2026,3200904,Barra de São Francisco,Vila Santa Izabel,Violência doméstica contra a mulher,5,SESP-ES
+2026,3200904,Barra de São Francisco,Zona Rural,Violência doméstica contra a mulher,14,SESP-ES
+2026,3201001,Boa Esperança,Alvorada,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201001,Boa Esperança,Bela Vista,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201001,Boa Esperança,Boa Mira,Violência doméstica contra a mulher,6,SESP-ES
+2026,3201001,Boa Esperança,Boa Vista,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201001,Boa Esperança,Centro,Violência doméstica contra a mulher,26,SESP-ES
+2026,3201001,Boa Esperança,Joao Alves,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201001,Boa Esperança,Nova Cidade,Violência doméstica contra a mulher,6,SESP-ES
+2026,3201001,Boa Esperança,Santo Antonio Do Pouso Alegre,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201001,Boa Esperança,Sao Jose Do Sobradinho,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201001,Boa Esperança,Vila Fernandes,Violência doméstica contra a mulher,6,SESP-ES
+2026,3201001,Boa Esperança,Vila Tavares,Violência doméstica contra a mulher,5,SESP-ES
+2026,3201001,Boa Esperança,Zona Rural,Violência doméstica contra a mulher,6,SESP-ES
+2026,3201100,Bom Jesus do Norte,Belvedere,Violência doméstica contra a mulher,5,SESP-ES
+2026,3201100,Bom Jesus do Norte,Centro,Violência doméstica contra a mulher,13,SESP-ES
+2026,3201100,Bom Jesus do Norte,Loteamento Grande Vitoria,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201100,Bom Jesus do Norte,Loteamento Silvana,Violência doméstica contra a mulher,18,SESP-ES
+2026,3201100,Bom Jesus do Norte,Macario Parte Baixa,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201100,Bom Jesus do Norte,Morro Do Macario,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201100,Bom Jesus do Norte,Sao Joao,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201100,Bom Jesus do Norte,Sao Sebastiao,Violência doméstica contra a mulher,10,SESP-ES
+2026,3201100,Bom Jesus do Norte,Vista Alegre,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201100,Bom Jesus do Norte,Zona Rural,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201159,Brejetuba,Bairro Nobre,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201159,Brejetuba,Brejaubinha,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201159,Brejetuba,Cedro,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201159,Brejetuba,Centro,Violência doméstica contra a mulher,11,SESP-ES
+2026,3201159,Brejetuba,Corrego Grande,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201159,Brejetuba,Jacutinga,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201159,Brejetuba,Marape,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201159,Brejetuba,Sao Domingos Grande,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201159,Brejetuba,Sao Domingos Pequeno,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201159,Brejetuba,Sao Jorge,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201159,Brejetuba,Sertaozinho,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201159,Brejetuba,Zona Rural,Violência doméstica contra a mulher,7,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Abelardo Machado,Violência doméstica contra a mulher,10,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Aeroporto,Violência doméstica contra a mulher,41,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Agostinho Simonato,Violência doméstica contra a mulher,27,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Alto Amarelo,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Alto Gironda,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Alto Independencia,Violência doméstica contra a mulher,10,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Alto Monte Cristo,Violência doméstica contra a mulher,13,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Alto Novo Parque,Violência doméstica contra a mulher,9,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Alto Uniao,Violência doméstica contra a mulher,14,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Alvaro Tavares,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Amaral,Violência doméstica contra a mulher,18,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Amarelo,Violência doméstica contra a mulher,10,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Aquidaban,Violência doméstica contra a mulher,35,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Baiminas,Violência doméstica contra a mulher,9,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Basileia,Violência doméstica contra a mulher,10,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Bela Vista,Violência doméstica contra a mulher,16,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Bnh,Violência doméstica contra a mulher,17,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Boa Esperanca,Violência doméstica contra a mulher,8,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Boa Vista,Violência doméstica contra a mulher,18,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Bom Jardim,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Bom Pastor,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Burarama,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Caicara,Violência doméstica contra a mulher,8,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Campo Da Leopoldina,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Central Parque,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Centro,Violência doméstica contra a mulher,44,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Conduru,Violência doméstica contra a mulher,10,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Coramara,Violência doméstica contra a mulher,35,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Coronel Borges,Violência doméstica contra a mulher,16,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Corrego Do Bras,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Corrego Dos Monos,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Coutinho,Violência doméstica contra a mulher,7,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Doutor Gilberto Machado,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Doutor Gilson Carone,Violência doméstica contra a mulher,42,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Fe E Raca,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Ferroviarios,Violência doméstica contra a mulher,10,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Gilberto Machado,Violência doméstica contra a mulher,9,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Gruta De Baixo,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Guandu,Violência doméstica contra a mulher,27,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Ibc,Violência doméstica contra a mulher,16,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Ibitiquara,Violência doméstica contra a mulher,6,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Ilha Da Luz,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Independencia,Violência doméstica contra a mulher,27,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Independencia I,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Itaoca,Violência doméstica contra a mulher,10,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Jardim America,Violência doméstica contra a mulher,8,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Jardim Itapemirim,Violência doméstica contra a mulher,16,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Lameirao,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Marbrasa,Violência doméstica contra a mulher,23,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Maria Ortiz,Violência doméstica contra a mulher,8,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Monte Alegre,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Monte Belo,Violência doméstica contra a mulher,8,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Monte Cristal,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Monte Cristo,Violência doméstica contra a mulher,13,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Monte Libano,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Morro Grande,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Nossa Senhora Aparecida,Violência doméstica contra a mulher,20,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Nossa Senhora Da Gloria,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Nossa Senhora Da Penha,Violência doméstica contra a mulher,8,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Nossa Senhora De Fatima,Violência doméstica contra a mulher,9,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Nova Brasilia,Violência doméstica contra a mulher,9,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Novo Parque,Violência doméstica contra a mulher,43,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Otton Marins,Violência doméstica contra a mulher,9,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Pacotuba,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Paraiso,Violência doméstica contra a mulher,8,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Parque Das Laranjeiras,Violência doméstica contra a mulher,8,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Recanto,Violência doméstica contra a mulher,18,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Rubem Braga,Violência doméstica contra a mulher,17,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Rui Pinto Bandeira,Violência doméstica contra a mulher,11,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Safra,Violência doméstica contra a mulher,6,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Santa Cecilia,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Santa Fe De Cima,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Santa Helena,Violência doméstica contra a mulher,8,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Santa Rosa,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Santo Antonio,Violência doméstica contra a mulher,11,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Sao Francisco De Assis,Violência doméstica contra a mulher,14,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Sao Geraldo,Violência doméstica contra a mulher,10,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Sao Joaquim,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Sao Lucas,Violência doméstica contra a mulher,7,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Sao Luiz Gonzaga,Violência doméstica contra a mulher,11,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Soturno,Violência doméstica contra a mulher,12,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Sumare,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Teixeira Leite,Violência doméstica contra a mulher,8,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Tijuca,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Timbo,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Uniao,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Urtiga,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Valao,Violência doméstica contra a mulher,11,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Vargem Grande Do Soturno,Violência doméstica contra a mulher,10,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Vila Rica,Violência doméstica contra a mulher,33,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Vilage Da Luz,Violência doméstica contra a mulher,29,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Waldir Furtado Amorim,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Zona Rural,Violência doméstica contra a mulher,7,SESP-ES
+2026,3201209,Cachoeiro de Itapemirim,Zumbi,Violência doméstica contra a mulher,63,SESP-ES
+2026,3201308,Cariacica,Alice Coutinho,Violência doméstica contra a mulher,8,SESP-ES
+2026,3201308,Cariacica,Alto Da Boa Vista,Violência doméstica contra a mulher,5,SESP-ES
+2026,3201308,Cariacica,Alto Lage,Violência doméstica contra a mulher,31,SESP-ES
+2026,3201308,Cariacica,Alzira Ramos,Violência doméstica contra a mulher,10,SESP-ES
+2026,3201308,Cariacica,Antonio Ferreira Borges,Violência doméstica contra a mulher,11,SESP-ES
+2026,3201308,Cariacica,Aparecida,Violência doméstica contra a mulher,21,SESP-ES
+2026,3201308,Cariacica,Bandeirantes,Violência doméstica contra a mulher,24,SESP-ES
+2026,3201308,Cariacica,Bela Aurora,Violência doméstica contra a mulher,32,SESP-ES
+2026,3201308,Cariacica,Boa Sorte,Violência doméstica contra a mulher,23,SESP-ES
+2026,3201308,Cariacica,Bubu,Violência doméstica contra a mulher,24,SESP-ES
+2026,3201308,Cariacica,Cacaroca,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201308,Cariacica,Campina Grande,Violência doméstica contra a mulher,20,SESP-ES
+2026,3201308,Cariacica,Campo Belo,Violência doméstica contra a mulher,5,SESP-ES
+2026,3201308,Cariacica,Campo Grande,Violência doméstica contra a mulher,67,SESP-ES
+2026,3201308,Cariacica,Campo Verde,Violência doméstica contra a mulher,33,SESP-ES
+2026,3201308,Cariacica,Cariacica Sede,Violência doméstica contra a mulher,43,SESP-ES
+2026,3201308,Cariacica,Castelo Branco,Violência doméstica contra a mulher,46,SESP-ES
+2026,3201308,Cariacica,Cruzeiro Do Sul,Violência doméstica contra a mulher,19,SESP-ES
+2026,3201308,Cariacica,Dom Bosco,Violência doméstica contra a mulher,13,SESP-ES
+2026,3201308,Cariacica,Expedito,Violência doméstica contra a mulher,12,SESP-ES
+2026,3201308,Cariacica,Flexal I,Violência doméstica contra a mulher,14,SESP-ES
+2026,3201308,Cariacica,Flexal Ii,Violência doméstica contra a mulher,24,SESP-ES
+2026,3201308,Cariacica,Grauna,Violência doméstica contra a mulher,24,SESP-ES
+2026,3201308,Cariacica,Itaciba,Violência doméstica contra a mulher,52,SESP-ES
+2026,3201308,Cariacica,Itangua,Violência doméstica contra a mulher,14,SESP-ES
+2026,3201308,Cariacica,Itapemirim,Violência doméstica contra a mulher,6,SESP-ES
+2026,3201308,Cariacica,Itaquari,Violência doméstica contra a mulher,22,SESP-ES
+2026,3201308,Cariacica,Jardim America,Violência doméstica contra a mulher,39,SESP-ES
+2026,3201308,Cariacica,Jardim Botanico,Violência doméstica contra a mulher,28,SESP-ES
+2026,3201308,Cariacica,Jardim Campo Grande,Violência doméstica contra a mulher,16,SESP-ES
+2026,3201308,Cariacica,Jardim De Alah,Violência doméstica contra a mulher,19,SESP-ES
+2026,3201308,Cariacica,Maracana,Violência doméstica contra a mulher,13,SESP-ES
+2026,3201308,Cariacica,Morada De Santa Fe,Violência doméstica contra a mulher,21,SESP-ES
+2026,3201308,Cariacica,Mucuri,Violência doméstica contra a mulher,18,SESP-ES
+2026,3201308,Cariacica,Nova Brasilia,Violência doméstica contra a mulher,26,SESP-ES
+2026,3201308,Cariacica,Nova Campo Grande,Violência doméstica contra a mulher,6,SESP-ES
+2026,3201308,Cariacica,Nova Canaa,Violência doméstica contra a mulher,13,SESP-ES
+2026,3201308,Cariacica,Nova Esperanca,Violência doméstica contra a mulher,33,SESP-ES
+2026,3201308,Cariacica,Nova Rosa Da Penha,Violência doméstica contra a mulher,68,SESP-ES
+2026,3201308,Cariacica,Nova Valverde,Violência doméstica contra a mulher,19,SESP-ES
+2026,3201308,Cariacica,Novo Brasil,Violência doméstica contra a mulher,19,SESP-ES
+2026,3201308,Cariacica,Novo Horizonte,Violência doméstica contra a mulher,16,SESP-ES
+2026,3201308,Cariacica,Operario,Violência doméstica contra a mulher,12,SESP-ES
+2026,3201308,Cariacica,Oriente,Violência doméstica contra a mulher,29,SESP-ES
+2026,3201308,Cariacica,Padre Gabriel,Violência doméstica contra a mulher,23,SESP-ES
+2026,3201308,Cariacica,Parque Gramado,Violência doméstica contra a mulher,5,SESP-ES
+2026,3201308,Cariacica,Pica-Pau,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201308,Cariacica,Piranema,Violência doméstica contra a mulher,12,SESP-ES
+2026,3201308,Cariacica,Planeta,Violência doméstica contra a mulher,5,SESP-ES
+2026,3201308,Cariacica,Porto De Cariacica,Violência doméstica contra a mulher,24,SESP-ES
+2026,3201308,Cariacica,Porto De Santana,Violência doméstica contra a mulher,33,SESP-ES
+2026,3201308,Cariacica,Porto Novo,Violência doméstica contra a mulher,21,SESP-ES
+2026,3201308,Cariacica,Presidente Medice,Violência doméstica contra a mulher,12,SESP-ES
+2026,3201308,Cariacica,Prolar,Violência doméstica contra a mulher,17,SESP-ES
+2026,3201308,Cariacica,Retiro Saudoso,Violência doméstica contra a mulher,8,SESP-ES
+2026,3201308,Cariacica,Rio Branco,Violência doméstica contra a mulher,51,SESP-ES
+2026,3201308,Cariacica,Rio Marinho,Violência doméstica contra a mulher,31,SESP-ES
+2026,3201308,Cariacica,Rosa Da Penha,Violência doméstica contra a mulher,21,SESP-ES
+2026,3201308,Cariacica,Santa Barbara,Violência doméstica contra a mulher,37,SESP-ES
+2026,3201308,Cariacica,Santa Catarina,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201308,Cariacica,Santa Cecilia,Violência doméstica contra a mulher,16,SESP-ES
+2026,3201308,Cariacica,Santa Luzia,Violência doméstica contra a mulher,14,SESP-ES
+2026,3201308,Cariacica,Santa Paula,Violência doméstica contra a mulher,6,SESP-ES
+2026,3201308,Cariacica,Santana,Violência doméstica contra a mulher,35,SESP-ES
+2026,3201308,Cariacica,Santo Andre,Violência doméstica contra a mulher,26,SESP-ES
+2026,3201308,Cariacica,Santo Antonio,Violência doméstica contra a mulher,24,SESP-ES
+2026,3201308,Cariacica,Sao Benedito,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201308,Cariacica,Sao Conrado,Violência doméstica contra a mulher,7,SESP-ES
+2026,3201308,Cariacica,Sao Francisco,Violência doméstica contra a mulher,31,SESP-ES
+2026,3201308,Cariacica,Sao Geraldo,Violência doméstica contra a mulher,20,SESP-ES
+2026,3201308,Cariacica,Sao Geraldo Ii,Violência doméstica contra a mulher,5,SESP-ES
+2026,3201308,Cariacica,Sao Goncalo,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201308,Cariacica,Sao Joao Batista,Violência doméstica contra a mulher,8,SESP-ES
+2026,3201308,Cariacica,Serra Do Anil,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201308,Cariacica,Sotelandia,Violência doméstica contra a mulher,5,SESP-ES
+2026,3201308,Cariacica,Sotema,Violência doméstica contra a mulher,5,SESP-ES
+2026,3201308,Cariacica,Tabajara,Violência doméstica contra a mulher,14,SESP-ES
+2026,3201308,Cariacica,Tiradentes,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201308,Cariacica,Tucum,Violência doméstica contra a mulher,20,SESP-ES
+2026,3201308,Cariacica,Vale Dos Reis,Violência doméstica contra a mulher,17,SESP-ES
+2026,3201308,Cariacica,Vale Esperanca,Violência doméstica contra a mulher,7,SESP-ES
+2026,3201308,Cariacica,Vasco Da Gama,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201308,Cariacica,Vera Cruz,Violência doméstica contra a mulher,26,SESP-ES
+2026,3201308,Cariacica,Vila Cajueiro,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201308,Cariacica,Vila Capixaba,Violência doméstica contra a mulher,31,SESP-ES
+2026,3201308,Cariacica,Vila Independencia,Violência doméstica contra a mulher,11,SESP-ES
+2026,3201308,Cariacica,Vila Isabel,Violência doméstica contra a mulher,9,SESP-ES
+2026,3201308,Cariacica,Vila Merlo,Violência doméstica contra a mulher,12,SESP-ES
+2026,3201308,Cariacica,Vila Palestina,Violência doméstica contra a mulher,9,SESP-ES
+2026,3201308,Cariacica,Vila Prudencio,Violência doméstica contra a mulher,20,SESP-ES
+2026,3201308,Cariacica,Vista Dourada,Violência doméstica contra a mulher,11,SESP-ES
+2026,3201308,Cariacica,Vista Linda,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201308,Cariacica,Vista Mar,Violência doméstica contra a mulher,14,SESP-ES
+2026,3201308,Cariacica,Zona Rural,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201407,Castelo,Aracui,Violência doméstica contra a mulher,13,SESP-ES
+2026,3201407,Castelo,Arapoca,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201407,Castelo,Baixa Italia,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201407,Castelo,Bela Vista,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201407,Castelo,Campestre,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201407,Castelo,Castelo Iii,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201407,Castelo,Cava Roxa,Violência doméstica contra a mulher,15,SESP-ES
+2026,3201407,Castelo,Centro,Violência doméstica contra a mulher,31,SESP-ES
+2026,3201407,Castelo,Esplanada,Violência doméstica contra a mulher,20,SESP-ES
+2026,3201407,Castelo,Estrela Do Norte,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201407,Castelo,Exposicao,Violência doméstica contra a mulher,6,SESP-ES
+2026,3201407,Castelo,Garage,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201407,Castelo,Independencia,Violência doméstica contra a mulher,15,SESP-ES
+2026,3201407,Castelo,Lembranca,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201407,Castelo,Limoeiro,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201407,Castelo,Monte Pio,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201407,Castelo,Mundo Novo,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201407,Castelo,Niteroi,Violência doméstica contra a mulher,11,SESP-ES
+2026,3201407,Castelo,Nossa Senhora Aparecida,Violência doméstica contra a mulher,7,SESP-ES
+2026,3201407,Castelo,Patrimonio Do Ouro,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201407,Castelo,Quilombo,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201407,Castelo,Santa Barbara,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201407,Castelo,Santo Agostinho,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201407,Castelo,Santo Andrezinho,Violência doméstica contra a mulher,12,SESP-ES
+2026,3201407,Castelo,Sao Miguel,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201407,Castelo,Vila Barbosa,Violência doméstica contra a mulher,8,SESP-ES
+2026,3201407,Castelo,Vila Izabel,Violência doméstica contra a mulher,8,SESP-ES
+2026,3201407,Castelo,Volta Redonda,Violência doméstica contra a mulher,17,SESP-ES
+2026,3201407,Castelo,Zona Rural,Violência doméstica contra a mulher,6,SESP-ES
+2026,3201506,Colatina,Acampamento,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201506,Colatina,Adelia Giubertti,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201506,Colatina,Aeroporto,Violência doméstica contra a mulher,7,SESP-ES
+2026,3201506,Colatina,Alto Vila Nova,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201506,Colatina,Angelo Frechiani,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201506,Colatina,Antonio Damiani,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201506,Colatina,Ayrton Senna,Violência doméstica contra a mulher,35,SESP-ES
+2026,3201506,Colatina,Barbados,Violência doméstica contra a mulher,5,SESP-ES
+2026,3201506,Colatina,Baunilha,Violência doméstica contra a mulher,5,SESP-ES
+2026,3201506,Colatina,Bela Vista,Violência doméstica contra a mulher,23,SESP-ES
+2026,3201506,Colatina,Carlos Germano Naumann,Violência doméstica contra a mulher,21,SESP-ES
+2026,3201506,Colatina,Castelo Branco,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201506,Colatina,Centro,Violência doméstica contra a mulher,70,SESP-ES
+2026,3201506,Colatina,Colatina Velha,Violência doméstica contra a mulher,27,SESP-ES
+2026,3201506,Colatina,Columbia,Violência doméstica contra a mulher,22,SESP-ES
+2026,3201506,Colatina,Corrego Da Lapa,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201506,Colatina,Corrego Senador,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201506,Colatina,Esplanada,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201506,Colatina,Fazenda Vitali,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201506,Colatina,Fioravante Marino,Violência doméstica contra a mulher,7,SESP-ES
+2026,3201506,Colatina,Francisco Simonassi,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201506,Colatina,Honorio Fraga,Violência doméstica contra a mulher,26,SESP-ES
+2026,3201506,Colatina,Industrial Alves Marques,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201506,Colatina,Itapina,Violência doméstica contra a mulher,5,SESP-ES
+2026,3201506,Colatina,Jardim Planalto,Violência doméstica contra a mulher,7,SESP-ES
+2026,3201506,Colatina,Joao Manoel Menegueli,Violência doméstica contra a mulher,8,SESP-ES
+2026,3201506,Colatina,Lace,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201506,Colatina,Luiz Iglesias,Violência doméstica contra a mulher,5,SESP-ES
+2026,3201506,Colatina,Maria Das Gracas,Violência doméstica contra a mulher,41,SESP-ES
+2026,3201506,Colatina,Maria Das Gracas Ii,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201506,Colatina,Maria Ismenia,Violência doméstica contra a mulher,7,SESP-ES
+2026,3201506,Colatina,Maria Ortiz,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201506,Colatina,Mario Giurizato,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201506,Colatina,Marista,Violência doméstica contra a mulher,6,SESP-ES
+2026,3201506,Colatina,Martineli,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201506,Colatina,Moacyr Brotas,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201506,Colatina,Morada Do Sol,Violência doméstica contra a mulher,8,SESP-ES
+2026,3201506,Colatina,Nossa Senhora Aparecida,Violência doméstica contra a mulher,27,SESP-ES
+2026,3201506,Colatina,Nossa Senhora Da Penha,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201506,Colatina,Novo Horizonte,Violência doméstica contra a mulher,22,SESP-ES
+2026,3201506,Colatina,Olivio Zanoteli,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201506,Colatina,Operario,Violência doméstica contra a mulher,19,SESP-ES
+2026,3201506,Colatina,Padre Jose De Anchieta,Violência doméstica contra a mulher,13,SESP-ES
+2026,3201506,Colatina,Perpetuo Socorro,Violência doméstica contra a mulher,20,SESP-ES
+2026,3201506,Colatina,Piabas,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201506,Colatina,Ponte Do Pancas,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201506,Colatina,Por Do Sol,Violência doméstica contra a mulher,6,SESP-ES
+2026,3201506,Colatina,Quinze De Outubro,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201506,Colatina,Raul Guilbert,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201506,Colatina,Residencial Nobre,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201506,Colatina,Riviera,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201506,Colatina,Sagrado Coracao De Jesus,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201506,Colatina,San Diego,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201506,Colatina,Santa Fe,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201506,Colatina,Santa Helena,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201506,Colatina,Santa Joana,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201506,Colatina,Santa Margarida,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201506,Colatina,Santa Monica,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201506,Colatina,Santa Terezinha,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201506,Colatina,Santo Antonio,Violência doméstica contra a mulher,24,SESP-ES
+2026,3201506,Colatina,Santos Dumont,Violência doméstica contra a mulher,15,SESP-ES
+2026,3201506,Colatina,Sao Braz,Violência doméstica contra a mulher,19,SESP-ES
+2026,3201506,Colatina,Sao Joao Da Barra,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201506,Colatina,Sao Joao Grande,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201506,Colatina,Sao Joao Pequeno,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201506,Colatina,Sao Judas Tadeu,Violência doméstica contra a mulher,10,SESP-ES
+2026,3201506,Colatina,Sao Marcos,Violência doméstica contra a mulher,15,SESP-ES
+2026,3201506,Colatina,Sao Miguel,Violência doméstica contra a mulher,18,SESP-ES
+2026,3201506,Colatina,Sao Pedro,Violência doméstica contra a mulher,19,SESP-ES
+2026,3201506,Colatina,Sao Silvano,Violência doméstica contra a mulher,39,SESP-ES
+2026,3201506,Colatina,Sao Vicente,Violência doméstica contra a mulher,16,SESP-ES
+2026,3201506,Colatina,Sao Zenao,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201506,Colatina,Vicente Soela,Violência doméstica contra a mulher,24,SESP-ES
+2026,3201506,Colatina,Vila Amelia,Violência doméstica contra a mulher,17,SESP-ES
+2026,3201506,Colatina,Vila Lenira,Violência doméstica contra a mulher,17,SESP-ES
+2026,3201506,Colatina,Vila Nova,Violência doméstica contra a mulher,5,SESP-ES
+2026,3201506,Colatina,Vila Real,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201506,Colatina,Vista Da Serra,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201506,Colatina,Zona Rural,Violência doméstica contra a mulher,14,SESP-ES
+2026,3201605,Conceição da Barra,Aluisio,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201605,Conceição da Barra,Antonio Lopez,Violência doméstica contra a mulher,9,SESP-ES
+2026,3201605,Conceição da Barra,Barreiras,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201605,Conceição da Barra,Braco Do Rio,Violência doméstica contra a mulher,17,SESP-ES
+2026,3201605,Conceição da Barra,Campo Verde I,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201605,Conceição da Barra,Centro,Violência doméstica contra a mulher,29,SESP-ES
+2026,3201605,Conceição da Barra,Chacara Do Atlantico,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201605,Conceição da Barra,Cobraice,Violência doméstica contra a mulher,8,SESP-ES
+2026,3201605,Conceição da Barra,Corrego Da Areia,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201605,Conceição da Barra,Floresta,Violência doméstica contra a mulher,5,SESP-ES
+2026,3201605,Conceição da Barra,Guaxindiba,Violência doméstica contra a mulher,5,SESP-ES
+2026,3201605,Conceição da Barra,Itaunas,Violência doméstica contra a mulher,12,SESP-ES
+2026,3201605,Conceição da Barra,Jundia,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201605,Conceição da Barra,Marcilio Dias I,Violência doméstica contra a mulher,5,SESP-ES
+2026,3201605,Conceição da Barra,Marcilio Dias Ii,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201605,Conceição da Barra,Maria Manteiga,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201605,Conceição da Barra,Nossa Senhora Aparecida,Violência doméstica contra a mulher,10,SESP-ES
+2026,3201605,Conceição da Barra,Nossa Senhora Da Conceicao,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201605,Conceição da Barra,Nova Bethania,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201605,Conceição da Barra,Nova Esperanca,Violência doméstica contra a mulher,5,SESP-ES
+2026,3201605,Conceição da Barra,Novo Horizonte,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201605,Conceição da Barra,Pinheiro,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201605,Conceição da Barra,Santa Rita,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201605,Conceição da Barra,Santana,Violência doméstica contra a mulher,12,SESP-ES
+2026,3201605,Conceição da Barra,Santo Amaro,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201605,Conceição da Barra,Sao Jose,Violência doméstica contra a mulher,6,SESP-ES
+2026,3201605,Conceição da Barra,Sao Thiago,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201605,Conceição da Barra,Sayonara,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201605,Conceição da Barra,Urbes,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201605,Conceição da Barra,Vila Dos Pescadores,Violência doméstica contra a mulher,9,SESP-ES
+2026,3201605,Conceição da Barra,Zona Rural,Violência doméstica contra a mulher,10,SESP-ES
+2026,3201704,Conceição do Castelo,Agua Limpa,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201704,Conceição do Castelo,Anga,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201704,Conceição do Castelo,Arthur Soares,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201704,Conceição do Castelo,Boa Esperanca,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201704,Conceição do Castelo,Campo Verde,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201704,Conceição do Castelo,Cecilia Larrieu,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201704,Conceição do Castelo,Centro,Violência doméstica contra a mulher,20,SESP-ES
+2026,3201704,Conceição do Castelo,Indaia,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201704,Conceição do Castelo,Itamar,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201704,Conceição do Castelo,Jatoba,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201704,Conceição do Castelo,Mao Forte Quente,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201704,Conceição do Castelo,Mata Fria,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201704,Conceição do Castelo,Nicolau De Vargas E Silva,Violência doméstica contra a mulher,10,SESP-ES
+2026,3201704,Conceição do Castelo,Pedro Rigo,Violência doméstica contra a mulher,13,SESP-ES
+2026,3201704,Conceição do Castelo,Pindobas Iv,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201704,Conceição do Castelo,Sao Bento,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201704,Conceição do Castelo,Taquarucu,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201704,Conceição do Castelo,Zona Rural,Violência doméstica contra a mulher,8,SESP-ES
+2026,3201803,Divino de São Lourenço,Centro,Violência doméstica contra a mulher,6,SESP-ES
+2026,3201803,Divino de São Lourenço,Limo Verde,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201803,Divino de São Lourenço,Penha,Violência doméstica contra a mulher,9,SESP-ES
+2026,3201803,Divino de São Lourenço,Santa Cruz,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201803,Divino de São Lourenço,Zona Rural,Violência doméstica contra a mulher,5,SESP-ES
+2026,3201902,Domingos Martins,Alto Areinha,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201902,Domingos Martins,Alto Paraju,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201902,Domingos Martins,Alto Rio Pontes,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201902,Domingos Martins,Arace,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201902,Domingos Martins,Biriricas,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201902,Domingos Martins,Biriricas De Baixo,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201902,Domingos Martins,Centro,Violência doméstica contra a mulher,15,SESP-ES
+2026,3201902,Domingos Martins,Cristo Rei,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201902,Domingos Martins,Fazenda Do Estado,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201902,Domingos Martins,Galo,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201902,Domingos Martins,Goiabeira,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201902,Domingos Martins,Isabel,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201902,Domingos Martins,Melgaco,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201902,Domingos Martins,Panelas,Violência doméstica contra a mulher,2,SESP-ES
+2026,3201902,Domingos Martins,Paraju,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201902,Domingos Martins,Pedra Azul,Violência doméstica contra a mulher,12,SESP-ES
+2026,3201902,Domingos Martins,Perobas,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201902,Domingos Martins,Ponto Alto,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201902,Domingos Martins,Rio Ponte,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201902,Domingos Martins,Sao Jose Dos Barcelos,Violência doméstica contra a mulher,4,SESP-ES
+2026,3201902,Domingos Martins,Sao Rafael,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201902,Domingos Martins,Tijuco Preto,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201902,Domingos Martins,Vila Da Paz,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201902,Domingos Martins,Vila De Suido,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201902,Domingos Martins,Vila Verde,Violência doméstica contra a mulher,3,SESP-ES
+2026,3201902,Domingos Martins,Vivendas Do Imperador,Violência doméstica contra a mulher,1,SESP-ES
+2026,3201902,Domingos Martins,Zona Rural,Violência doméstica contra a mulher,8,SESP-ES
+2026,3202009,Dores do Rio Preto,Cachoeira Alegre,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202009,Dores do Rio Preto,Centro,Violência doméstica contra a mulher,15,SESP-ES
+2026,3202009,Dores do Rio Preto,Monte Verde,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202009,Dores do Rio Preto,Patrimonio Mundo Novo,Violência doméstica contra a mulher,4,SESP-ES
+2026,3202009,Dores do Rio Preto,Pedra Menina,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202009,Dores do Rio Preto,Zona Rural,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202108,Ecoporanga,Benedita Monteiro,Violência doméstica contra a mulher,5,SESP-ES
+2026,3202108,Ecoporanga,Centro,Violência doméstica contra a mulher,23,SESP-ES
+2026,3202108,Ecoporanga,Corrego Beirador,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202108,Ecoporanga,Corrego Dois De Setembro,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202108,Ecoporanga,Cotaxe,Violência doméstica contra a mulher,4,SESP-ES
+2026,3202108,Ecoporanga,Divino Espirito Santo,Violência doméstica contra a mulher,6,SESP-ES
+2026,3202108,Ecoporanga,Homero Amante,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202108,Ecoporanga,Itapeba,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202108,Ecoporanga,Joacuba,Violência doméstica contra a mulher,5,SESP-ES
+2026,3202108,Ecoporanga,Nossa Senhora Aparecida,Violência doméstica contra a mulher,4,SESP-ES
+2026,3202108,Ecoporanga,Parque De Exposicao,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202108,Ecoporanga,Santa Monica,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202108,Ecoporanga,Santa Rita,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202108,Ecoporanga,Vila Nova,Violência doméstica contra a mulher,10,SESP-ES
+2026,3202108,Ecoporanga,Zona Rural,Violência doméstica contra a mulher,17,SESP-ES
+2026,3202207,Fundão,Agrin Correia Da Vitoria,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202207,Fundão,Beira Rio,Violência doméstica contra a mulher,6,SESP-ES
+2026,3202207,Fundão,Campestre,Violência doméstica contra a mulher,4,SESP-ES
+2026,3202207,Fundão,Centro,Violência doméstica contra a mulher,17,SESP-ES
+2026,3202207,Fundão,Direcao,Violência doméstica contra a mulher,7,SESP-ES
+2026,3202207,Fundão,Enseada Das Garcas,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202207,Fundão,Mirante Da Praia,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202207,Fundão,Orly Ramos,Violência doméstica contra a mulher,6,SESP-ES
+2026,3202207,Fundão,Ozeias,Violência doméstica contra a mulher,4,SESP-ES
+2026,3202207,Fundão,Ozeias Neto,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202207,Fundão,Passo De Fundao,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202207,Fundão,Praia Grande,Violência doméstica contra a mulher,22,SESP-ES
+2026,3202207,Fundão,Santo Antonio,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202207,Fundão,Sao Jose,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202207,Fundão,Silvio Sischini,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202207,Fundão,Timbui,Violência doméstica contra a mulher,12,SESP-ES
+2026,3202207,Fundão,Zona Rural,Violência doméstica contra a mulher,4,SESP-ES
+2026,3202256,Governador Lindenberg,Bela Vista,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202256,Governador Lindenberg,Centro,Violência doméstica contra a mulher,7,SESP-ES
+2026,3202256,Governador Lindenberg,Corrego Sereno,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202256,Governador Lindenberg,Moacir Avidos,Violência doméstica contra a mulher,4,SESP-ES
+2026,3202256,Governador Lindenberg,Nova Brasilia,Violência doméstica contra a mulher,5,SESP-ES
+2026,3202256,Governador Lindenberg,Novo Brasil,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202256,Governador Lindenberg,Zona Rural,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202405,Guarapari,Adalberto Simao Nader,Violência doméstica contra a mulher,29,SESP-ES
+2026,3202405,Guarapari,Aeroporto,Violência doméstica contra a mulher,20,SESP-ES
+2026,3202405,Guarapari,Amarelinho,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202405,Guarapari,Amarelo,Violência doméstica contra a mulher,7,SESP-ES
+2026,3202405,Guarapari,Baia Nova,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202405,Guarapari,Balneario Meaipe,Violência doméstica contra a mulher,15,SESP-ES
+2026,3202405,Guarapari,Bela Vista,Violência doméstica contra a mulher,22,SESP-ES
+2026,3202405,Guarapari,Camurugi,Violência doméstica contra a mulher,18,SESP-ES
+2026,3202405,Guarapari,Centro,Violência doméstica contra a mulher,39,SESP-ES
+2026,3202405,Guarapari,Condados De Guarapari,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202405,Guarapari,Coroado,Violência doméstica contra a mulher,20,SESP-ES
+2026,3202405,Guarapari,Elza Nader,Violência doméstica contra a mulher,5,SESP-ES
+2026,3202405,Guarapari,Fatima Cidade Jardim,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202405,Guarapari,Iguape,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202405,Guarapari,Ipiranga,Violência doméstica contra a mulher,41,SESP-ES
+2026,3202405,Guarapari,Itapebussu,Violência doméstica contra a mulher,30,SESP-ES
+2026,3202405,Guarapari,Jabarai,Violência doméstica contra a mulher,27,SESP-ES
+2026,3202405,Guarapari,Jabuti,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202405,Guarapari,Jardim Boa Vista,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202405,Guarapari,Kubitschek,Violência doméstica contra a mulher,37,SESP-ES
+2026,3202405,Guarapari,Lagoa Funda,Violência doméstica contra a mulher,7,SESP-ES
+2026,3202405,Guarapari,Lameirao,Violência doméstica contra a mulher,7,SESP-ES
+2026,3202405,Guarapari,Muquicaba,Violência doméstica contra a mulher,52,SESP-ES
+2026,3202405,Guarapari,Nossa Senhora Da Conceicao,Violência doméstica contra a mulher,8,SESP-ES
+2026,3202405,Guarapari,Nova Guarapari,Violência doméstica contra a mulher,7,SESP-ES
+2026,3202405,Guarapari,Olaria,Violência doméstica contra a mulher,9,SESP-ES
+2026,3202405,Guarapari,Palmeiras,Violência doméstica contra a mulher,21,SESP-ES
+2026,3202405,Guarapari,Patura,Violência doméstica contra a mulher,5,SESP-ES
+2026,3202405,Guarapari,Perocao,Violência doméstica contra a mulher,16,SESP-ES
+2026,3202405,Guarapari,Pontal De Santa Monica,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202405,Guarapari,Portal Club,Violência doméstica contra a mulher,22,SESP-ES
+2026,3202405,Guarapari,Porto Grande,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202405,Guarapari,Praia Do Morro,Violência doméstica contra a mulher,98,SESP-ES
+2026,3202405,Guarapari,Recanto Da Sereia,Violência doméstica contra a mulher,7,SESP-ES
+2026,3202405,Guarapari,Rio Grande,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202405,Guarapari,Samambaia,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202405,Guarapari,Santa Margarida,Violência doméstica contra a mulher,15,SESP-ES
+2026,3202405,Guarapari,Santa Monica,Violência doméstica contra a mulher,47,SESP-ES
+2026,3202405,Guarapari,Santa Rosa,Violência doméstica contra a mulher,16,SESP-ES
+2026,3202405,Guarapari,Sao Gabriel,Violência doméstica contra a mulher,44,SESP-ES
+2026,3202405,Guarapari,Sao Jose,Violência doméstica contra a mulher,7,SESP-ES
+2026,3202405,Guarapari,Sao Judas Tadeu,Violência doméstica contra a mulher,6,SESP-ES
+2026,3202405,Guarapari,Setiba,Violência doméstica contra a mulher,15,SESP-ES
+2026,3202405,Guarapari,Sol Nascente,Violência doméstica contra a mulher,6,SESP-ES
+2026,3202405,Guarapari,Tartaruga,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202405,Guarapari,Todos Os Santos,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202405,Guarapari,Una,Violência doméstica contra a mulher,4,SESP-ES
+2026,3202405,Guarapari,Varzea Nova,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202405,Guarapari,Zona Rural,Violência doméstica contra a mulher,7,SESP-ES
+2026,3202306,Guaçuí,Antonio Francisco Moreira,Violência doméstica contra a mulher,4,SESP-ES
+2026,3202306,Guaçuí,Bairro Do Norte,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202306,Guaçuí,Balanca,Violência doméstica contra a mulher,7,SESP-ES
+2026,3202306,Guaçuí,Centro,Violência doméstica contra a mulher,29,SESP-ES
+2026,3202306,Guaçuí,Edith Castro,Violência doméstica contra a mulher,5,SESP-ES
+2026,3202306,Guaçuí,Joao Ferraz De Araujo,Violência doméstica contra a mulher,11,SESP-ES
+2026,3202306,Guaçuí,Manoel Alves Siqueira,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202306,Guaçuí,Morada Das Palmeiras,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202306,Guaçuí,Nova Guacui,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202306,Guaçuí,Parque Industrial,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202306,Guaçuí,Pratinha De Santa Luzia,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202306,Guaçuí,Quincas Machado,Violência doméstica contra a mulher,4,SESP-ES
+2026,3202306,Guaçuí,Santa Cecilia,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202306,Guaçuí,Santa Cruz,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202306,Guaçuí,Santo Antonio,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202306,Guaçuí,Sao Filipe,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202306,Guaçuí,Sao Jose,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202306,Guaçuí,Sao Miguel,Violência doméstica contra a mulher,12,SESP-ES
+2026,3202306,Guaçuí,Sao Pedro De Rates,Violência doméstica contra a mulher,12,SESP-ES
+2026,3202306,Guaçuí,Sao Romao,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202306,Guaçuí,Tancredo Neves,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202306,Guaçuí,Vale Do Sol,Violência doméstica contra a mulher,5,SESP-ES
+2026,3202306,Guaçuí,Vila Dos Professores,Violência doméstica contra a mulher,4,SESP-ES
+2026,3202306,Guaçuí,Zona Rural,Violência doméstica contra a mulher,7,SESP-ES
+2026,3202454,Ibatiba,Bela Vista,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202454,Ibatiba,Boa Esperanca,Violência doméstica contra a mulher,6,SESP-ES
+2026,3202454,Ibatiba,Boa Vista,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202454,Ibatiba,Brasil Novo,Violência doméstica contra a mulher,6,SESP-ES
+2026,3202454,Ibatiba,Cambrava,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202454,Ibatiba,Carangola,Violência doméstica contra a mulher,9,SESP-ES
+2026,3202454,Ibatiba,Centro,Violência doméstica contra a mulher,13,SESP-ES
+2026,3202454,Ibatiba,Criciuma,Violência doméstica contra a mulher,5,SESP-ES
+2026,3202454,Ibatiba,Floresta,Violência doméstica contra a mulher,6,SESP-ES
+2026,3202454,Ibatiba,Floresta I,Violência doméstica contra a mulher,4,SESP-ES
+2026,3202454,Ibatiba,Floresta Ii,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202454,Ibatiba,Ipe,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202454,Ibatiba,Lacerda Sodre De Assis,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202454,Ibatiba,Mata Da Onca,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202454,Ibatiba,Novo Horizonte,Violência doméstica contra a mulher,15,SESP-ES
+2026,3202454,Ibatiba,Perdido,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202454,Ibatiba,Peroba,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202454,Ibatiba,Santa Clara,Violência doméstica contra a mulher,13,SESP-ES
+2026,3202454,Ibatiba,Santa Isabel,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202454,Ibatiba,Santa Maria De Baixo,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202454,Ibatiba,Sao Jose,Violência doméstica contra a mulher,13,SESP-ES
+2026,3202454,Ibatiba,Sao Sebastiao,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202454,Ibatiba,Trocate,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202454,Ibatiba,Vila Nova,Violência doméstica contra a mulher,4,SESP-ES
+2026,3202454,Ibatiba,Zona Rural,Violência doméstica contra a mulher,10,SESP-ES
+2026,3202504,Ibiraçu,Aricanga,Violência doméstica contra a mulher,4,SESP-ES
+2026,3202504,Ibiraçu,Bela Vista,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202504,Ibiraçu,Boa Vista,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202504,Ibiraçu,Bragatto,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202504,Ibiraçu,Campagnaro,Violência doméstica contra a mulher,6,SESP-ES
+2026,3202504,Ibiraçu,Cascata,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202504,Ibiraçu,Centro,Violência doméstica contra a mulher,4,SESP-ES
+2026,3202504,Ibiraçu,Elias Bragatto,Violência doméstica contra a mulher,14,SESP-ES
+2026,3202504,Ibiraçu,Ericina,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202504,Ibiraçu,Pedro Palacios,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202504,Ibiraçu,Residencial Francisco Campagnaro,Violência doméstica contra a mulher,5,SESP-ES
+2026,3202504,Ibiraçu,Sao Benedito,Violência doméstica contra a mulher,9,SESP-ES
+2026,3202504,Ibiraçu,Sao Cristovao,Violência doméstica contra a mulher,15,SESP-ES
+2026,3202504,Ibiraçu,Valada Maffei,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202504,Ibiraçu,Zona Rural,Violência doméstica contra a mulher,7,SESP-ES
+2026,3202553,Ibitirama,Agua Limpa,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202553,Ibitirama,Centro,Violência doméstica contra a mulher,10,SESP-ES
+2026,3202553,Ibitirama,Figueira,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202553,Ibitirama,Santa Barbara,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202553,Ibitirama,Santa Marta,Violência doméstica contra a mulher,7,SESP-ES
+2026,3202553,Ibitirama,Santa Rita,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202553,Ibitirama,Sao Francisco,Violência doméstica contra a mulher,4,SESP-ES
+2026,3202553,Ibitirama,Zona Rural,Violência doméstica contra a mulher,6,SESP-ES
+2026,3202603,Iconha,Bom Destino,Violência doméstica contra a mulher,9,SESP-ES
+2026,3202603,Iconha,Campinho,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202603,Iconha,Centro,Violência doméstica contra a mulher,15,SESP-ES
+2026,3202603,Iconha,Guaxuma,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202603,Iconha,Ilha Do Coco,Violência doméstica contra a mulher,4,SESP-ES
+2026,3202603,Iconha,Jaracatia,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202603,Iconha,Jardim Da Ilha,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202603,Iconha,Jardim Jandyra,Violência doméstica contra a mulher,7,SESP-ES
+2026,3202603,Iconha,Monte Belo,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202603,Iconha,Morro Do Palha,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202603,Iconha,Pedra Lisa Alta,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202603,Iconha,Sao Caetano,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202603,Iconha,Solidao,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202603,Iconha,Zona Rural,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202652,Irupi,Barra Santa Rosa,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202652,Irupi,Cabeceira De Sao Jose,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202652,Irupi,Caroline Barbosa,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202652,Irupi,Centro,Violência doméstica contra a mulher,17,SESP-ES
+2026,3202652,Irupi,Joao Butica,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202652,Irupi,Joao Thomaz Pereira,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202652,Irupi,Loteamento Wilson Fernandes Ferreira,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202652,Irupi,Santa Clara De Cima,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202652,Irupi,Santa Cruz,Violência doméstica contra a mulher,4,SESP-ES
+2026,3202652,Irupi,Vargem Alegre,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202652,Irupi,Zona Rural,Violência doméstica contra a mulher,8,SESP-ES
+2026,3202702,Itaguaçu,Barro Preto,Violência doméstica contra a mulher,8,SESP-ES
+2026,3202702,Itaguaçu,Beira Rio,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202702,Itaguaçu,Canto Feliz,Violência doméstica contra a mulher,4,SESP-ES
+2026,3202702,Itaguaçu,Centro,Violência doméstica contra a mulher,24,SESP-ES
+2026,3202702,Itaguaçu,Corrego Cristal,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202702,Itaguaçu,Corrego Grande,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202702,Itaguaçu,Itaimbe,Violência doméstica contra a mulher,4,SESP-ES
+2026,3202702,Itaguaçu,Lajinha I,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202702,Itaguaçu,Lirio Do Campo,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202702,Itaguaçu,Palmeira,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202702,Itaguaçu,Paraju,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202702,Itaguaçu,Santa Fe,Violência doméstica contra a mulher,12,SESP-ES
+2026,3202702,Itaguaçu,Sobreiro,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202702,Itaguaçu,Zona Rural,Violência doméstica contra a mulher,6,SESP-ES
+2026,3202801,Itapemirim,Bom Sera,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202801,Itapemirim,Brejo Grande Do Norte,Violência doméstica contra a mulher,7,SESP-ES
+2026,3202801,Itapemirim,Brejo Grande Do Sul,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202801,Itapemirim,Campo Acima,Violência doméstica contra a mulher,22,SESP-ES
+2026,3202801,Itapemirim,Centro,Violência doméstica contra a mulher,34,SESP-ES
+2026,3202801,Itapemirim,Garrafao,Violência doméstica contra a mulher,7,SESP-ES
+2026,3202801,Itapemirim,Gomes,Violência doméstica contra a mulher,6,SESP-ES
+2026,3202801,Itapemirim,Grauna,Violência doméstica contra a mulher,10,SESP-ES
+2026,3202801,Itapemirim,Ilha Do Gato,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202801,Itapemirim,Itaipava,Violência doméstica contra a mulher,45,SESP-ES
+2026,3202801,Itapemirim,Itaoca,Violência doméstica contra a mulher,32,SESP-ES
+2026,3202801,Itapemirim,Itapecoa,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202801,Itapemirim,Joacima,Violência doméstica contra a mulher,15,SESP-ES
+2026,3202801,Itapemirim,Limao,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202801,Itapemirim,Maragua,Violência doméstica contra a mulher,6,SESP-ES
+2026,3202801,Itapemirim,Palmital,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202801,Itapemirim,Pedra,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202801,Itapemirim,Piabanha Do Norte,Violência doméstica contra a mulher,6,SESP-ES
+2026,3202801,Itapemirim,Rio Muqui,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202801,Itapemirim,Rosa Meireles,Violência doméstica contra a mulher,18,SESP-ES
+2026,3202801,Itapemirim,Zona Rural,Violência doméstica contra a mulher,5,SESP-ES
+2026,3202900,Itarana,Barra Do Jatiboca,Violência doméstica contra a mulher,3,SESP-ES
+2026,3202900,Itarana,Bom Destino,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202900,Itarana,Centro,Violência doméstica contra a mulher,12,SESP-ES
+2026,3202900,Itarana,Cohab,Violência doméstica contra a mulher,2,SESP-ES
+2026,3202900,Itarana,Itaraninha,Violência doméstica contra a mulher,6,SESP-ES
+2026,3202900,Itarana,Niteroi,Violência doméstica contra a mulher,1,SESP-ES
+2026,3202900,Itarana,Santa Terezinha,Violência doméstica contra a mulher,7,SESP-ES
+2026,3202900,Itarana,Zona Rural,Violência doméstica contra a mulher,7,SESP-ES
+2026,3203007,Iúna,Bom Sucesso,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203007,Iúna,Centro,Violência doméstica contra a mulher,15,SESP-ES
+2026,3203007,Iúna,Fama,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203007,Iúna,Ferreira Vale,Violência doméstica contra a mulher,5,SESP-ES
+2026,3203007,Iúna,Guanabara,Violência doméstica contra a mulher,13,SESP-ES
+2026,3203007,Iúna,Laranja Da Terra,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203007,Iúna,Morro Redondo,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203007,Iúna,Niteroi,Violência doméstica contra a mulher,11,SESP-ES
+2026,3203007,Iúna,Nossa Senhora Da Penha,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203007,Iúna,Onca,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203007,Iúna,Perdicao,Violência doméstica contra a mulher,5,SESP-ES
+2026,3203007,Iúna,Pito,Violência doméstica contra a mulher,11,SESP-ES
+2026,3203007,Iúna,Pouso Alto,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203007,Iúna,Quilombo,Violência doméstica contra a mulher,48,SESP-ES
+2026,3203007,Iúna,Santissima Trindade,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203007,Iúna,Santo Antonio,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203007,Iúna,Sao Joao Do Principe,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203007,Iúna,Tinguaciba,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203007,Iúna,Zona Rural,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203056,Jaguaré,Agua Limpa,Violência doméstica contra a mulher,10,SESP-ES
+2026,3203056,Jaguaré,Barra Seca,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203056,Jaguaré,Boa Vista I,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203056,Jaguaré,Boa Vista Ii,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203056,Jaguaré,Centro,Violência doméstica contra a mulher,45,SESP-ES
+2026,3203056,Jaguaré,Corrego Caximbau,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203056,Jaguaré,Fatima,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203056,Jaguaré,Gorete,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203056,Jaguaré,Irma Tereza Altoe,Violência doméstica contra a mulher,6,SESP-ES
+2026,3203056,Jaguaré,Jirau,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203056,Jaguaré,Laquini,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203056,Jaguaré,Mata Atlantica,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203056,Jaguaré,Nova Esperanca,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203056,Jaguaré,Novo Horizonte,Violência doméstica contra a mulher,6,SESP-ES
+2026,3203056,Jaguaré,Novo Tempo,Violência doméstica contra a mulher,11,SESP-ES
+2026,3203056,Jaguaré,Palmitinho,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203056,Jaguaré,Palmito,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203056,Jaguaré,Sao Bras,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203056,Jaguaré,Sao Roque,Violência doméstica contra a mulher,8,SESP-ES
+2026,3203056,Jaguaré,Seac,Violência doméstica contra a mulher,19,SESP-ES
+2026,3203056,Jaguaré,Vargem Grande,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203056,Jaguaré,Zona Rural,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203106,Jerônimo Monteiro,Alianca,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203106,Jerônimo Monteiro,Barra Limpa,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203106,Jerônimo Monteiro,Boa Esperanca,Violência doméstica contra a mulher,8,SESP-ES
+2026,3203106,Jerônimo Monteiro,Capixaba,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203106,Jerônimo Monteiro,Centro,Violência doméstica contra a mulher,29,SESP-ES
+2026,3203106,Jerônimo Monteiro,Parada Cristal,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203106,Jerônimo Monteiro,Parana,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203106,Jerônimo Monteiro,Pedregal,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203106,Jerônimo Monteiro,Santa Clara,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203106,Jerônimo Monteiro,Santa Joana,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203106,Jerônimo Monteiro,Santo Antonio,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203106,Jerônimo Monteiro,Vila Brito,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203106,Jerônimo Monteiro,Vila Cruzeiro,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203106,Jerônimo Monteiro,Vista Linda,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203106,Jerônimo Monteiro,Zona Rural,Violência doméstica contra a mulher,8,SESP-ES
+2026,3203130,João Neiva,Bairro Da Penha,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203130,João Neiva,Bairro De Fatima,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203130,João Neiva,Carrareto,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203130,João Neiva,Centro,Violência doméstica contra a mulher,27,SESP-ES
+2026,3203130,João Neiva,Cohab,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203130,João Neiva,Cristal,Violência doméstica contra a mulher,6,SESP-ES
+2026,3203130,João Neiva,Crubixa,Violência doméstica contra a mulher,5,SESP-ES
+2026,3203130,João Neiva,Floresta,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203130,João Neiva,Monte Libano,Violência doméstica contra a mulher,5,SESP-ES
+2026,3203130,João Neiva,Nossa Senhora Da Penha,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203130,João Neiva,Ribeirao De Cima,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203130,João Neiva,Santa Luzia,Violência doméstica contra a mulher,5,SESP-ES
+2026,3203130,João Neiva,Santo Afonso,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203130,João Neiva,Sao Bras,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203130,João Neiva,Sao Carlos Ii,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203130,João Neiva,Triangulo,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203130,João Neiva,Vila Nova De Baixo,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203163,Laranja da Terra,Bela Vista,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203163,Laranja da Terra,Centro,Violência doméstica contra a mulher,8,SESP-ES
+2026,3203163,Laranja da Terra,Cinco Pontoes,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203163,Laranja da Terra,Jequitiba,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203163,Laranja da Terra,Joatuba,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203163,Laranja da Terra,Recanto Dos Poetas,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203163,Laranja da Terra,Sao Luis De Miranda,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203163,Laranja da Terra,Sobreiro,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203163,Laranja da Terra,Zona Rural,Violência doméstica contra a mulher,6,SESP-ES
+2026,3203205,Linhares,Aeroporto,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203205,Linhares,Alto Quartel,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203205,Linhares,Araca,Violência doméstica contra a mulher,28,SESP-ES
+2026,3203205,Linhares,Aviso,Violência doméstica contra a mulher,99,SESP-ES
+2026,3203205,Linhares,Bagueira,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203205,Linhares,Bebedouro,Violência doméstica contra a mulher,54,SESP-ES
+2026,3203205,Linhares,Bnh,Violência doméstica contra a mulher,12,SESP-ES
+2026,3203205,Linhares,Boa Vista,Violência doméstica contra a mulher,13,SESP-ES
+2026,3203205,Linhares,Brejao,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203205,Linhares,Canivete,Violência doméstica contra a mulher,47,SESP-ES
+2026,3203205,Linhares,Centro,Violência doméstica contra a mulher,39,SESP-ES
+2026,3203205,Linhares,Chapadao Das Palminhas,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203205,Linhares,Colina,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203205,Linhares,Conceicao,Violência doméstica contra a mulher,7,SESP-ES
+2026,3203205,Linhares,Desengano,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203205,Linhares,Farias,Violência doméstica contra a mulher,11,SESP-ES
+2026,3203205,Linhares,Humaita,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203205,Linhares,Interlagos,Violência doméstica contra a mulher,136,SESP-ES
+2026,3203205,Linhares,Jardim Laguna,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203205,Linhares,Jose Rodrigues Maciel,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203205,Linhares,Juparana,Violência doméstica contra a mulher,21,SESP-ES
+2026,3203205,Linhares,Lagoa Aguiar,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203205,Linhares,Lagoa Do Meio,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203205,Linhares,Linhares V,Violência doméstica contra a mulher,15,SESP-ES
+2026,3203205,Linhares,Mobrasa,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203205,Linhares,Movelar,Violência doméstica contra a mulher,20,SESP-ES
+2026,3203205,Linhares,Nossa Senhora Da Conceicao,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203205,Linhares,Nova Betania,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203205,Linhares,Nova Esperanca,Violência doméstica contra a mulher,36,SESP-ES
+2026,3203205,Linhares,Novo Horizonte,Violência doméstica contra a mulher,9,SESP-ES
+2026,3203205,Linhares,Olaria,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203205,Linhares,Palmital,Violência doméstica contra a mulher,14,SESP-ES
+2026,3203205,Linhares,Perobas,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203205,Linhares,Planalto,Violência doméstica contra a mulher,45,SESP-ES
+2026,3203205,Linhares,Pontal Do Ipiranga,Violência doméstica contra a mulher,25,SESP-ES
+2026,3203205,Linhares,Pontal Do Ouro,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203205,Linhares,Povoacao,Violência doméstica contra a mulher,14,SESP-ES
+2026,3203205,Linhares,Regencia,Violência doméstica contra a mulher,12,SESP-ES
+2026,3203205,Linhares,Rio Do Norte,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203205,Linhares,Rio Quartel,Violência doméstica contra a mulher,16,SESP-ES
+2026,3203205,Linhares,Santa Cruz,Violência doméstica contra a mulher,39,SESP-ES
+2026,3203205,Linhares,Sao Jose,Violência doméstica contra a mulher,19,SESP-ES
+2026,3203205,Linhares,Sao Rafael,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203205,Linhares,Shell,Violência doméstica contra a mulher,27,SESP-ES
+2026,3203205,Linhares,Tres Barras,Violência doméstica contra a mulher,14,SESP-ES
+2026,3203205,Linhares,Vila Izabel,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203205,Linhares,Zona Rural,Violência doméstica contra a mulher,29,SESP-ES
+2026,3203304,Mantenópolis,Alto Sao Jose,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203304,Mantenópolis,Bela Vista,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203304,Mantenópolis,Belo Horizonte,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203304,Mantenópolis,Centro,Violência doméstica contra a mulher,31,SESP-ES
+2026,3203304,Mantenópolis,Corrego Barra Alegre,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203304,Mantenópolis,Corrego Das Flores,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203304,Mantenópolis,Corrego Do Capim,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203304,Mantenópolis,Corrego Manteninha,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203304,Mantenópolis,Ipiranga,Violência doméstica contra a mulher,5,SESP-ES
+2026,3203304,Mantenópolis,Nova Cidade,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203304,Mantenópolis,Querubino Paizante,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203304,Mantenópolis,Santa Luzia De Mantenopolis,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203304,Mantenópolis,Sao Geraldo,Violência doméstica contra a mulher,8,SESP-ES
+2026,3203304,Mantenópolis,Sao Jose De Mantenopolis,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203304,Mantenópolis,Zona Rural,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203320,Marataízes,Acapulco,Violência doméstica contra a mulher,32,SESP-ES
+2026,3203320,Marataízes,Barra De Itapemirim,Violência doméstica contra a mulher,102,SESP-ES
+2026,3203320,Marataízes,Belo Horizonte,Violência doméstica contra a mulher,15,SESP-ES
+2026,3203320,Marataízes,Belvedere,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203320,Marataízes,Boa Vista,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203320,Marataízes,Boa Vista Do Sul,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203320,Marataízes,Brejo Dos Patos,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203320,Marataízes,Centro,Violência doméstica contra a mulher,17,SESP-ES
+2026,3203320,Marataízes,Cidade Nova,Violência doméstica contra a mulher,32,SESP-ES
+2026,3203320,Marataízes,Ilmenita,Violência doméstica contra a mulher,20,SESP-ES
+2026,3203320,Marataízes,Imburi,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203320,Marataízes,Jacaranda,Violência doméstica contra a mulher,17,SESP-ES
+2026,3203320,Marataízes,Lagoa Dantas,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203320,Marataízes,Lagoa Do Siri,Violência doméstica contra a mulher,7,SESP-ES
+2026,3203320,Marataízes,Lagoa Funda,Violência doméstica contra a mulher,11,SESP-ES
+2026,3203320,Marataízes,Nova Canaa,Violência doméstica contra a mulher,5,SESP-ES
+2026,3203320,Marataízes,Nova Jerusalem,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203320,Marataízes,Pontal Da Barra,Violência doméstica contra a mulher,14,SESP-ES
+2026,3203320,Marataízes,Praia Dos Cacoes,Violência doméstica contra a mulher,7,SESP-ES
+2026,3203320,Marataízes,Santa Tereza,Violência doméstica contra a mulher,12,SESP-ES
+2026,3203320,Marataízes,Zona Rural,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203346,Marechal Floriano,Alto Marechal,Violência doméstica contra a mulher,5,SESP-ES
+2026,3203346,Marechal Floriano,Alto Rio Fundo,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203346,Marechal Floriano,Araguaia,Violência doméstica contra a mulher,5,SESP-ES
+2026,3203346,Marechal Floriano,Batatal,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203346,Marechal Floriano,Boa Esperanca,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203346,Marechal Floriano,Centro,Violência doméstica contra a mulher,28,SESP-ES
+2026,3203346,Marechal Floriano,Estacao,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203346,Marechal Floriano,Jarbinhas,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203346,Marechal Floriano,Rio Fundo,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203346,Marechal Floriano,Santa Maria,Violência doméstica contra a mulher,6,SESP-ES
+2026,3203346,Marechal Floriano,Santa Rita,Violência doméstica contra a mulher,6,SESP-ES
+2026,3203346,Marechal Floriano,Suido De Baixo,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203346,Marechal Floriano,Victor Hugo,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203346,Marechal Floriano,Zona Rural,Violência doméstica contra a mulher,6,SESP-ES
+2026,3203353,Marilândia,Centro,Violência doméstica contra a mulher,14,SESP-ES
+2026,3203353,Marilândia,Conjunto Habitacional Honorio Passamani,Violência doméstica contra a mulher,13,SESP-ES
+2026,3203353,Marilândia,Industrial,Violência doméstica contra a mulher,6,SESP-ES
+2026,3203353,Marilândia,Monte Sinai,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203353,Marilândia,Prata,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203353,Marilândia,Santo Hilario,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203353,Marilândia,Sao Marcos,Violência doméstica contra a mulher,6,SESP-ES
+2026,3203353,Marilândia,Vila Palmira,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203353,Marilândia,Vila Real,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203353,Marilândia,Zona Rural,Violência doméstica contra a mulher,11,SESP-ES
+2026,3203403,Mimoso do Sul,Centro,Violência doméstica contra a mulher,21,SESP-ES
+2026,3203403,Mimoso do Sul,Conceicao Do Muqui,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203403,Mimoso do Sul,Dona America,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203403,Mimoso do Sul,Funil,Violência doméstica contra a mulher,6,SESP-ES
+2026,3203403,Mimoso do Sul,Itapoa,Violência doméstica contra a mulher,6,SESP-ES
+2026,3203403,Mimoso do Sul,Mangueira,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203403,Mimoso do Sul,Monte Cristo,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203403,Mimoso do Sul,Morro Da Palha,Violência doméstica contra a mulher,11,SESP-ES
+2026,3203403,Mimoso do Sul,Oriente,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203403,Mimoso do Sul,Ponte De Itabapoana,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203403,Mimoso do Sul,Pratinha,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203403,Mimoso do Sul,Rancho Alegre,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203403,Mimoso do Sul,Santa Marta,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203403,Mimoso do Sul,Santo Antonio Do Muqui,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203403,Mimoso do Sul,Sao Jose Das Torres,Violência doméstica contra a mulher,5,SESP-ES
+2026,3203403,Mimoso do Sul,Serra,Violência doméstica contra a mulher,9,SESP-ES
+2026,3203403,Mimoso do Sul,Serrano,Violência doméstica contra a mulher,6,SESP-ES
+2026,3203403,Mimoso do Sul,Uniao,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203403,Mimoso do Sul,Vista Alegre,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203403,Mimoso do Sul,Zona Rural,Violência doméstica contra a mulher,7,SESP-ES
+2026,3203502,Montanha,Angela Depollo,Violência doméstica contra a mulher,8,SESP-ES
+2026,3203502,Montanha,Brasilia,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203502,Montanha,Centro,Violência doméstica contra a mulher,17,SESP-ES
+2026,3203502,Montanha,Fundao,Violência doméstica contra a mulher,6,SESP-ES
+2026,3203502,Montanha,Irma Maria Zelia Prudente,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203502,Montanha,Lajedo,Violência doméstica contra a mulher,6,SESP-ES
+2026,3203502,Montanha,Sao Sebastiao Do Norte,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203502,Montanha,Vinhatico,Violência doméstica contra a mulher,7,SESP-ES
+2026,3203502,Montanha,Zona Rural,Violência doméstica contra a mulher,5,SESP-ES
+2026,3203601,Mucurici,Centro,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203601,Mucurici,Itabaiana,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203601,Mucurici,Planalto,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203601,Mucurici,Zona Rural,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203700,Muniz Freire,Alto Norte,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203700,Muniz Freire,Bugari,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203700,Muniz Freire,Centro,Violência doméstica contra a mulher,10,SESP-ES
+2026,3203700,Muniz Freire,Cohab,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203700,Muniz Freire,Cristal,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203700,Muniz Freire,Itaici,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203700,Muniz Freire,Mata Pau,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203700,Muniz Freire,Piacu,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203700,Muniz Freire,Santa Terezinha,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203700,Muniz Freire,Sao Vicente De Paula,Violência doméstica contra a mulher,7,SESP-ES
+2026,3203700,Muniz Freire,Seio De Abraao,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203700,Muniz Freire,Tombos,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203700,Muniz Freire,Vargem Grande,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203700,Muniz Freire,Vieira Machado,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203700,Muniz Freire,Zona Rural,Violência doméstica contra a mulher,6,SESP-ES
+2026,3203809,Muqui,Alto Boa Esperanca,Violência doméstica contra a mulher,11,SESP-ES
+2026,3203809,Muqui,Babilonia,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203809,Muqui,Boa Esperanca,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203809,Muqui,Centro,Violência doméstica contra a mulher,6,SESP-ES
+2026,3203809,Muqui,Desengano,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203809,Muqui,Entre Morros,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203809,Muqui,Morubia,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203809,Muqui,Nossa Senhora Aparecida,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203809,Muqui,Recreio,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203809,Muqui,Santa Joana,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203809,Muqui,Sao Domingos,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203809,Muqui,Sao Luis,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203809,Muqui,Sao Pedro,Violência doméstica contra a mulher,7,SESP-ES
+2026,3203809,Muqui,Zona Rural,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203908,Nova Venécia,Aeroporto,Violência doméstica contra a mulher,38,SESP-ES
+2026,3203908,Nova Venécia,Agua Limpa,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203908,Nova Venécia,Altoe,Violência doméstica contra a mulher,43,SESP-ES
+2026,3203908,Nova Venécia,Beira Rio,Violência doméstica contra a mulher,12,SESP-ES
+2026,3203908,Nova Venécia,Bela Vista,Violência doméstica contra a mulher,8,SESP-ES
+2026,3203908,Nova Venécia,Boa Vista,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203908,Nova Venécia,Bonfim,Violência doméstica contra a mulher,10,SESP-ES
+2026,3203908,Nova Venécia,Cedrolandia,Violência doméstica contra a mulher,5,SESP-ES
+2026,3203908,Nova Venécia,Central,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203908,Nova Venécia,Centro,Violência doméstica contra a mulher,25,SESP-ES
+2026,3203908,Nova Venécia,Chapadinha,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203908,Nova Venécia,Cohab,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203908,Nova Venécia,Coqueiral,Violência doméstica contra a mulher,5,SESP-ES
+2026,3203908,Nova Venécia,Corrego Alegre,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203908,Nova Venécia,Corrego Da Penha,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203908,Nova Venécia,Corrego Das Flores,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203908,Nova Venécia,Corrego Do Quatro,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203908,Nova Venécia,Cristalino,Violência doméstica contra a mulher,5,SESP-ES
+2026,3203908,Nova Venécia,Diadema,Violência doméstica contra a mulher,6,SESP-ES
+2026,3203908,Nova Venécia,Filomena,Violência doméstica contra a mulher,18,SESP-ES
+2026,3203908,Nova Venécia,Guararema,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203908,Nova Venécia,Iolanda,Violência doméstica contra a mulher,6,SESP-ES
+2026,3203908,Nova Venécia,Margareth,Violência doméstica contra a mulher,8,SESP-ES
+2026,3203908,Nova Venécia,Municipal,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203908,Nova Venécia,Nossa Senhora De Fatima,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203908,Nova Venécia,Palmeirinha,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203908,Nova Venécia,Patrimonio Do Bis,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203908,Nova Venécia,Pedra Grande,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203908,Nova Venécia,Pipinuque,Violência doméstica contra a mulher,2,SESP-ES
+2026,3203908,Nova Venécia,Refrigerio,Violência doméstica contra a mulher,4,SESP-ES
+2026,3203908,Nova Venécia,Rubia,Violência doméstica contra a mulher,30,SESP-ES
+2026,3203908,Nova Venécia,Santa Luzia,Violência doméstica contra a mulher,6,SESP-ES
+2026,3203908,Nova Venécia,Santo Antonio Do Quinze,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203908,Nova Venécia,Sao Cristovao,Violência doméstica contra a mulher,28,SESP-ES
+2026,3203908,Nova Venécia,Sao Francisco,Violência doméstica contra a mulher,3,SESP-ES
+2026,3203908,Nova Venécia,Sao Luiz Gonzaga,Violência doméstica contra a mulher,1,SESP-ES
+2026,3203908,Nova Venécia,Zona Rural,Violência doméstica contra a mulher,19,SESP-ES
+2026,3204005,Pancas,Centro,Violência doméstica contra a mulher,14,SESP-ES
+2026,3204005,Pancas,Corrego Das Pedras,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204005,Pancas,Lirio Dos Vales,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204005,Pancas,Nilton Sa,Violência doméstica contra a mulher,7,SESP-ES
+2026,3204005,Pancas,Nossa Senhora Aparecida,Violência doméstica contra a mulher,7,SESP-ES
+2026,3204005,Pancas,Nossa Senhora Das Gracas,Violência doméstica contra a mulher,5,SESP-ES
+2026,3204005,Pancas,Operario,Violência doméstica contra a mulher,11,SESP-ES
+2026,3204005,Pancas,Oscar Lourenco Da Silva,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204005,Pancas,Sao Bento,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204005,Pancas,Sao Jose Pequeno,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204005,Pancas,Sebastiao Furtado,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204005,Pancas,Vila Nova,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204005,Pancas,Vila Verde,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204005,Pancas,Zona Rural,Violência doméstica contra a mulher,13,SESP-ES
+2026,3204054,Pedro Canário,Boa Vista,Violência doméstica contra a mulher,7,SESP-ES
+2026,3204054,Pedro Canário,Camata,Violência doméstica contra a mulher,7,SESP-ES
+2026,3204054,Pedro Canário,Canarinha,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204054,Pedro Canário,Centro,Violência doméstica contra a mulher,21,SESP-ES
+2026,3204054,Pedro Canário,Colina,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204054,Pedro Canário,Cristal Do Norte,Violência doméstica contra a mulher,5,SESP-ES
+2026,3204054,Pedro Canário,Explanada,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204054,Pedro Canário,Floresta Do Sul,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204054,Pedro Canário,Lionorio I,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204054,Pedro Canário,Lionorio Ii,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204054,Pedro Canário,Novo Horizonte,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204054,Pedro Canário,Santa Rita,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204054,Pedro Canário,Taquara,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204054,Pedro Canário,Vista Alegre,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204054,Pedro Canário,Zona Rural,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204104,Pinheiros,Canario,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204104,Pinheiros,Centro,Violência doméstica contra a mulher,16,SESP-ES
+2026,3204104,Pinheiros,Colina,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204104,Pinheiros,Domiciano,Violência doméstica contra a mulher,9,SESP-ES
+2026,3204104,Pinheiros,Galileia,Violência doméstica contra a mulher,9,SESP-ES
+2026,3204104,Pinheiros,Jardim Planalto,Violência doméstica contra a mulher,8,SESP-ES
+2026,3204104,Pinheiros,Jundia,Violência doméstica contra a mulher,7,SESP-ES
+2026,3204104,Pinheiros,Loteamento Nova Canaa,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204104,Pinheiros,Niteroi,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204104,Pinheiros,Pinheirinho,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204104,Pinheiros,Residencial Pinheiros,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204104,Pinheiros,Santo Antonio,Violência doméstica contra a mulher,10,SESP-ES
+2026,3204104,Pinheiros,Sao Joao Do Sobrado,Violência doméstica contra a mulher,5,SESP-ES
+2026,3204104,Pinheiros,Vila Nova,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204104,Pinheiros,Vila Verde,Violência doméstica contra a mulher,5,SESP-ES
+2026,3204104,Pinheiros,Zona Rural,Violência doméstica contra a mulher,11,SESP-ES
+2026,3204203,Piúma,Aparecida,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204203,Piúma,Centro,Violência doméstica contra a mulher,35,SESP-ES
+2026,3204203,Piúma,Ceu Azul,Violência doméstica contra a mulher,11,SESP-ES
+2026,3204203,Piúma,Itaputanga,Violência doméstica contra a mulher,9,SESP-ES
+2026,3204203,Piúma,Itinga,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204203,Piúma,Jardim Maily,Violência doméstica contra a mulher,15,SESP-ES
+2026,3204203,Piúma,Lago Azul,Violência doméstica contra a mulher,10,SESP-ES
+2026,3204203,Piúma,Monte Agha,Violência doméstica contra a mulher,14,SESP-ES
+2026,3204203,Piúma,Niteroi,Violência doméstica contra a mulher,8,SESP-ES
+2026,3204203,Piúma,Nova Esperanca,Violência doméstica contra a mulher,7,SESP-ES
+2026,3204203,Piúma,Piuminas,Violência doméstica contra a mulher,8,SESP-ES
+2026,3204203,Piúma,Portinho,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204203,Piúma,Praia De Acaiaca,Violência doméstica contra a mulher,13,SESP-ES
+2026,3204203,Piúma,Uniao,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204252,Ponto Belo,Carvao,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204252,Ponto Belo,Castanheiras Ii,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204252,Ponto Belo,Centro,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204252,Ponto Belo,Chapisco,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204252,Ponto Belo,Itamira,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204252,Ponto Belo,Morumbi,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204252,Ponto Belo,Zona Rural,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204302,Presidente Kennedy,Cacimbinha,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204302,Presidente Kennedy,Campinas,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204302,Presidente Kennedy,Campo Novo I,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204302,Presidente Kennedy,Centro,Violência doméstica contra a mulher,31,SESP-ES
+2026,3204302,Presidente Kennedy,Criador,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204302,Presidente Kennedy,Jaqueira,Violência doméstica contra a mulher,9,SESP-ES
+2026,3204302,Presidente Kennedy,Leonel,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204302,Presidente Kennedy,Maroba,Violência doméstica contra a mulher,7,SESP-ES
+2026,3204302,Presidente Kennedy,Mineirinho,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204302,Presidente Kennedy,Praia Das Neves,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204302,Presidente Kennedy,Santa Lucia,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204302,Presidente Kennedy,Santa Maria,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204302,Presidente Kennedy,Sao Eduardo,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204302,Presidente Kennedy,Sao Paulo,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204302,Presidente Kennedy,Zona Rural,Violência doméstica contra a mulher,9,SESP-ES
+2026,3204351,Rio Bananal,Cachoeira,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204351,Rio Bananal,Centro,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204351,Rio Bananal,Corrego Capivara,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204351,Rio Bananal,Corrego Gabriel Emilio,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204351,Rio Bananal,Corrego Primavera,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204351,Rio Bananal,Corrego Sao Bento,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204351,Rio Bananal,Corrego Sao Francisco,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204351,Rio Bananal,Santa Rita,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204351,Rio Bananal,Santo Antonio,Violência doméstica contra a mulher,13,SESP-ES
+2026,3204351,Rio Bananal,Sao Jorge Do Tiradentes,Violência doméstica contra a mulher,7,SESP-ES
+2026,3204351,Rio Bananal,Sao Sebastiao,Violência doméstica contra a mulher,9,SESP-ES
+2026,3204351,Rio Bananal,Zona Rural,Violência doméstica contra a mulher,11,SESP-ES
+2026,3204401,Rio Novo do Sul,Capim Angola,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204401,Rio Novo do Sul,Centro,Violência doméstica contra a mulher,15,SESP-ES
+2026,3204401,Rio Novo do Sul,Quarteirao,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204401,Rio Novo do Sul,Santa Helena,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204401,Rio Novo do Sul,Santo Antonio,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204401,Rio Novo do Sul,Sao Jose,Violência doméstica contra a mulher,5,SESP-ES
+2026,3204401,Rio Novo do Sul,Zona Rural,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204500,Santa Leopoldina,Barra Do Mangarai,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204500,Santa Leopoldina,Braganca,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204500,Santa Leopoldina,Centro,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204500,Santa Leopoldina,Funil,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204500,Santa Leopoldina,Mangarai,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204500,Santa Leopoldina,Moxafongo,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204500,Santa Leopoldina,Olaria,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204500,Santa Leopoldina,Pedra Branca,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204500,Santa Leopoldina,Ribeirao Limpo,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204500,Santa Leopoldina,Suica,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204500,Santa Leopoldina,Vila Nova,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204500,Santa Leopoldina,Zona Rural,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Alto Poss Mouser,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Alto Recreio,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Alto Rio Bonito,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Alto Santa Maria,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Altos Sebastiao,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Barra Do Rio Claro,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Barracao Do Rio Poss Mouser,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Belem,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Caramuru Ii,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Centro,Violência doméstica contra a mulher,47,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Garrafao,Violência doméstica contra a mulher,8,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Lamego,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Rio Claro,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Rio Cristal,Violência doméstica contra a mulher,7,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Rio Das Pedras,Violência doméstica contra a mulher,6,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Rio Plantojo,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Rio Poss Mouser,Violência doméstica contra a mulher,7,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Rio Taquarinha,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Sao Jose Do Recreio,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Sao Jose Do Rio Claro,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Sao Luis,Violência doméstica contra a mulher,28,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Sao Sebastiao Do Meio,Violência doméstica contra a mulher,9,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Vila Italianos,Violência doméstica contra a mulher,5,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Vila Jetiba,Violência doméstica contra a mulher,10,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Vila Nova,Violência doméstica contra a mulher,6,SESP-ES
+2026,3204559,Santa Maria de Jetibá,Zona Rural,Violência doméstica contra a mulher,12,SESP-ES
+2026,3204609,Santa Teresa,Alto Caldeirao,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204609,Santa Teresa,Alto Santo Antonio,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204609,Santa Teresa,Alvorada,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204609,Santa Teresa,Aparecidinha,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204609,Santa Teresa,Bairro Do Eco,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204609,Santa Teresa,Caldeirao,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204609,Santa Teresa,Canaa,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204609,Santa Teresa,Centenario,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204609,Santa Teresa,Centro,Violência doméstica contra a mulher,8,SESP-ES
+2026,3204609,Santa Teresa,Jardim Da Montanha,Violência doméstica contra a mulher,6,SESP-ES
+2026,3204609,Santa Teresa,Penha,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204609,Santa Teresa,Recanto Do Vale,Violência doméstica contra a mulher,5,SESP-ES
+2026,3204609,Santa Teresa,Santa Lucia,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204609,Santa Teresa,Santo Antonio Do Canaa,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204609,Santa Teresa,Sao Lourenco,Violência doméstica contra a mulher,5,SESP-ES
+2026,3204609,Santa Teresa,Serra Dos Pregos,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204609,Santa Teresa,Valsugana Velha,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204609,Santa Teresa,Varzea Alegre,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204609,Santa Teresa,Vila Nova,Violência doméstica contra a mulher,16,SESP-ES
+2026,3204609,Santa Teresa,Zona Rural,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205002,Serra,Alterosas,Violência doméstica contra a mulher,21,SESP-ES
+2026,3205002,Serra,Andre Carloni,Violência doméstica contra a mulher,31,SESP-ES
+2026,3205002,Serra,Bairro Das Laranjeiras,Violência doméstica contra a mulher,109,SESP-ES
+2026,3205002,Serra,Bairro De Fatima,Violência doméstica contra a mulher,19,SESP-ES
+2026,3205002,Serra,Balneario De Carapebus,Violência doméstica contra a mulher,34,SESP-ES
+2026,3205002,Serra,Barcelona,Violência doméstica contra a mulher,57,SESP-ES
+2026,3205002,Serra,Barro Branco,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205002,Serra,Belvedere,Violência doméstica contra a mulher,10,SESP-ES
+2026,3205002,Serra,Bicanga,Violência doméstica contra a mulher,9,SESP-ES
+2026,3205002,Serra,Boa Vista I,Violência doméstica contra a mulher,7,SESP-ES
+2026,3205002,Serra,Boa Vista Ii,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205002,Serra,Boulevard Lagoa,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205002,Serra,Cacaroca,Violência doméstica contra a mulher,5,SESP-ES
+2026,3205002,Serra,Camara,Violência doméstica contra a mulher,7,SESP-ES
+2026,3205002,Serra,Campinho Da Serra I,Violência doméstica contra a mulher,12,SESP-ES
+2026,3205002,Serra,Campinho Da Serra Ii,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205002,Serra,Cantinho Do Ceu,Violência doméstica contra a mulher,9,SESP-ES
+2026,3205002,Serra,Carapina,Violência doméstica contra a mulher,13,SESP-ES
+2026,3205002,Serra,Carapina Grande,Violência doméstica contra a mulher,52,SESP-ES
+2026,3205002,Serra,Carapina I,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205002,Serra,Cascata,Violência doméstica contra a mulher,11,SESP-ES
+2026,3205002,Serra,Castelandia,Violência doméstica contra a mulher,31,SESP-ES
+2026,3205002,Serra,Central Carapina,Violência doméstica contra a mulher,30,SESP-ES
+2026,3205002,Serra,Centro Da Serra,Violência doméstica contra a mulher,6,SESP-ES
+2026,3205002,Serra,Chacara Parreiral,Violência doméstica contra a mulher,24,SESP-ES
+2026,3205002,Serra,Cidade Continental,Violência doméstica contra a mulher,41,SESP-ES
+2026,3205002,Serra,Cidade Nova Da Serra,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205002,Serra,Cidade Pomar,Violência doméstica contra a mulher,32,SESP-ES
+2026,3205002,Serra,Civit I,Violência doméstica contra a mulher,5,SESP-ES
+2026,3205002,Serra,Civit Ii,Violência doméstica contra a mulher,23,SESP-ES
+2026,3205002,Serra,Colina Da Serra,Violência doméstica contra a mulher,12,SESP-ES
+2026,3205002,Serra,Colina De Laranjeiras,Violência doméstica contra a mulher,66,SESP-ES
+2026,3205002,Serra,Conjunto Carapina I,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205002,Serra,Conjunto Jacaraipe,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205002,Serra,Continental,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205002,Serra,Costa Bella,Violência doméstica contra a mulher,7,SESP-ES
+2026,3205002,Serra,Costa Dourada,Violência doméstica contra a mulher,17,SESP-ES
+2026,3205002,Serra,Diamantina,Violência doméstica contra a mulher,8,SESP-ES
+2026,3205002,Serra,Divinopolis,Violência doméstica contra a mulher,10,SESP-ES
+2026,3205002,Serra,Eldorado,Violência doméstica contra a mulher,24,SESP-ES
+2026,3205002,Serra,Enseada De Jacaraipe,Violência doméstica contra a mulher,16,SESP-ES
+2026,3205002,Serra,Estancia Monazitica,Violência doméstica contra a mulher,13,SESP-ES
+2026,3205002,Serra,Eurico Salles,Violência doméstica contra a mulher,10,SESP-ES
+2026,3205002,Serra,Feu Rosa,Violência doméstica contra a mulher,101,SESP-ES
+2026,3205002,Serra,Guaraciaba,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205002,Serra,Helio Ferraz,Violência doméstica contra a mulher,21,SESP-ES
+2026,3205002,Serra,Jacuhy,Violência doméstica contra a mulher,5,SESP-ES
+2026,3205002,Serra,Jardim Atlantico,Violência doméstica contra a mulher,24,SESP-ES
+2026,3205002,Serra,Jardim Bela Vista,Violência doméstica contra a mulher,13,SESP-ES
+2026,3205002,Serra,Jardim Carapina,Violência doméstica contra a mulher,68,SESP-ES
+2026,3205002,Serra,Jardim Da Serra,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205002,Serra,Jardim Guanabara,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205002,Serra,Jardim Limoeiro,Violência doméstica contra a mulher,67,SESP-ES
+2026,3205002,Serra,Jardim Tropical,Violência doméstica contra a mulher,61,SESP-ES
+2026,3205002,Serra,Jose De Anchieta,Violência doméstica contra a mulher,51,SESP-ES
+2026,3205002,Serra,Jose De Anchieta Ii,Violência doméstica contra a mulher,17,SESP-ES
+2026,3205002,Serra,Jose De Anchieta Iii,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205002,Serra,Lagoa De Carapebus,Violência doméstica contra a mulher,10,SESP-ES
+2026,3205002,Serra,Lagoa De Jacaraipe,Violência doméstica contra a mulher,26,SESP-ES
+2026,3205002,Serra,Laranjeiras Velha,Violência doméstica contra a mulher,5,SESP-ES
+2026,3205002,Serra,Manguinhos,Violência doméstica contra a mulher,8,SESP-ES
+2026,3205002,Serra,Manoel Plaza,Violência doméstica contra a mulher,7,SESP-ES
+2026,3205002,Serra,Marbella,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205002,Serra,Maria Niobe,Violência doméstica contra a mulher,8,SESP-ES
+2026,3205002,Serra,Maringa,Violência doméstica contra a mulher,10,SESP-ES
+2026,3205002,Serra,Mata Da Serra,Violência doméstica contra a mulher,8,SESP-ES
+2026,3205002,Serra,Morada De Laranjeiras,Violência doméstica contra a mulher,56,SESP-ES
+2026,3205002,Serra,Nossa Senhora Da Conceicao,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205002,Serra,Nova Almeida Centro,Violência doméstica contra a mulher,34,SESP-ES
+2026,3205002,Serra,Nova Carapina I,Violência doméstica contra a mulher,34,SESP-ES
+2026,3205002,Serra,Nova Carapina Ii,Violência doméstica contra a mulher,35,SESP-ES
+2026,3205002,Serra,Nova Zelandia,Violência doméstica contra a mulher,9,SESP-ES
+2026,3205002,Serra,Novo Horizonte,Violência doméstica contra a mulher,83,SESP-ES
+2026,3205002,Serra,Novo Porto Canoa,Violência doméstica contra a mulher,25,SESP-ES
+2026,3205002,Serra,Ourimar,Violência doméstica contra a mulher,14,SESP-ES
+2026,3205002,Serra,Palmeiras,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205002,Serra,Parque Das Gaivotas,Violência doméstica contra a mulher,26,SESP-ES
+2026,3205002,Serra,Parque Jacaraipe,Violência doméstica contra a mulher,29,SESP-ES
+2026,3205002,Serra,Parque Residencial Laranjeiras,Violência doméstica contra a mulher,84,SESP-ES
+2026,3205002,Serra,Parque Residencial Mestre Alvaro,Violência doméstica contra a mulher,12,SESP-ES
+2026,3205002,Serra,Parque Residencial Nova Almeida,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205002,Serra,Parque Residencial Tubarao,Violência doméstica contra a mulher,17,SESP-ES
+2026,3205002,Serra,Parque Santa Fe,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205002,Serra,Pitanga,Violência doméstica contra a mulher,8,SESP-ES
+2026,3205002,Serra,Planalto De Carapina,Violência doméstica contra a mulher,5,SESP-ES
+2026,3205002,Serra,Planalto Serrano,Violência doméstica contra a mulher,63,SESP-ES
+2026,3205002,Serra,Planicie Da Serra,Violência doméstica contra a mulher,20,SESP-ES
+2026,3205002,Serra,Portal De Jacaraipe,Violência doméstica contra a mulher,12,SESP-ES
+2026,3205002,Serra,Porto Canoa,Violência doméstica contra a mulher,31,SESP-ES
+2026,3205002,Serra,Praia Da Baleia,Violência doméstica contra a mulher,20,SESP-ES
+2026,3205002,Serra,Praia De Capuba,Violência doméstica contra a mulher,12,SESP-ES
+2026,3205002,Serra,Praia De Carapebus,Violência doméstica contra a mulher,28,SESP-ES
+2026,3205002,Serra,Praiamar,Violência doméstica contra a mulher,14,SESP-ES
+2026,3205002,Serra,Reis Magos,Violência doméstica contra a mulher,7,SESP-ES
+2026,3205002,Serra,Residencial Centro Da Serra,Violência doméstica contra a mulher,17,SESP-ES
+2026,3205002,Serra,Residencial Jacaraipe,Violência doméstica contra a mulher,43,SESP-ES
+2026,3205002,Serra,Residencial Vista Do Mestre,Violência doméstica contra a mulher,15,SESP-ES
+2026,3205002,Serra,Rosario De Fatima,Violência doméstica contra a mulher,16,SESP-ES
+2026,3205002,Serra,Santa Luzia,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205002,Serra,Santa Rita De Cassia,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205002,Serra,Santiago,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205002,Serra,Santo Antonio,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205002,Serra,Sao Diogo I,Violência doméstica contra a mulher,10,SESP-ES
+2026,3205002,Serra,Sao Diogo Ii,Violência doméstica contra a mulher,19,SESP-ES
+2026,3205002,Serra,Sao Domingos,Violência doméstica contra a mulher,5,SESP-ES
+2026,3205002,Serra,Sao Francisco,Violência doméstica contra a mulher,14,SESP-ES
+2026,3205002,Serra,Sao Geraldo,Violência doméstica contra a mulher,10,SESP-ES
+2026,3205002,Serra,Sao Joao,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205002,Serra,Sao Judas Tadeu,Violência doméstica contra a mulher,6,SESP-ES
+2026,3205002,Serra,Sao Marcos I,Violência doméstica contra a mulher,6,SESP-ES
+2026,3205002,Serra,Sao Marcos Ii,Violência doméstica contra a mulher,13,SESP-ES
+2026,3205002,Serra,Sao Patricio,Violência doméstica contra a mulher,15,SESP-ES
+2026,3205002,Serra,Sao Pedro,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205002,Serra,Serra Centro,Violência doméstica contra a mulher,15,SESP-ES
+2026,3205002,Serra,Serra Dourada I,Violência doméstica contra a mulher,34,SESP-ES
+2026,3205002,Serra,Serra Dourada Ii,Violência doméstica contra a mulher,38,SESP-ES
+2026,3205002,Serra,Serra Dourada Iii,Violência doméstica contra a mulher,27,SESP-ES
+2026,3205002,Serra,Serramar,Violência doméstica contra a mulher,17,SESP-ES
+2026,3205002,Serra,Solar De Anchieta,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205002,Serra,Taquara I,Violência doméstica contra a mulher,23,SESP-ES
+2026,3205002,Serra,Taquara Ii,Violência doméstica contra a mulher,16,SESP-ES
+2026,3205002,Serra,Terminal Intermodal Da Serra (Tims),Violência doméstica contra a mulher,1,SESP-ES
+2026,3205002,Serra,Valparaiso,Violência doméstica contra a mulher,41,SESP-ES
+2026,3205002,Serra,Vila Maria Niobe,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205002,Serra,Vila Nova De Colares,Violência doméstica contra a mulher,124,SESP-ES
+2026,3205002,Serra,Vista Da Serra I,Violência doméstica contra a mulher,34,SESP-ES
+2026,3205002,Serra,Vista Da Serra Ii,Violência doméstica contra a mulher,12,SESP-ES
+2026,3205002,Serra,Zona Rural,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205010,Sooretama,Alegre,Violência doméstica contra a mulher,13,SESP-ES
+2026,3205010,Sooretama,Barra Do Chumbado,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205010,Sooretama,Centro,Violência doméstica contra a mulher,36,SESP-ES
+2026,3205010,Sooretama,Conjunto Dalvo Loureiro,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205010,Sooretama,Corrego Alegre,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205010,Sooretama,Corrego Do Rodrigues,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205010,Sooretama,Joeiranais,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205010,Sooretama,Juncado,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205010,Sooretama,Parque Sao Jorge,Violência doméstica contra a mulher,6,SESP-ES
+2026,3205010,Sooretama,Patioba,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205010,Sooretama,Salvador,Violência doméstica contra a mulher,24,SESP-ES
+2026,3205010,Sooretama,Sayonara,Violência doméstica contra a mulher,21,SESP-ES
+2026,3205010,Sooretama,Vale Do Sol,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205010,Sooretama,Zona Rural,Violência doméstica contra a mulher,5,SESP-ES
+2026,3204658,São Domingos do Norte,Caixa Dagua,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204658,São Domingos do Norte,Centro,Violência doméstica contra a mulher,15,SESP-ES
+2026,3204658,São Domingos do Norte,Cristo Rei,Violência doméstica contra a mulher,6,SESP-ES
+2026,3204658,São Domingos do Norte,Niteroi,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204658,São Domingos do Norte,Octavio Bonaparte,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204658,São Domingos do Norte,Sabia I,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204658,São Domingos do Norte,Sabia Ii,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204658,São Domingos do Norte,Zona Rural,Violência doméstica contra a mulher,13,SESP-ES
+2026,3204708,São Gabriel da Palha,Aparecida,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204708,São Gabriel da Palha,Asa Branca,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204708,São Gabriel da Palha,Boa Vista,Violência doméstica contra a mulher,9,SESP-ES
+2026,3204708,São Gabriel da Palha,Cachoeira Da Onca,Violência doméstica contra a mulher,12,SESP-ES
+2026,3204708,São Gabriel da Palha,Centro,Violência doméstica contra a mulher,17,SESP-ES
+2026,3204708,São Gabriel da Palha,Corrego Alegre,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204708,São Gabriel da Palha,Corrego Bley,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204708,São Gabriel da Palha,Corrego Do Sete,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204708,São Gabriel da Palha,Fartura,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204708,São Gabriel da Palha,Gloria,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204708,São Gabriel da Palha,Gustavo Boone,Violência doméstica contra a mulher,11,SESP-ES
+2026,3204708,São Gabriel da Palha,Jardim Das Oliveiras,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204708,São Gabriel da Palha,Jardim De Infancia,Violência doméstica contra a mulher,8,SESP-ES
+2026,3204708,São Gabriel da Palha,Jardim Passamani,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204708,São Gabriel da Palha,Jardim Vitoria,Violência doméstica contra a mulher,6,SESP-ES
+2026,3204708,São Gabriel da Palha,Joao Colombi,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204708,São Gabriel da Palha,Paraiso,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204708,São Gabriel da Palha,Populares,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204708,São Gabriel da Palha,Progresso,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204708,São Gabriel da Palha,Rancho Alto,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204708,São Gabriel da Palha,Santa Cecilia,Violência doméstica contra a mulher,5,SESP-ES
+2026,3204708,São Gabriel da Palha,Santa Helena,Violência doméstica contra a mulher,18,SESP-ES
+2026,3204708,São Gabriel da Palha,Santa Rita,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204708,São Gabriel da Palha,Santa Terezinha,Violência doméstica contra a mulher,7,SESP-ES
+2026,3204708,São Gabriel da Palha,Sao Roque Da Terra Roxa,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204708,São Gabriel da Palha,Sao Sebastiao,Violência doméstica contra a mulher,9,SESP-ES
+2026,3204708,São Gabriel da Palha,Sao Vicente,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204708,São Gabriel da Palha,Vila Comboni,Violência doméstica contra a mulher,7,SESP-ES
+2026,3204708,São Gabriel da Palha,Zona Rural,Violência doméstica contra a mulher,13,SESP-ES
+2026,3204807,São José do Calçado,Airituba,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204807,São José do Calçado,Alto Calcado,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204807,São José do Calçado,Centro,Violência doméstica contra a mulher,27,SESP-ES
+2026,3204807,São José do Calçado,Divineia,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204807,São José do Calçado,Goiabal,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204807,São José do Calçado,Jaca,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204807,São José do Calçado,Joao Marcelino De Freitas,Violência doméstica contra a mulher,6,SESP-ES
+2026,3204807,São José do Calçado,Sizenaldo De Sa Viana,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204807,São José do Calçado,Zona Rural,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204906,São Mateus,Alvorada,Violência doméstica contra a mulher,5,SESP-ES
+2026,3204906,São Mateus,Arnaldo Bastos,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204906,São Mateus,Aroeira,Violência doméstica contra a mulher,21,SESP-ES
+2026,3204906,São Mateus,Aviacao,Violência doméstica contra a mulher,8,SESP-ES
+2026,3204906,São Mateus,Ayrton Senna,Violência doméstica contra a mulher,5,SESP-ES
+2026,3204906,São Mateus,Barra Nova,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204906,São Mateus,Bela Vista,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204906,São Mateus,Boa Vista,Violência doméstica contra a mulher,16,SESP-ES
+2026,3204906,São Mateus,Bom Jesus,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204906,São Mateus,Bom Sucesso,Violência doméstica contra a mulher,15,SESP-ES
+2026,3204906,São Mateus,Cacique,Violência doméstica contra a mulher,10,SESP-ES
+2026,3204906,São Mateus,Carapina,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204906,São Mateus,Centro,Violência doméstica contra a mulher,26,SESP-ES
+2026,3204906,São Mateus,Chacara Do Cricare,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204906,São Mateus,Cohab,Violência doméstica contra a mulher,11,SESP-ES
+2026,3204906,São Mateus,Corrego Do Chiado,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204906,São Mateus,Corrego Grande,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204906,São Mateus,Cricare,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204906,São Mateus,Fatima,Violência doméstica contra a mulher,15,SESP-ES
+2026,3204906,São Mateus,Gameleira,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204906,São Mateus,Guriri,Violência doméstica contra a mulher,117,SESP-ES
+2026,3204906,São Mateus,Itauninhas,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204906,São Mateus,Liberdade,Violência doméstica contra a mulher,9,SESP-ES
+2026,3204906,São Mateus,Litoraneo,Violência doméstica contra a mulher,26,SESP-ES
+2026,3204906,São Mateus,Mariricu,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204906,São Mateus,Morada Do Ribeirao,Violência doméstica contra a mulher,9,SESP-ES
+2026,3204906,São Mateus,Nestor Gomes,Violência doméstica contra a mulher,8,SESP-ES
+2026,3204906,São Mateus,Nova Aimores,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204906,São Mateus,Nova Era,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204906,São Mateus,Nova Lima,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204906,São Mateus,Novo Horizonte,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204906,São Mateus,Pedra Dagua,Violência doméstica contra a mulher,18,SESP-ES
+2026,3204906,São Mateus,Porto,Violência doméstica contra a mulher,6,SESP-ES
+2026,3204906,São Mateus,Quilometro,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204906,São Mateus,Residencial Colina,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204906,São Mateus,Residencial Parque Washigton,Violência doméstica contra a mulher,17,SESP-ES
+2026,3204906,São Mateus,Ribeirao,Violência doméstica contra a mulher,8,SESP-ES
+2026,3204906,São Mateus,Rio Preto,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204906,São Mateus,San Remo,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204906,São Mateus,Santa Maria,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204906,São Mateus,Santa Tereza,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204906,São Mateus,Santo Antonio,Violência doméstica contra a mulher,9,SESP-ES
+2026,3204906,São Mateus,Sao Miguel,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204906,São Mateus,Sao Pedro,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204906,São Mateus,Seac,Violência doméstica contra a mulher,13,SESP-ES
+2026,3204906,São Mateus,Sernamby,Violência doméstica contra a mulher,22,SESP-ES
+2026,3204906,São Mateus,Universitario,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204906,São Mateus,Urussuquara,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204906,São Mateus,Vila Nova,Violência doméstica contra a mulher,29,SESP-ES
+2026,3204906,São Mateus,Vila Verde,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204906,São Mateus,Vitoria,Violência doméstica contra a mulher,14,SESP-ES
+2026,3204906,São Mateus,Zona Rural,Violência doméstica contra a mulher,30,SESP-ES
+2026,3204955,São Roque do Canaã,Centro,Violência doméstica contra a mulher,4,SESP-ES
+2026,3204955,São Roque do Canaã,Cinco Casinhas,Violência doméstica contra a mulher,7,SESP-ES
+2026,3204955,São Roque do Canaã,Nossa Senhora Das Gracas,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204955,São Roque do Canaã,Picadao De Sao Roque,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204955,São Roque do Canaã,Santa Julia,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204955,São Roque do Canaã,Sao Francisco De Assis,Violência doméstica contra a mulher,1,SESP-ES
+2026,3204955,São Roque do Canaã,Sao Jacinto,Violência doméstica contra a mulher,2,SESP-ES
+2026,3204955,São Roque do Canaã,Sao Roquinho,Violência doméstica contra a mulher,3,SESP-ES
+2026,3204955,São Roque do Canaã,Vila Espanhola,Violência doméstica contra a mulher,6,SESP-ES
+2026,3204955,São Roque do Canaã,Vila Verde,Violência doméstica contra a mulher,5,SESP-ES
+2026,3204955,São Roque do Canaã,Zona Rural,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205036,Vargem Alta,Alto Castelinho,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205036,Vargem Alta,Belem,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205036,Vargem Alta,Boa Esperanca,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205036,Vargem Alta,Canudal,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205036,Vargem Alta,Capivara,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205036,Vargem Alta,Castelinho,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205036,Vargem Alta,Centro,Violência doméstica contra a mulher,23,SESP-ES
+2026,3205036,Vargem Alta,Corrego Alto,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205036,Vargem Alta,Guiomar,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205036,Vargem Alta,Jacigua,Violência doméstica contra a mulher,8,SESP-ES
+2026,3205036,Vargem Alta,Prosperidade,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205036,Vargem Alta,Richmond,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205036,Vargem Alta,Sao Joao,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205036,Vargem Alta,Sao Jose De Fruteira,Violência doméstica contra a mulher,10,SESP-ES
+2026,3205036,Vargem Alta,Taquaracu,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205036,Vargem Alta,Vila Maria,Violência doméstica contra a mulher,7,SESP-ES
+2026,3205036,Vargem Alta,Zona Rural,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205069,Venda Nova do Imigrante,Bananeiras,Violência doméstica contra a mulher,5,SESP-ES
+2026,3205069,Venda Nova do Imigrante,Bicuiba,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205069,Venda Nova do Imigrante,Centro,Violência doméstica contra a mulher,14,SESP-ES
+2026,3205069,Venda Nova do Imigrante,Minete,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205069,Venda Nova do Imigrante,Providencia,Violência doméstica contra a mulher,5,SESP-ES
+2026,3205069,Venda Nova do Imigrante,Santa Cruz,Violência doméstica contra a mulher,8,SESP-ES
+2026,3205069,Venda Nova do Imigrante,Santo Antonio Do Oriente,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205069,Venda Nova do Imigrante,Sao Joao De Vicosa,Violência doméstica contra a mulher,16,SESP-ES
+2026,3205069,Venda Nova do Imigrante,Sao Jose Do Alto Vicosa,Violência doméstica contra a mulher,6,SESP-ES
+2026,3205069,Venda Nova do Imigrante,Sao Pedro,Violência doméstica contra a mulher,6,SESP-ES
+2026,3205069,Venda Nova do Imigrante,Sao Rafael,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205069,Venda Nova do Imigrante,Sao Roque,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205069,Venda Nova do Imigrante,Saude,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205069,Venda Nova do Imigrante,Trinta De Dezembro,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205069,Venda Nova do Imigrante,Vargem Grande,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205069,Venda Nova do Imigrante,Vicosinha,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205069,Venda Nova do Imigrante,Vila Betanea,Violência doméstica contra a mulher,25,SESP-ES
+2026,3205069,Venda Nova do Imigrante,Vila Da Mata,Violência doméstica contra a mulher,8,SESP-ES
+2026,3205069,Venda Nova do Imigrante,Zona Rural,Violência doméstica contra a mulher,28,SESP-ES
+2026,3205101,Viana,Antartica,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205101,Viana,Aracatiba,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205101,Viana,Areinha,Violência doméstica contra a mulher,16,SESP-ES
+2026,3205101,Viana,Arlindo Angelo Villaschi,Violência doméstica contra a mulher,10,SESP-ES
+2026,3205101,Viana,Bom Pastor,Violência doméstica contra a mulher,9,SESP-ES
+2026,3205101,Viana,Cabral,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205101,Viana,Campo Verde,Violência doméstica contra a mulher,14,SESP-ES
+2026,3205101,Viana,Canaa,Violência doméstica contra a mulher,12,SESP-ES
+2026,3205101,Viana,Canto Grande,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205101,Viana,Caxias Do Sul,Violência doméstica contra a mulher,5,SESP-ES
+2026,3205101,Viana,Centro,Violência doméstica contra a mulher,14,SESP-ES
+2026,3205101,Viana,Industrial,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205101,Viana,Ipanema,Violência doméstica contra a mulher,11,SESP-ES
+2026,3205101,Viana,Jucu,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205101,Viana,Marcilio De Noronha,Violência doméstica contra a mulher,61,SESP-ES
+2026,3205101,Viana,Morada De Vila Bethania,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205101,Viana,Nova Belem,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205101,Viana,Nova Bethania,Violência doméstica contra a mulher,44,SESP-ES
+2026,3205101,Viana,Nova Viana,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205101,Viana,Peixe Verde,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205101,Viana,Perobas,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205101,Viana,Piapitangui,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205101,Viana,Primavera,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205101,Viana,Ribeira,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205101,Viana,Santo Agostinho,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205101,Viana,Sao Paulo De Cima,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205101,Viana,Soteco,Violência doméstica contra a mulher,7,SESP-ES
+2026,3205101,Viana,Tanque,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205101,Viana,Universal,Violência doméstica contra a mulher,30,SESP-ES
+2026,3205101,Viana,Vale Do Sol,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205101,Viana,Vila Bethania,Violência doméstica contra a mulher,20,SESP-ES
+2026,3205101,Viana,Vila Nova,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205101,Viana,Zona Rural,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205150,Vila Pavão,Centro,Violência doméstica contra a mulher,5,SESP-ES
+2026,3205150,Vila Pavão,Nova Munique,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205150,Vila Pavão,Ondina,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205150,Vila Pavão,Poaia,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205150,Vila Pavão,Praca Rica,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205150,Vila Pavão,Todos Os Santos,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205150,Vila Pavão,Zona Rural,Violência doméstica contra a mulher,8,SESP-ES
+2026,3205176,Vila Valério,Boa Vista,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205176,Vila Valério,Centro,Violência doméstica contra a mulher,6,SESP-ES
+2026,3205176,Vila Valério,Corrego Da Areia,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205176,Vila Valério,Corrego Do Tema,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205176,Vila Valério,Nossa Senhora Da Penha,Violência doméstica contra a mulher,9,SESP-ES
+2026,3205176,Vila Valério,Paraiso Novo,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205176,Vila Valério,Paraju,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205176,Vila Valério,Santa Rita,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205176,Vila Valério,Sao Jorge Da Barra Seca,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205176,Vila Valério,Vila Nova,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205176,Vila Valério,Zona Rural,Violência doméstica contra a mulher,8,SESP-ES
+2026,3205200,Vila Velha,Alecrim,Violência doméstica contra a mulher,30,SESP-ES
+2026,3205200,Vila Velha,Alvorada,Violência doméstica contra a mulher,42,SESP-ES
+2026,3205200,Vila Velha,Aracas,Violência doméstica contra a mulher,19,SESP-ES
+2026,3205200,Vila Velha,Argolas,Violência doméstica contra a mulher,10,SESP-ES
+2026,3205200,Vila Velha,Aribiri,Violência doméstica contra a mulher,71,SESP-ES
+2026,3205200,Vila Velha,Ataide,Violência doméstica contra a mulher,77,SESP-ES
+2026,3205200,Vila Velha,Balneario Ponta Da Fruta,Violência doméstica contra a mulher,14,SESP-ES
+2026,3205200,Vila Velha,Barra Do Jucu,Violência doméstica contra a mulher,18,SESP-ES
+2026,3205200,Vila Velha,Barramares,Violência doméstica contra a mulher,72,SESP-ES
+2026,3205200,Vila Velha,Boa Vista I,Violência doméstica contra a mulher,18,SESP-ES
+2026,3205200,Vila Velha,Boa Vista Ii,Violência doméstica contra a mulher,16,SESP-ES
+2026,3205200,Vila Velha,Brisamar,Violência doméstica contra a mulher,9,SESP-ES
+2026,3205200,Vila Velha,Cavaliere,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205200,Vila Velha,Centro Vila Velha,Violência doméstica contra a mulher,47,SESP-ES
+2026,3205200,Vila Velha,Chacara Do Conde,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205200,Vila Velha,Cidade Da Barra,Violência doméstica contra a mulher,8,SESP-ES
+2026,3205200,Vila Velha,Cobi De Baixo,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205200,Vila Velha,Cobi De Cima,Violência doméstica contra a mulher,7,SESP-ES
+2026,3205200,Vila Velha,Cobilandia,Violência doméstica contra a mulher,56,SESP-ES
+2026,3205200,Vila Velha,Cocal,Violência doméstica contra a mulher,10,SESP-ES
+2026,3205200,Vila Velha,Coqueiral De Itaparica,Violência doméstica contra a mulher,47,SESP-ES
+2026,3205200,Vila Velha,Cristovao Colombo,Violência doméstica contra a mulher,28,SESP-ES
+2026,3205200,Vila Velha,Darly Santos,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205200,Vila Velha,Divino Espirito Santo,Violência doméstica contra a mulher,57,SESP-ES
+2026,3205200,Vila Velha,Dom Joao Batista,Violência doméstica contra a mulher,11,SESP-ES
+2026,3205200,Vila Velha,Garoto,Violência doméstica contra a mulher,9,SESP-ES
+2026,3205200,Vila Velha,Gloria,Violência doméstica contra a mulher,72,SESP-ES
+2026,3205200,Vila Velha,Guaranhuns,Violência doméstica contra a mulher,26,SESP-ES
+2026,3205200,Vila Velha,Ibes,Violência doméstica contra a mulher,51,SESP-ES
+2026,3205200,Vila Velha,Ilha Da Conceicao,Violência doméstica contra a mulher,20,SESP-ES
+2026,3205200,Vila Velha,Ilha Das Flores,Violência doméstica contra a mulher,28,SESP-ES
+2026,3205200,Vila Velha,Ilha Dos Ayres,Violência doméstica contra a mulher,17,SESP-ES
+2026,3205200,Vila Velha,Ilha Dos Bentos,Violência doméstica contra a mulher,9,SESP-ES
+2026,3205200,Vila Velha,Industrial,Violência doméstica contra a mulher,5,SESP-ES
+2026,3205200,Vila Velha,Interlagos I E Ii,Violência doméstica contra a mulher,6,SESP-ES
+2026,3205200,Vila Velha,Itapoa,Violência doméstica contra a mulher,77,SESP-ES
+2026,3205200,Vila Velha,Jaburuna,Violência doméstica contra a mulher,26,SESP-ES
+2026,3205200,Vila Velha,Jardim Asteca,Violência doméstica contra a mulher,9,SESP-ES
+2026,3205200,Vila Velha,Jardim Colorado,Violência doméstica contra a mulher,13,SESP-ES
+2026,3205200,Vila Velha,Jardim Do Vale,Violência doméstica contra a mulher,15,SESP-ES
+2026,3205200,Vila Velha,Jardim Guadalajara,Violência doméstica contra a mulher,7,SESP-ES
+2026,3205200,Vila Velha,Jardim Guaranhuns,Violência doméstica contra a mulher,11,SESP-ES
+2026,3205200,Vila Velha,Jardim Marilandia,Violência doméstica contra a mulher,43,SESP-ES
+2026,3205200,Vila Velha,Joao Goulart,Violência doméstica contra a mulher,28,SESP-ES
+2026,3205200,Vila Velha,Jockey De Itaparica,Violência doméstica contra a mulher,34,SESP-ES
+2026,3205200,Vila Velha,Morada Da Barra,Violência doméstica contra a mulher,40,SESP-ES
+2026,3205200,Vila Velha,Morada Do Sol,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205200,Vila Velha,Normilia Da Cunha,Violência doméstica contra a mulher,7,SESP-ES
+2026,3205200,Vila Velha,Nossa Senhora Da Penha,Violência doméstica contra a mulher,21,SESP-ES
+2026,3205200,Vila Velha,Nova America,Violência doméstica contra a mulher,6,SESP-ES
+2026,3205200,Vila Velha,Nova Itaparica,Violência doméstica contra a mulher,14,SESP-ES
+2026,3205200,Vila Velha,Nova Ponta Da Fruta,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205200,Vila Velha,Novo Mexico,Violência doméstica contra a mulher,32,SESP-ES
+2026,3205200,Vila Velha,Olaria,Violência doméstica contra a mulher,10,SESP-ES
+2026,3205200,Vila Velha,Paul,Violência doméstica contra a mulher,23,SESP-ES
+2026,3205200,Vila Velha,Pedra Dos Buzios,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205200,Vila Velha,Planalto,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205200,Vila Velha,Ponta Da Fruta,Violência doméstica contra a mulher,21,SESP-ES
+2026,3205200,Vila Velha,Pontal Das Garcas,Violência doméstica contra a mulher,9,SESP-ES
+2026,3205200,Vila Velha,Praia Da Costa,Violência doméstica contra a mulher,100,SESP-ES
+2026,3205200,Vila Velha,Praia Das Gaivotas,Violência doméstica contra a mulher,18,SESP-ES
+2026,3205200,Vila Velha,Praia De Itaparica,Violência doméstica contra a mulher,68,SESP-ES
+2026,3205200,Vila Velha,Praia Dos Recifes,Violência doméstica contra a mulher,9,SESP-ES
+2026,3205200,Vila Velha,Primeiro De Maio,Violência doméstica contra a mulher,26,SESP-ES
+2026,3205200,Vila Velha,Residencial Coqueiral,Violência doméstica contra a mulher,19,SESP-ES
+2026,3205200,Vila Velha,Residencial Jabaete,Violência doméstica contra a mulher,37,SESP-ES
+2026,3205200,Vila Velha,Rio Marinho,Violência doméstica contra a mulher,44,SESP-ES
+2026,3205200,Vila Velha,Riviera Da Barra,Violência doméstica contra a mulher,31,SESP-ES
+2026,3205200,Vila Velha,Sagrada Familia,Violência doméstica contra a mulher,9,SESP-ES
+2026,3205200,Vila Velha,Santa Clara,Violência doméstica contra a mulher,8,SESP-ES
+2026,3205200,Vila Velha,Santa Ines,Violência doméstica contra a mulher,31,SESP-ES
+2026,3205200,Vila Velha,Santa Monica,Violência doméstica contra a mulher,37,SESP-ES
+2026,3205200,Vila Velha,Santa Monica Popular,Violência doméstica contra a mulher,17,SESP-ES
+2026,3205200,Vila Velha,Santa Paula I,Violência doméstica contra a mulher,5,SESP-ES
+2026,3205200,Vila Velha,Santa Paula Ii,Violência doméstica contra a mulher,8,SESP-ES
+2026,3205200,Vila Velha,Santa Rita,Violência doméstica contra a mulher,28,SESP-ES
+2026,3205200,Vila Velha,Santos Dumont,Violência doméstica contra a mulher,21,SESP-ES
+2026,3205200,Vila Velha,Sao Conrado,Violência doméstica contra a mulher,26,SESP-ES
+2026,3205200,Vila Velha,Sao Torquato,Violência doméstica contra a mulher,24,SESP-ES
+2026,3205200,Vila Velha,Soteco,Violência doméstica contra a mulher,41,SESP-ES
+2026,3205200,Vila Velha,Terra Vermelha,Violência doméstica contra a mulher,31,SESP-ES
+2026,3205200,Vila Velha,Ulisses Guimaraes,Violência doméstica contra a mulher,34,SESP-ES
+2026,3205200,Vila Velha,Vale Encantado,Violência doméstica contra a mulher,55,SESP-ES
+2026,3205200,Vila Velha,Vila Batista,Violência doméstica contra a mulher,16,SESP-ES
+2026,3205200,Vila Velha,Vila Garrido,Violência doméstica contra a mulher,31,SESP-ES
+2026,3205200,Vila Velha,Vila Guaranhuns,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205200,Vila Velha,Vila Nova,Violência doméstica contra a mulher,12,SESP-ES
+2026,3205200,Vila Velha,Vinte E Tres De Maio,Violência doméstica contra a mulher,6,SESP-ES
+2026,3205200,Vila Velha,Vista Da Penha,Violência doméstica contra a mulher,9,SESP-ES
+2026,3205200,Vila Velha,Xury,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205200,Vila Velha,Zona Nao Identificada I,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205200,Vila Velha,Zona Rural,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205200,Vila Velha,Zumbi Dos Palmares,Violência doméstica contra a mulher,11,SESP-ES
+2026,3205309,Vitória,Aeroporto,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205309,Vitória,Andorinhas,Violência doméstica contra a mulher,17,SESP-ES
+2026,3205309,Vitória,Antonio Honorio,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205309,Vitória,Barro Vermelho,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205309,Vitória,Bela Vista,Violência doméstica contra a mulher,16,SESP-ES
+2026,3205309,Vitória,Bento Ferreira,Violência doméstica contra a mulher,37,SESP-ES
+2026,3205309,Vitória,Boa Vista,Violência doméstica contra a mulher,1,SESP-ES
+2026,3205309,Vitória,Bonfim,Violência doméstica contra a mulher,32,SESP-ES
+2026,3205309,Vitória,Caratoira,Violência doméstica contra a mulher,18,SESP-ES
+2026,3205309,Vitória,Centro,Violência doméstica contra a mulher,55,SESP-ES
+2026,3205309,Vitória,Comdusa,Violência doméstica contra a mulher,5,SESP-ES
+2026,3205309,Vitória,Conquista,Violência doméstica contra a mulher,12,SESP-ES
+2026,3205309,Vitória,Consolacao,Violência doméstica contra a mulher,24,SESP-ES
+2026,3205309,Vitória,Cruzamento,Violência doméstica contra a mulher,8,SESP-ES
+2026,3205309,Vitória,Da Penha,Violência doméstica contra a mulher,21,SESP-ES
+2026,3205309,Vitória,De Lourdes,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205309,Vitória,Do Cabral,Violência doméstica contra a mulher,7,SESP-ES
+2026,3205309,Vitória,Do Quadro,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205309,Vitória,Enseada Do Sua,Violência doméstica contra a mulher,32,SESP-ES
+2026,3205309,Vitória,Estrelinha,Violência doméstica contra a mulher,13,SESP-ES
+2026,3205309,Vitória,Fonte Grande,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205309,Vitória,Forte Sao Joao,Violência doméstica contra a mulher,27,SESP-ES
+2026,3205309,Vitória,Fradinhos,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205309,Vitória,Goiabeiras,Violência doméstica contra a mulher,30,SESP-ES
+2026,3205309,Vitória,Grande Vitoria,Violência doméstica contra a mulher,28,SESP-ES
+2026,3205309,Vitória,Gurigica,Violência doméstica contra a mulher,13,SESP-ES
+2026,3205309,Vitória,Horto,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205309,Vitória,Ilha Das Caieiras,Violência doméstica contra a mulher,22,SESP-ES
+2026,3205309,Vitória,Ilha De Santa Maria,Violência doméstica contra a mulher,20,SESP-ES
+2026,3205309,Vitória,Ilha Do Boi,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205309,Vitória,Ilha Do Principe,Violência doméstica contra a mulher,18,SESP-ES
+2026,3205309,Vitória,Inhangueta,Violência doméstica contra a mulher,27,SESP-ES
+2026,3205309,Vitória,Itarare,Violência doméstica contra a mulher,51,SESP-ES
+2026,3205309,Vitória,Jabour,Violência doméstica contra a mulher,14,SESP-ES
+2026,3205309,Vitória,Jardim Camburi,Violência doméstica contra a mulher,113,SESP-ES
+2026,3205309,Vitória,Jardim Da Penha,Violência doméstica contra a mulher,71,SESP-ES
+2026,3205309,Vitória,Jesus De Nazareth,Violência doméstica contra a mulher,9,SESP-ES
+2026,3205309,Vitória,Joana Darc,Violência doméstica contra a mulher,17,SESP-ES
+2026,3205309,Vitória,Jucutuquara,Violência doméstica contra a mulher,10,SESP-ES
+2026,3205309,Vitória,Maria Ortiz,Violência doméstica contra a mulher,62,SESP-ES
+2026,3205309,Vitória,Mario Cypreste,Violência doméstica contra a mulher,17,SESP-ES
+2026,3205309,Vitória,Maruipe,Violência doméstica contra a mulher,38,SESP-ES
+2026,3205309,Vitória,Mata Da Praia,Violência doméstica contra a mulher,25,SESP-ES
+2026,3205309,Vitória,Monte Belo,Violência doméstica contra a mulher,11,SESP-ES
+2026,3205309,Vitória,Nazareth,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205309,Vitória,Nova Palestina,Violência doméstica contra a mulher,31,SESP-ES
+2026,3205309,Vitória,Parque Moscoso,Violência doméstica contra a mulher,9,SESP-ES
+2026,3205309,Vitória,Piedade,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205309,Vitória,Pontal De Camburi,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205309,Vitória,Praia Do Canto,Violência doméstica contra a mulher,62,SESP-ES
+2026,3205309,Vitória,Praia Do Sua,Violência doméstica contra a mulher,14,SESP-ES
+2026,3205309,Vitória,Redencao,Violência doméstica contra a mulher,19,SESP-ES
+2026,3205309,Vitória,Republica,Violência doméstica contra a mulher,7,SESP-ES
+2026,3205309,Vitória,Resistencia,Violência doméstica contra a mulher,42,SESP-ES
+2026,3205309,Vitória,Romao,Violência doméstica contra a mulher,10,SESP-ES
+2026,3205309,Vitória,Santa Cecilia,Violência doméstica contra a mulher,4,SESP-ES
+2026,3205309,Vitória,Santa Helena,Violência doméstica contra a mulher,5,SESP-ES
+2026,3205309,Vitória,Santa Lucia,Violência doméstica contra a mulher,14,SESP-ES
+2026,3205309,Vitória,Santa Luiza,Violência doméstica contra a mulher,8,SESP-ES
+2026,3205309,Vitória,Santa Martha,Violência doméstica contra a mulher,28,SESP-ES
+2026,3205309,Vitória,Santa Tereza,Violência doméstica contra a mulher,13,SESP-ES
+2026,3205309,Vitória,Santo Andre,Violência doméstica contra a mulher,21,SESP-ES
+2026,3205309,Vitória,Santo Antonio,Violência doméstica contra a mulher,43,SESP-ES
+2026,3205309,Vitória,Santos Dumont,Violência doméstica contra a mulher,8,SESP-ES
+2026,3205309,Vitória,Santos Reis,Violência doméstica contra a mulher,6,SESP-ES
+2026,3205309,Vitória,Sao Benedito,Violência doméstica contra a mulher,11,SESP-ES
+2026,3205309,Vitória,Sao Cristovao,Violência doméstica contra a mulher,14,SESP-ES
+2026,3205309,Vitória,Sao Jose,Violência doméstica contra a mulher,29,SESP-ES
+2026,3205309,Vitória,Sao Pedro,Violência doméstica contra a mulher,52,SESP-ES
+2026,3205309,Vitória,Seguranca Do Lar,Violência doméstica contra a mulher,3,SESP-ES
+2026,3205309,Vitória,Solon Borges,Violência doméstica contra a mulher,7,SESP-ES
+2026,3205309,Vitória,Tabuazeiro,Violência doméstica contra a mulher,34,SESP-ES
+2026,3205309,Vitória,Universitario,Violência doméstica contra a mulher,2,SESP-ES
+2026,3205309,Vitória,Vila Rubim,Violência doméstica contra a mulher,18,SESP-ES
+2026,3200169,Água Doce do Norte,Cabeceira Do Santo Agostinho,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200169,Água Doce do Norte,Cristo Rei,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200169,Água Doce do Norte,Governador Lacerda,Violência doméstica contra a mulher,12,SESP-ES
+2026,3200169,Água Doce do Norte,Pratinha,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200169,Água Doce do Norte,Santa Luzia Do Corrego Azul,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200169,Água Doce do Norte,Santo Agostinho,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200169,Água Doce do Norte,Vila Marinho,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200169,Água Doce do Norte,Vila Nelita,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200169,Água Doce do Norte,Zona Rural,Violência doméstica contra a mulher,4,SESP-ES
+2026,3200136,Águia Branca,Aparecida,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200136,Águia Branca,Brejao,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200136,Águia Branca,Corrego Aguas Claras,Violência doméstica contra a mulher,4,SESP-ES
+2026,3200136,Águia Branca,Corrego Da Onca,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200136,Águia Branca,Corrego Das Flores,Violência doméstica contra a mulher,2,SESP-ES
+2026,3200136,Águia Branca,Corrego Sao Joao,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200136,Águia Branca,Cristo Rei,Violência doméstica contra a mulher,4,SESP-ES
+2026,3200136,Águia Branca,Joao Paulo Ii,Violência doméstica contra a mulher,10,SESP-ES
+2026,3200136,Águia Branca,Santa Cruz,Violência doméstica contra a mulher,3,SESP-ES
+2026,3200136,Águia Branca,Sao Vicente,Violência doméstica contra a mulher,1,SESP-ES
+2026,3200136,Águia Branca,Zona Rural,Violência doméstica contra a mulher,8,SESP-ES

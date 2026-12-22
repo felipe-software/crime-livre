@@ -5,6 +5,12 @@
 - Roubos de veículo: [SEJUSP-MS](https://www.dados.ms.gov.br/datastore/dump/veiculos-roubo-sejusp). Só roubo de veículo.
 - Roubo seguido de morte (latrocínio): [Ministério da Justiça, SINESP VDE](https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1). Número de vítimas.
 
+### Outros crimes
+
+- Contrabando, Descaminho, Furto de veículo, Mortes violentas (CVLI), Roubo de veículo (2016 a 2026); Tráfico de drogas (2015 a 2026): [SEJUSP-MS](https://www.dados.ms.gov.br/dataset/?tags=sejusp&organization=organizacao). 2026 vai até set; Tráfico de drogas, até fev. Mortes violentas (CVLI): junta homicídio, feminicídio, roubo seguido de morte e lesão corporal seguida de morte.
+- Feminicídio, Homicídio doloso, Lesão corporal seguida de morte, Roubo seguido de morte (latrocínio), Tentativa de homicídio (2015 a 2026); Tentativa de feminicídio (2025 a 2026): [Ministério da Justiça, SINESP VDE](https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1). Número de vítimas. 2026 vai até nov.
+- Mortes por agressão (saúde) (1996 a 2025): [DATASUS, SIM](http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sim/cnv/ext10ms.def). Mortes por agressão (saúde): vem dos atestados de óbito. Conta a morte onde ela aconteceu, por isso cidade com hospital grande pode ter número mais alto.
+
 ## Arquivos
 
 | Arquivo | Total |
@@ -18,5 +24,18 @@
 | [roubos-2025.csv](roubos-2025.csv) | 278 |
 | [roubos-2026.csv](roubos-2026.csv) | 175 |
 | [latrocinios-por-cidade.csv](latrocinios-por-cidade.csv) | 101 |
+| [crimes-por-cidade.csv](crimes-por-cidade.csv) | 123.504 |
+| [crimes-por-bairro-2015.csv](crimes-por-bairro-2015.csv) | 2.894 |
+| [crimes-por-bairro-2016.csv](crimes-por-bairro-2016.csv) | 7.313 |
+| [crimes-por-bairro-2017.csv](crimes-por-bairro-2017.csv) | 7.256 |
+| [crimes-por-bairro-2018.csv](crimes-por-bairro-2018.csv) | 7.506 |
+| [crimes-por-bairro-2019.csv](crimes-por-bairro-2019.csv) | 7.471 |
+| [crimes-por-bairro-2020.csv](crimes-por-bairro-2020.csv) | 7.170 |
+| [crimes-por-bairro-2021.csv](crimes-por-bairro-2021.csv) | 7.089 |
+| [crimes-por-bairro-2022.csv](crimes-por-bairro-2022.csv) | 7.437 |
+| [crimes-por-bairro-2023.csv](crimes-por-bairro-2023.csv) | 6.585 |
+| [crimes-por-bairro-2024.csv](crimes-por-bairro-2024.csv) | 6.449 |
+| [crimes-por-bairro-2025.csv](crimes-por-bairro-2025.csv) | 5.012 |
+| [crimes-por-bairro-2026.csv](crimes-por-bairro-2026.csv) | 2.296 |
 
 Mais detalhes no [relatório do estado](../../relatorios/MS.md). As colunas estão explicadas em [data](../README.md).

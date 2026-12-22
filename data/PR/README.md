@@ -6,6 +6,12 @@
 - Roubos em Curitiba: [Guarda Municipal de Curitiba](http://dadosabertos.c3sl.ufpr.br/curitiba/Sigesguarda/). Só Curitiba, e só os casos que a Guarda Municipal atendeu.
 - Roubo seguido de morte (latrocínio): [Ministério da Justiça, SINESP VDE](https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1). Número de vítimas.
 
+### Outros crimes
+
+- Ameaça, Estelionato, Estupro, Estupro de vulnerável, Extorsão mediante sequestro, Furto, Lesão corporal, Tráfico de drogas, Violência doméstica (lesão corporal) (2020 a 2026): [SESP-PR](https://bi2.pr.gov.br/single/?appid=7b305a9c-4a32-4746-8af5-d3f93270b4e5&sheet=273198fc-73f7-4347-aeb4-57f2d9966375). 2026 vai até out. Violência doméstica (lesão corporal): só lesão corporal. Também conta em Lesão corporal.
+- Homicídio doloso, Lesão corporal seguida de morte, Roubo seguido de morte (latrocínio), Tentativa de homicídio (2015 a 2026); Feminicídio, Tentativa de feminicídio (2017 a 2026): [Ministério da Justiça, SINESP VDE](https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1). Número de vítimas. 2026 vai até nov.
+- Mortes por agressão (saúde) (1996 a 2025): [DATASUS, SIM](http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sim/cnv/ext10pr.def). Mortes por agressão (saúde): vem dos atestados de óbito. Conta a morte onde ela aconteceu, por isso cidade com hospital grande pode ter número mais alto.
+
 ## Arquivos
 
 | Arquivo | Total |
@@ -23,5 +29,13 @@
 | [roubos-2025.csv](roubos-2025.csv) | 302 |
 | [roubos-2026.csv](roubos-2026.csv) | 269 |
 | [latrocinios-por-cidade.csv](latrocinios-por-cidade.csv) | 420 |
+| [crimes-por-cidade.csv](crimes-por-cidade.csv) | 3.367.589 |
+| [crimes-por-bairro-2020.csv](crimes-por-bairro-2020.csv) | 381.811 |
+| [crimes-por-bairro-2021.csv](crimes-por-bairro-2021.csv) | 447.864 |
+| [crimes-por-bairro-2022.csv](crimes-por-bairro-2022.csv) | 494.282 |
+| [crimes-por-bairro-2023.csv](crimes-por-bairro-2023.csv) | 511.578 |
+| [crimes-por-bairro-2024.csv](crimes-por-bairro-2024.csv) | 513.105 |
+| [crimes-por-bairro-2025.csv](crimes-por-bairro-2025.csv) | 478.744 |
+| [crimes-por-bairro-2026.csv](crimes-por-bairro-2026.csv) | 409.378 |
 
 Mais detalhes no [relatório do estado](../../relatorios/PR.md). As colunas estão explicadas em [data](../README.md).

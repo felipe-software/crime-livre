@@ -27,6 +27,18 @@ Campo vazio quer dizer que a fonte não informou.
 - `ano`, `codigo`, `area`, `total`. O código da cidade é o do IBGE.
 - `latrocinios-por-cidade.csv` conta vítimas, não casos.
 
+## Outros crimes: `<UF>/crimes-por-*.csv`
+
+- `crimes-por-cidade.csv`, nos 27: `ano`, `codigo`, `area`, `crime`, `total`, `fonte`.
+- `crimes-por-bairro-<ano>.csv`, em 11 estados (AC, AL, ES, MG, MS, PA, PR, RR, RS, SE e SP): igual, com `bairro`. Registro sem bairro, ou com CEP ou coordenada no lugar do nome, fica só no arquivo por cidade.
+- `DF/crimes-por-regiao-administrativa.csv`: o mesmo, por Região Administrativa.
+- `brasil/crimes-por-estado.csv`: crimes que a base nacional só dá por estado.
+- Um crime pode estar dentro de outro, como furto de celular dentro de furto. Não some a coluna `total` inteira. O README do estado diz o que entra em cada nome.
+- Homicídio, feminicídio, tentativas, lesão corporal seguida de morte e latrocínio são do Ministério da Justiça de 2015 em diante, em número de vítimas. Antes disso, vêm do estado.
+- Dois crimes com o mesmo nome em estados diferentes podem ter sido contados de forma diferente.
+- O último ano é parcial. O README do estado diz até que mês.
+- `codigo` vazio quer dizer que a fonte não informou a cidade.
+
 ## Brasil
 
 - `brasil/cidades.csv`: roubos e latrocínios por cidade e ano. Vazio quer dizer sem número na fonte, não zero.
@@ -34,7 +46,7 @@ Campo vazio quer dizer que a fonte não informou.
 - `brasil/populacao.csv`: população estimada pelo IBGE.
 - `brasil/fontes.csv`: de onde veio cada dado.
 
-Os arquivos de `brasil` ainda não incluem os roubos de AP, MT, PB e PI nem os do Paraná inteiro.
+Em `cidades.csv`, a Paraíba só tem 7 cidades e o Piauí só tem Teresina, porque a fonte não separa as outras. No Amazonas, na Bahia e no Paraná o número é o total da cidade publicado pelo estado, não a soma dos arquivos `roubos-<ano>.csv`.
 
 ## O que foi mudado
 

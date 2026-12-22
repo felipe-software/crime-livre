@@ -1,0 +1,645 @@
+ano,codigo,area,bairro,crime,total,fonte
+2015,5000609,Amambai,Centro,Tráfico de drogas,14,SEJUSP-MS
+2015,5000609,Amambai,Conjunto Alcindo Franco Machado,Tráfico de drogas,4,SEJUSP-MS
+2015,5000609,Amambai,Jardim Panorama,Tráfico de drogas,7,SEJUSP-MS
+2015,5000609,Amambai,Vila Cassiano Marcelo,Tráfico de drogas,1,SEJUSP-MS
+2015,5000609,Amambai,Vila Cristina,Tráfico de drogas,1,SEJUSP-MS
+2015,5000609,Amambai,Vila Estrela,Tráfico de drogas,1,SEJUSP-MS
+2015,5000609,Amambai,Vila Limeira,Tráfico de drogas,1,SEJUSP-MS
+2015,5000609,Amambai,Vila Sao Jorge,Tráfico de drogas,3,SEJUSP-MS
+2015,5000609,Amambai,Vila Sao Luiz,Tráfico de drogas,1,SEJUSP-MS
+2015,5000609,Amambai,Zona Rural,Tráfico de drogas,85,SEJUSP-MS
+2015,5000708,Anastácio,Centro,Tráfico de drogas,4,SEJUSP-MS
+2015,5000708,Anastácio,Vila Pedreira,Tráfico de drogas,1,SEJUSP-MS
+2015,5000708,Anastácio,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2015,5000856,Angélica,Centro,Tráfico de drogas,2,SEJUSP-MS
+2015,5001003,Aparecida do Taboado,Centro,Tráfico de drogas,5,SEJUSP-MS
+2015,5001003,Aparecida do Taboado,Chacara Boa Vista,Tráfico de drogas,1,SEJUSP-MS
+2015,5001003,Aparecida do Taboado,Jardim Aeroporto,Tráfico de drogas,1,SEJUSP-MS
+2015,5001003,Aparecida do Taboado,Jardim Das Flores,Tráfico de drogas,4,SEJUSP-MS
+2015,5001003,Aparecida do Taboado,Jardim Esperanca,Tráfico de drogas,2,SEJUSP-MS
+2015,5001003,Aparecida do Taboado,Jardim Esperanca Dois,Tráfico de drogas,1,SEJUSP-MS
+2015,5001003,Aparecida do Taboado,Jardim Imperial,Tráfico de drogas,1,SEJUSP-MS
+2015,5001003,Aparecida do Taboado,Jardim Samara,Tráfico de drogas,2,SEJUSP-MS
+2015,5001003,Aparecida do Taboado,Jardim Santo Antonio,Tráfico de drogas,2,SEJUSP-MS
+2015,5001003,Aparecida do Taboado,Jardim Sao Vicente Um,Tráfico de drogas,1,SEJUSP-MS
+2015,5001003,Aparecida do Taboado,Jardim Vila Rica,Tráfico de drogas,1,SEJUSP-MS
+2015,5001003,Aparecida do Taboado,Jardim Wilson Lucas De Oliveira Um,Tráfico de drogas,1,SEJUSP-MS
+2015,5001003,Aparecida do Taboado,Santa Luzia,Tráfico de drogas,2,SEJUSP-MS
+2015,5001003,Aparecida do Taboado,Sao Jose,Tráfico de drogas,1,SEJUSP-MS
+2015,5001003,Aparecida do Taboado,Sao Luiz,Tráfico de drogas,4,SEJUSP-MS
+2015,5001003,Aparecida do Taboado,Vila Barbosa,Tráfico de drogas,16,SEJUSP-MS
+2015,5001003,Aparecida do Taboado,Vila Dourado,Tráfico de drogas,2,SEJUSP-MS
+2015,5001003,Aparecida do Taboado,Vila Pereira,Tráfico de drogas,1,SEJUSP-MS
+2015,5001003,Aparecida do Taboado,Vila Sao Jose,Tráfico de drogas,4,SEJUSP-MS
+2015,5001003,Aparecida do Taboado,Zona Rural,Tráfico de drogas,3,SEJUSP-MS
+2015,5001102,Aquidauana,Alto,Tráfico de drogas,5,SEJUSP-MS
+2015,5001102,Aquidauana,Arara Azul,Tráfico de drogas,1,SEJUSP-MS
+2015,5001102,Aquidauana,Cidade Nova,Tráfico de drogas,2,SEJUSP-MS
+2015,5001102,Aquidauana,Nova Aquidauana,Tráfico de drogas,5,SEJUSP-MS
+2015,5001102,Aquidauana,Paraiso,Tráfico de drogas,1,SEJUSP-MS
+2015,5001102,Aquidauana,Sao Francisco,Tráfico de drogas,3,SEJUSP-MS
+2015,5001102,Aquidauana,Serraria,Tráfico de drogas,1,SEJUSP-MS
+2015,5001102,Aquidauana,Vila Paraiso,Tráfico de drogas,1,SEJUSP-MS
+2015,5001102,Aquidauana,Vila Pinheiro,Tráfico de drogas,2,SEJUSP-MS
+2015,5001243,Aral Moreira,Centro,Tráfico de drogas,2,SEJUSP-MS
+2015,5001243,Aral Moreira,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2015,5001508,Bandeirantes,Centro,Tráfico de drogas,2,SEJUSP-MS
+2015,5001508,Bandeirantes,Distrito De Congonhas,Tráfico de drogas,3,SEJUSP-MS
+2015,5001508,Bandeirantes,Silvino De Barros,Tráfico de drogas,3,SEJUSP-MS
+2015,5001508,Bandeirantes,Zona Rural,Tráfico de drogas,3,SEJUSP-MS
+2015,5001904,Bataguassu,America Iii,Tráfico de drogas,1,SEJUSP-MS
+2015,5001904,Bataguassu,Centro,Tráfico de drogas,23,SEJUSP-MS
+2015,5001904,Bataguassu,Jardim Acapulco,Tráfico de drogas,5,SEJUSP-MS
+2015,5001904,Bataguassu,Jardim Campo Grande,Tráfico de drogas,7,SEJUSP-MS
+2015,5001904,Bataguassu,Jardim Irmaos Solito,Tráfico de drogas,5,SEJUSP-MS
+2015,5001904,Bataguassu,Jardim Santa Luzia,Tráfico de drogas,4,SEJUSP-MS
+2015,5001904,Bataguassu,Jardim Santa Maria,Tráfico de drogas,2,SEJUSP-MS
+2015,5001904,Bataguassu,Jardim Santa Rosa,Tráfico de drogas,2,SEJUSP-MS
+2015,5001904,Bataguassu,Jardim Sao Francisco De Assis,Tráfico de drogas,6,SEJUSP-MS
+2015,5001904,Bataguassu,Jardim Sao Joao,Tráfico de drogas,1,SEJUSP-MS
+2015,5001904,Bataguassu,Nova Porto Xv,Tráfico de drogas,3,SEJUSP-MS
+2015,5001904,Bataguassu,Reta A 1,Tráfico de drogas,1,SEJUSP-MS
+2015,5001904,Bataguassu,Zona Rural,Tráfico de drogas,8,SEJUSP-MS
+2015,5002001,Batayporã,Centro,Tráfico de drogas,6,SEJUSP-MS
+2015,5002001,Batayporã,Maria Goncalves,Tráfico de drogas,6,SEJUSP-MS
+2015,5002001,Batayporã,Mustafa,Tráfico de drogas,1,SEJUSP-MS
+2015,5002001,Batayporã,Nidio Boffo,Tráfico de drogas,2,SEJUSP-MS
+2015,5002001,Batayporã,Nova Era,Tráfico de drogas,1,SEJUSP-MS
+2015,5002100,Bela Vista,Agua Doce,Tráfico de drogas,4,SEJUSP-MS
+2015,5002100,Bela Vista,Centro,Tráfico de drogas,3,SEJUSP-MS
+2015,5002100,Bela Vista,Costa E Silva,Tráfico de drogas,1,SEJUSP-MS
+2015,5002209,Bonito,Centro,Tráfico de drogas,6,SEJUSP-MS
+2015,5002209,Bonito,Centro Velho,Tráfico de drogas,4,SEJUSP-MS
+2015,5002209,Bonito,Portal Do Rio Formoso,Tráfico de drogas,1,SEJUSP-MS
+2015,5002209,Bonito,Vila Donaria,Tráfico de drogas,1,SEJUSP-MS
+2015,5002209,Bonito,Vila Planalto,Tráfico de drogas,1,SEJUSP-MS
+2015,5002308,Brasilândia,Centro,Tráfico de drogas,1,SEJUSP-MS
+2015,5002308,Brasilândia,Flavio Derzi,Tráfico de drogas,3,SEJUSP-MS
+2015,5002308,Brasilândia,Joao Paulo Da Silva,Tráfico de drogas,1,SEJUSP-MS
+2015,5002407,Caarapó,Centro,Tráfico de drogas,17,SEJUSP-MS
+2015,5002407,Caarapó,Jardim Aprazivel,Tráfico de drogas,3,SEJUSP-MS
+2015,5002407,Caarapó,Santo Antonio,Tráfico de drogas,3,SEJUSP-MS
+2015,5002407,Caarapó,Vila Jatoba,Tráfico de drogas,2,SEJUSP-MS
+2015,5002407,Caarapó,Vila Planalto,Tráfico de drogas,5,SEJUSP-MS
+2015,5002407,Caarapó,Vila Setenta,Tráfico de drogas,1,SEJUSP-MS
+2015,5002407,Caarapó,Zona Rural,Tráfico de drogas,14,SEJUSP-MS
+2015,5002605,Camapuã,Centro,Tráfico de drogas,2,SEJUSP-MS
+2015,5002605,Camapuã,Jardim Sao Bento,Tráfico de drogas,1,SEJUSP-MS
+2015,5002605,Camapuã,Vila Izolina Araujo De Barros,Tráfico de drogas,1,SEJUSP-MS
+2015,5002605,Camapuã,Vila Residencial Vista Alegre,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Aero Rancho,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Almeida Lima,Tráfico de drogas,5,SEJUSP-MS
+2015,5002704,Campo Grande,Alves Pereira,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Amambai,Tráfico de drogas,53,SEJUSP-MS
+2015,5002704,Campo Grande,Bosque Santa Monica Ii,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Cabreuva,Tráfico de drogas,10,SEJUSP-MS
+2015,5002704,Campo Grande,Caicara,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Caranda Bosque Tres,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Cel. Antonino,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Centro,Tráfico de drogas,54,SEJUSP-MS
+2015,5002704,Campo Grande,Centro Oeste,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Chacara Cachoeira,Tráfico de drogas,6,SEJUSP-MS
+2015,5002704,Campo Grande,Chacara Das Mansoes,Tráfico de drogas,7,SEJUSP-MS
+2015,5002704,Campo Grande,Cidade Jardim,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Conjunto Aero Rancho,Tráfico de drogas,17,SEJUSP-MS
+2015,5002704,Campo Grande,Conjunto Habitacional Estrela D Alva I,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Conjunto Habitacional Estrela D Alva Iii,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Conjunto Habitacional Jardim Talisma,Tráfico de drogas,3,SEJUSP-MS
+2015,5002704,Campo Grande,Conjunto Jose Abrao,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Conjunto Residencial Estrela Do Sul,Tráfico de drogas,6,SEJUSP-MS
+2015,5002704,Campo Grande,Conjunto Residencial Mata Do Jacinto,Tráfico de drogas,3,SEJUSP-MS
+2015,5002704,Campo Grande,Conjunto Residencial Octavio Pecora,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Conjunto Residencial Recanto Dos Rouxinois,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Coopharadio,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Coophasul,Tráfico de drogas,3,SEJUSP-MS
+2015,5002704,Campo Grande,Coophatrabalho,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Coophavila Ii,Tráfico de drogas,7,SEJUSP-MS
+2015,5002704,Campo Grande,Coronel Antonino,Tráfico de drogas,8,SEJUSP-MS
+2015,5002704,Campo Grande,Cruzeiro,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Dom Antonio,Tráfico de drogas,9,SEJUSP-MS
+2015,5002704,Campo Grande,Dom Antonio Barbosa,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Flamboyant,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Guanandi,Tráfico de drogas,17,SEJUSP-MS
+2015,5002704,Campo Grande,Guanandi Ii,Tráfico de drogas,4,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Aero Rancho,Tráfico de drogas,15,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Aeroporto,Tráfico de drogas,3,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Alto Sao Francisco,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Anache,Tráfico de drogas,3,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Balsamo,Tráfico de drogas,4,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Botanico,Tráfico de drogas,3,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Campo Alto,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Campo Nobre,Tráfico de drogas,6,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Canguru,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Carioca,Tráfico de drogas,7,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Centenario,Tráfico de drogas,16,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Centro Oeste,Tráfico de drogas,8,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Colibri,Tráfico de drogas,5,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Colorado,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Columbia,Tráfico de drogas,3,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Corcovado,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Das Macaubas,Tráfico de drogas,3,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Enseada Dos Passaros,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Ima,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Inapolis,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Itamaraca,Tráfico de drogas,10,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Itatiaia,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Jacy,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Joquei Club,Tráfico de drogas,11,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Leblon,Tráfico de drogas,4,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Los Angeles,Tráfico de drogas,13,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Manaira,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Monte Alegre,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Monte Libano,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Montevideu,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Monumento,Tráfico de drogas,3,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Morenao,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Nhanha,Tráfico de drogas,25,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Noroeste,Tráfico de drogas,135,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Parati,Tráfico de drogas,5,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Paulista,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Presidente,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Radialista,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Santa Emilia,Tráfico de drogas,6,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Sao Conrado,Tráfico de drogas,15,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Sarandi,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Seminario,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Taruma,Tráfico de drogas,9,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Tijuca,Tráfico de drogas,15,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Tv Morena,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Veraneio,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Vida Nova,Tráfico de drogas,5,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Ze Pereira,Tráfico de drogas,7,SEJUSP-MS
+2015,5002704,Campo Grande,Jose Teruel Filho,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Lar Do Trabalhador,Tráfico de drogas,4,SEJUSP-MS
+2015,5002704,Campo Grande,Loteamento Alto Da Boa Vista,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Loteamento Cristo Redentor,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Loteamento Rancho Alegre Ii,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Loteamento Vespasiano Martins,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Monte Carlo,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Monte Castelo,Tráfico de drogas,5,SEJUSP-MS
+2015,5002704,Campo Grande,Morada Do Sossego,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Morada Verde,Tráfico de drogas,10,SEJUSP-MS
+2015,5002704,Campo Grande,Nasser,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Nova Lima,Tráfico de drogas,15,SEJUSP-MS
+2015,5002704,Campo Grande,Novos Estados,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Nucleo Habitacional Buriti,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Nucleo Habitacional Universitarias,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Panorama,Tráfico de drogas,4,SEJUSP-MS
+2015,5002704,Campo Grande,Parque Dallas,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Parque Do Lageado,Tráfico de drogas,28,SEJUSP-MS
+2015,5002704,Campo Grande,Parque Dos Laranjais,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Parque Dos Novos Estados,Tráfico de drogas,3,SEJUSP-MS
+2015,5002704,Campo Grande,Parque Dos Poderes,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Parque Isabel Gardens,Tráfico de drogas,3,SEJUSP-MS
+2015,5002704,Campo Grande,Parque Residencial Dos Girassois,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Parque Residencial Maria Aparecida Pedrossian,Tráfico de drogas,5,SEJUSP-MS
+2015,5002704,Campo Grande,Parque Residencial Rita Vieira,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Pioneiros,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Portal Caioba Ii,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Portal Da Lagoa,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Recanto Das Paineiras,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Residencial Buzios,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Residencial Estrela Park,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Residencial Mario Covas,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Residencial Oliveira,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Santa Fe,Tráfico de drogas,3,SEJUSP-MS
+2015,5002704,Campo Grande,Santo Antonio,Tráfico de drogas,5,SEJUSP-MS
+2015,5002704,Campo Grande,Sao Conrado,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Sao Francisco,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Taquaral Bosque,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Tarcila Do Amaral,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Taruma,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Tiradentes,Tráfico de drogas,37,SEJUSP-MS
+2015,5002704,Campo Grande,Universitario,Tráfico de drogas,20,SEJUSP-MS
+2015,5002704,Campo Grande,Vida Nova Iii,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Aimore,Tráfico de drogas,5,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Albuquerque,Tráfico de drogas,15,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Bandeirante,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Carlota,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Carvalho,Tráfico de drogas,6,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Cidade Morena,Tráfico de drogas,3,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Danubio Azul,Tráfico de drogas,7,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Ieda,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Ipiranga,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Julieta,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Maciel,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Manoel Da Costa Lima,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Marcos Roberto,Tráfico de drogas,10,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Margarida,Tráfico de drogas,7,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Marli,Tráfico de drogas,4,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Moreninha Ii,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Moreninha Iii,Tráfico de drogas,10,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Moreninha Iv,Tráfico de drogas,3,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Nasser,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Neusa,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Nossa Senhora Das Gracas,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Nova Campo Grande,Tráfico de drogas,4,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Nova Capital,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Palmira,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Piratininga,Tráfico de drogas,4,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Planalto,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Popular,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Progresso,Tráfico de drogas,12,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Romana,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Santa Luzia,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Santo Eugenio,Tráfico de drogas,3,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Sao Jorge Da Lagoa,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Serradinho,Tráfico de drogas,4,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Silvia Regina,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Sobrinho,Tráfico de drogas,3,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Taquarussu,Tráfico de drogas,3,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Taveiropolis,Tráfico de drogas,4,SEJUSP-MS
+2015,5002704,Campo Grande,Vila Vilas Boas,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Zona Rural Area 2 - Ru Do Segredo,Tráfico de drogas,25,SEJUSP-MS
+2015,5002803,Caracol,Centro,Tráfico de drogas,1,SEJUSP-MS
+2015,5002902,Cassilândia,Centro,Tráfico de drogas,31,SEJUSP-MS
+2015,5002902,Cassilândia,Vila Pernambuco,Tráfico de drogas,2,SEJUSP-MS
+2015,5002951,Chapadão do Sul,Centro,Tráfico de drogas,16,SEJUSP-MS
+2015,5002951,Chapadão do Sul,Espatodia,Tráfico de drogas,5,SEJUSP-MS
+2015,5002951,Chapadão do Sul,Esperanca,Tráfico de drogas,7,SEJUSP-MS
+2015,5002951,Chapadão do Sul,Flamboyant,Tráfico de drogas,5,SEJUSP-MS
+2015,5002951,Chapadão do Sul,Flamboyant Ii,Tráfico de drogas,1,SEJUSP-MS
+2015,5002951,Chapadão do Sul,Sibipiruna,Tráfico de drogas,13,SEJUSP-MS
+2015,5002951,Chapadão do Sul,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2015,5003108,Corguinho,Centro,Tráfico de drogas,2,SEJUSP-MS
+2015,5003157,Coronel Sapucaia,Centro,Tráfico de drogas,6,SEJUSP-MS
+2015,5003157,Coronel Sapucaia,Chácara,Tráfico de drogas,1,SEJUSP-MS
+2015,5003157,Coronel Sapucaia,Jardim Da Lagoa,Tráfico de drogas,1,SEJUSP-MS
+2015,5003157,Coronel Sapucaia,Vila Industrial,Tráfico de drogas,9,SEJUSP-MS
+2015,5003157,Coronel Sapucaia,Vila Mariano,Tráfico de drogas,2,SEJUSP-MS
+2015,5003157,Coronel Sapucaia,Zona Rural,Tráfico de drogas,9,SEJUSP-MS
+2015,5003207,Corumbá,Aeroporto,Tráfico de drogas,2,SEJUSP-MS
+2015,5003207,Corumbá,Borroski,Tráfico de drogas,1,SEJUSP-MS
+2015,5003207,Corumbá,Centro,Tráfico de drogas,25,SEJUSP-MS
+2015,5003207,Corumbá,Centro America,Tráfico de drogas,3,SEJUSP-MS
+2015,5003207,Corumbá,Dom Bosco,Tráfico de drogas,1,SEJUSP-MS
+2015,5003207,Corumbá,Jardim Dos Estados,Tráfico de drogas,1,SEJUSP-MS
+2015,5003207,Corumbá,Loteamento Pantanal,Tráfico de drogas,1,SEJUSP-MS
+2015,5003207,Corumbá,Maria Leite,Tráfico de drogas,16,SEJUSP-MS
+2015,5003207,Corumbá,Nova Corumba,Tráfico de drogas,2,SEJUSP-MS
+2015,5003207,Corumbá,Popular Nova,Tráfico de drogas,7,SEJUSP-MS
+2015,5003207,Corumbá,Popular Velha,Tráfico de drogas,9,SEJUSP-MS
+2015,5003207,Corumbá,Previsul,Tráfico de drogas,9,SEJUSP-MS
+2015,5003207,Corumbá,Vila Mamona,Tráfico de drogas,3,SEJUSP-MS
+2015,5003256,Costa Rica,Centro,Tráfico de drogas,17,SEJUSP-MS
+2015,5003306,Coxim,Centro,Tráfico de drogas,6,SEJUSP-MS
+2015,5003306,Coxim,Flavio Garcia,Tráfico de drogas,6,SEJUSP-MS
+2015,5003306,Coxim,Morada Altos Do Sao Pedro,Tráfico de drogas,1,SEJUSP-MS
+2015,5003306,Coxim,Nova Coxim,Tráfico de drogas,1,SEJUSP-MS
+2015,5003306,Coxim,Piracema,Tráfico de drogas,1,SEJUSP-MS
+2015,5003306,Coxim,Santa Maria,Tráfico de drogas,1,SEJUSP-MS
+2015,5003306,Coxim,Santo Andre,Tráfico de drogas,2,SEJUSP-MS
+2015,5003306,Coxim,Senhor Divino,Tráfico de drogas,2,SEJUSP-MS
+2015,5003306,Coxim,Vila Bela,Tráfico de drogas,2,SEJUSP-MS
+2015,5003306,Coxim,Vila Jorge Ritt,Tráfico de drogas,1,SEJUSP-MS
+2015,5003306,Coxim,Vila Mariana,Tráfico de drogas,1,SEJUSP-MS
+2015,5003306,Coxim,Vila Piqui I E Ii,Tráfico de drogas,1,SEJUSP-MS
+2015,5003306,Coxim,Zona Rural,Tráfico de drogas,4,SEJUSP-MS
+2015,5003488,Dois Irmãos do Buriti,Centro,Tráfico de drogas,6,SEJUSP-MS
+2015,5003488,Dois Irmãos do Buriti,Zona Rural,Tráfico de drogas,2,SEJUSP-MS
+2015,5003702,Dourados,Alto Do Indaia,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Canaa I,Tráfico de drogas,2,SEJUSP-MS
+2015,5003702,Dourados,Canaa Ii,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Canaa V,Tráfico de drogas,2,SEJUSP-MS
+2015,5003702,Dourados,Centro,Tráfico de drogas,15,SEJUSP-MS
+2015,5003702,Dourados,Chacara California,Tráfico de drogas,2,SEJUSP-MS
+2015,5003702,Dourados,Cohafaba Ii Plano,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Cohafaba Iii Plano,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Conjunto Habitacional Izidro Pedroso,Tráfico de drogas,2,SEJUSP-MS
+2015,5003702,Dourados,Coohab,Tráfico de drogas,5,SEJUSP-MS
+2015,5003702,Dourados,Jardim Agua Boa,Tráfico de drogas,11,SEJUSP-MS
+2015,5003702,Dourados,Jardim Caramuru,Tráfico de drogas,4,SEJUSP-MS
+2015,5003702,Dourados,Jardim Central,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Jardim Climax,Tráfico de drogas,5,SEJUSP-MS
+2015,5003702,Dourados,Jardim Colibri,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Jardim Europa,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Jardim Guanabara,Tráfico de drogas,2,SEJUSP-MS
+2015,5003702,Dourados,Jardim Independencia,Tráfico de drogas,2,SEJUSP-MS
+2015,5003702,Dourados,Jardim Italia,Tráfico de drogas,7,SEJUSP-MS
+2015,5003702,Dourados,Jardim Joquei Clube,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Jardim Maracana,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Jardim Marcia,Tráfico de drogas,2,SEJUSP-MS
+2015,5003702,Dourados,Jardim Maringa,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Jardim Monte Libano,Tráfico de drogas,5,SEJUSP-MS
+2015,5003702,Dourados,Jardim Novo Horizonte,Tráfico de drogas,3,SEJUSP-MS
+2015,5003702,Dourados,Jardim Ouro Verde,Tráfico de drogas,2,SEJUSP-MS
+2015,5003702,Dourados,Jardim Paulista,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Jardim Piratininga,Tráfico de drogas,3,SEJUSP-MS
+2015,5003702,Dourados,Jardim Rasslem,Tráfico de drogas,6,SEJUSP-MS
+2015,5003702,Dourados,Jardim Santa Maria,Tráfico de drogas,2,SEJUSP-MS
+2015,5003702,Dourados,Jardim Sao Pedro,Tráfico de drogas,5,SEJUSP-MS
+2015,5003702,Dourados,Jardim Tropical,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Jardim Universitario,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Jardim Vista Alegre,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Parque Alvorada,Tráfico de drogas,2,SEJUSP-MS
+2015,5003702,Dourados,Parque Das Nacoes I,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Parque Das Nacoes Ii,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Parque Nova Dourados,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Phac,Tráfico de drogas,18,SEJUSP-MS
+2015,5003702,Dourados,Santa Brigida,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Sao Pedro,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Vila Cachoeirinha,Tráfico de drogas,21,SEJUSP-MS
+2015,5003702,Dourados,Vila Cuiaba,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Vila Guarani,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Vila Industrial,Tráfico de drogas,9,SEJUSP-MS
+2015,5003702,Dourados,Vila Planalto,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Vila Popular,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Vila Rosa,Tráfico de drogas,3,SEJUSP-MS
+2015,5003702,Dourados,Vila Santa Catarina,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Vila Sao Braz,Tráfico de drogas,1,SEJUSP-MS
+2015,5003702,Dourados,Vila Sao Francisco,Tráfico de drogas,8,SEJUSP-MS
+2015,5003702,Dourados,Vila Tonanni,Tráfico de drogas,3,SEJUSP-MS
+2015,5003702,Dourados,Zona Rural,Tráfico de drogas,29,SEJUSP-MS
+2015,5003751,Eldorado,Centro,Tráfico de drogas,12,SEJUSP-MS
+2015,5003751,Eldorado,Jardim Dos Ipes,Tráfico de drogas,2,SEJUSP-MS
+2015,5003751,Eldorado,Manoel Gomes,Tráfico de drogas,1,SEJUSP-MS
+2015,5003751,Eldorado,Novo Eldorado,Tráfico de drogas,1,SEJUSP-MS
+2015,5003751,Eldorado,Zona Rural,Tráfico de drogas,6,SEJUSP-MS
+2015,5003801,Fátima do Sul,Centro,Tráfico de drogas,6,SEJUSP-MS
+2015,5003801,Fátima do Sul,Centro Educacional,Tráfico de drogas,3,SEJUSP-MS
+2015,5003801,Fátima do Sul,Cohab,Tráfico de drogas,1,SEJUSP-MS
+2015,5003801,Fátima do Sul,Jardim Boa Vista,Tráfico de drogas,1,SEJUSP-MS
+2015,5003801,Fátima do Sul,Jardim Cavalcante,Tráfico de drogas,2,SEJUSP-MS
+2015,5003801,Fátima do Sul,Jardim Sao Paulo,Tráfico de drogas,1,SEJUSP-MS
+2015,5003801,Fátima do Sul,Katira,Tráfico de drogas,2,SEJUSP-MS
+2015,5003801,Fátima do Sul,Vila Brasilandia,Tráfico de drogas,3,SEJUSP-MS
+2015,5003801,Fátima do Sul,Vila Navegantes,Tráfico de drogas,1,SEJUSP-MS
+2015,5004007,Glória de Dourados,Centro,Tráfico de drogas,3,SEJUSP-MS
+2015,5004106,Guia Lopes da Laguna,Centro,Tráfico de drogas,11,SEJUSP-MS
+2015,5004304,Iguatemi,Centro,Tráfico de drogas,2,SEJUSP-MS
+2015,5004304,Iguatemi,Jardim Aeroporto,Tráfico de drogas,1,SEJUSP-MS
+2015,5004304,Iguatemi,Vila Nova,Tráfico de drogas,2,SEJUSP-MS
+2015,5004304,Iguatemi,Vila Nova Esperanca,Tráfico de drogas,2,SEJUSP-MS
+2015,5004304,Iguatemi,Vila Operaria,Tráfico de drogas,2,SEJUSP-MS
+2015,5004304,Iguatemi,Vila Rosa,Tráfico de drogas,1,SEJUSP-MS
+2015,5004304,Iguatemi,Zona Rural,Tráfico de drogas,5,SEJUSP-MS
+2015,5004403,Inocência,Centro,Tráfico de drogas,10,SEJUSP-MS
+2015,5004502,Itaporã,Centro,Tráfico de drogas,6,SEJUSP-MS
+2015,5004502,Itaporã,Jardim Santa Maria,Tráfico de drogas,1,SEJUSP-MS
+2015,5004601,Itaquiraí,Centro,Tráfico de drogas,3,SEJUSP-MS
+2015,5004601,Itaquiraí,Jardim Nova Esperança,Tráfico de drogas,1,SEJUSP-MS
+2015,5004601,Itaquiraí,Jardim Primavera,Tráfico de drogas,1,SEJUSP-MS
+2015,5004700,Ivinhema,Centro,Tráfico de drogas,6,SEJUSP-MS
+2015,5004700,Ivinhema,Guiray,Tráfico de drogas,1,SEJUSP-MS
+2015,5004700,Ivinhema,Itapoa,Tráfico de drogas,1,SEJUSP-MS
+2015,5004700,Ivinhema,Triguina,Tráfico de drogas,4,SEJUSP-MS
+2015,5004700,Ivinhema,Vitoria,Tráfico de drogas,1,SEJUSP-MS
+2015,5004700,Ivinhema,Zona Rural,Tráfico de drogas,24,SEJUSP-MS
+2015,5004908,Jaraguari,Centro,Tráfico de drogas,1,SEJUSP-MS
+2015,5004908,Jaraguari,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2015,5005004,Jardim,Centro,Tráfico de drogas,11,SEJUSP-MS
+2015,5005004,Jardim,Jardim Aeroporto,Tráfico de drogas,2,SEJUSP-MS
+2015,5005004,Jardim,Major Costa,Tráfico de drogas,2,SEJUSP-MS
+2015,5005004,Jardim,Osvaldo Monteiro,Tráfico de drogas,4,SEJUSP-MS
+2015,5005004,Jardim,Parque Do Sol,Tráfico de drogas,1,SEJUSP-MS
+2015,5005004,Jardim,Vila Angelica,Tráfico de drogas,3,SEJUSP-MS
+2015,5005004,Jardim,Vila Angelica Dois,Tráfico de drogas,2,SEJUSP-MS
+2015,5005004,Jardim,Vila Brasil,Tráfico de drogas,2,SEJUSP-MS
+2015,5005004,Jardim,Vila Camisao,Tráfico de drogas,2,SEJUSP-MS
+2015,5005004,Jardim,Vila Carolina,Tráfico de drogas,1,SEJUSP-MS
+2015,5005152,Juti,Centro,Tráfico de drogas,7,SEJUSP-MS
+2015,5005202,Ladário,Almirante Tamandare,Tráfico de drogas,1,SEJUSP-MS
+2015,5005202,Ladário,Alta Floresta I,Tráfico de drogas,1,SEJUSP-MS
+2015,5005202,Ladário,Alta Floresta Ii,Tráfico de drogas,1,SEJUSP-MS
+2015,5005202,Ladário,Boa Esperança,Tráfico de drogas,2,SEJUSP-MS
+2015,5005202,Ladário,Ceac,Tráfico de drogas,1,SEJUSP-MS
+2015,5005202,Ladário,Centro,Tráfico de drogas,1,SEJUSP-MS
+2015,5005202,Ladário,Santo Antonio,Tráfico de drogas,4,SEJUSP-MS
+2015,5005251,Laguna Carapã,Centro,Tráfico de drogas,1,SEJUSP-MS
+2015,5005251,Laguna Carapã,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2015,5005400,Maracaju,Adrien,Tráfico de drogas,1,SEJUSP-MS
+2015,5005400,Maracaju,Conjunto Ema Rigo,Tráfico de drogas,1,SEJUSP-MS
+2015,5005400,Maracaju,Loteamento Fortaleza I,Tráfico de drogas,1,SEJUSP-MS
+2015,5005400,Maracaju,Moreninha,Tráfico de drogas,1,SEJUSP-MS
+2015,5005400,Maracaju,Paraguai,Tráfico de drogas,7,SEJUSP-MS
+2015,5005400,Maracaju,Perimetral,Tráfico de drogas,1,SEJUSP-MS
+2015,5005400,Maracaju,Residencial Nene Fernandes Ii,Tráfico de drogas,1,SEJUSP-MS
+2015,5005400,Maracaju,Residencial Vivendas Do Vale,Tráfico de drogas,1,SEJUSP-MS
+2015,5005400,Maracaju,Vila Juquita,Tráfico de drogas,6,SEJUSP-MS
+2015,5005400,Maracaju,Zona Rural,Tráfico de drogas,2,SEJUSP-MS
+2015,5005608,Miranda,Centro,Tráfico de drogas,2,SEJUSP-MS
+2015,5005608,Miranda,Nossa Senhora Aparecida,Tráfico de drogas,2,SEJUSP-MS
+2015,5005608,Miranda,Zona Rural,Tráfico de drogas,7,SEJUSP-MS
+2015,5005681,Mundo Novo,Berneck,Tráfico de drogas,3,SEJUSP-MS
+2015,5005681,Mundo Novo,Centro,Tráfico de drogas,5,SEJUSP-MS
+2015,5005681,Mundo Novo,Copagril,Tráfico de drogas,2,SEJUSP-MS
+2015,5005681,Mundo Novo,Fleck,Tráfico de drogas,1,SEJUSP-MS
+2015,5005681,Mundo Novo,Itaipu,Tráfico de drogas,1,SEJUSP-MS
+2015,5005681,Mundo Novo,Vila Nova,Tráfico de drogas,1,SEJUSP-MS
+2015,5005681,Mundo Novo,Zona Rural,Tráfico de drogas,4,SEJUSP-MS
+2015,5005707,Naviraí,Centro,Tráfico de drogas,5,SEJUSP-MS
+2015,5005707,Naviraí,Centro Setor 1,Tráfico de drogas,1,SEJUSP-MS
+2015,5005707,Naviraí,Centro Setor 2,Tráfico de drogas,6,SEJUSP-MS
+2015,5005707,Naviraí,Centro Setor 3,Tráfico de drogas,8,SEJUSP-MS
+2015,5005707,Naviraí,Centro Setor 4,Tráfico de drogas,6,SEJUSP-MS
+2015,5005707,Naviraí,Jardim Paraiso,Tráfico de drogas,13,SEJUSP-MS
+2015,5005707,Naviraí,Residencial Ipe,Tráfico de drogas,5,SEJUSP-MS
+2015,5005707,Naviraí,Residencial Sol Nascente,Tráfico de drogas,1,SEJUSP-MS
+2015,5005707,Naviraí,Vila Alta,Tráfico de drogas,1,SEJUSP-MS
+2015,5005707,Naviraí,Vila Joao De Barro,Tráfico de drogas,1,SEJUSP-MS
+2015,5005707,Naviraí,Vila Nova,Tráfico de drogas,1,SEJUSP-MS
+2015,5005707,Naviraí,Zona Rural,Tráfico de drogas,4,SEJUSP-MS
+2015,5005806,Nioaque,Centro,Tráfico de drogas,4,SEJUSP-MS
+2015,5005806,Nioaque,Sao Miguel,Tráfico de drogas,1,SEJUSP-MS
+2015,5005806,Nioaque,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2015,5006002,Nova Alvorada do Sul,Agrovila Pana,Tráfico de drogas,1,SEJUSP-MS
+2015,5006002,Nova Alvorada do Sul,Centro,Tráfico de drogas,21,SEJUSP-MS
+2015,5006002,Nova Alvorada do Sul,Jardim Eldorado,Tráfico de drogas,1,SEJUSP-MS
+2015,5006002,Nova Alvorada do Sul,Vacilio Dias,Tráfico de drogas,2,SEJUSP-MS
+2015,5006002,Nova Alvorada do Sul,Vila Tres Fronteiras,Tráfico de drogas,1,SEJUSP-MS
+2015,5006002,Nova Alvorada do Sul,Vila Zulu,Tráfico de drogas,3,SEJUSP-MS
+2015,5006200,Nova Andradina,Argemiro Ortega,Tráfico de drogas,8,SEJUSP-MS
+2015,5006200,Nova Andradina,Austrilio Capile,Tráfico de drogas,2,SEJUSP-MS
+2015,5006200,Nova Andradina,Beatriz,Tráfico de drogas,3,SEJUSP-MS
+2015,5006200,Nova Andradina,Bela Vista Ii,Tráfico de drogas,1,SEJUSP-MS
+2015,5006200,Nova Andradina,Campo Verde,Tráfico de drogas,2,SEJUSP-MS
+2015,5006200,Nova Andradina,Centro,Tráfico de drogas,34,SEJUSP-MS
+2015,5006200,Nova Andradina,Centro Educacional,Tráfico de drogas,6,SEJUSP-MS
+2015,5006200,Nova Andradina,Cristo Rei,Tráfico de drogas,6,SEJUSP-MS
+2015,5006200,Nova Andradina,Durval Andrade Filho,Tráfico de drogas,4,SEJUSP-MS
+2015,5006200,Nova Andradina,Guiomar Soares Andrade,Tráfico de drogas,5,SEJUSP-MS
+2015,5006200,Nova Andradina,Horto Florestal,Tráfico de drogas,11,SEJUSP-MS
+2015,5006200,Nova Andradina,Irma Ribeiro,Tráfico de drogas,1,SEJUSP-MS
+2015,5006200,Nova Andradina,Morada Do Sol,Tráfico de drogas,8,SEJUSP-MS
+2015,5006200,Nova Andradina,Nova Casa Verde,Tráfico de drogas,2,SEJUSP-MS
+2015,5006200,Nova Andradina,Santa Terezinha,Tráfico de drogas,1,SEJUSP-MS
+2015,5006200,Nova Andradina,Sao Vicente De Paula,Tráfico de drogas,11,SEJUSP-MS
+2015,5006200,Nova Andradina,Vila Operaria,Tráfico de drogas,11,SEJUSP-MS
+2015,5006200,Nova Andradina,Zona Rural,Tráfico de drogas,3,SEJUSP-MS
+2015,5006259,Novo Horizonte do Sul,Centro,Tráfico de drogas,2,SEJUSP-MS
+2015,5006309,Paranaíba,Centro,Tráfico de drogas,29,SEJUSP-MS
+2015,5006309,Paranaíba,Chácara,Tráfico de drogas,1,SEJUSP-MS
+2015,5006309,Paranaíba,De Lourdes,Tráfico de drogas,16,SEJUSP-MS
+2015,5006309,Paranaíba,Industrial De Lurdes,Tráfico de drogas,1,SEJUSP-MS
+2015,5006309,Paranaíba,Ipe Branco,Tráfico de drogas,1,SEJUSP-MS
+2015,5006309,Paranaíba,Ipe Branco Ii,Tráfico de drogas,1,SEJUSP-MS
+2015,5006309,Paranaíba,Ipiranga,Tráfico de drogas,1,SEJUSP-MS
+2015,5006309,Paranaíba,Jardim America,Tráfico de drogas,6,SEJUSP-MS
+2015,5006309,Paranaíba,Jardim Das Paineiras,Tráfico de drogas,1,SEJUSP-MS
+2015,5006309,Paranaíba,Jardim Ipiranga,Tráfico de drogas,1,SEJUSP-MS
+2015,5006309,Paranaíba,Jardim Karina,Tráfico de drogas,3,SEJUSP-MS
+2015,5006309,Paranaíba,Jardim Primavera,Tráfico de drogas,2,SEJUSP-MS
+2015,5006309,Paranaíba,Jardim Redentora,Tráfico de drogas,1,SEJUSP-MS
+2015,5006309,Paranaíba,Jardim Redentora Ii,Tráfico de drogas,1,SEJUSP-MS
+2015,5006309,Paranaíba,Jardim Santa Elisa,Tráfico de drogas,1,SEJUSP-MS
+2015,5006309,Paranaíba,Jardim Santa Monica,Tráfico de drogas,2,SEJUSP-MS
+2015,5006309,Paranaíba,Maria Salomé,Tráfico de drogas,2,SEJUSP-MS
+2015,5006309,Paranaíba,Santa Alice,Tráfico de drogas,2,SEJUSP-MS
+2015,5006309,Paranaíba,Santa Rita De Cassia,Tráfico de drogas,1,SEJUSP-MS
+2015,5006309,Paranaíba,Santo Antonio,Tráfico de drogas,10,SEJUSP-MS
+2015,5006309,Paranaíba,Zona Rural,Tráfico de drogas,5,SEJUSP-MS
+2015,5006358,Paranhos,Centro,Tráfico de drogas,3,SEJUSP-MS
+2015,5006358,Paranhos,Vila Nova,Tráfico de drogas,2,SEJUSP-MS
+2015,5006408,Pedro Gomes,Centro,Tráfico de drogas,1,SEJUSP-MS
+2015,5006408,Pedro Gomes,Santo Antonio,Tráfico de drogas,1,SEJUSP-MS
+2015,5006408,Pedro Gomes,Vila Nova Era,Tráfico de drogas,1,SEJUSP-MS
+2015,5006606,Ponta Porã,Area Urbana,Tráfico de drogas,1,SEJUSP-MS
+2015,5006606,Ponta Porã,Bosque De Ponta Pora,Tráfico de drogas,2,SEJUSP-MS
+2015,5006606,Ponta Porã,Centro,Tráfico de drogas,15,SEJUSP-MS
+2015,5006606,Ponta Porã,Da Mooca,Tráfico de drogas,4,SEJUSP-MS
+2015,5006606,Ponta Porã,Distrito De Sanga Puita,Tráfico de drogas,3,SEJUSP-MS
+2015,5006606,Ponta Porã,Jardim Aeroporto,Tráfico de drogas,2,SEJUSP-MS
+2015,5006606,Ponta Porã,Jardim America,Tráfico de drogas,1,SEJUSP-MS
+2015,5006606,Ponta Porã,Jardim Das Oliveiras,Tráfico de drogas,1,SEJUSP-MS
+2015,5006606,Ponta Porã,Jardim Dos Estados,Tráfico de drogas,2,SEJUSP-MS
+2015,5006606,Ponta Porã,Jardim Ipanema,Tráfico de drogas,13,SEJUSP-MS
+2015,5006606,Ponta Porã,Jardim Ivone,Tráfico de drogas,1,SEJUSP-MS
+2015,5006606,Ponta Porã,Jardim Marambaia,Tráfico de drogas,1,SEJUSP-MS
+2015,5006606,Ponta Porã,Jardim Universitario,Tráfico de drogas,1,SEJUSP-MS
+2015,5006606,Ponta Porã,Jardim Vitoria,Tráfico de drogas,1,SEJUSP-MS
+2015,5006606,Ponta Porã,Parque Das Aroeiras,Tráfico de drogas,1,SEJUSP-MS
+2015,5006606,Ponta Porã,Parque Jardim Exposicoes,Tráfico de drogas,2,SEJUSP-MS
+2015,5006606,Ponta Porã,Residencial Julia O. Cardinal,Tráfico de drogas,1,SEJUSP-MS
+2015,5006606,Ponta Porã,Residencial Ponta Pora Dois,Tráfico de drogas,2,SEJUSP-MS
+2015,5006606,Ponta Porã,Residencial Ponta Pora Hum,Tráfico de drogas,2,SEJUSP-MS
+2015,5006606,Ponta Porã,Residencial Sao Rafael,Tráfico de drogas,1,SEJUSP-MS
+2015,5006606,Ponta Porã,Sao Bernardo Hum,Tráfico de drogas,1,SEJUSP-MS
+2015,5006606,Ponta Porã,Suburbio,Tráfico de drogas,1,SEJUSP-MS
+2015,5006606,Ponta Porã,Vila Aurea,Tráfico de drogas,2,SEJUSP-MS
+2015,5006606,Ponta Porã,Vila Boa Vista,Tráfico de drogas,1,SEJUSP-MS
+2015,5006606,Ponta Porã,Vila Ignes Andreaza,Tráfico de drogas,1,SEJUSP-MS
+2015,5006606,Ponta Porã,Vila Maisa,Tráfico de drogas,1,SEJUSP-MS
+2015,5006606,Ponta Porã,Vila Rodoviaria,Tráfico de drogas,2,SEJUSP-MS
+2015,5006606,Ponta Porã,Vila Rodoviaria Dois,Tráfico de drogas,2,SEJUSP-MS
+2015,5006606,Ponta Porã,Zona Rural,Tráfico de drogas,90,SEJUSP-MS
+2015,5006903,Porto Murtinho,Centro,Tráfico de drogas,4,SEJUSP-MS
+2015,5006903,Porto Murtinho,Nossa Senhora Da Aparecida,Tráfico de drogas,1,SEJUSP-MS
+2015,5006903,Porto Murtinho,Salim Cafure,Tráfico de drogas,5,SEJUSP-MS
+2015,5006903,Porto Murtinho,Zona Rural,Tráfico de drogas,2,SEJUSP-MS
+2015,5007109,Ribas do Rio Pardo,Boa Vista,Tráfico de drogas,3,SEJUSP-MS
+2015,5007109,Ribas do Rio Pardo,Centro,Tráfico de drogas,3,SEJUSP-MS
+2015,5007109,Ribas do Rio Pardo,Jardim Vista Alegre,Tráfico de drogas,2,SEJUSP-MS
+2015,5007109,Ribas do Rio Pardo,Nossa Senhora Da Aparecida,Tráfico de drogas,1,SEJUSP-MS
+2015,5007109,Ribas do Rio Pardo,Santo Andre,Tráfico de drogas,2,SEJUSP-MS
+2015,5007109,Ribas do Rio Pardo,Santos Dumont,Tráfico de drogas,1,SEJUSP-MS
+2015,5007109,Ribas do Rio Pardo,Sao Jose,Tráfico de drogas,1,SEJUSP-MS
+2015,5007109,Ribas do Rio Pardo,Sao Sebastiao,Tráfico de drogas,1,SEJUSP-MS
+2015,5007109,Ribas do Rio Pardo,Vila Jabour,Tráfico de drogas,3,SEJUSP-MS
+2015,5007109,Ribas do Rio Pardo,Vila Vitoria,Tráfico de drogas,1,SEJUSP-MS
+2015,5007109,Ribas do Rio Pardo,Vista Alegre,Tráfico de drogas,1,SEJUSP-MS
+2015,5007109,Ribas do Rio Pardo,Zona Rural Area 3 - Ru Do Prosa,Tráfico de drogas,4,SEJUSP-MS
+2015,5007109,Ribas do Rio Pardo,Zona Urbana,Tráfico de drogas,1,SEJUSP-MS
+2015,5007208,Rio Brilhante,Benedito Rondon,Tráfico de drogas,2,SEJUSP-MS
+2015,5007208,Rio Brilhante,Catulino Rodrigues De Lima,Tráfico de drogas,1,SEJUSP-MS
+2015,5007208,Rio Brilhante,Centro,Tráfico de drogas,16,SEJUSP-MS
+2015,5007208,Rio Brilhante,Manoel Das Neves,Tráfico de drogas,3,SEJUSP-MS
+2015,5007208,Rio Brilhante,Neri Lima,Tráfico de drogas,1,SEJUSP-MS
+2015,5007208,Rio Brilhante,Pro Moradia Sete,Tráfico de drogas,1,SEJUSP-MS
+2015,5007208,Rio Brilhante,Vila Fatima,Tráfico de drogas,7,SEJUSP-MS
+2015,5007208,Rio Brilhante,Vila Maria,Tráfico de drogas,3,SEJUSP-MS
+2015,5007208,Rio Brilhante,Vila Nova Esperanca,Tráfico de drogas,2,SEJUSP-MS
+2015,5007208,Rio Brilhante,Zona Rural,Tráfico de drogas,15,SEJUSP-MS
+2015,5007307,Rio Negro,Centro,Tráfico de drogas,5,SEJUSP-MS
+2015,5007406,Rio Verde de Mato Grosso,Centro,Tráfico de drogas,5,SEJUSP-MS
+2015,5007406,Rio Verde de Mato Grosso,Jardim Jose Antonio,Tráfico de drogas,5,SEJUSP-MS
+2015,5007406,Rio Verde de Mato Grosso,Jardim Semiramis,Tráfico de drogas,1,SEJUSP-MS
+2015,5007406,Rio Verde de Mato Grosso,Nova Rio Verde,Tráfico de drogas,1,SEJUSP-MS
+2015,5007406,Rio Verde de Mato Grosso,Novo Horizonte,Tráfico de drogas,1,SEJUSP-MS
+2015,5007406,Rio Verde de Mato Grosso,Vila São José,Tráfico de drogas,1,SEJUSP-MS
+2015,5007554,Santa Rita do Pardo,Centro,Tráfico de drogas,2,SEJUSP-MS
+2015,5007554,Santa Rita do Pardo,Novo Horizonte,Tráfico de drogas,1,SEJUSP-MS
+2015,5007802,Selvíria,Centro,Tráfico de drogas,10,SEJUSP-MS
+2015,5007802,Selvíria,Vestia,Tráfico de drogas,1,SEJUSP-MS
+2015,5007703,Sete Quedas,Centro,Tráfico de drogas,1,SEJUSP-MS
+2015,5007901,Sidrolândia,Centro,Tráfico de drogas,7,SEJUSP-MS
+2015,5007901,Sidrolândia,Distrito Industrial,Tráfico de drogas,3,SEJUSP-MS
+2015,5007901,Sidrolândia,Jardim Paraiso,Tráfico de drogas,1,SEJUSP-MS
+2015,5007901,Sidrolândia,Jardim Paraiso Ii,Tráfico de drogas,3,SEJUSP-MS
+2015,5007901,Sidrolândia,Parque Das Orquideas,Tráfico de drogas,1,SEJUSP-MS
+2015,5007901,Sidrolândia,Sao Bento,Tráfico de drogas,6,SEJUSP-MS
+2015,5007901,Sidrolândia,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2015,5007935,Sonora,Centro,Tráfico de drogas,15,SEJUSP-MS
+2015,5007935,Sonora,Jardim Dos Estados,Tráfico de drogas,1,SEJUSP-MS
+2015,5007935,Sonora,Vila Nova,Tráfico de drogas,3,SEJUSP-MS
+2015,5007695,São Gabriel do Oeste,Centro,Tráfico de drogas,25,SEJUSP-MS
+2015,5007695,São Gabriel do Oeste,Conjunto Fenix,Tráfico de drogas,1,SEJUSP-MS
+2015,5007695,São Gabriel do Oeste,Milani,Tráfico de drogas,2,SEJUSP-MS
+2015,5007950,Tacuru,Centro,Tráfico de drogas,3,SEJUSP-MS
+2015,5007976,Taquarussu,Centro,Tráfico de drogas,1,SEJUSP-MS
+2015,5007976,Taquarussu,Cohab,Tráfico de drogas,2,SEJUSP-MS
+2015,5008008,Terenos,Centro,Tráfico de drogas,3,SEJUSP-MS
+2015,5008008,Terenos,Jardim Bodoquena,Tráfico de drogas,3,SEJUSP-MS
+2015,5008008,Terenos,Jardim Garcia Leal,Tráfico de drogas,1,SEJUSP-MS
+2015,5008008,Terenos,Residencial Leandro Correa De Oliveira,Tráfico de drogas,1,SEJUSP-MS
+2015,5008008,Terenos,Vila Mariana,Tráfico de drogas,1,SEJUSP-MS
+2015,5008305,Três Lagoas,Alto Da Boa Vista,Tráfico de drogas,1,SEJUSP-MS
+2015,5008305,Três Lagoas,Bairro Santos Dumont,Tráfico de drogas,2,SEJUSP-MS
+2015,5008305,Três Lagoas,Carioca,Tráfico de drogas,4,SEJUSP-MS
+2015,5008305,Três Lagoas,Centro,Tráfico de drogas,3,SEJUSP-MS
+2015,5008305,Três Lagoas,Conjunto Habitacional Imperial,Tráfico de drogas,3,SEJUSP-MS
+2015,5008305,Três Lagoas,Industrial,Tráfico de drogas,1,SEJUSP-MS
+2015,5008305,Três Lagoas,Interlagos,Tráfico de drogas,7,SEJUSP-MS
+2015,5008305,Três Lagoas,Jardim Alvorada,Tráfico de drogas,10,SEJUSP-MS
+2015,5008305,Três Lagoas,Jardim Bela Vista,Tráfico de drogas,3,SEJUSP-MS
+2015,5008305,Três Lagoas,Jardim Cangalha,Tráfico de drogas,4,SEJUSP-MS
+2015,5008305,Três Lagoas,Jardim Caranda,Tráfico de drogas,1,SEJUSP-MS
+2015,5008305,Três Lagoas,Jardim Das Oliveiras,Tráfico de drogas,7,SEJUSP-MS
+2015,5008305,Três Lagoas,Jardim Das Paineiras,Tráfico de drogas,2,SEJUSP-MS
+2015,5008305,Três Lagoas,Jardim Das Violetas,Tráfico de drogas,4,SEJUSP-MS
+2015,5008305,Três Lagoas,Jardim Flamboyant,Tráfico de drogas,2,SEJUSP-MS
+2015,5008305,Três Lagoas,Jardim Gloria,Tráfico de drogas,2,SEJUSP-MS
+2015,5008305,Três Lagoas,Jardim Guapore,Tráfico de drogas,2,SEJUSP-MS
+2015,5008305,Três Lagoas,Jardim Mocambique,Tráfico de drogas,2,SEJUSP-MS
+2015,5008305,Três Lagoas,Jardim Morumbi,Tráfico de drogas,4,SEJUSP-MS
+2015,5008305,Três Lagoas,Jardim Novo Aeroporto,Tráfico de drogas,2,SEJUSP-MS
+2015,5008305,Três Lagoas,Jardim Oiti,Tráfico de drogas,2,SEJUSP-MS
+2015,5008305,Três Lagoas,Jardim Paranapunga,Tráfico de drogas,5,SEJUSP-MS
+2015,5008305,Três Lagoas,Jardim Progresso,Tráfico de drogas,4,SEJUSP-MS
+2015,5008305,Três Lagoas,Jardim Rodrigues,Tráfico de drogas,1,SEJUSP-MS
+2015,5008305,Três Lagoas,Jardim Santo Andre,Tráfico de drogas,1,SEJUSP-MS
+2015,5008305,Três Lagoas,Jardim Vila Verde,Tráfico de drogas,1,SEJUSP-MS
+2015,5008305,Três Lagoas,Lapa,Tráfico de drogas,5,SEJUSP-MS
+2015,5008305,Três Lagoas,Nossa Senhora Das Gracas,Tráfico de drogas,2,SEJUSP-MS
+2015,5008305,Três Lagoas,Novo Ipanema,Tráfico de drogas,1,SEJUSP-MS
+2015,5008305,Três Lagoas,Parque Residencial Jamel Ville Ii,Tráfico de drogas,2,SEJUSP-MS
+2015,5008305,Três Lagoas,Parque Sao Carlos,Tráfico de drogas,1,SEJUSP-MS
+2015,5008305,Três Lagoas,Santa Luzia,Tráfico de drogas,9,SEJUSP-MS
+2015,5008305,Três Lagoas,Santa Rita,Tráfico de drogas,4,SEJUSP-MS
+2015,5008305,Três Lagoas,Santos Dumont,Tráfico de drogas,7,SEJUSP-MS
+2015,5008305,Três Lagoas,Sao Jorge,Tráfico de drogas,4,SEJUSP-MS
+2015,5008305,Três Lagoas,Setsul,Tráfico de drogas,1,SEJUSP-MS
+2015,5008305,Três Lagoas,Vila Alegre,Tráfico de drogas,1,SEJUSP-MS
+2015,5008305,Três Lagoas,Vila Coimbra,Tráfico de drogas,1,SEJUSP-MS
+2015,5008305,Três Lagoas,Vila Dos Ferroviarios,Tráfico de drogas,5,SEJUSP-MS
+2015,5008305,Três Lagoas,Vila Guanabara,Tráfico de drogas,4,SEJUSP-MS
+2015,5008305,Três Lagoas,Vila Haro,Tráfico de drogas,7,SEJUSP-MS
+2015,5008305,Três Lagoas,Vila Maria,Tráfico de drogas,1,SEJUSP-MS
+2015,5008305,Três Lagoas,Vila Nova,Tráfico de drogas,1,SEJUSP-MS
+2015,5008305,Três Lagoas,Vila Piloto,Tráfico de drogas,11,SEJUSP-MS
+2015,5008305,Três Lagoas,Vila Popular,Tráfico de drogas,1,SEJUSP-MS
+2015,5008305,Três Lagoas,Vila Sao Joao,Tráfico de drogas,3,SEJUSP-MS
+2015,5008305,Três Lagoas,Vila Terezinha,Tráfico de drogas,1,SEJUSP-MS
+2015,5008305,Três Lagoas,Zona Rural,Tráfico de drogas,18,SEJUSP-MS
+2015,5008404,Vicentina,Barreirao,Tráfico de drogas,1,SEJUSP-MS
+2015,5008404,Vicentina,Centro,Tráfico de drogas,1,SEJUSP-MS
+2015,5000203,Água Clara,Arlindo Ricieri Lazarini,Tráfico de drogas,2,SEJUSP-MS
+2015,5000203,Água Clara,Centro,Tráfico de drogas,6,SEJUSP-MS
+2015,5000203,Água Clara,Centro Velho,Tráfico de drogas,2,SEJUSP-MS
+2015,5000203,Água Clara,Jardim Aeroporto,Tráfico de drogas,1,SEJUSP-MS
+2015,5000203,Água Clara,Jardim Das Palmeiras,Tráfico de drogas,11,SEJUSP-MS
+2015,5000203,Água Clara,Jardim Nova Agua Clara,Tráfico de drogas,7,SEJUSP-MS
+2015,5000203,Água Clara,Jardim Primavera,Tráfico de drogas,2,SEJUSP-MS
+2015,5000203,Água Clara,Jardim Santos Dumont,Tráfico de drogas,2,SEJUSP-MS
+2015,5000203,Água Clara,Jardim Sao Judas Tadeu,Tráfico de drogas,2,SEJUSP-MS
+2015,5000203,Água Clara,Zona Rural,Tráfico de drogas,14,SEJUSP-MS

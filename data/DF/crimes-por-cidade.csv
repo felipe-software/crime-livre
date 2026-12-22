@@ -1,0 +1,100 @@
+ano,codigo,area,crime,total,fonte
+1996,5300108,Brasília,Mortes por agressão (saúde),698,DATASUS/SIM
+1997,5300108,Brasília,Mortes por agressão (saúde),668,DATASUS/SIM
+1998,5300108,Brasília,Mortes por agressão (saúde),720,DATASUS/SIM
+1999,5300108,Brasília,Mortes por agressão (saúde),723,DATASUS/SIM
+2000,5300108,Brasília,Mortes por agressão (saúde),770,DATASUS/SIM
+2001,5300108,Brasília,Mortes por agressão (saúde),774,DATASUS/SIM
+2002,5300108,Brasília,Mortes por agressão (saúde),744,DATASUS/SIM
+2003,5300108,Brasília,Mortes por agressão (saúde),856,DATASUS/SIM
+2004,5300108,Brasília,Mortes por agressão (saúde),815,DATASUS/SIM
+2005,5300108,Brasília,Mortes por agressão (saúde),745,DATASUS/SIM
+2006,5300108,Brasília,Mortes por agressão (saúde),769,DATASUS/SIM
+2007,5300108,Brasília,Mortes por agressão (saúde),815,DATASUS/SIM
+2008,5300108,Brasília,Mortes por agressão (saúde),873,DATASUS/SIM
+2009,5300108,Brasília,Mortes por agressão (saúde),1005,DATASUS/SIM
+2010,5300108,Brasília,Mortes por agressão (saúde),882,DATASUS/SIM
+2011,5300108,Brasília,Mortes por agressão (saúde),977,DATASUS/SIM
+2012,5300108,Brasília,Mortes por agressão (saúde),1031,DATASUS/SIM
+2013,5300108,Brasília,Mortes por agressão (saúde),919,DATASUS/SIM
+2014,5300108,Brasília,Mortes por agressão (saúde),946,DATASUS/SIM
+2015,5300108,Brasília,Feminicídio,9,Ministério da Justiça
+2015,5300108,Brasília,Homicídio doloso,616,Ministério da Justiça
+2015,5300108,Brasília,Lesão corporal seguida de morte,6,Ministério da Justiça
+2015,5300108,Brasília,Mortes por agressão (saúde),815,DATASUS/SIM
+2015,5300108,Brasília,Roubo seguido de morte (latrocínio),50,Ministério da Justiça
+2015,5300108,Brasília,Tentativa de homicídio,937,Ministério da Justiça
+2016,5300108,Brasília,Feminicídio,21,Ministério da Justiça
+2016,5300108,Brasília,Homicídio doloso,582,Ministério da Justiça
+2016,5300108,Brasília,Lesão corporal seguida de morte,5,Ministério da Justiça
+2016,5300108,Brasília,Mortes por agressão (saúde),801,DATASUS/SIM
+2016,5300108,Brasília,Roubo seguido de morte (latrocínio),47,Ministério da Justiça
+2016,5300108,Brasília,Tentativa de homicídio,927,Ministério da Justiça
+2017,5300108,Brasília,Feminicídio,16,Ministério da Justiça
+2017,5300108,Brasília,Homicídio doloso,493,Ministério da Justiça
+2017,5300108,Brasília,Lesão corporal seguida de morte,5,Ministério da Justiça
+2017,5300108,Brasília,Mortes por agressão (saúde),621,DATASUS/SIM
+2017,5300108,Brasília,Roubo seguido de morte (latrocínio),36,Ministério da Justiça
+2017,5300108,Brasília,Tentativa de homicídio,966,Ministério da Justiça
+2018,5300108,Brasília,Feminicídio,27,Ministério da Justiça
+2018,5300108,Brasília,Homicídio doloso,434,Ministério da Justiça
+2018,5300108,Brasília,Lesão corporal seguida de morte,8,Ministério da Justiça
+2018,5300108,Brasília,Mortes por agressão (saúde),563,DATASUS/SIM
+2018,5300108,Brasília,Roubo seguido de morte (latrocínio),32,Ministério da Justiça
+2018,5300108,Brasília,Tentativa de feminicídio,63,Ministério da Justiça
+2018,5300108,Brasília,Tentativa de homicídio,830,Ministério da Justiça
+2019,5300108,Brasília,Feminicídio,32,Ministério da Justiça
+2019,5300108,Brasília,Homicídio doloso,386,Ministério da Justiça
+2019,5300108,Brasília,Lesão corporal seguida de morte,6,Ministério da Justiça
+2019,5300108,Brasília,Mortes por agressão (saúde),494,DATASUS/SIM
+2019,5300108,Brasília,Roubo seguido de morte (latrocínio),25,Ministério da Justiça
+2019,5300108,Brasília,Tentativa de feminicídio,91,Ministério da Justiça
+2019,5300108,Brasília,Tentativa de homicídio,844,Ministério da Justiça
+2020,5300108,Brasília,Feminicídio,17,Ministério da Justiça
+2020,5300108,Brasília,Homicídio doloso,357,Ministério da Justiça
+2020,5300108,Brasília,Lesão corporal seguida de morte,5,Ministério da Justiça
+2020,5300108,Brasília,Mortes por agressão (saúde),453,DATASUS/SIM
+2020,5300108,Brasília,Roubo seguido de morte (latrocínio),32,Ministério da Justiça
+2020,5300108,Brasília,Tentativa de feminicídio,60,Ministério da Justiça
+2020,5300108,Brasília,Tentativa de homicídio,759,Ministério da Justiça
+2021,5300108,Brasília,Feminicídio,26,Ministério da Justiça
+2021,5300108,Brasília,Homicídio doloso,287,Ministério da Justiça
+2021,5300108,Brasília,Lesão corporal seguida de morte,7,Ministério da Justiça
+2021,5300108,Brasília,Mortes por agressão (saúde),395,DATASUS/SIM
+2021,5300108,Brasília,Roubo seguido de morte (latrocínio),23,Ministério da Justiça
+2021,5300108,Brasília,Tentativa de feminicídio,71,Ministério da Justiça
+2021,5300108,Brasília,Tentativa de homicídio,604,Ministério da Justiça
+2022,5300108,Brasília,Feminicídio,20,Ministério da Justiça
+2022,5300108,Brasília,Homicídio doloso,259,Ministério da Justiça
+2022,5300108,Brasília,Lesão corporal seguida de morte,5,Ministério da Justiça
+2022,5300108,Brasília,Mortes por agressão (saúde),343,DATASUS/SIM
+2022,5300108,Brasília,Roubo seguido de morte (latrocínio),20,Ministério da Justiça
+2022,5300108,Brasília,Tentativa de feminicídio,81,Ministério da Justiça
+2022,5300108,Brasília,Tentativa de homicídio,545,Ministério da Justiça
+2023,5300108,Brasília,Feminicídio,31,Ministério da Justiça
+2023,5300108,Brasília,Homicídio doloso,234,Ministério da Justiça
+2023,5300108,Brasília,Lesão corporal seguida de morte,1,Ministério da Justiça
+2023,5300108,Brasília,Mortes por agressão (saúde),321,DATASUS/SIM
+2023,5300108,Brasília,Roubo seguido de morte (latrocínio),18,Ministério da Justiça
+2023,5300108,Brasília,Tentativa de feminicídio,100,Ministério da Justiça
+2023,5300108,Brasília,Tentativa de homicídio,605,Ministério da Justiça
+2024,5300108,Brasília,Feminicídio,22,Ministério da Justiça
+2024,5300108,Brasília,Homicídio doloso,211,Ministério da Justiça
+2024,5300108,Brasília,Lesão corporal seguida de morte,14,Ministério da Justiça
+2024,5300108,Brasília,Mortes por agressão (saúde),293,DATASUS/SIM
+2024,5300108,Brasília,Roubo seguido de morte (latrocínio),8,Ministério da Justiça
+2024,5300108,Brasília,Tentativa de feminicídio,104,Ministério da Justiça
+2024,5300108,Brasília,Tentativa de homicídio,592,Ministério da Justiça
+2025,5300108,Brasília,Feminicídio,28,Ministério da Justiça
+2025,5300108,Brasília,Homicídio doloso,221,Ministério da Justiça
+2025,5300108,Brasília,Lesão corporal seguida de morte,6,Ministério da Justiça
+2025,5300108,Brasília,Mortes por agressão (saúde),295,DATASUS/SIM
+2025,5300108,Brasília,Roubo seguido de morte (latrocínio),12,Ministério da Justiça
+2025,5300108,Brasília,Tentativa de feminicídio,133,Ministério da Justiça
+2025,5300108,Brasília,Tentativa de homicídio,583,Ministério da Justiça
+2026,5300108,Brasília,Feminicídio,20,Ministério da Justiça
+2026,5300108,Brasília,Homicídio doloso,184,Ministério da Justiça
+2026,5300108,Brasília,Lesão corporal seguida de morte,4,Ministério da Justiça
+2026,5300108,Brasília,Roubo seguido de morte (latrocínio),3,Ministério da Justiça
+2026,5300108,Brasília,Tentativa de feminicídio,97,Ministério da Justiça
+2026,5300108,Brasília,Tentativa de homicídio,571,Ministério da Justiça

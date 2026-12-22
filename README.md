@@ -1,6 +1,6 @@
 # crime-livre
 
-Mapa dos roubos no Brasil, do país até a rua, feito só com dados públicos. São 3.163.842 registros em 3.353 cidades de 19 estados.
+Mapa dos roubos no Brasil, do país até a rua, feito só com dados públicos. São 3.663.914 roubos em 4.090 cidades de 23 estados. Também traz homicídio, furto, estupro, violência doméstica e outros crimes por cidade nos 26 estados e no DF e, em 11 estados, por bairro. A lista abaixo reúne 364 fontes de dados de crime dos 26 estados, do DF e do Brasil.
 
 ## Fontes
 
@@ -77,8 +77,8 @@ Clique no estado para abrir. **em uso** marca o que já está em `data/`; o rest
 | --- | --- |
 | [SSP-AM](https://services3.arcgis.com/5yrshRp0yzXAppIi/arcgis/rest/services/Roubos_Manaus_2021/FeatureServer) | roubos em Manaus em 2021 **em uso** |
 | [SSP-AM](https://services3.arcgis.com/5yrshRp0yzXAppIi/ArcGIS/rest/services/Camada_de_Roubos_de_2025_para_visualiza%C3%A7%C3%A3o/FeatureServer) | pontos de roubo de 2025 **em uso** |
-| [SSP-AM](https://www.ssp.am.gov.br/ssp-dados/) | estatísticas do estado |
-| [SSP-AM](https://app.powerbi.com/view?r=eyJrIjoiYWQ1OTI2ODUtZjg2OS00NmJhLTgzMmUtNGI0ZjI3OGYxNWVlIiwidCI6Ijg1NDczOTk4LTFmODEtNDAxMS1iYzk3LTg3YWUwNGU2MTIwNCJ9) | painel de dados |
+| [SSP-AM](https://www.ssp.am.gov.br/ssp-dados/) | estatísticas do estado **em uso** |
+| [SSP-AM](https://app.powerbi.com/view?r=eyJrIjoiYWQ1OTI2ODUtZjg2OS00NmJhLTgzMmUtNGI0ZjI3OGYxNWVlIiwidCI6Ijg1NDczOTk4LTFmODEtNDAxMS1iYzk3LTg3YWUwNGU2MTIwNCJ9) | painel de dados **em uso** |
 | [SSP-AM](https://anuarioamsegpub-geoseguranca.hub.arcgis.com/) | mapas do Anuário |
 | [SSP-AM](https://www.ssp.am.gov.br/wp-content/uploads/2026/03/Anuario_do_Amazonas_de_Seguranca_Publica_2026-1.pdf) | Anuário 2026 |
 | [Observatório da Assembleia](https://www.observatoriodeseguranca.site/painel-criminal/index.html) | mortes, roubo e furto por município e bairro de Manaus, 2017 a 2026 |
@@ -95,7 +95,7 @@ Clique no estado para abrir. **em uso** marca o que já está em `data/`; o rest
 | Fonte | Dados |
 | --- | --- |
 | [SSP-BA](https://www.ba.gov.br/ssp/publicacoes/87697/microdados-veiculos) | microdados de veículos **em uso** |
-| [SSP-BA](https://www.ba.gov.br/ssp/publicacoes/87700/outros-delitos-estado) | outros delitos por município |
+| [SSP-BA](https://www.ba.gov.br/ssp/publicacoes/87700/outros-delitos-estado) | outros delitos por município **em uso** |
 | [SEI e SSP-BA](https://www.ba.gov.br/sei/sites/site-sei/files/2026-07/anuario_de_seguranca_publica_da_bahia_2026.pdf) | mortes por município, 2012 a 2025, e bairro de Salvador |
 | [SEI e SSP-BA](https://www.ba.gov.br/sei/sites/site-sei/files/2025-08/anuario_de_seguranca_publica_da_bahia_2025.pdf) | mortes, veículo e roubo a ônibus por município, até 2024 |
 | [SSP-BA](https://www.ba.gov.br/ssp/publicacoes/Estat%C3%ADstica) | publicações por município e microdados de mortes de 2023 e 2024 |
@@ -107,10 +107,10 @@ Clique no estado para abrir. **em uso** marca o que já está em `data/`; o rest
 | [Ciência & Saúde Coletiva](https://www.scielo.br/j/csc/a/MFmGbmLFGjydkDHm74Vvgfr/?format=pdf&lang=pt) | homicídio e tráfico em bairros de Salvador, 2010 |
 | [SciELO Preprints](https://preprints.scielo.org/index.php/scielo/preprint/download/13957/26146/26882) | mortes violentas em 160 bairros de Salvador, 2013 a 2022 |
 | [UFBA/SEMEAD](https://login.semead.com.br/24semead/anais/download.php?cod_trabalho=2226) | feminicídio por bairro de Salvador, 2017 a 2020 |
-| [SSP-BA](https://www.ba.gov.br/ssp/sites/site-ssp/files/2026-11/05_OUTROS_DELITOS_ESTADO.xlsx) | roubo, furto de veículo e estupro, 417 municípios, 2026 |
-| [SSP-BA](https://www.ba.gov.br/ssp/sites/site-ssp/files/2026-03/05_OUTROS_DELITOS_ESTADO_2025.pdf) | a mesma tabela por município, ano de 2025 |
-| [SSP-BA](https://www.ba.gov.br/ssp/sites/site-ssp/files/2026-03/05_OUTROS_DELITOS_ESTADO_2024.pdf) | a mesma tabela por município, ano de 2024 |
-| [SSP-BA](https://www.ba.gov.br/ssp/sites/site-ssp/files/2025-12/05_OUTROS_DELITOS_ESTADO_2023.pdf) | a mesma tabela por município, ano de 2023 |
+| [SSP-BA](https://www.ba.gov.br/ssp/sites/site-ssp/files/2026-11/05_OUTROS_DELITOS_ESTADO.xlsx) | roubo, furto de veículo e estupro, 417 municípios, 2026 **em uso** |
+| [SSP-BA](https://www.ba.gov.br/ssp/sites/site-ssp/files/2026-03/05_OUTROS_DELITOS_ESTADO_2025.pdf) | a mesma tabela por município, ano de 2025 **em uso** |
+| [SSP-BA](https://www.ba.gov.br/ssp/sites/site-ssp/files/2026-03/05_OUTROS_DELITOS_ESTADO_2024.pdf) | a mesma tabela por município, ano de 2024 **em uso** |
+| [SSP-BA](https://www.ba.gov.br/ssp/sites/site-ssp/files/2025-12/05_OUTROS_DELITOS_ESTADO_2023.pdf) | a mesma tabela por município, ano de 2023 **em uso** |
 | [Dados de Riscos](https://dadosderiscos.com.br/mapa-roubo-furto-veiculos-bahia/) | roubo e furto de veículo por bairro, 335 municípios, 2026 |
 
 </details>
@@ -157,7 +157,7 @@ Clique no estado para abrir. **em uso** marca o que já está em `data/`; o rest
 | [SESP-ES](https://dados.es.gov.br/dataset/roubo-em-comercio) | roubo em comércio **em uso** |
 | [SESP-ES](https://dados.es.gov.br/dataset/roubo-em-residecia) | roubo em residência **em uso** |
 | [SESP-ES](https://dados.es.gov.br/dataset/roubo-em-transporte-coletivo) | roubo em transporte coletivo **em uso** |
-| [SESP-ES](https://dados.es.gov.br/dataset/?organization=sesp-secretaria-de-estado-da-seguranca-publica-e-defesa-social) | 39 conjuntos (homicídio, Maria da Penha, estelionato, roubo, furto) |
+| [SESP-ES](https://dados.es.gov.br/dataset/?organization=sesp-secretaria-de-estado-da-seguranca-publica-e-defesa-social) | 39 conjuntos (homicídio, Maria da Penha, estelionato, roubo, furto) **em uso** |
 | [SESP-ES](https://observatorio.sesp.es.gov.br/infografico/Perfil) | crimes contra a vida e o patrimônio por município |
 | [Estado Presente](https://planejamento.es.gov.br/media/estadopresente/publicacao/Anu%C3%A1rio%20Estadual%20de%20Seguran%C3%A7a%20P%C3%BAblica%20-%202025.pdf?v=1752090520000) | Anuário 2025: homicídio, roubo, furto e estelionato por município e bairro |
 | [IJSN](https://ijsn.es.gov.br/Media/PublicacoesAnexos/sumarios/Sum%C3%A1rio%20de%20Informa%C3%A7%C3%B5es%20Criminais%202024.pdf) | crimes violentos por município, 2023 e 2024 |
@@ -176,12 +176,12 @@ Clique no estado para abrir. **em uso** marca o que já está em `data/`; o rest
 | [SSP-GO](https://goias.gov.br/seguranca/estatisticas/) | estatísticas (sem roubo por local) |
 | [SSP-GO](https://goias.gov.br/seguranca/wp-content/uploads/sites/56/2026/04/Estatisticas-de-2019-2020-2021-2022-2023-e-2024.pdf) | estatísticas de 2019 a 2024 (sem roubo por local) |
 | [SSP-GO](https://goias.gov.br/seguranca/wp-content/uploads/sites/56/2026/04/Estatisticas-de-2025.pdf) | estatísticas de 2025 (sem roubo por local) |
-| [IMB com dado da SSP-GO](https://goias.gov.br/imb/wp-content/uploads/sites/29/2019/02/idm2018-327.pdf) | patrimônio, pessoa, sexuais e tráfico, 246 municípios, 2017 |
-| [IMB com dado da SSP-GO](https://goias.gov.br/imb/wp-content/uploads/sites/29/2016/12/idm2016-8d4.pdf) | patrimônio, pessoa, sexuais e tráfico, 246 municípios, 2015 |
-| [IMB com dado da SSP-GO](https://goias.gov.br/imb/wp-content/uploads/sites/29/2014/11/idm2012-78c.pdf) | patrimônio, pessoa, sexuais e tráfico por município, 2012 |
-| [IMB com dado da SSP-GO](https://goias.gov.br/imb/wp-content/uploads/sites/29/2013/04/idm2010-020.pdf) | patrimônio, pessoa, sexuais e tráfico por município, 2011 |
+| [IMB com dado da SSP-GO](https://goias.gov.br/imb/wp-content/uploads/sites/29/2019/02/idm2018-327.pdf) | patrimônio, pessoa, sexuais e tráfico, 246 municípios, 2017 **em uso** |
+| [IMB com dado da SSP-GO](https://goias.gov.br/imb/wp-content/uploads/sites/29/2016/12/idm2016-8d4.pdf) | patrimônio, pessoa, sexuais e tráfico, 246 municípios, 2015 **em uso** |
+| [IMB com dado da SSP-GO](https://goias.gov.br/imb/wp-content/uploads/sites/29/2014/11/idm2012-78c.pdf) | patrimônio, pessoa, sexuais e tráfico por município, 2012 **em uso** |
+| [IMB com dado da SSP-GO](https://goias.gov.br/imb/wp-content/uploads/sites/29/2013/04/idm2010-020.pdf) | patrimônio, pessoa, sexuais e tráfico por município, 2011 **em uso** |
 | [IMB](https://goias.gov.br/imb/wp-content/uploads/sites/29/2021/10/idm2020_2021-856.pdf) | nota de segurança por município, edição 2020/2021 |
-| [IMB/BDE com dado da SSP-GO](https://painelmunicipal.imb.go.gov.br/visao/dados.php?parametros=1%7C0%7CT%7C%7C797%7C%7C%7C%7C1%7C30%7C1%7C1%7C1%7C1) | homicídio doloso nos 246 municípios, 2012 a 2017 (certificado vencido) |
+| [IMB/BDE com dado da SSP-GO](https://painelmunicipal.imb.go.gov.br/visao/dados.php?parametros=1%7C0%7CT%7C%7C797%7C%7C%7C%7C1%7C30%7C1%7C1%7C1%7C1) | homicídio doloso nos 246 municípios, 2012 a 2017 (certificado vencido) **em uso** |
 | [IMB/BDE](https://painelmunicipal.imb.go.gov.br/visao/dados.php?parametros=1%7C0%7CT%7C%7C853%7C%7C%7C%7C1%7C30%7C1%7C1%7C1%7C1) | óbitos por agressão nos 246 municípios, 2000 a 2025 (certificado vencido) |
 | [IMB/BDE](https://painelmunicipal.imb.go.gov.br/visao/dados.php?parametros=1%7C0%7CT%7C%7C724%7C%7C%7C%7C1%7C30%7C1%7C1%7C1%7C1) | nota de crimes contra o patrimônio por município, edições de 2012 a 2020 (certificado vencido) |
 | [MP-GO](https://www.mpgo.mp.br/portal/arquivos/2025/09/10/12_14_04_788_ANU_RIO_DE_CRIMES_DOLOSOS_CONTRA_A_VIDA_3_.pdf) | homicídio por município, 2021 a 2024, e feminicídio |
@@ -240,7 +240,7 @@ Clique no estado para abrir. **em uso** marca o que já está em `data/`; o rest
 | [SESP-MT](https://geoportal.sesp.mt.gov.br/geo/apps/dashboards/86d96485937e48a1b5661bbe76b655c4) | painel de roubos e furtos de 2024 **em uso** |
 | [SESP-MT](https://geoportal.sesp.mt.gov.br/geoserver/rest/services/Hosted/roubos_furtos_2024/FeatureServer) | base de roubos e furtos de 2024 **em uso** |
 | [SESP-MT](https://www.sesp.mt.gov.br/estatisticas-mt) | estatísticas (sem roubo por local) |
-| [SESP-MT](https://dadosabertos.mt.gov.br/dataset/registros-de-ocorrencias-mulheres-mt) | ocorrências com vítimas mulheres desde 2019 |
+| [SESP-MT](https://dadosabertos.mt.gov.br/dataset/registros-de-ocorrencias-mulheres-mt) | ocorrências com vítimas mulheres desde 2019 **em uso** |
 | [SESP-MT](https://www.pjc.mt.gov.br/documents/d/sesp/anuario-mulher-mt-2025_29-05_final-pdf) | violência contra a mulher por município em 2025 |
 | [SESP-MT](https://www.pjc.mt.gov.br/documents/d/sesp/sespcap2024114698-1-pdf) | violência contra a mulher por município em 2023 |
 | [SESP-MT](https://www.indea.mt.gov.br/documents/d/sesp/anuario-sesp-2025-mt_01-06_final_retificado-pdf) | Anuário 2025 com 137 municípios citados |
@@ -259,7 +259,7 @@ Clique no estado para abrir. **em uso** marca o que já está em `data/`; o rest
 | --- | --- |
 | [SEJUSP-MS](https://www.dados.ms.gov.br/datastore/dump/veiculos-roubo-sejusp) | roubos de veículo **em uso** |
 | [SEJUSP-MS](https://estatistica.sigo.ms.gov.br/) | crimes por município, região e mês |
-| [SEJUSP-MS](https://www.dados.ms.gov.br/dataset/?tags=sejusp&organization=organizacao) | 8 conjuntos (ocorrências, mortes, veículos, armas) |
+| [SEJUSP-MS](https://www.dados.ms.gov.br/dataset/?tags=sejusp&organization=organizacao) | 8 conjuntos (ocorrências, mortes, veículos, armas) **em uso** |
 | [SEJUSP-MS](http://monitorviolenciacontramulher.sejusp.ms.gov.br/) | violência doméstica, feminicídio e estupro por município |
 | [UFMS](https://observatoriodacidadania.ufms.br/evidencia-da-violencia-contra-as-mulheres/) | violência doméstica, estupro e feminicídio nos 79 municípios, 2015 a 2025 |
 | [Governo de MS](https://www.naosecale.ms.gov.br/wp-content/uploads/2022/06/Mapa-do-Feminicidio-2022-Entrega-Final-1.pdf) | feminicídio por município, 2015 a 2021 |
@@ -276,7 +276,7 @@ Clique no estado para abrir. **em uso** marca o que já está em `data/`; o rest
 | [SEJUSP-MG](https://github.com/Observatorio-de-Seguranca-Publica/dados_abertos_sosp/releases/download/v2026.10/Alvo.-.Roubo.Consumado.-.Jan.2015.a.Nov.2026.csv) | alvos de roubo de 2015 a 2026 |
 | [SEJUSP-MG](https://github.com/Observatorio-de-Seguranca-Publica/dados_abertos_sosp/releases/download/v2026.10/Veiculos.-.Roubo.-.Jan.2015.a.Nov.2026.csv) | veículos roubados de 2015 a 2026 |
 | [SEJUSP-MG](https://dados.mg.gov.br/dataset/crimes-violentos) | crimes violentos por município e mês desde 2012 |
-| [SEJUSP-MG](https://dados.mg.gov.br/dataset/sejusp_furto_consumado) | furto por município |
+| [SEJUSP-MG](https://dados.mg.gov.br/dataset/sejusp_furto_consumado) | furto por município **em uso** |
 | [Polícia Civil](https://www.dados.mg.gov.br/dataset/violencia-contra-mulher) | violência doméstica e feminicídio por município, 2018 a 2023 e atualizações |
 | [Mendeley Data](https://data.mendeley.com/datasets/8pzdb7kfgt) | 15 crimes violentos por município e mês, 2019 a 2026 |
 | [Prefeitura de BH](https://prefeitura.pbh.gov.br/guarda-municipal/estatisticas-de-ocorrencias) | ocorrências da Guarda, 2016 a 2026 |
@@ -311,7 +311,7 @@ Clique no estado para abrir. **em uso** marca o que já está em `data/`; o rest
 | [SESDS-PB](https://qa.site-padrao.portais.rke.codatahml.pb.gov.br/documents/418/Anuario_2025_digital_completo_final.pdf) | Anuário 2025 |
 | [IDEME](https://web.archive.org/web/20180917141512/http://ideme.pb.gov.br/servicos/anuarios-online/ano-base-2010/anuario_2010.pdf) | ocorrências da PM em 10 cidades, 2009 e 2010 |
 | [UFPB](https://repositorio.ufpb.br/jspui/bitstream/123456789/22705/1/OtonielRodriguesDosAnjosJunior_Tese.pdf) | roubo e furto de veículo, João Pessoa e bairros, 2017 a 2019 |
-| [SESDS-PB](https://datawrapper.dwcdn.net/msiWI/43/dataset.csv) | mortes violentas, 223 municípios, 2010 a 2023 |
+| [SESDS-PB](https://datawrapper.dwcdn.net/msiWI/43/dataset.csv) | mortes violentas, 223 municípios, 2010 a 2023 **em uso** |
 | [SESDS-PB](https://datawrapper.dwcdn.net/mq70E/9/dataset.csv) | mortes violentas por município, parcial de 2025 |
 | [SESDS-PB](https://datawrapper.dwcdn.net/k1gbx/3/dataset.csv) | feminicídio por município |
 | [Unicap](https://periodicos.unicap.br/dpc/article/download/3365/3027/13451) | mapa de roubo nos 223 municípios em 2022, por faixa |
@@ -351,7 +351,7 @@ Clique no estado para abrir. **em uso** marca o que já está em `data/`; o rest
 | --- | --- |
 | [SDS-PE](https://www.sds.pe.gov.br/estatisticas/indicadores-criminais/crimes-contra-o-patrimonio) | crimes contra o patrimônio **em uso** |
 | ArcGIS de conta pessoal (sem link) | roubos no Recife, jan a jul/2022, origem não confirmada **em uso** |
-| [SDS-PE](https://www.sds.pe.gov.br/estatisticas) | mortes, roubo, furto, estupro e violência doméstica por município |
+| [SDS-PE](https://www.sds.pe.gov.br/estatisticas) | mortes, roubo, furto, estupro e violência doméstica por município **em uso** |
 | [Condepe/Fidem](https://cf.pe.gov.br/observatorio/fontes/sds_mvi) | mortes violentas por município e ano |
 | [Vigilância Recife](https://gabriellearruda.github.io/documentacao-paineis-recife/) | violência doméstica e sexual por bairro, 2016 a 2025 |
 | [Prefeitura do Recife](https://dados.recife.pe.gov.br/lv/datastore/dump/0cfca7c3-cded-4cac-8f0a-9b9c00190569?bom=True) | violência contra a mulher com bairro |
@@ -484,7 +484,7 @@ Clique no estado para abrir. **em uso** marca o que já está em `data/`; o rest
 | [SSP-SP](https://www.ssp.sp.gov.br/assets/estatistica/transparencia/baseDados/celularesSub/CelularesSubtraidos_2024.xlsx) | celulares subtraídos em 2024 |
 | [SSP-SP](https://www.ssp.sp.gov.br/assets/estatistica/transparencia/baseDados/celularesSub/CelularesSubtraidos_2025.xlsx) | celulares subtraídos em 2025 |
 | [SSP-SP](https://www.ssp.sp.gov.br/assets/estatistica/transparencia/baseDados/celularesSub/CelularesSubtraidos_2026.xlsx) | celulares subtraídos em 2026 |
-| [SSP-SP](https://www.ssp.sp.gov.br/estatistica/dados-mensais) | ocorrências por mês, município e delegacia |
+| [SSP-SP](https://www.ssp.sp.gov.br/estatistica/dados-mensais) | ocorrências por mês, município e delegacia **em uso** |
 | [SSP-SP](https://dadosabertos.sp.gov.br/dataset/dados-seguranca-publica) | portal de dados abertos |
 | [Prefeitura de São Paulo](https://dados-abertos-observasampa.prefeitura.sp.gov.br/seguranca-e-violencia) | homicídio, roubo, furto e estupro por distrito e subprefeitura |
 
@@ -498,9 +498,9 @@ Clique no estado para abrir. **em uso** marca o que já está em `data/`; o rest
 | [SSP-SE](https://www.arcgis.com/home/item.html?id=d672129528f74c6abb586eb161fe803a) | mapa 2 no ArcGIS **em uso** |
 | [SSP-SE](https://www.arcgis.com/home/item.html?id=6258abfad2824bca8e0f66491abd6c73) | mapa 3 no ArcGIS **em uso** |
 | [SSP-SE](https://www.arcgis.com/home/item.html?id=9bb341058ec6439380300ae1755f5e05) | mapa 4 no ArcGIS **em uso** |
-| [SSP-SE](https://www.ssp.se.gov.br/Transparencias/171) | página de transparência com os arquivos por crime e ano |
-| [SSP-SE](https://ssp.se.gov.br/Transparencia/279) | cada morte violenta de 2025, com bairro e data |
-| [SSP-SE](https://ssp.se.gov.br/Transparencia/281) | a mesma lista de janeiro a novembro de 2026 |
+| [SSP-SE](https://www.ssp.se.gov.br/Transparencias/171) | página de transparência com os arquivos por crime e ano **em uso** |
+| [SSP-SE](https://ssp.se.gov.br/Transparencia/279) | cada morte violenta de 2025, com bairro e data **em uso** |
+| [SSP-SE](https://ssp.se.gov.br/Transparencia/281) | a mesma lista de janeiro a novembro de 2026 **em uso** |
 | [SSP-SE](https://ssp.se.gov.br/Transparencia/278) | mortes por causa indeterminada de 2025 com município e bairro |
 | [SSP-SE](https://ssp.se.gov.br/Transparencia/280) | mortes por causa indeterminada de jan a nov/2026 com município e bairro |
 | [SSP-SE](https://ssp.se.gov.br/Transparencia/282) | mortes violentas, cidades com mais casos, 2020 a 2024 |
@@ -557,7 +557,7 @@ Clique no estado para abrir. **em uso** marca o que já está em `data/`; o rest
 | [Exa](https://mapa.exa.com.br/) | Mapa de risco |
 | [MJ](https://dados.gov.br/dados/conjuntos-dados/sistema-nacional-de-estatisticas-de-seguranca-publica) | SINESP: planilha "Municípios" e base VDE 2015 a 2026 |
 | [Base dos Dados](https://basedosdados.org/dataset/7f6f7de2-f4e9-467c-a8c4-a66a6559803d) | SINESP VDE tratado, por município, desde 2015 |
-| [DATASUS/SIM](http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sim/cnv/ext10go.def) | mortes por agressão por município e ano (trocar "go" pela sigla da UF) |
+| [DATASUS/SIM](http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sim/cnv/ext10go.def) | mortes por agressão por município e ano (trocar "go" pela sigla da UF) **em uso** |
 | [FBSP](https://forumseguranca.org.br/wp-content/uploads/2026/12/cartografias-da-violencia-na-amazonia-ed05.pdf) | mortes violentas por município da Amazônia, 2023 a 2025 |
 | [Ipea/FBSP](https://geografia.blog.br/pdf/2025av2025ipea.pdf) | homicídio nas cidades com mais de 100 mil habitantes |
 | [CNJ](https://justica-em-numeros.cnj.jus.br/painel-violencia-contra-mulher/) | processos de violência doméstica por município, desde 2020 |

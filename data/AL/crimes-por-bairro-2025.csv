@@ -1,0 +1,235 @@
+ano,codigo,area,bairro,crime,total,fonte
+2025,2700201,Anadia,Centro,Mortes violentas (CVLI),2,SSP-AL
+2025,2700201,Anadia,Zona Rural,Mortes violentas (CVLI),5,SSP-AL
+2025,2700300,Arapiraca,Alto do Cruzeiro,Mortes violentas (CVLI),1,SSP-AL
+2025,2700300,Arapiraca,Batingas,Mortes violentas (CVLI),2,SSP-AL
+2025,2700300,Arapiraca,Bom Sucesso,Mortes violentas (CVLI),1,SSP-AL
+2025,2700300,Arapiraca,Brasília,Mortes violentas (CVLI),1,SSP-AL
+2025,2700300,Arapiraca,Cacimbas,Mortes violentas (CVLI),3,SSP-AL
+2025,2700300,Arapiraca,Caititus,Mortes violentas (CVLI),1,SSP-AL
+2025,2700300,Arapiraca,Canafístula,Mortes violentas (CVLI),4,SSP-AL
+2025,2700300,Arapiraca,Cavaco,Mortes violentas (CVLI),1,SSP-AL
+2025,2700300,Arapiraca,Centro,Mortes violentas (CVLI),3,SSP-AL
+2025,2700300,Arapiraca,Jardim Esperança,Mortes violentas (CVLI),1,SSP-AL
+2025,2700300,Arapiraca,Mangabeiras,Mortes violentas (CVLI),2,SSP-AL
+2025,2700300,Arapiraca,Manoel Teles,Mortes violentas (CVLI),3,SSP-AL
+2025,2700300,Arapiraca,Massaranduba,Mortes violentas (CVLI),1,SSP-AL
+2025,2700300,Arapiraca,Olho d Água dos Cazuzinhos,Mortes violentas (CVLI),9,SSP-AL
+2025,2700300,Arapiraca,Planalto,Mortes violentas (CVLI),2,SSP-AL
+2025,2700300,Arapiraca,Povoado Baixa da Onça,Mortes violentas (CVLI),1,SSP-AL
+2025,2700300,Arapiraca,Povoado Canaã,Mortes violentas (CVLI),2,SSP-AL
+2025,2700300,Arapiraca,Povoado Capim,Mortes violentas (CVLI),1,SSP-AL
+2025,2700300,Arapiraca,Primavera,Mortes violentas (CVLI),11,SSP-AL
+2025,2700300,Arapiraca,Senador Arnon de Melo,Mortes violentas (CVLI),3,SSP-AL
+2025,2700300,Arapiraca,Senador Nilo Coelho,Mortes violentas (CVLI),1,SSP-AL
+2025,2700300,Arapiraca,Sítio Alazão,Mortes violentas (CVLI),2,SSP-AL
+2025,2700300,Arapiraca,Sítio Cangandu,Mortes violentas (CVLI),1,SSP-AL
+2025,2700300,Arapiraca,Sítio Carrasco,Mortes violentas (CVLI),1,SSP-AL
+2025,2700300,Arapiraca,Sítio Corredor,Mortes violentas (CVLI),1,SSP-AL
+2025,2700300,Arapiraca,Sítio Flexeiras,Mortes violentas (CVLI),1,SSP-AL
+2025,2700300,Arapiraca,Sítio Sapucaia,Mortes violentas (CVLI),1,SSP-AL
+2025,2700300,Arapiraca,Verdes Campos,Mortes violentas (CVLI),1,SSP-AL
+2025,2700300,Arapiraca,Zona Rural Leste,Mortes violentas (CVLI),2,SSP-AL
+2025,2700300,Arapiraca,Zélia Barbosa Rocha,Mortes violentas (CVLI),2,SSP-AL
+2025,2700409,Atalaia,Centro,Mortes violentas (CVLI),6,SSP-AL
+2025,2700409,Atalaia,Vila José Paulino,Mortes violentas (CVLI),11,SSP-AL
+2025,2700409,Atalaia,Zona Rural,Mortes violentas (CVLI),8,SSP-AL
+2025,2700508,Barra de Santo Antônio,Zona Rural,Mortes violentas (CVLI),2,SSP-AL
+2025,2700607,Barra de São Miguel,Centro,Mortes violentas (CVLI),3,SSP-AL
+2025,2700607,Barra de São Miguel,Zona Rural,Mortes violentas (CVLI),3,SSP-AL
+2025,2700706,Batalha,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2700706,Batalha,Zona Rural,Mortes violentas (CVLI),3,SSP-AL
+2025,2700805,Belém,Centro,Mortes violentas (CVLI),2,SSP-AL
+2025,2701001,Boca da Mata,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2701001,Boca da Mata,Zona Rural,Mortes violentas (CVLI),5,SSP-AL
+2025,2701100,Branquinha,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2701100,Branquinha,Zona Rural,Mortes violentas (CVLI),3,SSP-AL
+2025,2701308,Cajueiro,Centro,Mortes violentas (CVLI),7,SSP-AL
+2025,2701308,Cajueiro,Zona Rural,Mortes violentas (CVLI),2,SSP-AL
+2025,2701407,Campo Alegre,Centro,Mortes violentas (CVLI),3,SSP-AL
+2025,2701407,Campo Alegre,Luziápolis,Mortes violentas (CVLI),3,SSP-AL
+2025,2701407,Campo Alegre,Zona Rural,Mortes violentas (CVLI),4,SSP-AL
+2025,2701506,Campo Grande,Zona Rural,Mortes violentas (CVLI),2,SSP-AL
+2025,2701605,Canapi,Centro,Mortes violentas (CVLI),2,SSP-AL
+2025,2701605,Canapi,Zona Rural,Mortes violentas (CVLI),5,SSP-AL
+2025,2701704,Capela,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2701803,Carneiros,Zona Rural,Mortes violentas (CVLI),3,SSP-AL
+2025,2701902,Chã Preta,Zona Rural,Mortes violentas (CVLI),1,SSP-AL
+2025,2702009,Coité do Nóia,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2702108,Colônia Leopoldina,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2702108,Colônia Leopoldina,Zona Rural,Mortes violentas (CVLI),2,SSP-AL
+2025,2702207,Coqueiro Seco,Centro,Mortes violentas (CVLI),2,SSP-AL
+2025,2702207,Coqueiro Seco,Zona Rural,Mortes violentas (CVLI),3,SSP-AL
+2025,2702306,Coruripe,Centro,Mortes violentas (CVLI),7,SSP-AL
+2025,2702306,Coruripe,Pindorama,Mortes violentas (CVLI),1,SSP-AL
+2025,2702306,Coruripe,Zona Rural,Mortes violentas (CVLI),4,SSP-AL
+2025,2702355,Craíbas,Zona Rural,Mortes violentas (CVLI),3,SSP-AL
+2025,2702405,Delmiro Gouveia,Centro,Mortes violentas (CVLI),4,SSP-AL
+2025,2702405,Delmiro Gouveia,Zona Rural,Mortes violentas (CVLI),6,SSP-AL
+2025,2702504,Dois Riachos,Centro,Mortes violentas (CVLI),2,SSP-AL
+2025,2702504,Dois Riachos,Zona Rural,Mortes violentas (CVLI),2,SSP-AL
+2025,2702553,Estrela de Alagoas,Zona Rural,Mortes violentas (CVLI),5,SSP-AL
+2025,2702603,Feira Grande,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2702603,Feira Grande,Zona Rural,Mortes violentas (CVLI),3,SSP-AL
+2025,2702702,Feliz Deserto,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2702801,Flexeiras,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2702801,Flexeiras,Zona Rural,Mortes violentas (CVLI),3,SSP-AL
+2025,2702900,Girau do Ponciano,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2702900,Girau do Ponciano,Zona Rural,Mortes violentas (CVLI),5,SSP-AL
+2025,2703007,Ibateguara,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2703007,Ibateguara,Zona Rural,Mortes violentas (CVLI),1,SSP-AL
+2025,2703106,Igaci,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2703106,Igaci,Zona Rural,Mortes violentas (CVLI),8,SSP-AL
+2025,2703205,Igreja Nova,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2703205,Igreja Nova,Zona Rural,Mortes violentas (CVLI),5,SSP-AL
+2025,2703502,Jacuípe,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2703601,Japaratinga,Zona Rural,Mortes violentas (CVLI),4,SSP-AL
+2025,2703700,Jaramataia,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2703759,Jequiá da Praia,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2703759,Jequiá da Praia,Zona Rural,Mortes violentas (CVLI),2,SSP-AL
+2025,2703809,Joaquim Gomes,Centro,Mortes violentas (CVLI),3,SSP-AL
+2025,2703809,Joaquim Gomes,Zona Rural,Mortes violentas (CVLI),4,SSP-AL
+2025,2704005,Junqueiro,Zona Rural,Mortes violentas (CVLI),1,SSP-AL
+2025,2704104,Lagoa da Canoa,Centro,Mortes violentas (CVLI),2,SSP-AL
+2025,2704104,Lagoa da Canoa,Zona Rural,Mortes violentas (CVLI),8,SSP-AL
+2025,2704203,Limoeiro de Anadia,Zona Rural,Mortes violentas (CVLI),1,SSP-AL
+2025,2704302,Maceió,Antares,Mortes violentas (CVLI),9,SSP-AL
+2025,2704302,Maceió,Bebedouro,Mortes violentas (CVLI),2,SSP-AL
+2025,2704302,Maceió,Benedito Bentes,Mortes violentas (CVLI),47,SSP-AL
+2025,2704302,Maceió,Bom Parto,Mortes violentas (CVLI),1,SSP-AL
+2025,2704302,Maceió,Canaã,Mortes violentas (CVLI),3,SSP-AL
+2025,2704302,Maceió,Centro,Mortes violentas (CVLI),6,SSP-AL
+2025,2704302,Maceió,Chã da Jaqueira,Mortes violentas (CVLI),11,SSP-AL
+2025,2704302,Maceió,Chã de Bebedouro,Mortes violentas (CVLI),10,SSP-AL
+2025,2704302,Maceió,Cidade Universitária,Mortes violentas (CVLI),46,SSP-AL
+2025,2704302,Maceió,Clima Bom,Mortes violentas (CVLI),32,SSP-AL
+2025,2704302,Maceió,Cruz das Almas,Mortes violentas (CVLI),4,SSP-AL
+2025,2704302,Maceió,Farol,Mortes violentas (CVLI),6,SSP-AL
+2025,2704302,Maceió,Feitosa,Mortes violentas (CVLI),19,SSP-AL
+2025,2704302,Maceió,Fernão Velho,Mortes violentas (CVLI),5,SSP-AL
+2025,2704302,Maceió,Gruta de Lourdes,Mortes violentas (CVLI),1,SSP-AL
+2025,2704302,Maceió,Guaxuma,Mortes violentas (CVLI),1,SSP-AL
+2025,2704302,Maceió,Ipioca,Mortes violentas (CVLI),5,SSP-AL
+2025,2704302,Maceió,Jacarecica,Mortes violentas (CVLI),1,SSP-AL
+2025,2704302,Maceió,Jacintinho,Mortes violentas (CVLI),29,SSP-AL
+2025,2704302,Maceió,Jatiúca,Mortes violentas (CVLI),4,SSP-AL
+2025,2704302,Maceió,Levada,Mortes violentas (CVLI),6,SSP-AL
+2025,2704302,Maceió,Ouro Preto,Mortes violentas (CVLI),9,SSP-AL
+2025,2704302,Maceió,Pajuçara,Mortes violentas (CVLI),5,SSP-AL
+2025,2704302,Maceió,Petrópolis,Mortes violentas (CVLI),3,SSP-AL
+2025,2704302,Maceió,Pitanguinha,Mortes violentas (CVLI),3,SSP-AL
+2025,2704302,Maceió,Ponta Grossa,Mortes violentas (CVLI),4,SSP-AL
+2025,2704302,Maceió,Ponta Verde,Mortes violentas (CVLI),2,SSP-AL
+2025,2704302,Maceió,Ponta da Terra,Mortes violentas (CVLI),4,SSP-AL
+2025,2704302,Maceió,Pontal da Barra,Mortes violentas (CVLI),5,SSP-AL
+2025,2704302,Maceió,Poço,Mortes violentas (CVLI),6,SSP-AL
+2025,2704302,Maceió,Prado,Mortes violentas (CVLI),5,SSP-AL
+2025,2704302,Maceió,Riacho Doce,Mortes violentas (CVLI),6,SSP-AL
+2025,2704302,Maceió,Santa Amélia,Mortes violentas (CVLI),2,SSP-AL
+2025,2704302,Maceió,Santa Lúcia,Mortes violentas (CVLI),7,SSP-AL
+2025,2704302,Maceió,Santos Dumont,Mortes violentas (CVLI),8,SSP-AL
+2025,2704302,Maceió,Serraria,Mortes violentas (CVLI),5,SSP-AL
+2025,2704302,Maceió,São Jorge,Mortes violentas (CVLI),2,SSP-AL
+2025,2704302,Maceió,Tabuleiro do Martins,Mortes violentas (CVLI),29,SSP-AL
+2025,2704302,Maceió,Trapiche da Barra,Mortes violentas (CVLI),10,SSP-AL
+2025,2704302,Maceió,Vergel do Lago,Mortes violentas (CVLI),18,SSP-AL
+2025,2704401,Major Isidoro,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2704500,Maragogi,Centro,Mortes violentas (CVLI),2,SSP-AL
+2025,2704500,Maragogi,Zona Rural,Mortes violentas (CVLI),7,SSP-AL
+2025,2704609,Maravilha,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2704609,Maravilha,Zona Rural,Mortes violentas (CVLI),4,SSP-AL
+2025,2704708,Marechal Deodoro,Barra Nova,Mortes violentas (CVLI),6,SSP-AL
+2025,2704708,Marechal Deodoro,Centro,Mortes violentas (CVLI),3,SSP-AL
+2025,2704708,Marechal Deodoro,Francês,Mortes violentas (CVLI),2,SSP-AL
+2025,2704708,Marechal Deodoro,Massagueira,Mortes violentas (CVLI),1,SSP-AL
+2025,2704708,Marechal Deodoro,Zona Rural,Mortes violentas (CVLI),17,SSP-AL
+2025,2704807,Maribondo,Centro,Mortes violentas (CVLI),6,SSP-AL
+2025,2704807,Maribondo,Zona Rural,Mortes violentas (CVLI),5,SSP-AL
+2025,2705002,Mata Grande,Zona Rural,Mortes violentas (CVLI),4,SSP-AL
+2025,2705101,Matriz de Camaragibe,Centro,Mortes violentas (CVLI),11,SSP-AL
+2025,2705101,Matriz de Camaragibe,Zona Rural,Mortes violentas (CVLI),1,SSP-AL
+2025,2705200,Messias,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2705200,Messias,Zona Rural,Mortes violentas (CVLI),1,SSP-AL
+2025,2705309,Minador do Negrão,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2705408,Monteirópolis,Centro,Mortes violentas (CVLI),2,SSP-AL
+2025,2705507,Murici,Centro,Mortes violentas (CVLI),6,SSP-AL
+2025,2705507,Murici,Zona Rural,Mortes violentas (CVLI),2,SSP-AL
+2025,2705606,Novo Lino,Centro,Mortes violentas (CVLI),2,SSP-AL
+2025,2705606,Novo Lino,Zona Rural,Mortes violentas (CVLI),5,SSP-AL
+2025,2705705,Olho d'Água das Flores,Centro,Mortes violentas (CVLI),3,SSP-AL
+2025,2705705,Olho d'Água das Flores,Zona Rural,Mortes violentas (CVLI),3,SSP-AL
+2025,2705804,Olho d'Água do Casado,Zona Rural,Mortes violentas (CVLI),1,SSP-AL
+2025,2706000,Olivença,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2706000,Olivença,Zona Rural,Mortes violentas (CVLI),2,SSP-AL
+2025,2706109,Ouro Branco,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2706208,Palestina,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2706307,Palmeira dos Índios,Centro,Mortes violentas (CVLI),7,SSP-AL
+2025,2706307,Palmeira dos Índios,São Francisco,Mortes violentas (CVLI),1,SSP-AL
+2025,2706307,Palmeira dos Índios,Vila Maria,Mortes violentas (CVLI),2,SSP-AL
+2025,2706307,Palmeira dos Índios,Vila Nova,Mortes violentas (CVLI),1,SSP-AL
+2025,2706307,Palmeira dos Índios,Xucurus,Mortes violentas (CVLI),1,SSP-AL
+2025,2706307,Palmeira dos Índios,Zona Rural,Mortes violentas (CVLI),7,SSP-AL
+2025,2706448,Paripueira,Centro,Mortes violentas (CVLI),4,SSP-AL
+2025,2706505,Passo de Camaragibe,Centro,Mortes violentas (CVLI),2,SSP-AL
+2025,2706505,Passo de Camaragibe,Zona Rural,Mortes violentas (CVLI),4,SSP-AL
+2025,2706703,Penedo,Centro,Mortes violentas (CVLI),6,SSP-AL
+2025,2706703,Penedo,Centro Histórico,Mortes violentas (CVLI),1,SSP-AL
+2025,2706703,Penedo,Dom Constantino,Mortes violentas (CVLI),3,SSP-AL
+2025,2706703,Penedo,Zona Rural,Mortes violentas (CVLI),5,SSP-AL
+2025,2706802,Piaçabuçu,Centro,Mortes violentas (CVLI),4,SSP-AL
+2025,2706802,Piaçabuçu,Zona Rural,Mortes violentas (CVLI),10,SSP-AL
+2025,2706901,Pilar,Centro,Mortes violentas (CVLI),4,SSP-AL
+2025,2706901,Pilar,Chã do Pilar,Mortes violentas (CVLI),4,SSP-AL
+2025,2706901,Pilar,Zona Rural,Mortes violentas (CVLI),3,SSP-AL
+2025,2707107,Piranhas,Zona Rural,Mortes violentas (CVLI),1,SSP-AL
+2025,2707305,Porto Calvo,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2707305,Porto Calvo,Zona Rural,Mortes violentas (CVLI),5,SSP-AL
+2025,2707503,Porto Real do Colégio,Centro,Mortes violentas (CVLI),3,SSP-AL
+2025,2707503,Porto Real do Colégio,Zona Rural,Mortes violentas (CVLI),7,SSP-AL
+2025,2707404,Porto de Pedras,Centro,Mortes violentas (CVLI),3,SSP-AL
+2025,2707404,Porto de Pedras,Zona Rural,Mortes violentas (CVLI),4,SSP-AL
+2025,2706406,Pão de Açúcar,Centro,Mortes violentas (CVLI),2,SSP-AL
+2025,2706406,Pão de Açúcar,Zona Rural,Mortes violentas (CVLI),1,SSP-AL
+2025,2707602,Quebrangulo,Zona Rural,Mortes violentas (CVLI),1,SSP-AL
+2025,2707701,Rio Largo,Centro,Mortes violentas (CVLI),7,SSP-AL
+2025,2707701,Rio Largo,Mata do Rolo,Mortes violentas (CVLI),25,SSP-AL
+2025,2707701,Rio Largo,Tabuleiro do Pinto,Mortes violentas (CVLI),14,SSP-AL
+2025,2707701,Rio Largo,Utinga Leão,Mortes violentas (CVLI),2,SSP-AL
+2025,2707701,Rio Largo,Zona Rural,Mortes violentas (CVLI),8,SSP-AL
+2025,2707800,Roteiro,Centro,Mortes violentas (CVLI),2,SSP-AL
+2025,2707800,Roteiro,Zona Rural,Mortes violentas (CVLI),2,SSP-AL
+2025,2707909,Santa Luzia do Norte,Centro,Mortes violentas (CVLI),2,SSP-AL
+2025,2708006,Santana do Ipanema,Centro,Mortes violentas (CVLI),3,SSP-AL
+2025,2708006,Santana do Ipanema,Zona Rural,Mortes violentas (CVLI),8,SSP-AL
+2025,2708907,Satuba,Zona Rural,Mortes violentas (CVLI),2,SSP-AL
+2025,2708956,Senador Rui Palmeira,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2708956,Senador Rui Palmeira,Zona Rural,Mortes violentas (CVLI),4,SSP-AL
+2025,2708204,São Brás,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2708204,São Brás,Zona Rural,Mortes violentas (CVLI),1,SSP-AL
+2025,2708402,São José da Tapera,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2708402,São José da Tapera,Zona Rural,Mortes violentas (CVLI),2,SSP-AL
+2025,2708501,São Luís do Quitunde,Centro,Mortes violentas (CVLI),5,SSP-AL
+2025,2708501,São Luís do Quitunde,Zona Rural,Mortes violentas (CVLI),5,SSP-AL
+2025,2708600,São Miguel dos Campos,Centro,Mortes violentas (CVLI),11,SSP-AL
+2025,2708600,São Miguel dos Campos,Zona Rural,Mortes violentas (CVLI),24,SSP-AL
+2025,2708709,São Miguel dos Milagres,Centro,Mortes violentas (CVLI),6,SSP-AL
+2025,2708709,São Miguel dos Milagres,Porto da Rua,Mortes violentas (CVLI),2,SSP-AL
+2025,2708709,São Miguel dos Milagres,Zona Rural,Mortes violentas (CVLI),5,SSP-AL
+2025,2708808,São Sebastião,Zona Rural,Mortes violentas (CVLI),9,SSP-AL
+2025,2709103,Taquarana,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2709103,Taquarana,Zona Rural,Mortes violentas (CVLI),4,SSP-AL
+2025,2709152,Teotônio Vilela,Centro,Mortes violentas (CVLI),4,SSP-AL
+2025,2709152,Teotônio Vilela,Zona Rural,Mortes violentas (CVLI),8,SSP-AL
+2025,2709202,Traipu,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2709202,Traipu,Zona Rural,Mortes violentas (CVLI),4,SSP-AL
+2025,2709301,União dos Palmares,Centro,Mortes violentas (CVLI),2,SSP-AL
+2025,2709301,União dos Palmares,Costa e Silva,Mortes violentas (CVLI),1,SSP-AL
+2025,2709301,União dos Palmares,Padre Donald,Mortes violentas (CVLI),1,SSP-AL
+2025,2709301,União dos Palmares,Santa Fé,Mortes violentas (CVLI),1,SSP-AL
+2025,2709301,União dos Palmares,Santa Maria Madalena,Mortes violentas (CVLI),1,SSP-AL
+2025,2709301,União dos Palmares,Taquari,Mortes violentas (CVLI),2,SSP-AL
+2025,2709301,União dos Palmares,Várzea Grande,Mortes violentas (CVLI),1,SSP-AL
+2025,2709301,União dos Palmares,Zona Rural,Mortes violentas (CVLI),8,SSP-AL
+2025,2709400,Viçosa,Centro,Mortes violentas (CVLI),1,SSP-AL
+2025,2709400,Viçosa,Zona Rural,Mortes violentas (CVLI),1,SSP-AL
+2025,2700102,Água Branca,Zona Rural,Mortes violentas (CVLI),1,SSP-AL

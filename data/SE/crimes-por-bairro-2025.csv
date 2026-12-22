@@ -1,0 +1,295 @@
+ano,codigo,area,bairro,crime,total,fonte
+2025,2800100,Amparo do São Francisco,Centro,Morte por intervenção policial,1,SSP-SE
+2025,2800308,Aracaju,America,Mortes violentas (CVLI),3,SSP-SE
+2025,2800308,Aracaju,Atalaia,Morte por intervenção policial,5,SSP-SE
+2025,2800308,Aracaju,Atalaia,Mortes violentas (CVLI),1,SSP-SE
+2025,2800308,Aracaju,Bugio,Mortes violentas (CVLI),2,SSP-SE
+2025,2800308,Aracaju,Capucho,Mortes violentas (CVLI),2,SSP-SE
+2025,2800308,Aracaju,Centro,Morte por intervenção policial,1,SSP-SE
+2025,2800308,Aracaju,Centro,Mortes violentas (CVLI),5,SSP-SE
+2025,2800308,Aracaju,Cidade Nova,Morte por intervenção policial,3,SSP-SE
+2025,2800308,Aracaju,Cidade Nova,Mortes violentas (CVLI),8,SSP-SE
+2025,2800308,Aracaju,Coroa Do Meio,Mortes violentas (CVLI),4,SSP-SE
+2025,2800308,Aracaju,Dezessete De Marco,Morte por intervenção policial,2,SSP-SE
+2025,2800308,Aracaju,Dezessete De Marco,Mortes violentas (CVLI),4,SSP-SE
+2025,2800308,Aracaju,Dezoito Do Forte,Morte por intervenção policial,2,SSP-SE
+2025,2800308,Aracaju,Dezoito Do Forte,Mortes violentas (CVLI),1,SSP-SE
+2025,2800308,Aracaju,Getulio Vargas,Mortes violentas (CVLI),1,SSP-SE
+2025,2800308,Aracaju,Inacio Barbosa,Mortes violentas (CVLI),1,SSP-SE
+2025,2800308,Aracaju,Industrial,Mortes violentas (CVLI),3,SSP-SE
+2025,2800308,Aracaju,Jabutiana,Mortes violentas (CVLI),1,SSP-SE
+2025,2800308,Aracaju,Japãozinho,Mortes violentas (CVLI),2,SSP-SE
+2025,2800308,Aracaju,Jardim Centenario,Morte por intervenção policial,2,SSP-SE
+2025,2800308,Aracaju,Jardim Centenario,Mortes violentas (CVLI),3,SSP-SE
+2025,2800308,Aracaju,Lamarao,Morte por intervenção policial,2,SSP-SE
+2025,2800308,Aracaju,Lamarao,Mortes violentas (CVLI),3,SSP-SE
+2025,2800308,Aracaju,N/I - Capital,Mortes violentas (CVLI),1,SSP-SE
+2025,2800308,Aracaju,Olaria,Mortes violentas (CVLI),5,SSP-SE
+2025,2800308,Aracaju,Ponto Novo,Mortes violentas (CVLI),1,SSP-SE
+2025,2800308,Aracaju,Porto Dantas,Mortes violentas (CVLI),3,SSP-SE
+2025,2800308,Aracaju,Santa Maria,Morte por intervenção policial,1,SSP-SE
+2025,2800308,Aracaju,Santa Maria,Mortes violentas (CVLI),23,SSP-SE
+2025,2800308,Aracaju,Santo Antonio,Mortes violentas (CVLI),2,SSP-SE
+2025,2800308,Aracaju,Santos Dumont,Mortes violentas (CVLI),5,SSP-SE
+2025,2800308,Aracaju,Sao Conrado,Mortes violentas (CVLI),4,SSP-SE
+2025,2800308,Aracaju,Siqueira Campos,Mortes violentas (CVLI),2,SSP-SE
+2025,2800308,Aracaju,Soledade,Mortes violentas (CVLI),2,SSP-SE
+2025,2800308,Aracaju,Treze De Julho,Mortes violentas (CVLI),2,SSP-SE
+2025,2800308,Aracaju,Zona De Expansao,Morte por intervenção policial,3,SSP-SE
+2025,2800308,Aracaju,Zona De Expansao,Mortes violentas (CVLI),9,SSP-SE
+2025,2800407,Arauá,Povoado Bolandeira,Mortes violentas (CVLI),1,SSP-SE
+2025,2800506,Areia Branca,Centro,Morte por intervenção policial,1,SSP-SE
+2025,2800506,Areia Branca,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2800506,Areia Branca,Povoado Pedrinhas,Morte por intervenção policial,1,SSP-SE
+2025,2800506,Areia Branca,Povoado Pedrinhas,Mortes violentas (CVLI),3,SSP-SE
+2025,2800605,Barra dos Coqueiros,Atalaia Nova,Morte por intervenção policial,3,SSP-SE
+2025,2800605,Barra dos Coqueiros,Centro,Mortes violentas (CVLI),2,SSP-SE
+2025,2800605,Barra dos Coqueiros,Marivan,Mortes violentas (CVLI),1,SSP-SE
+2025,2800605,Barra dos Coqueiros,N/I,Mortes violentas (CVLI),1,SSP-SE
+2025,2800605,Barra dos Coqueiros,Olimar,Mortes violentas (CVLI),1,SSP-SE
+2025,2800670,Boquim,Centro,Morte por intervenção policial,3,SSP-SE
+2025,2800670,Boquim,Centro,Mortes violentas (CVLI),2,SSP-SE
+2025,2800670,Boquim,Miguel Dos Anjos,Mortes violentas (CVLI),1,SSP-SE
+2025,2800704,Brejo Grande,Brejão,Mortes violentas (CVLI),1,SSP-SE
+2025,2800704,Brejo Grande,Centro,Morte por intervenção policial,1,SSP-SE
+2025,2800704,Brejo Grande,Terra Vermelha,Mortes violentas (CVLI),1,SSP-SE
+2025,2801009,Campo do Brito,Centro,Morte por intervenção policial,1,SSP-SE
+2025,2801009,Campo do Brito,N/I,Morte por intervenção policial,2,SSP-SE
+2025,2801009,Campo do Brito,Povoado Garangau,Morte por intervenção policial,3,SSP-SE
+2025,2801207,Canindé de São Francisco,Povoado Capim Grosso,Mortes violentas (CVLI),3,SSP-SE
+2025,2801207,Canindé de São Francisco,Povoado Curituba,Mortes violentas (CVLI),1,SSP-SE
+2025,2801207,Canindé de São Francisco,Torre,Morte por intervenção policial,1,SSP-SE
+2025,2801306,Capela,Centro,Morte por intervenção policial,1,SSP-SE
+2025,2801306,Capela,São Cristóvão,Mortes violentas (CVLI),1,SSP-SE
+2025,2801306,Capela,Vila Conceição,Mortes violentas (CVLI),1,SSP-SE
+2025,2801405,Carira,Br-235,Mortes violentas (CVLI),1,SSP-SE
+2025,2801405,Carira,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2801405,Carira,Descoberto,Mortes violentas (CVLI),1,SSP-SE
+2025,2801405,Carira,Pedra Branca,Mortes violentas (CVLI),1,SSP-SE
+2025,2801504,Carmópolis,Centro,Morte por intervenção policial,1,SSP-SE
+2025,2801504,Carmópolis,Invasão,Mortes violentas (CVLI),1,SSP-SE
+2025,2801504,Carmópolis,Povoado Aguada,Mortes violentas (CVLI),1,SSP-SE
+2025,2801603,Cedro de São João,Centro,Morte por intervenção policial,2,SSP-SE
+2025,2801603,Cedro de São João,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2801702,Cristinápolis,Centro,Morte por intervenção policial,1,SSP-SE
+2025,2801702,Cristinápolis,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2801702,Cristinápolis,Povoado Canabrava Ii,Mortes violentas (CVLI),1,SSP-SE
+2025,2801900,Cumbe,N/I,Mortes violentas (CVLI),1,SSP-SE
+2025,2802007,Divina Pastora,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2802106,Estância,Abaís,Morte por intervenção policial,4,SSP-SE
+2025,2802106,Estância,Alagoas,Morte por intervenção policial,1,SSP-SE
+2025,2802106,Estância,Bonfim,Morte por intervenção policial,1,SSP-SE
+2025,2802106,Estância,Centro,Morte por intervenção policial,1,SSP-SE
+2025,2802106,Estância,Centro,Mortes violentas (CVLI),2,SSP-SE
+2025,2802106,Estância,Cidade Nova,Mortes violentas (CVLI),4,SSP-SE
+2025,2802106,Estância,Conjunto Carmem Do Prado Leite,Morte por intervenção policial,2,SSP-SE
+2025,2802106,Estância,Conjunto Carmem Do Prado Leite,Mortes violentas (CVLI),1,SSP-SE
+2025,2802106,Estância,N/I,Morte por intervenção policial,1,SSP-SE
+2025,2802106,Estância,N/I,Mortes violentas (CVLI),2,SSP-SE
+2025,2802106,Estância,Santa Cruz,Morte por intervenção policial,1,SSP-SE
+2025,2802205,Feira Nova,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2802304,Frei Paulo,Centro,Mortes violentas (CVLI),2,SSP-SE
+2025,2802304,Frei Paulo,Povoado Mocambo,Mortes violentas (CVLI),1,SSP-SE
+2025,2802502,General Maynard,Centro,Morte por intervenção policial,1,SSP-SE
+2025,2802601,Graccho Cardoso,Povoado Gavião,Morte por intervenção policial,1,SSP-SE
+2025,2802700,Ilha das Flores,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2802809,Indiaroba,N/I,Mortes violentas (CVLI),1,SSP-SE
+2025,2802908,Itabaiana,Anisio Amancio De Oliveira,Morte por intervenção policial,1,SSP-SE
+2025,2802908,Itabaiana,Bananeira,Morte por intervenção policial,2,SSP-SE
+2025,2802908,Itabaiana,Centro,Morte por intervenção policial,5,SSP-SE
+2025,2802908,Itabaiana,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2802908,Itabaiana,Invasão,Morte por intervenção policial,1,SSP-SE
+2025,2802908,Itabaiana,José Milton Machado,Morte por intervenção policial,2,SSP-SE
+2025,2802908,Itabaiana,Mamede Paes Mendonça,Mortes violentas (CVLI),3,SSP-SE
+2025,2802908,Itabaiana,Miguel Teles (Bairro Da Torre Ou Lata Velha),Morte por intervenção policial,1,SSP-SE
+2025,2802908,Itabaiana,Miguel Teles (Bairro Da Torre Ou Lata Velha),Mortes violentas (CVLI),2,SSP-SE
+2025,2802908,Itabaiana,Outros,Morte por intervenção policial,1,SSP-SE
+2025,2802908,Itabaiana,Oviêdo Teixeira,Morte por intervenção policial,1,SSP-SE
+2025,2802908,Itabaiana,Porto,Morte por intervenção policial,1,SSP-SE
+2025,2802908,Itabaiana,Povoado Cajaiba,Mortes violentas (CVLI),1,SSP-SE
+2025,2802908,Itabaiana,Povoado Carrilho,Morte por intervenção policial,1,SSP-SE
+2025,2802908,Itabaiana,Povoado Lagamar,Morte por intervenção policial,1,SSP-SE
+2025,2802908,Itabaiana,Povoado Queimadas,Morte por intervenção policial,2,SSP-SE
+2025,2802908,Itabaiana,Povoado Queimadas,Mortes violentas (CVLI),1,SSP-SE
+2025,2802908,Itabaiana,Riacho Doce,Morte por intervenção policial,1,SSP-SE
+2025,2802908,Itabaiana,Rotary Club,Morte por intervenção policial,3,SSP-SE
+2025,2802908,Itabaiana,São Cristóvão,Morte por intervenção policial,1,SSP-SE
+2025,2803005,Itabaianinha,Centro,Morte por intervenção policial,2,SSP-SE
+2025,2803005,Itabaianinha,Centro,Mortes violentas (CVLI),2,SSP-SE
+2025,2803005,Itabaianinha,Povoado Dispensa,Mortes violentas (CVLI),1,SSP-SE
+2025,2803005,Itabaianinha,Povoado Poxica,Mortes violentas (CVLI),1,SSP-SE
+2025,2803104,Itabi,N/I,Mortes violentas (CVLI),1,SSP-SE
+2025,2803203,Itaporanga d'Ajuda,Centro,Morte por intervenção policial,2,SSP-SE
+2025,2803203,Itaporanga d'Ajuda,Povoado Chan,Mortes violentas (CVLI),1,SSP-SE
+2025,2803203,Itaporanga d'Ajuda,Povoado Gravatá,Morte por intervenção policial,1,SSP-SE
+2025,2803203,Itaporanga d'Ajuda,Povoado Nova Descoberta,Morte por intervenção policial,1,SSP-SE
+2025,2803203,Itaporanga d'Ajuda,Povoado Nova Descoberta,Mortes violentas (CVLI),3,SSP-SE
+2025,2803203,Itaporanga d'Ajuda,Povoado Salvador,Morte por intervenção policial,1,SSP-SE
+2025,2803203,Itaporanga d'Ajuda,Povoado Salvador,Mortes violentas (CVLI),1,SSP-SE
+2025,2803203,Itaporanga d'Ajuda,Povoado Sapé,Mortes violentas (CVLI),1,SSP-SE
+2025,2803302,Japaratuba,Centro,Morte por intervenção policial,1,SSP-SE
+2025,2803302,Japaratuba,Centro,Mortes violentas (CVLI),2,SSP-SE
+2025,2803302,Japaratuba,Povoado São José,Morte por intervenção policial,1,SSP-SE
+2025,2803401,Japoatã,Povoado Tatu,Mortes violentas (CVLI),1,SSP-SE
+2025,2803500,Lagarto,Campo Da Vila,Morte por intervenção policial,3,SSP-SE
+2025,2803500,Lagarto,Centro,Morte por intervenção policial,3,SSP-SE
+2025,2803500,Lagarto,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2803500,Lagarto,Conjunto Caçula Nogueira,Mortes violentas (CVLI),1,SSP-SE
+2025,2803500,Lagarto,Estação,Morte por intervenção policial,1,SSP-SE
+2025,2803500,Lagarto,Horta,Morte por intervenção policial,1,SSP-SE
+2025,2803500,Lagarto,Jardim Campo Novo,Mortes violentas (CVLI),3,SSP-SE
+2025,2803500,Lagarto,N/I,Mortes violentas (CVLI),1,SSP-SE
+2025,2803500,Lagarto,Povoado Coqueiro De Cima,Mortes violentas (CVLI),2,SSP-SE
+2025,2803500,Lagarto,Povoado Jenipapo,Morte por intervenção policial,2,SSP-SE
+2025,2803500,Lagarto,Povoado Jenipapo,Mortes violentas (CVLI),1,SSP-SE
+2025,2803500,Lagarto,Povoado Rio Da Vaca,Mortes violentas (CVLI),1,SSP-SE
+2025,2803500,Lagarto,Queiroz,Mortes violentas (CVLI),1,SSP-SE
+2025,2803609,Laranjeiras,Centro,Mortes violentas (CVLI),2,SSP-SE
+2025,2803609,Laranjeiras,Povoado Cedro,Mortes violentas (CVLI),1,SSP-SE
+2025,2803609,Laranjeiras,Povoado Pedra Branca,Mortes violentas (CVLI),3,SSP-SE
+2025,2803906,Malhador,Centro,Mortes violentas (CVLI),2,SSP-SE
+2025,2803906,Malhador,Povoado Adique,Mortes violentas (CVLI),1,SSP-SE
+2025,2803906,Malhador,Povoado Alecrim,Mortes violentas (CVLI),1,SSP-SE
+2025,2803906,Malhador,Povoado Tabua,Mortes violentas (CVLI),1,SSP-SE
+2025,2803906,Malhador,Povoado Tinguim,Mortes violentas (CVLI),1,SSP-SE
+2025,2804003,Maruim,Centro,Morte por intervenção policial,1,SSP-SE
+2025,2804003,Maruim,Loteamento Padre Francisco Loiola,Mortes violentas (CVLI),1,SSP-SE
+2025,2804102,Moita Bonita,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2804201,Monte Alegre de Sergipe,Centro,Morte por intervenção policial,1,SSP-SE
+2025,2804201,Monte Alegre de Sergipe,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2804201,Monte Alegre de Sergipe,Povoado Taxas,Mortes violentas (CVLI),1,SSP-SE
+2025,2804300,Muribeca,Povoado Varzea Da Onça,Morte por intervenção policial,1,SSP-SE
+2025,2804409,Neópolis,N/I,Mortes violentas (CVLI),1,SSP-SE
+2025,2804409,Neópolis,Povoado Alto Do Santo Antonio,Mortes violentas (CVLI),1,SSP-SE
+2025,2804458,Nossa Senhora Aparecida,N/I,Morte por intervenção policial,1,SSP-SE
+2025,2804508,Nossa Senhora da Glória,Bairro Cohab,Morte por intervenção policial,1,SSP-SE
+2025,2804508,Nossa Senhora da Glória,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2804508,Nossa Senhora da Glória,N/I,Morte por intervenção policial,2,SSP-SE
+2025,2804508,Nossa Senhora da Glória,N/I,Mortes violentas (CVLI),1,SSP-SE
+2025,2804508,Nossa Senhora da Glória,Povoado Lagoa Bonita,Mortes violentas (CVLI),1,SSP-SE
+2025,2804607,Nossa Senhora das Dores,Acoita / Cruzeiro Das Moças,Mortes violentas (CVLI),1,SSP-SE
+2025,2804607,Nossa Senhora das Dores,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2804607,Nossa Senhora das Dores,João Ventura,Mortes violentas (CVLI),1,SSP-SE
+2025,2804607,Nossa Senhora das Dores,Outro,Morte por intervenção policial,2,SSP-SE
+2025,2804607,Nossa Senhora das Dores,Povoado Sucupira,Morte por intervenção policial,1,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Br-235,Morte por intervenção policial,1,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Centro,Mortes violentas (CVLI),3,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Conjunto Albano Franco I,Morte por intervenção policial,2,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Conjunto Albano Franco I,Mortes violentas (CVLI),2,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Conjunto Fernando Collor De Melo,Morte por intervenção policial,10,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Conjunto Fernando Collor De Melo,Mortes violentas (CVLI),3,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Conjunto Joao Alves Filho,Morte por intervenção policial,2,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Conjunto Joao Alves Filho,Mortes violentas (CVLI),5,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Conjunto Marcos Freire I,Mortes violentas (CVLI),1,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Conjunto Marcos Freire Ii,Morte por intervenção policial,1,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Conjunto Marcos Freire Ii,Mortes violentas (CVLI),4,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Distrito Industrial De Socorro,Mortes violentas (CVLI),2,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Estiva,Morte por intervenção policial,1,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Estiva,Mortes violentas (CVLI),1,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Loteamento Boa Viagem,Mortes violentas (CVLI),1,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Loteamento Guajara,Morte por intervenção policial,1,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Loteamento Guajara,Mortes violentas (CVLI),3,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Loteamento Itacanema I,Mortes violentas (CVLI),1,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Loteamento Jardim I,Morte por intervenção policial,2,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Loteamento Jardim I,Mortes violentas (CVLI),4,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Loteamento Jardim Iii,Mortes violentas (CVLI),2,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Loteamento Novo Horizonte,Morte por intervenção policial,1,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Loteamento Parque Dos Farois,Morte por intervenção policial,1,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Loteamento Piabeta,Mortes violentas (CVLI),5,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Loteamento Rosa De Maio,Morte por intervenção policial,1,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Loteamento Santa Cecilia,Morte por intervenção policial,1,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Loteamento Santa Cecilia,Mortes violentas (CVLI),1,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Maria Do Carmo,Morte por intervenção policial,1,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Maria Do Carmo,Mortes violentas (CVLI),1,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Povoado Porto Grande,Morte por intervenção policial,1,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Povoado Porto Grande,Mortes violentas (CVLI),1,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Povoado Sobrado,Morte por intervenção policial,1,SSP-SE
+2025,2804805,Nossa Senhora do Socorro,Povoado Taicoca De Fora,Mortes violentas (CVLI),3,SSP-SE
+2025,2804904,Pacatuba,Centro,Morte por intervenção policial,2,SSP-SE
+2025,2804904,Pacatuba,Povoado Ponte De Areia,Mortes violentas (CVLI),1,SSP-SE
+2025,2805109,Pedrinhas,Centro,Morte por intervenção policial,1,SSP-SE
+2025,2805307,Pirambu,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2805307,Pirambu,N/I,Mortes violentas (CVLI),1,SSP-SE
+2025,2805307,Pirambu,Povoado Lagama,Mortes violentas (CVLI),1,SSP-SE
+2025,2805604,Porto da Folha,Centro,Morte por intervenção policial,2,SSP-SE
+2025,2805604,Porto da Folha,Centro,Mortes violentas (CVLI),2,SSP-SE
+2025,2805604,Porto da Folha,N/I,Morte por intervenção policial,2,SSP-SE
+2025,2805604,Porto da Folha,Povoado Pedro Leão,Mortes violentas (CVLI),1,SSP-SE
+2025,2805406,Poço Redondo,Bairro São Jose,Mortes violentas (CVLI),1,SSP-SE
+2025,2805406,Poço Redondo,Comunidade Lagoa Dantas,Mortes violentas (CVLI),1,SSP-SE
+2025,2805406,Poço Redondo,Comunidade Salitrado,Mortes violentas (CVLI),1,SSP-SE
+2025,2805406,Poço Redondo,N/I,Morte por intervenção policial,1,SSP-SE
+2025,2805505,Poço Verde,Fazendinha,Morte por intervenção policial,1,SSP-SE
+2025,2805505,Poço Verde,Povoado Pinhão,Mortes violentas (CVLI),1,SSP-SE
+2025,2805703,Propriá,America,Morte por intervenção policial,1,SSP-SE
+2025,2805703,Propriá,Bairro Brasilia,Mortes violentas (CVLI),1,SSP-SE
+2025,2805703,Propriá,Br-101,Morte por intervenção policial,3,SSP-SE
+2025,2805703,Propriá,Centro,Morte por intervenção policial,4,SSP-SE
+2025,2805703,Propriá,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2805703,Propriá,Conjunto Maria Do Carmo,Mortes violentas (CVLI),1,SSP-SE
+2025,2805703,Propriá,Conjunto Santo Antonio,Morte por intervenção policial,3,SSP-SE
+2025,2805703,Propriá,Conjunto Santo Antonio,Mortes violentas (CVLI),1,SSP-SE
+2025,2805703,Propriá,Fernandes,Morte por intervenção policial,1,SSP-SE
+2025,2805703,Propriá,N/I,Morte por intervenção policial,1,SSP-SE
+2025,2805703,Propriá,Povoado Sao Vicente,Morte por intervenção policial,1,SSP-SE
+2025,2805703,Propriá,Remanso,Morte por intervenção policial,1,SSP-SE
+2025,2805703,Propriá,Remanso,Mortes violentas (CVLI),1,SSP-SE
+2025,2805703,Propriá,Sitio Varzea,Mortes violentas (CVLI),1,SSP-SE
+2025,2805901,Riachuelo,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2805901,Riachuelo,N/I,Mortes violentas (CVLI),1,SSP-SE
+2025,2805901,Riachuelo,Povoado Divineia,Mortes violentas (CVLI),1,SSP-SE
+2025,2805901,Riachuelo,Povoado Sitio Do Meio,Mortes violentas (CVLI),1,SSP-SE
+2025,2805802,Riachão do Dantas,Centro,Morte por intervenção policial,1,SSP-SE
+2025,2805802,Riachão do Dantas,Povoado Barro Preto,Mortes violentas (CVLI),1,SSP-SE
+2025,2806008,Ribeirópolis,Baixa Fria,Mortes violentas (CVLI),1,SSP-SE
+2025,2806008,Ribeirópolis,Centro,Morte por intervenção policial,2,SSP-SE
+2025,2806008,Ribeirópolis,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2806008,Ribeirópolis,Povoado Esteios,Morte por intervenção policial,1,SSP-SE
+2025,2806008,Ribeirópolis,Povoado Fazendinha,Morte por intervenção policial,1,SSP-SE
+2025,2806107,Rosário do Catete,Br-101,Morte por intervenção policial,1,SSP-SE
+2025,2806107,Rosário do Catete,Br-101,Mortes violentas (CVLI),1,SSP-SE
+2025,2806107,Rosário do Catete,Centro,Mortes violentas (CVLI),2,SSP-SE
+2025,2806107,Rosário do Catete,Galo Assanhado,Mortes violentas (CVLI),1,SSP-SE
+2025,2806107,Rosário do Catete,Povoado Siririzinho,Mortes violentas (CVLI),2,SSP-SE
+2025,2806206,Salgado,Povoado Quebradas I,Mortes violentas (CVLI),1,SSP-SE
+2025,2806206,Salgado,Povoado Quebradas Iii,Morte por intervenção policial,1,SSP-SE
+2025,2806305,Santa Luzia do Itanhy,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2806305,Santa Luzia do Itanhy,Povoado Catruz,Morte por intervenção policial,1,SSP-SE
+2025,2806305,Santa Luzia do Itanhy,Povoado Pau Torto I,Morte por intervenção policial,1,SSP-SE
+2025,2806305,Santa Luzia do Itanhy,Povoado Piçarreira,Mortes violentas (CVLI),1,SSP-SE
+2025,2806404,Santana do São Francisco,Povoado Saúde,Morte por intervenção policial,2,SSP-SE
+2025,2806602,Santo Amaro das Brotas,Centro,Morte por intervenção policial,2,SSP-SE
+2025,2807105,Simão Dias,Caraibas De Baixo,Mortes violentas (CVLI),1,SSP-SE
+2025,2807105,Simão Dias,Centro,Morte por intervenção policial,3,SSP-SE
+2025,2807204,Siriri,Povoado Siririzinho,Mortes violentas (CVLI),1,SSP-SE
+2025,2806701,São Cristóvão,Alto Da Divinéia,Mortes violentas (CVLI),3,SSP-SE
+2025,2806701,São Cristóvão,Alto Do Bernardo,Mortes violentas (CVLI),1,SSP-SE
+2025,2806701,São Cristóvão,Alto Do Santo Antônio,Mortes violentas (CVLI),1,SSP-SE
+2025,2806701,São Cristóvão,Apicum Merém,Mortes violentas (CVLI),1,SSP-SE
+2025,2806701,São Cristóvão,Baixo Da Divinéia,Mortes violentas (CVLI),1,SSP-SE
+2025,2806701,São Cristóvão,Centro Histórico,Morte por intervenção policial,1,SSP-SE
+2025,2806701,São Cristóvão,Centro Histórico,Mortes violentas (CVLI),2,SSP-SE
+2025,2806701,São Cristóvão,Colônia Miranda,Mortes violentas (CVLI),1,SSP-SE
+2025,2806701,São Cristóvão,Conjunto Eduardo Gomes,Mortes violentas (CVLI),1,SSP-SE
+2025,2806701,São Cristóvão,Conjunto Rosa Maria,Morte por intervenção policial,1,SSP-SE
+2025,2806701,São Cristóvão,Conjunto Rosa Maria,Mortes violentas (CVLI),1,SSP-SE
+2025,2806701,São Cristóvão,Loteamento Lauro Rocha,Morte por intervenção policial,1,SSP-SE
+2025,2806701,São Cristóvão,Loteamento Madre Paulina,Morte por intervenção policial,1,SSP-SE
+2025,2806701,São Cristóvão,Povoado Aldeia Nova,Mortes violentas (CVLI),1,SSP-SE
+2025,2806701,São Cristóvão,Povoado Cabrita,Morte por intervenção policial,1,SSP-SE
+2025,2806701,São Cristóvão,Povoado Pedreira,Mortes violentas (CVLI),2,SSP-SE
+2025,2806701,São Cristóvão,Povoado Umbaúba,Mortes violentas (CVLI),1,SSP-SE
+2025,2806701,São Cristóvão,Rosa Elze,Mortes violentas (CVLI),5,SSP-SE
+2025,2806701,São Cristóvão,Timbó,Morte por intervenção policial,1,SSP-SE
+2025,2806800,São Domingos,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2807303,Telha,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2807402,Tobias Barreto,Agripino I,Morte por intervenção policial,3,SSP-SE
+2025,2807402,Tobias Barreto,Centro,Morte por intervenção policial,3,SSP-SE
+2025,2807402,Tobias Barreto,Centro,Mortes violentas (CVLI),1,SSP-SE
+2025,2807402,Tobias Barreto,Conjunto Padre Pedro,Morte por intervenção policial,1,SSP-SE
+2025,2807402,Tobias Barreto,Cruz,Mortes violentas (CVLI),1,SSP-SE
+2025,2807402,Tobias Barreto,Povoado Jabeberi,Mortes violentas (CVLI),1,SSP-SE
+2025,2807402,Tobias Barreto,Santos Dumont,Morte por intervenção policial,1,SSP-SE
+2025,2807600,Umbaúba,Centro,Morte por intervenção policial,2,SSP-SE
+2025,2807600,Umbaúba,Centro,Mortes violentas (CVLI),3,SSP-SE
+2025,2807600,Umbaúba,Povoado Matinha,Morte por intervenção policial,1,SSP-SE

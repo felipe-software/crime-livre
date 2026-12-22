@@ -1,0 +1,2539 @@
+ano,codigo,area,crime,total,fonte
+1996,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
+1996,1100403,Alto Paraíso,Mortes por agressão (saúde),3,DATASUS/SIM
+1996,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+1996,1100023,Ariquemes,Mortes por agressão (saúde),53,DATASUS/SIM
+1996,1100031,Cabixi,Mortes por agressão (saúde),1,DATASUS/SIM
+1996,1100601,Cacaulândia,Mortes por agressão (saúde),2,DATASUS/SIM
+1996,1100049,Cacoal,Mortes por agressão (saúde),12,DATASUS/SIM
+1996,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),7,DATASUS/SIM
+1996,1100809,Candeias do Jamari,Mortes por agressão (saúde),5,DATASUS/SIM
+1996,1100908,Castanheiras,Mortes por agressão (saúde),1,DATASUS/SIM
+1996,1100056,Cerejeiras,Mortes por agressão (saúde),1,DATASUS/SIM
+1996,1100064,Colorado do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+1996,1100072,Corumbiara,Mortes por agressão (saúde),1,DATASUS/SIM
+1996,1100080,Costa Marques,Mortes por agressão (saúde),5,DATASUS/SIM
+1996,1100098,Espigão D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+1996,1100106,Guajará-Mirim,Mortes por agressão (saúde),7,DATASUS/SIM
+1996,1101104,Itapuã do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+1996,1100114,Jaru,Mortes por agressão (saúde),7,DATASUS/SIM
+1996,1100122,Ji-Paraná,Mortes por agressão (saúde),14,DATASUS/SIM
+1996,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),11,DATASUS/SIM
+1996,1101203,Ministro Andreazza,Mortes por agressão (saúde),1,DATASUS/SIM
+1996,1101401,Monte Negro,Mortes por agressão (saúde),5,DATASUS/SIM
+1996,1100338,Nova Mamoré,Mortes por agressão (saúde),2,DATASUS/SIM
+1996,1100502,Novo Horizonte do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+1996,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),8,DATASUS/SIM
+1996,1100189,Pimenta Bueno,Mortes por agressão (saúde),13,DATASUS/SIM
+1996,1100205,Porto Velho,Mortes por agressão (saúde),97,DATASUS/SIM
+1996,1100254,Presidente Médici,Mortes por agressão (saúde),4,DATASUS/SIM
+1996,1100262,Rio Crespo,Mortes por agressão (saúde),2,DATASUS/SIM
+1996,1100288,Rolim de Moura,Mortes por agressão (saúde),5,DATASUS/SIM
+1996,1100296,Santa Luzia D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+1996,1101500,Seringueiras,Mortes por agressão (saúde),2,DATASUS/SIM
+1996,1101609,Theobroma,Mortes por agressão (saúde),1,DATASUS/SIM
+1996,1101807,Vale do Paraíso,Mortes por agressão (saúde),3,DATASUS/SIM
+1996,1100304,Vilhena,Mortes por agressão (saúde),15,DATASUS/SIM
+1997,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+1997,1100403,Alto Paraíso,Mortes por agressão (saúde),5,DATASUS/SIM
+1997,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
+1997,1100023,Ariquemes,Mortes por agressão (saúde),56,DATASUS/SIM
+1997,1100452,Buritis,Mortes por agressão (saúde),8,DATASUS/SIM
+1997,1100031,Cabixi,Mortes por agressão (saúde),1,DATASUS/SIM
+1997,1100049,Cacoal,Mortes por agressão (saúde),17,DATASUS/SIM
+1997,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),2,DATASUS/SIM
+1997,1100056,Cerejeiras,Mortes por agressão (saúde),4,DATASUS/SIM
+1997,1100924,Chupinguaia,Mortes por agressão (saúde),2,DATASUS/SIM
+1997,,Cidade não informada,Mortes por agressão (saúde),3,DATASUS/SIM
+1997,1100064,Colorado do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+1997,1100080,Costa Marques,Mortes por agressão (saúde),4,DATASUS/SIM
+1997,1100940,Cujubim,Mortes por agressão (saúde),1,DATASUS/SIM
+1997,1100098,Espigão D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+1997,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),3,DATASUS/SIM
+1997,1100106,Guajará-Mirim,Mortes por agressão (saúde),7,DATASUS/SIM
+1997,1101104,Itapuã do Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+1997,1100114,Jaru,Mortes por agressão (saúde),12,DATASUS/SIM
+1997,1100122,Ji-Paraná,Mortes por agressão (saúde),34,DATASUS/SIM
+1997,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
+1997,1101203,Ministro Andreazza,Mortes por agressão (saúde),1,DATASUS/SIM
+1997,1101401,Monte Negro,Mortes por agressão (saúde),7,DATASUS/SIM
+1997,1100338,Nova Mamoré,Mortes por agressão (saúde),3,DATASUS/SIM
+1997,1100502,Novo Horizonte do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+1997,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),8,DATASUS/SIM
+1997,1101450,Parecis,Mortes por agressão (saúde),1,DATASUS/SIM
+1997,1100189,Pimenta Bueno,Mortes por agressão (saúde),4,DATASUS/SIM
+1997,1101468,Pimenteiras do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+1997,1100205,Porto Velho,Mortes por agressão (saúde),115,DATASUS/SIM
+1997,1100254,Presidente Médici,Mortes por agressão (saúde),4,DATASUS/SIM
+1997,1100288,Rolim de Moura,Mortes por agressão (saúde),8,DATASUS/SIM
+1997,1100296,Santa Luzia D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+1997,1101500,Seringueiras,Mortes por agressão (saúde),5,DATASUS/SIM
+1997,1101484,São Felipe D'Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+1997,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),1,DATASUS/SIM
+1997,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),1,DATASUS/SIM
+1997,1101708,Urupá,Mortes por agressão (saúde),1,DATASUS/SIM
+1997,1101757,Vale do Anari,Mortes por agressão (saúde),2,DATASUS/SIM
+1997,1100304,Vilhena,Mortes por agressão (saúde),12,DATASUS/SIM
+1998,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+1998,1100403,Alto Paraíso,Mortes por agressão (saúde),3,DATASUS/SIM
+1998,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+1998,1100023,Ariquemes,Mortes por agressão (saúde),38,DATASUS/SIM
+1998,1100452,Buritis,Mortes por agressão (saúde),11,DATASUS/SIM
+1998,1100049,Cacoal,Mortes por agressão (saúde),29,DATASUS/SIM
+1998,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),4,DATASUS/SIM
+1998,1100809,Candeias do Jamari,Mortes por agressão (saúde),1,DATASUS/SIM
+1998,1100908,Castanheiras,Mortes por agressão (saúde),2,DATASUS/SIM
+1998,1100056,Cerejeiras,Mortes por agressão (saúde),5,DATASUS/SIM
+1998,1100924,Chupinguaia,Mortes por agressão (saúde),3,DATASUS/SIM
+1998,1100064,Colorado do Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+1998,1100080,Costa Marques,Mortes por agressão (saúde),2,DATASUS/SIM
+1998,1100940,Cujubim,Mortes por agressão (saúde),6,DATASUS/SIM
+1998,1100098,Espigão D'Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+1998,1100106,Guajará-Mirim,Mortes por agressão (saúde),6,DATASUS/SIM
+1998,1101104,Itapuã do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+1998,1100114,Jaru,Mortes por agressão (saúde),16,DATASUS/SIM
+1998,1100122,Ji-Paraná,Mortes por agressão (saúde),34,DATASUS/SIM
+1998,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
+1998,1101203,Ministro Andreazza,Mortes por agressão (saúde),1,DATASUS/SIM
+1998,1101302,Mirante da Serra,Mortes por agressão (saúde),1,DATASUS/SIM
+1998,1101401,Monte Negro,Mortes por agressão (saúde),8,DATASUS/SIM
+1998,1100502,Novo Horizonte do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+1998,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),18,DATASUS/SIM
+1998,1101450,Parecis,Mortes por agressão (saúde),2,DATASUS/SIM
+1998,1100189,Pimenta Bueno,Mortes por agressão (saúde),5,DATASUS/SIM
+1998,1100205,Porto Velho,Mortes por agressão (saúde),214,DATASUS/SIM
+1998,1100254,Presidente Médici,Mortes por agressão (saúde),1,DATASUS/SIM
+1998,1101476,Primavera de Rondônia,Mortes por agressão (saúde),1,DATASUS/SIM
+1998,1100288,Rolim de Moura,Mortes por agressão (saúde),10,DATASUS/SIM
+1998,1100296,Santa Luzia D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+1998,1101500,Seringueiras,Mortes por agressão (saúde),7,DATASUS/SIM
+1998,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),3,DATASUS/SIM
+1998,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),5,DATASUS/SIM
+1998,1101559,Teixeirópolis,Mortes por agressão (saúde),4,DATASUS/SIM
+1998,1101609,Theobroma,Mortes por agressão (saúde),7,DATASUS/SIM
+1998,1101708,Urupá,Mortes por agressão (saúde),7,DATASUS/SIM
+1998,1101757,Vale do Anari,Mortes por agressão (saúde),1,DATASUS/SIM
+1998,1100304,Vilhena,Mortes por agressão (saúde),12,DATASUS/SIM
+1999,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),8,DATASUS/SIM
+1999,1100403,Alto Paraíso,Mortes por agressão (saúde),3,DATASUS/SIM
+1999,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+1999,1100023,Ariquemes,Mortes por agressão (saúde),28,DATASUS/SIM
+1999,1100452,Buritis,Mortes por agressão (saúde),8,DATASUS/SIM
+1999,1100031,Cabixi,Mortes por agressão (saúde),1,DATASUS/SIM
+1999,1100601,Cacaulândia,Mortes por agressão (saúde),1,DATASUS/SIM
+1999,1100049,Cacoal,Mortes por agressão (saúde),21,DATASUS/SIM
+1999,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),6,DATASUS/SIM
+1999,1100809,Candeias do Jamari,Mortes por agressão (saúde),4,DATASUS/SIM
+1999,1100056,Cerejeiras,Mortes por agressão (saúde),1,DATASUS/SIM
+1999,1100924,Chupinguaia,Mortes por agressão (saúde),4,DATASUS/SIM
+1999,1100064,Colorado do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+1999,1100080,Costa Marques,Mortes por agressão (saúde),1,DATASUS/SIM
+1999,1100940,Cujubim,Mortes por agressão (saúde),2,DATASUS/SIM
+1999,1100098,Espigão D'Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+1999,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),2,DATASUS/SIM
+1999,1100106,Guajará-Mirim,Mortes por agressão (saúde),9,DATASUS/SIM
+1999,1101104,Itapuã do Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+1999,1100114,Jaru,Mortes por agressão (saúde),24,DATASUS/SIM
+1999,1100122,Ji-Paraná,Mortes por agressão (saúde),22,DATASUS/SIM
+1999,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+1999,1101203,Ministro Andreazza,Mortes por agressão (saúde),3,DATASUS/SIM
+1999,1101302,Mirante da Serra,Mortes por agressão (saúde),2,DATASUS/SIM
+1999,1101401,Monte Negro,Mortes por agressão (saúde),6,DATASUS/SIM
+1999,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+1999,1100338,Nova Mamoré,Mortes por agressão (saúde),3,DATASUS/SIM
+1999,1100502,Novo Horizonte do Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+1999,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),14,DATASUS/SIM
+1999,1100189,Pimenta Bueno,Mortes por agressão (saúde),8,DATASUS/SIM
+1999,1101468,Pimenteiras do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+1999,1100205,Porto Velho,Mortes por agressão (saúde),172,DATASUS/SIM
+1999,1100254,Presidente Médici,Mortes por agressão (saúde),4,DATASUS/SIM
+1999,1100262,Rio Crespo,Mortes por agressão (saúde),3,DATASUS/SIM
+1999,1100288,Rolim de Moura,Mortes por agressão (saúde),8,DATASUS/SIM
+1999,1100296,Santa Luzia D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+1999,1101500,Seringueiras,Mortes por agressão (saúde),4,DATASUS/SIM
+1999,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),8,DATASUS/SIM
+1999,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),3,DATASUS/SIM
+1999,1101609,Theobroma,Mortes por agressão (saúde),6,DATASUS/SIM
+1999,1101708,Urupá,Mortes por agressão (saúde),1,DATASUS/SIM
+1999,1101757,Vale do Anari,Mortes por agressão (saúde),4,DATASUS/SIM
+1999,1100304,Vilhena,Mortes por agressão (saúde),19,DATASUS/SIM
+2000,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2000,1100403,Alto Paraíso,Mortes por agressão (saúde),2,DATASUS/SIM
+2000,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2000,1100023,Ariquemes,Mortes por agressão (saúde),44,DATASUS/SIM
+2000,1100452,Buritis,Mortes por agressão (saúde),9,DATASUS/SIM
+2000,1100031,Cabixi,Mortes por agressão (saúde),1,DATASUS/SIM
+2000,1100601,Cacaulândia,Mortes por agressão (saúde),2,DATASUS/SIM
+2000,1100049,Cacoal,Mortes por agressão (saúde),10,DATASUS/SIM
+2000,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),15,DATASUS/SIM
+2000,1100056,Cerejeiras,Mortes por agressão (saúde),2,DATASUS/SIM
+2000,1100924,Chupinguaia,Mortes por agressão (saúde),6,DATASUS/SIM
+2000,1100064,Colorado do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2000,1100072,Corumbiara,Mortes por agressão (saúde),1,DATASUS/SIM
+2000,1100080,Costa Marques,Mortes por agressão (saúde),4,DATASUS/SIM
+2000,1100940,Cujubim,Mortes por agressão (saúde),6,DATASUS/SIM
+2000,1100098,Espigão D'Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+2000,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),3,DATASUS/SIM
+2000,1100106,Guajará-Mirim,Mortes por agressão (saúde),7,DATASUS/SIM
+2000,1100114,Jaru,Mortes por agressão (saúde),16,DATASUS/SIM
+2000,1100122,Ji-Paraná,Mortes por agressão (saúde),25,DATASUS/SIM
+2000,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+2000,1101203,Ministro Andreazza,Mortes por agressão (saúde),2,DATASUS/SIM
+2000,1101302,Mirante da Serra,Mortes por agressão (saúde),3,DATASUS/SIM
+2000,1101401,Monte Negro,Mortes por agressão (saúde),8,DATASUS/SIM
+2000,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2000,1100338,Nova Mamoré,Mortes por agressão (saúde),2,DATASUS/SIM
+2000,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),8,DATASUS/SIM
+2000,1100189,Pimenta Bueno,Mortes por agressão (saúde),7,DATASUS/SIM
+2000,1100205,Porto Velho,Mortes por agressão (saúde),204,DATASUS/SIM
+2000,1100254,Presidente Médici,Mortes por agressão (saúde),2,DATASUS/SIM
+2000,1100288,Rolim de Moura,Mortes por agressão (saúde),9,DATASUS/SIM
+2000,1100296,Santa Luzia D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2000,1101500,Seringueiras,Mortes por agressão (saúde),4,DATASUS/SIM
+2000,1101484,São Felipe D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2000,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),5,DATASUS/SIM
+2000,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),7,DATASUS/SIM
+2000,1101609,Theobroma,Mortes por agressão (saúde),9,DATASUS/SIM
+2000,1101708,Urupá,Mortes por agressão (saúde),1,DATASUS/SIM
+2000,1100304,Vilhena,Mortes por agressão (saúde),19,DATASUS/SIM
+2001,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2001,1100379,Alto Alegre dos Parecis,Mortes por agressão (saúde),2,DATASUS/SIM
+2001,1100403,Alto Paraíso,Mortes por agressão (saúde),5,DATASUS/SIM
+2001,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2001,1100023,Ariquemes,Mortes por agressão (saúde),53,DATASUS/SIM
+2001,1100452,Buritis,Mortes por agressão (saúde),26,DATASUS/SIM
+2001,1100601,Cacaulândia,Mortes por agressão (saúde),2,DATASUS/SIM
+2001,1100049,Cacoal,Mortes por agressão (saúde),14,DATASUS/SIM
+2001,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),15,DATASUS/SIM
+2001,1100056,Cerejeiras,Mortes por agressão (saúde),6,DATASUS/SIM
+2001,1100924,Chupinguaia,Mortes por agressão (saúde),7,DATASUS/SIM
+2001,1100064,Colorado do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2001,1100072,Corumbiara,Mortes por agressão (saúde),1,DATASUS/SIM
+2001,1100080,Costa Marques,Mortes por agressão (saúde),3,DATASUS/SIM
+2001,1100940,Cujubim,Mortes por agressão (saúde),6,DATASUS/SIM
+2001,1100098,Espigão D'Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+2001,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),1,DATASUS/SIM
+2001,1100106,Guajará-Mirim,Mortes por agressão (saúde),8,DATASUS/SIM
+2001,1101104,Itapuã do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2001,1100114,Jaru,Mortes por agressão (saúde),22,DATASUS/SIM
+2001,1100122,Ji-Paraná,Mortes por agressão (saúde),36,DATASUS/SIM
+2001,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),8,DATASUS/SIM
+2001,1101203,Ministro Andreazza,Mortes por agressão (saúde),3,DATASUS/SIM
+2001,1101302,Mirante da Serra,Mortes por agressão (saúde),5,DATASUS/SIM
+2001,1101401,Monte Negro,Mortes por agressão (saúde),4,DATASUS/SIM
+2001,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2001,1100338,Nova Mamoré,Mortes por agressão (saúde),2,DATASUS/SIM
+2001,1100502,Novo Horizonte do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2001,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),8,DATASUS/SIM
+2001,1100189,Pimenta Bueno,Mortes por agressão (saúde),9,DATASUS/SIM
+2001,1101468,Pimenteiras do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2001,1100205,Porto Velho,Mortes por agressão (saúde),229,DATASUS/SIM
+2001,1100254,Presidente Médici,Mortes por agressão (saúde),5,DATASUS/SIM
+2001,1101476,Primavera de Rondônia,Mortes por agressão (saúde),1,DATASUS/SIM
+2001,1100262,Rio Crespo,Mortes por agressão (saúde),3,DATASUS/SIM
+2001,1100288,Rolim de Moura,Mortes por agressão (saúde),10,DATASUS/SIM
+2001,1100296,Santa Luzia D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2001,1101500,Seringueiras,Mortes por agressão (saúde),6,DATASUS/SIM
+2001,1101484,São Felipe D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2001,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),6,DATASUS/SIM
+2001,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),6,DATASUS/SIM
+2001,1101559,Teixeirópolis,Mortes por agressão (saúde),1,DATASUS/SIM
+2001,1101609,Theobroma,Mortes por agressão (saúde),4,DATASUS/SIM
+2001,1101708,Urupá,Mortes por agressão (saúde),4,DATASUS/SIM
+2001,1101757,Vale do Anari,Mortes por agressão (saúde),3,DATASUS/SIM
+2001,1101807,Vale do Paraíso,Mortes por agressão (saúde),3,DATASUS/SIM
+2001,1100304,Vilhena,Mortes por agressão (saúde),18,DATASUS/SIM
+2002,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),10,DATASUS/SIM
+2002,1100379,Alto Alegre dos Parecis,Mortes por agressão (saúde),6,DATASUS/SIM
+2002,1100403,Alto Paraíso,Mortes por agressão (saúde),5,DATASUS/SIM
+2002,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+2002,1100023,Ariquemes,Mortes por agressão (saúde),45,DATASUS/SIM
+2002,1100452,Buritis,Mortes por agressão (saúde),28,DATASUS/SIM
+2002,1100601,Cacaulândia,Mortes por agressão (saúde),3,DATASUS/SIM
+2002,1100049,Cacoal,Mortes por agressão (saúde),26,DATASUS/SIM
+2002,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),10,DATASUS/SIM
+2002,1100809,Candeias do Jamari,Mortes por agressão (saúde),3,DATASUS/SIM
+2002,1100056,Cerejeiras,Mortes por agressão (saúde),3,DATASUS/SIM
+2002,1100924,Chupinguaia,Mortes por agressão (saúde),8,DATASUS/SIM
+2002,1100064,Colorado do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2002,1100080,Costa Marques,Mortes por agressão (saúde),2,DATASUS/SIM
+2002,1100940,Cujubim,Mortes por agressão (saúde),3,DATASUS/SIM
+2002,1100098,Espigão D'Oeste,Mortes por agressão (saúde),8,DATASUS/SIM
+2002,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),3,DATASUS/SIM
+2002,1100106,Guajará-Mirim,Mortes por agressão (saúde),2,DATASUS/SIM
+2002,1101104,Itapuã do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2002,1100114,Jaru,Mortes por agressão (saúde),21,DATASUS/SIM
+2002,1100122,Ji-Paraná,Mortes por agressão (saúde),33,DATASUS/SIM
+2002,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),16,DATASUS/SIM
+2002,1101203,Ministro Andreazza,Mortes por agressão (saúde),4,DATASUS/SIM
+2002,1101302,Mirante da Serra,Mortes por agressão (saúde),2,DATASUS/SIM
+2002,1101401,Monte Negro,Mortes por agressão (saúde),10,DATASUS/SIM
+2002,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),9,DATASUS/SIM
+2002,1100338,Nova Mamoré,Mortes por agressão (saúde),8,DATASUS/SIM
+2002,1101435,Nova União,Mortes por agressão (saúde),1,DATASUS/SIM
+2002,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),14,DATASUS/SIM
+2002,1101450,Parecis,Mortes por agressão (saúde),2,DATASUS/SIM
+2002,1100189,Pimenta Bueno,Mortes por agressão (saúde),13,DATASUS/SIM
+2002,1100205,Porto Velho,Mortes por agressão (saúde),220,DATASUS/SIM
+2002,1100254,Presidente Médici,Mortes por agressão (saúde),6,DATASUS/SIM
+2002,1100262,Rio Crespo,Mortes por agressão (saúde),2,DATASUS/SIM
+2002,1100288,Rolim de Moura,Mortes por agressão (saúde),15,DATASUS/SIM
+2002,1100296,Santa Luzia D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2002,1101500,Seringueiras,Mortes por agressão (saúde),3,DATASUS/SIM
+2002,1101484,São Felipe D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2002,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),12,DATASUS/SIM
+2002,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),8,DATASUS/SIM
+2002,1101609,Theobroma,Mortes por agressão (saúde),4,DATASUS/SIM
+2002,1101708,Urupá,Mortes por agressão (saúde),7,DATASUS/SIM
+2002,1101757,Vale do Anari,Mortes por agressão (saúde),3,DATASUS/SIM
+2002,1101807,Vale do Paraíso,Mortes por agressão (saúde),3,DATASUS/SIM
+2002,1100304,Vilhena,Mortes por agressão (saúde),14,DATASUS/SIM
+2003,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),7,DATASUS/SIM
+2003,1100379,Alto Alegre dos Parecis,Mortes por agressão (saúde),4,DATASUS/SIM
+2003,1100403,Alto Paraíso,Mortes por agressão (saúde),11,DATASUS/SIM
+2003,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2003,1100023,Ariquemes,Mortes por agressão (saúde),55,DATASUS/SIM
+2003,1100452,Buritis,Mortes por agressão (saúde),32,DATASUS/SIM
+2003,1100031,Cabixi,Mortes por agressão (saúde),1,DATASUS/SIM
+2003,1100601,Cacaulândia,Mortes por agressão (saúde),3,DATASUS/SIM
+2003,1100049,Cacoal,Mortes por agressão (saúde),26,DATASUS/SIM
+2003,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),7,DATASUS/SIM
+2003,1100809,Candeias do Jamari,Mortes por agressão (saúde),2,DATASUS/SIM
+2003,1100908,Castanheiras,Mortes por agressão (saúde),1,DATASUS/SIM
+2003,1100056,Cerejeiras,Mortes por agressão (saúde),2,DATASUS/SIM
+2003,1100924,Chupinguaia,Mortes por agressão (saúde),3,DATASUS/SIM
+2003,1100064,Colorado do Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
+2003,1100080,Costa Marques,Mortes por agressão (saúde),7,DATASUS/SIM
+2003,1100940,Cujubim,Mortes por agressão (saúde),1,DATASUS/SIM
+2003,1100098,Espigão D'Oeste,Mortes por agressão (saúde),12,DATASUS/SIM
+2003,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),5,DATASUS/SIM
+2003,1100106,Guajará-Mirim,Mortes por agressão (saúde),8,DATASUS/SIM
+2003,1101104,Itapuã do Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2003,1100114,Jaru,Mortes por agressão (saúde),21,DATASUS/SIM
+2003,1100122,Ji-Paraná,Mortes por agressão (saúde),40,DATASUS/SIM
+2003,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),15,DATASUS/SIM
+2003,1101203,Ministro Andreazza,Mortes por agressão (saúde),4,DATASUS/SIM
+2003,1101302,Mirante da Serra,Mortes por agressão (saúde),3,DATASUS/SIM
+2003,1101401,Monte Negro,Mortes por agressão (saúde),4,DATASUS/SIM
+2003,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2003,1100338,Nova Mamoré,Mortes por agressão (saúde),6,DATASUS/SIM
+2003,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),9,DATASUS/SIM
+2003,1100189,Pimenta Bueno,Mortes por agressão (saúde),7,DATASUS/SIM
+2003,1100205,Porto Velho,Mortes por agressão (saúde),181,DATASUS/SIM
+2003,1100254,Presidente Médici,Mortes por agressão (saúde),3,DATASUS/SIM
+2003,1101476,Primavera de Rondônia,Mortes por agressão (saúde),1,DATASUS/SIM
+2003,1100262,Rio Crespo,Mortes por agressão (saúde),2,DATASUS/SIM
+2003,1100288,Rolim de Moura,Mortes por agressão (saúde),7,DATASUS/SIM
+2003,1100296,Santa Luzia D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2003,1101500,Seringueiras,Mortes por agressão (saúde),4,DATASUS/SIM
+2003,1101484,São Felipe D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2003,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),10,DATASUS/SIM
+2003,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),7,DATASUS/SIM
+2003,1101559,Teixeirópolis,Mortes por agressão (saúde),2,DATASUS/SIM
+2003,1101609,Theobroma,Mortes por agressão (saúde),3,DATASUS/SIM
+2003,1101708,Urupá,Mortes por agressão (saúde),3,DATASUS/SIM
+2003,1101757,Vale do Anari,Mortes por agressão (saúde),5,DATASUS/SIM
+2003,1101807,Vale do Paraíso,Mortes por agressão (saúde),3,DATASUS/SIM
+2003,1100304,Vilhena,Mortes por agressão (saúde),19,DATASUS/SIM
+2004,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),5,DATASUS/SIM
+2004,1100379,Alto Alegre dos Parecis,Mortes por agressão (saúde),4,DATASUS/SIM
+2004,1100403,Alto Paraíso,Mortes por agressão (saúde),2,DATASUS/SIM
+2004,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2004,1100023,Ariquemes,Mortes por agressão (saúde),41,DATASUS/SIM
+2004,1100452,Buritis,Mortes por agressão (saúde),16,DATASUS/SIM
+2004,1100031,Cabixi,Mortes por agressão (saúde),3,DATASUS/SIM
+2004,1100601,Cacaulândia,Mortes por agressão (saúde),3,DATASUS/SIM
+2004,1100049,Cacoal,Mortes por agressão (saúde),18,DATASUS/SIM
+2004,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),8,DATASUS/SIM
+2004,1100809,Candeias do Jamari,Mortes por agressão (saúde),2,DATASUS/SIM
+2004,1100056,Cerejeiras,Mortes por agressão (saúde),4,DATASUS/SIM
+2004,1100924,Chupinguaia,Mortes por agressão (saúde),2,DATASUS/SIM
+2004,1100064,Colorado do Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
+2004,1100072,Corumbiara,Mortes por agressão (saúde),3,DATASUS/SIM
+2004,1100080,Costa Marques,Mortes por agressão (saúde),5,DATASUS/SIM
+2004,1100940,Cujubim,Mortes por agressão (saúde),9,DATASUS/SIM
+2004,1100098,Espigão D'Oeste,Mortes por agressão (saúde),10,DATASUS/SIM
+2004,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),1,DATASUS/SIM
+2004,1100106,Guajará-Mirim,Mortes por agressão (saúde),4,DATASUS/SIM
+2004,1101104,Itapuã do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2004,1100114,Jaru,Mortes por agressão (saúde),6,DATASUS/SIM
+2004,1100122,Ji-Paraná,Mortes por agressão (saúde),42,DATASUS/SIM
+2004,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),15,DATASUS/SIM
+2004,1101203,Ministro Andreazza,Mortes por agressão (saúde),1,DATASUS/SIM
+2004,1101302,Mirante da Serra,Mortes por agressão (saúde),3,DATASUS/SIM
+2004,1101401,Monte Negro,Mortes por agressão (saúde),4,DATASUS/SIM
+2004,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
+2004,1100338,Nova Mamoré,Mortes por agressão (saúde),10,DATASUS/SIM
+2004,1101435,Nova União,Mortes por agressão (saúde),1,DATASUS/SIM
+2004,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+2004,1101450,Parecis,Mortes por agressão (saúde),2,DATASUS/SIM
+2004,1100189,Pimenta Bueno,Mortes por agressão (saúde),7,DATASUS/SIM
+2004,1100205,Porto Velho,Mortes por agressão (saúde),257,DATASUS/SIM
+2004,1100254,Presidente Médici,Mortes por agressão (saúde),6,DATASUS/SIM
+2004,1101476,Primavera de Rondônia,Mortes por agressão (saúde),1,DATASUS/SIM
+2004,1100262,Rio Crespo,Mortes por agressão (saúde),2,DATASUS/SIM
+2004,1100288,Rolim de Moura,Mortes por agressão (saúde),6,DATASUS/SIM
+2004,1100296,Santa Luzia D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2004,1101500,Seringueiras,Mortes por agressão (saúde),3,DATASUS/SIM
+2004,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),6,DATASUS/SIM
+2004,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),5,DATASUS/SIM
+2004,1101559,Teixeirópolis,Mortes por agressão (saúde),1,DATASUS/SIM
+2004,1101609,Theobroma,Mortes por agressão (saúde),1,DATASUS/SIM
+2004,1101708,Urupá,Mortes por agressão (saúde),5,DATASUS/SIM
+2004,1101757,Vale do Anari,Mortes por agressão (saúde),3,DATASUS/SIM
+2004,1101807,Vale do Paraíso,Mortes por agressão (saúde),1,DATASUS/SIM
+2004,1100304,Vilhena,Mortes por agressão (saúde),15,DATASUS/SIM
+2005,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),7,DATASUS/SIM
+2005,1100379,Alto Alegre dos Parecis,Mortes por agressão (saúde),5,DATASUS/SIM
+2005,1100403,Alto Paraíso,Mortes por agressão (saúde),6,DATASUS/SIM
+2005,1100023,Ariquemes,Mortes por agressão (saúde),52,DATASUS/SIM
+2005,1100452,Buritis,Mortes por agressão (saúde),31,DATASUS/SIM
+2005,1100601,Cacaulândia,Mortes por agressão (saúde),2,DATASUS/SIM
+2005,1100049,Cacoal,Mortes por agressão (saúde),18,DATASUS/SIM
+2005,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),8,DATASUS/SIM
+2005,1100809,Candeias do Jamari,Mortes por agressão (saúde),7,DATASUS/SIM
+2005,1100908,Castanheiras,Mortes por agressão (saúde),1,DATASUS/SIM
+2005,1100056,Cerejeiras,Mortes por agressão (saúde),6,DATASUS/SIM
+2005,1100924,Chupinguaia,Mortes por agressão (saúde),11,DATASUS/SIM
+2005,1100064,Colorado do Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2005,1100072,Corumbiara,Mortes por agressão (saúde),1,DATASUS/SIM
+2005,1100080,Costa Marques,Mortes por agressão (saúde),8,DATASUS/SIM
+2005,1100940,Cujubim,Mortes por agressão (saúde),5,DATASUS/SIM
+2005,1100098,Espigão D'Oeste,Mortes por agressão (saúde),5,DATASUS/SIM
+2005,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),4,DATASUS/SIM
+2005,1100106,Guajará-Mirim,Mortes por agressão (saúde),6,DATASUS/SIM
+2005,1100114,Jaru,Mortes por agressão (saúde),12,DATASUS/SIM
+2005,1100122,Ji-Paraná,Mortes por agressão (saúde),33,DATASUS/SIM
+2005,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),21,DATASUS/SIM
+2005,1101203,Ministro Andreazza,Mortes por agressão (saúde),2,DATASUS/SIM
+2005,1101302,Mirante da Serra,Mortes por agressão (saúde),5,DATASUS/SIM
+2005,1101401,Monte Negro,Mortes por agressão (saúde),5,DATASUS/SIM
+2005,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2005,1100338,Nova Mamoré,Mortes por agressão (saúde),11,DATASUS/SIM
+2005,1100502,Novo Horizonte do Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2005,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),9,DATASUS/SIM
+2005,1101450,Parecis,Mortes por agressão (saúde),2,DATASUS/SIM
+2005,1100189,Pimenta Bueno,Mortes por agressão (saúde),8,DATASUS/SIM
+2005,1101468,Pimenteiras do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2005,1100205,Porto Velho,Mortes por agressão (saúde),211,DATASUS/SIM
+2005,1100254,Presidente Médici,Mortes por agressão (saúde),2,DATASUS/SIM
+2005,1100262,Rio Crespo,Mortes por agressão (saúde),1,DATASUS/SIM
+2005,1100288,Rolim de Moura,Mortes por agressão (saúde),3,DATASUS/SIM
+2005,1100296,Santa Luzia D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2005,1101500,Seringueiras,Mortes por agressão (saúde),3,DATASUS/SIM
+2005,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),5,DATASUS/SIM
+2005,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),2,DATASUS/SIM
+2005,1101708,Urupá,Mortes por agressão (saúde),3,DATASUS/SIM
+2005,1101757,Vale do Anari,Mortes por agressão (saúde),4,DATASUS/SIM
+2005,1101807,Vale do Paraíso,Mortes por agressão (saúde),2,DATASUS/SIM
+2005,1100304,Vilhena,Mortes por agressão (saúde),15,DATASUS/SIM
+2006,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+2006,1100379,Alto Alegre dos Parecis,Mortes por agressão (saúde),3,DATASUS/SIM
+2006,1100403,Alto Paraíso,Mortes por agressão (saúde),7,DATASUS/SIM
+2006,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2006,1100023,Ariquemes,Mortes por agressão (saúde),62,DATASUS/SIM
+2006,1100452,Buritis,Mortes por agressão (saúde),19,DATASUS/SIM
+2006,1100031,Cabixi,Mortes por agressão (saúde),1,DATASUS/SIM
+2006,1100601,Cacaulândia,Mortes por agressão (saúde),2,DATASUS/SIM
+2006,1100049,Cacoal,Mortes por agressão (saúde),26,DATASUS/SIM
+2006,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),5,DATASUS/SIM
+2006,1100809,Candeias do Jamari,Mortes por agressão (saúde),3,DATASUS/SIM
+2006,1100056,Cerejeiras,Mortes por agressão (saúde),3,DATASUS/SIM
+2006,1100924,Chupinguaia,Mortes por agressão (saúde),4,DATASUS/SIM
+2006,1100064,Colorado do Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2006,1100080,Costa Marques,Mortes por agressão (saúde),4,DATASUS/SIM
+2006,1100098,Espigão D'Oeste,Mortes por agressão (saúde),5,DATASUS/SIM
+2006,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),1,DATASUS/SIM
+2006,1100106,Guajará-Mirim,Mortes por agressão (saúde),3,DATASUS/SIM
+2006,1101104,Itapuã do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2006,1100114,Jaru,Mortes por agressão (saúde),8,DATASUS/SIM
+2006,1100122,Ji-Paraná,Mortes por agressão (saúde),42,DATASUS/SIM
+2006,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),22,DATASUS/SIM
+2006,1101203,Ministro Andreazza,Mortes por agressão (saúde),1,DATASUS/SIM
+2006,1101302,Mirante da Serra,Mortes por agressão (saúde),5,DATASUS/SIM
+2006,1101401,Monte Negro,Mortes por agressão (saúde),3,DATASUS/SIM
+2006,1100338,Nova Mamoré,Mortes por agressão (saúde),8,DATASUS/SIM
+2006,1101435,Nova União,Mortes por agressão (saúde),3,DATASUS/SIM
+2006,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),8,DATASUS/SIM
+2006,1101450,Parecis,Mortes por agressão (saúde),1,DATASUS/SIM
+2006,1100189,Pimenta Bueno,Mortes por agressão (saúde),12,DATASUS/SIM
+2006,1101468,Pimenteiras do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2006,1100205,Porto Velho,Mortes por agressão (saúde),261,DATASUS/SIM
+2006,1100254,Presidente Médici,Mortes por agressão (saúde),4,DATASUS/SIM
+2006,1101476,Primavera de Rondônia,Mortes por agressão (saúde),2,DATASUS/SIM
+2006,1100262,Rio Crespo,Mortes por agressão (saúde),1,DATASUS/SIM
+2006,1100288,Rolim de Moura,Mortes por agressão (saúde),6,DATASUS/SIM
+2006,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),9,DATASUS/SIM
+2006,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),6,DATASUS/SIM
+2006,1101609,Theobroma,Mortes por agressão (saúde),1,DATASUS/SIM
+2006,1101708,Urupá,Mortes por agressão (saúde),4,DATASUS/SIM
+2006,1101757,Vale do Anari,Mortes por agressão (saúde),4,DATASUS/SIM
+2006,1101807,Vale do Paraíso,Mortes por agressão (saúde),3,DATASUS/SIM
+2006,1100304,Vilhena,Mortes por agressão (saúde),14,DATASUS/SIM
+2007,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2007,1100379,Alto Alegre dos Parecis,Mortes por agressão (saúde),3,DATASUS/SIM
+2007,1100403,Alto Paraíso,Mortes por agressão (saúde),4,DATASUS/SIM
+2007,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2007,1100023,Ariquemes,Mortes por agressão (saúde),55,DATASUS/SIM
+2007,1100452,Buritis,Mortes por agressão (saúde),14,DATASUS/SIM
+2007,1100031,Cabixi,Mortes por agressão (saúde),1,DATASUS/SIM
+2007,1100049,Cacoal,Mortes por agressão (saúde),14,DATASUS/SIM
+2007,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),4,DATASUS/SIM
+2007,1100809,Candeias do Jamari,Mortes por agressão (saúde),1,DATASUS/SIM
+2007,1100056,Cerejeiras,Mortes por agressão (saúde),3,DATASUS/SIM
+2007,1100924,Chupinguaia,Mortes por agressão (saúde),1,DATASUS/SIM
+2007,1100064,Colorado do Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2007,1100072,Corumbiara,Mortes por agressão (saúde),1,DATASUS/SIM
+2007,1100940,Cujubim,Mortes por agressão (saúde),6,DATASUS/SIM
+2007,1100098,Espigão D'Oeste,Mortes por agressão (saúde),5,DATASUS/SIM
+2007,1100106,Guajará-Mirim,Mortes por agressão (saúde),6,DATASUS/SIM
+2007,1101104,Itapuã do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2007,1100114,Jaru,Mortes por agressão (saúde),4,DATASUS/SIM
+2007,1100122,Ji-Paraná,Mortes por agressão (saúde),36,DATASUS/SIM
+2007,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),7,DATASUS/SIM
+2007,1101302,Mirante da Serra,Mortes por agressão (saúde),4,DATASUS/SIM
+2007,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2007,1100338,Nova Mamoré,Mortes por agressão (saúde),10,DATASUS/SIM
+2007,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),11,DATASUS/SIM
+2007,1100189,Pimenta Bueno,Mortes por agressão (saúde),7,DATASUS/SIM
+2007,1100205,Porto Velho,Mortes por agressão (saúde),199,DATASUS/SIM
+2007,1100254,Presidente Médici,Mortes por agressão (saúde),2,DATASUS/SIM
+2007,1100288,Rolim de Moura,Mortes por agressão (saúde),3,DATASUS/SIM
+2007,1101500,Seringueiras,Mortes por agressão (saúde),2,DATASUS/SIM
+2007,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),2,DATASUS/SIM
+2007,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),2,DATASUS/SIM
+2007,1101609,Theobroma,Mortes por agressão (saúde),2,DATASUS/SIM
+2007,1101708,Urupá,Mortes por agressão (saúde),2,DATASUS/SIM
+2007,1101757,Vale do Anari,Mortes por agressão (saúde),1,DATASUS/SIM
+2007,1101807,Vale do Paraíso,Mortes por agressão (saúde),1,DATASUS/SIM
+2007,1100304,Vilhena,Mortes por agressão (saúde),13,DATASUS/SIM
+2008,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),11,DATASUS/SIM
+2008,1100403,Alto Paraíso,Mortes por agressão (saúde),10,DATASUS/SIM
+2008,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2008,1100023,Ariquemes,Mortes por agressão (saúde),75,DATASUS/SIM
+2008,1100452,Buritis,Mortes por agressão (saúde),21,DATASUS/SIM
+2008,1100031,Cabixi,Mortes por agressão (saúde),1,DATASUS/SIM
+2008,1100601,Cacaulândia,Mortes por agressão (saúde),1,DATASUS/SIM
+2008,1100049,Cacoal,Mortes por agressão (saúde),21,DATASUS/SIM
+2008,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),1,DATASUS/SIM
+2008,1100809,Candeias do Jamari,Mortes por agressão (saúde),1,DATASUS/SIM
+2008,1100908,Castanheiras,Mortes por agressão (saúde),2,DATASUS/SIM
+2008,1100056,Cerejeiras,Mortes por agressão (saúde),3,DATASUS/SIM
+2008,1100924,Chupinguaia,Mortes por agressão (saúde),4,DATASUS/SIM
+2008,1100064,Colorado do Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2008,1100080,Costa Marques,Mortes por agressão (saúde),1,DATASUS/SIM
+2008,1100940,Cujubim,Mortes por agressão (saúde),10,DATASUS/SIM
+2008,1100098,Espigão D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2008,1100106,Guajará-Mirim,Mortes por agressão (saúde),6,DATASUS/SIM
+2008,1100114,Jaru,Mortes por agressão (saúde),8,DATASUS/SIM
+2008,1100122,Ji-Paraná,Mortes por agressão (saúde),36,DATASUS/SIM
+2008,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),15,DATASUS/SIM
+2008,1101302,Mirante da Serra,Mortes por agressão (saúde),4,DATASUS/SIM
+2008,1101401,Monte Negro,Mortes por agressão (saúde),2,DATASUS/SIM
+2008,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2008,1100338,Nova Mamoré,Mortes por agressão (saúde),12,DATASUS/SIM
+2008,1101435,Nova União,Mortes por agressão (saúde),1,DATASUS/SIM
+2008,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),5,DATASUS/SIM
+2008,1100205,Porto Velho,Mortes por agressão (saúde),178,DATASUS/SIM
+2008,1100254,Presidente Médici,Mortes por agressão (saúde),3,DATASUS/SIM
+2008,1100288,Rolim de Moura,Mortes por agressão (saúde),1,DATASUS/SIM
+2008,1101500,Seringueiras,Mortes por agressão (saúde),1,DATASUS/SIM
+2008,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),7,DATASUS/SIM
+2008,1101609,Theobroma,Mortes por agressão (saúde),2,DATASUS/SIM
+2008,1101708,Urupá,Mortes por agressão (saúde),3,DATASUS/SIM
+2008,1101757,Vale do Anari,Mortes por agressão (saúde),4,DATASUS/SIM
+2008,1101807,Vale do Paraíso,Mortes por agressão (saúde),1,DATASUS/SIM
+2008,1100304,Vilhena,Mortes por agressão (saúde),21,DATASUS/SIM
+2009,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2009,1100403,Alto Paraíso,Mortes por agressão (saúde),8,DATASUS/SIM
+2009,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
+2009,1100023,Ariquemes,Mortes por agressão (saúde),93,DATASUS/SIM
+2009,1100452,Buritis,Mortes por agressão (saúde),22,DATASUS/SIM
+2009,1100031,Cabixi,Mortes por agressão (saúde),1,DATASUS/SIM
+2009,1100601,Cacaulândia,Mortes por agressão (saúde),1,DATASUS/SIM
+2009,1100049,Cacoal,Mortes por agressão (saúde),20,DATASUS/SIM
+2009,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),8,DATASUS/SIM
+2009,1100056,Cerejeiras,Mortes por agressão (saúde),1,DATASUS/SIM
+2009,1100924,Chupinguaia,Mortes por agressão (saúde),6,DATASUS/SIM
+2009,1100064,Colorado do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2009,1100940,Cujubim,Mortes por agressão (saúde),10,DATASUS/SIM
+2009,1100098,Espigão D'Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
+2009,1100106,Guajará-Mirim,Mortes por agressão (saúde),1,DATASUS/SIM
+2009,1100114,Jaru,Mortes por agressão (saúde),12,DATASUS/SIM
+2009,1100122,Ji-Paraná,Mortes por agressão (saúde),41,DATASUS/SIM
+2009,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),23,DATASUS/SIM
+2009,1101203,Ministro Andreazza,Mortes por agressão (saúde),1,DATASUS/SIM
+2009,1101302,Mirante da Serra,Mortes por agressão (saúde),3,DATASUS/SIM
+2009,1101401,Monte Negro,Mortes por agressão (saúde),5,DATASUS/SIM
+2009,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2009,1100338,Nova Mamoré,Mortes por agressão (saúde),14,DATASUS/SIM
+2009,1101435,Nova União,Mortes por agressão (saúde),1,DATASUS/SIM
+2009,1100502,Novo Horizonte do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2009,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),7,DATASUS/SIM
+2009,1100189,Pimenta Bueno,Mortes por agressão (saúde),10,DATASUS/SIM
+2009,1100205,Porto Velho,Mortes por agressão (saúde),186,DATASUS/SIM
+2009,1100254,Presidente Médici,Mortes por agressão (saúde),3,DATASUS/SIM
+2009,1100262,Rio Crespo,Mortes por agressão (saúde),2,DATASUS/SIM
+2009,1100288,Rolim de Moura,Mortes por agressão (saúde),8,DATASUS/SIM
+2009,1101500,Seringueiras,Mortes por agressão (saúde),1,DATASUS/SIM
+2009,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),2,DATASUS/SIM
+2009,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),6,DATASUS/SIM
+2009,1101559,Teixeirópolis,Mortes por agressão (saúde),2,DATASUS/SIM
+2009,1101609,Theobroma,Mortes por agressão (saúde),1,DATASUS/SIM
+2009,1101757,Vale do Anari,Mortes por agressão (saúde),2,DATASUS/SIM
+2009,1100304,Vilhena,Mortes por agressão (saúde),21,DATASUS/SIM
+2010,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),8,DATASUS/SIM
+2010,1100379,Alto Alegre dos Parecis,Mortes por agressão (saúde),5,DATASUS/SIM
+2010,1100403,Alto Paraíso,Mortes por agressão (saúde),13,DATASUS/SIM
+2010,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2010,1100023,Ariquemes,Mortes por agressão (saúde),50,DATASUS/SIM
+2010,1100452,Buritis,Mortes por agressão (saúde),32,DATASUS/SIM
+2010,1100601,Cacaulândia,Mortes por agressão (saúde),2,DATASUS/SIM
+2010,1100049,Cacoal,Mortes por agressão (saúde),25,DATASUS/SIM
+2010,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),15,DATASUS/SIM
+2010,1100809,Candeias do Jamari,Mortes por agressão (saúde),1,DATASUS/SIM
+2010,1100908,Castanheiras,Mortes por agressão (saúde),1,DATASUS/SIM
+2010,1100056,Cerejeiras,Mortes por agressão (saúde),7,DATASUS/SIM
+2010,1100924,Chupinguaia,Mortes por agressão (saúde),1,DATASUS/SIM
+2010,1100072,Corumbiara,Mortes por agressão (saúde),1,DATASUS/SIM
+2010,1100080,Costa Marques,Mortes por agressão (saúde),6,DATASUS/SIM
+2010,1100940,Cujubim,Mortes por agressão (saúde),12,DATASUS/SIM
+2010,1100098,Espigão D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2010,1100106,Guajará-Mirim,Mortes por agressão (saúde),12,DATASUS/SIM
+2010,1101104,Itapuã do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2010,1100114,Jaru,Mortes por agressão (saúde),8,DATASUS/SIM
+2010,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),17,DATASUS/SIM
+2010,1101302,Mirante da Serra,Mortes por agressão (saúde),1,DATASUS/SIM
+2010,1101401,Monte Negro,Mortes por agressão (saúde),8,DATASUS/SIM
+2010,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
+2010,1100338,Nova Mamoré,Mortes por agressão (saúde),8,DATASUS/SIM
+2010,1101435,Nova União,Mortes por agressão (saúde),2,DATASUS/SIM
+2010,1100502,Novo Horizonte do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2010,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),14,DATASUS/SIM
+2010,1101450,Parecis,Mortes por agressão (saúde),1,DATASUS/SIM
+2010,1100189,Pimenta Bueno,Mortes por agressão (saúde),7,DATASUS/SIM
+2010,1100205,Porto Velho,Mortes por agressão (saúde),214,DATASUS/SIM
+2010,1100254,Presidente Médici,Mortes por agressão (saúde),1,DATASUS/SIM
+2010,1101476,Primavera de Rondônia,Mortes por agressão (saúde),1,DATASUS/SIM
+2010,1100262,Rio Crespo,Mortes por agressão (saúde),4,DATASUS/SIM
+2010,1100288,Rolim de Moura,Mortes por agressão (saúde),8,DATASUS/SIM
+2010,1101500,Seringueiras,Mortes por agressão (saúde),3,DATASUS/SIM
+2010,1101484,São Felipe D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2010,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),3,DATASUS/SIM
+2010,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),3,DATASUS/SIM
+2010,1101609,Theobroma,Mortes por agressão (saúde),3,DATASUS/SIM
+2010,1101708,Urupá,Mortes por agressão (saúde),4,DATASUS/SIM
+2010,1101757,Vale do Anari,Mortes por agressão (saúde),5,DATASUS/SIM
+2010,1100304,Vilhena,Mortes por agressão (saúde),27,DATASUS/SIM
+2011,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
+2011,1100379,Alto Alegre dos Parecis,Mortes por agressão (saúde),2,DATASUS/SIM
+2011,1100403,Alto Paraíso,Mortes por agressão (saúde),8,DATASUS/SIM
+2011,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2011,1100023,Ariquemes,Mortes por agressão (saúde),60,DATASUS/SIM
+2011,1100452,Buritis,Mortes por agressão (saúde),23,DATASUS/SIM
+2011,1100601,Cacaulândia,Mortes por agressão (saúde),2,DATASUS/SIM
+2011,1100049,Cacoal,Mortes por agressão (saúde),11,DATASUS/SIM
+2011,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),6,DATASUS/SIM
+2011,1100809,Candeias do Jamari,Mortes por agressão (saúde),3,DATASUS/SIM
+2011,1100056,Cerejeiras,Mortes por agressão (saúde),3,DATASUS/SIM
+2011,1100064,Colorado do Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2011,1100072,Corumbiara,Mortes por agressão (saúde),3,DATASUS/SIM
+2011,1100080,Costa Marques,Mortes por agressão (saúde),1,DATASUS/SIM
+2011,1100940,Cujubim,Mortes por agressão (saúde),3,DATASUS/SIM
+2011,1100098,Espigão D'Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2011,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),1,DATASUS/SIM
+2011,1100106,Guajará-Mirim,Mortes por agressão (saúde),9,DATASUS/SIM
+2011,1101104,Itapuã do Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2011,1100114,Jaru,Mortes por agressão (saúde),10,DATASUS/SIM
+2011,1100122,Ji-Paraná,Mortes por agressão (saúde),2,DATASUS/SIM
+2011,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),17,DATASUS/SIM
+2011,1101203,Ministro Andreazza,Mortes por agressão (saúde),1,DATASUS/SIM
+2011,1101302,Mirante da Serra,Mortes por agressão (saúde),3,DATASUS/SIM
+2011,1101401,Monte Negro,Mortes por agressão (saúde),10,DATASUS/SIM
+2011,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2011,1100338,Nova Mamoré,Mortes por agressão (saúde),12,DATASUS/SIM
+2011,1101435,Nova União,Mortes por agressão (saúde),1,DATASUS/SIM
+2011,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),5,DATASUS/SIM
+2011,1100189,Pimenta Bueno,Mortes por agressão (saúde),7,DATASUS/SIM
+2011,1100205,Porto Velho,Mortes por agressão (saúde),189,DATASUS/SIM
+2011,1100254,Presidente Médici,Mortes por agressão (saúde),4,DATASUS/SIM
+2011,1100262,Rio Crespo,Mortes por agressão (saúde),2,DATASUS/SIM
+2011,1100288,Rolim de Moura,Mortes por agressão (saúde),7,DATASUS/SIM
+2011,1101500,Seringueiras,Mortes por agressão (saúde),3,DATASUS/SIM
+2011,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),2,DATASUS/SIM
+2011,1101559,Teixeirópolis,Mortes por agressão (saúde),1,DATASUS/SIM
+2011,1101609,Theobroma,Mortes por agressão (saúde),2,DATASUS/SIM
+2011,1101708,Urupá,Mortes por agressão (saúde),1,DATASUS/SIM
+2011,1101757,Vale do Anari,Mortes por agressão (saúde),2,DATASUS/SIM
+2011,1100304,Vilhena,Mortes por agressão (saúde),16,DATASUS/SIM
+2012,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),7,DATASUS/SIM
+2012,1100379,Alto Alegre dos Parecis,Mortes por agressão (saúde),3,DATASUS/SIM
+2012,1100403,Alto Paraíso,Mortes por agressão (saúde),4,DATASUS/SIM
+2012,1100023,Ariquemes,Mortes por agressão (saúde),69,DATASUS/SIM
+2012,1100452,Buritis,Mortes por agressão (saúde),38,DATASUS/SIM
+2012,1100601,Cacaulândia,Mortes por agressão (saúde),5,DATASUS/SIM
+2012,1100049,Cacoal,Mortes por agressão (saúde),16,DATASUS/SIM
+2012,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),8,DATASUS/SIM
+2012,1100809,Candeias do Jamari,Mortes por agressão (saúde),13,DATASUS/SIM
+2012,1100908,Castanheiras,Mortes por agressão (saúde),1,DATASUS/SIM
+2012,1100056,Cerejeiras,Mortes por agressão (saúde),4,DATASUS/SIM
+2012,1100924,Chupinguaia,Mortes por agressão (saúde),1,DATASUS/SIM
+2012,1100072,Corumbiara,Mortes por agressão (saúde),1,DATASUS/SIM
+2012,1100940,Cujubim,Mortes por agressão (saúde),9,DATASUS/SIM
+2012,1100098,Espigão D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2012,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),1,DATASUS/SIM
+2012,1100106,Guajará-Mirim,Mortes por agressão (saúde),10,DATASUS/SIM
+2012,1101104,Itapuã do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2012,1100114,Jaru,Mortes por agressão (saúde),8,DATASUS/SIM
+2012,1100122,Ji-Paraná,Mortes por agressão (saúde),3,DATASUS/SIM
+2012,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),17,DATASUS/SIM
+2012,1101203,Ministro Andreazza,Mortes por agressão (saúde),1,DATASUS/SIM
+2012,1101302,Mirante da Serra,Mortes por agressão (saúde),3,DATASUS/SIM
+2012,1101401,Monte Negro,Mortes por agressão (saúde),10,DATASUS/SIM
+2012,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),8,DATASUS/SIM
+2012,1100338,Nova Mamoré,Mortes por agressão (saúde),8,DATASUS/SIM
+2012,1101435,Nova União,Mortes por agressão (saúde),1,DATASUS/SIM
+2012,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),12,DATASUS/SIM
+2012,1101450,Parecis,Mortes por agressão (saúde),2,DATASUS/SIM
+2012,1100189,Pimenta Bueno,Mortes por agressão (saúde),6,DATASUS/SIM
+2012,1100205,Porto Velho,Mortes por agressão (saúde),198,DATASUS/SIM
+2012,1100262,Rio Crespo,Mortes por agressão (saúde),2,DATASUS/SIM
+2012,1100288,Rolim de Moura,Mortes por agressão (saúde),7,DATASUS/SIM
+2012,1100296,Santa Luzia D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2012,1101500,Seringueiras,Mortes por agressão (saúde),3,DATASUS/SIM
+2012,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),1,DATASUS/SIM
+2012,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),6,DATASUS/SIM
+2012,1101559,Teixeirópolis,Mortes por agressão (saúde),2,DATASUS/SIM
+2012,1101708,Urupá,Mortes por agressão (saúde),1,DATASUS/SIM
+2012,1101757,Vale do Anari,Mortes por agressão (saúde),9,DATASUS/SIM
+2012,1100304,Vilhena,Mortes por agressão (saúde),22,DATASUS/SIM
+2013,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),5,DATASUS/SIM
+2013,1100379,Alto Alegre dos Parecis,Mortes por agressão (saúde),2,DATASUS/SIM
+2013,1100403,Alto Paraíso,Mortes por agressão (saúde),12,DATASUS/SIM
+2013,1100023,Ariquemes,Mortes por agressão (saúde),63,DATASUS/SIM
+2013,1100452,Buritis,Mortes por agressão (saúde),14,DATASUS/SIM
+2013,1100601,Cacaulândia,Mortes por agressão (saúde),2,DATASUS/SIM
+2013,1100049,Cacoal,Mortes por agressão (saúde),22,DATASUS/SIM
+2013,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),6,DATASUS/SIM
+2013,1100809,Candeias do Jamari,Mortes por agressão (saúde),9,DATASUS/SIM
+2013,1100908,Castanheiras,Mortes por agressão (saúde),1,DATASUS/SIM
+2013,1100056,Cerejeiras,Mortes por agressão (saúde),3,DATASUS/SIM
+2013,1100924,Chupinguaia,Mortes por agressão (saúde),1,DATASUS/SIM
+2013,1100072,Corumbiara,Mortes por agressão (saúde),1,DATASUS/SIM
+2013,1100098,Espigão D'Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2013,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),2,DATASUS/SIM
+2013,1100106,Guajará-Mirim,Mortes por agressão (saúde),7,DATASUS/SIM
+2013,1101104,Itapuã do Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2013,1100114,Jaru,Mortes por agressão (saúde),17,DATASUS/SIM
+2013,1100122,Ji-Paraná,Mortes por agressão (saúde),11,DATASUS/SIM
+2013,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),13,DATASUS/SIM
+2013,1101203,Ministro Andreazza,Mortes por agressão (saúde),3,DATASUS/SIM
+2013,1101302,Mirante da Serra,Mortes por agressão (saúde),2,DATASUS/SIM
+2013,1101401,Monte Negro,Mortes por agressão (saúde),3,DATASUS/SIM
+2013,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2013,1100338,Nova Mamoré,Mortes por agressão (saúde),5,DATASUS/SIM
+2013,1101435,Nova União,Mortes por agressão (saúde),1,DATASUS/SIM
+2013,1100502,Novo Horizonte do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2013,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2013,1100189,Pimenta Bueno,Mortes por agressão (saúde),4,DATASUS/SIM
+2013,1101468,Pimenteiras do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2013,1100205,Porto Velho,Mortes por agressão (saúde),200,DATASUS/SIM
+2013,1100262,Rio Crespo,Mortes por agressão (saúde),2,DATASUS/SIM
+2013,1100288,Rolim de Moura,Mortes por agressão (saúde),12,DATASUS/SIM
+2013,1101500,Seringueiras,Mortes por agressão (saúde),2,DATASUS/SIM
+2013,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),4,DATASUS/SIM
+2013,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),2,DATASUS/SIM
+2013,1101609,Theobroma,Mortes por agressão (saúde),2,DATASUS/SIM
+2013,1101708,Urupá,Mortes por agressão (saúde),1,DATASUS/SIM
+2013,1101757,Vale do Anari,Mortes por agressão (saúde),2,DATASUS/SIM
+2013,1101807,Vale do Paraíso,Mortes por agressão (saúde),1,DATASUS/SIM
+2013,1100304,Vilhena,Mortes por agressão (saúde),26,DATASUS/SIM
+2014,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),10,DATASUS/SIM
+2014,1100403,Alto Paraíso,Mortes por agressão (saúde),5,DATASUS/SIM
+2014,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2014,1100023,Ariquemes,Mortes por agressão (saúde),50,DATASUS/SIM
+2014,1100452,Buritis,Mortes por agressão (saúde),11,DATASUS/SIM
+2014,1100601,Cacaulândia,Mortes por agressão (saúde),2,DATASUS/SIM
+2014,1100049,Cacoal,Mortes por agressão (saúde),19,DATASUS/SIM
+2014,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),12,DATASUS/SIM
+2014,1100809,Candeias do Jamari,Mortes por agressão (saúde),14,DATASUS/SIM
+2014,1100908,Castanheiras,Mortes por agressão (saúde),1,DATASUS/SIM
+2014,1100056,Cerejeiras,Mortes por agressão (saúde),1,DATASUS/SIM
+2014,1100924,Chupinguaia,Mortes por agressão (saúde),5,DATASUS/SIM
+2014,1100064,Colorado do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2014,1100072,Corumbiara,Mortes por agressão (saúde),1,DATASUS/SIM
+2014,1100080,Costa Marques,Mortes por agressão (saúde),2,DATASUS/SIM
+2014,1100940,Cujubim,Mortes por agressão (saúde),3,DATASUS/SIM
+2014,1100098,Espigão D'Oeste,Mortes por agressão (saúde),5,DATASUS/SIM
+2014,1100106,Guajará-Mirim,Mortes por agressão (saúde),10,DATASUS/SIM
+2014,1101104,Itapuã do Oeste,Mortes por agressão (saúde),5,DATASUS/SIM
+2014,1100114,Jaru,Mortes por agressão (saúde),28,DATASUS/SIM
+2014,1100122,Ji-Paraná,Mortes por agressão (saúde),23,DATASUS/SIM
+2014,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),20,DATASUS/SIM
+2014,1101203,Ministro Andreazza,Mortes por agressão (saúde),5,DATASUS/SIM
+2014,1101401,Monte Negro,Mortes por agressão (saúde),10,DATASUS/SIM
+2014,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),9,DATASUS/SIM
+2014,1100338,Nova Mamoré,Mortes por agressão (saúde),9,DATASUS/SIM
+2014,1101435,Nova União,Mortes por agressão (saúde),1,DATASUS/SIM
+2014,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),13,DATASUS/SIM
+2014,1101450,Parecis,Mortes por agressão (saúde),1,DATASUS/SIM
+2014,1100189,Pimenta Bueno,Mortes por agressão (saúde),8,DATASUS/SIM
+2014,1101468,Pimenteiras do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2014,1100205,Porto Velho,Mortes por agressão (saúde),197,DATASUS/SIM
+2014,1100254,Presidente Médici,Mortes por agressão (saúde),6,DATASUS/SIM
+2014,1101476,Primavera de Rondônia,Mortes por agressão (saúde),1,DATASUS/SIM
+2014,1100288,Rolim de Moura,Mortes por agressão (saúde),21,DATASUS/SIM
+2014,1100296,Santa Luzia D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2014,1101500,Seringueiras,Mortes por agressão (saúde),2,DATASUS/SIM
+2014,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),6,DATASUS/SIM
+2014,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),9,DATASUS/SIM
+2014,1101559,Teixeirópolis,Mortes por agressão (saúde),1,DATASUS/SIM
+2014,1101757,Vale do Anari,Mortes por agressão (saúde),3,DATASUS/SIM
+2014,1100304,Vilhena,Mortes por agressão (saúde),38,DATASUS/SIM
+2015,1100015,Alta Floresta D'Oeste,Homicídio doloso,9,Ministério da Justiça
+2015,1100015,Alta Floresta D'Oeste,Lesão corporal seguida de morte,1,Ministério da Justiça
+2015,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),10,DATASUS/SIM
+2015,1100015,Alta Floresta D'Oeste,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2015,1100015,Alta Floresta D'Oeste,Tentativa de homicídio,12,Ministério da Justiça
+2015,1100379,Alto Alegre dos Parecis,Mortes por agressão (saúde),4,DATASUS/SIM
+2015,1100403,Alto Paraíso,Mortes por agressão (saúde),4,DATASUS/SIM
+2015,1100346,Alvorada D'Oeste,Homicídio doloso,1,Ministério da Justiça
+2015,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2015,1100346,Alvorada D'Oeste,Tentativa de homicídio,7,Ministério da Justiça
+2015,1100023,Ariquemes,Homicídio doloso,72,Ministério da Justiça
+2015,1100023,Ariquemes,Mortes por agressão (saúde),55,DATASUS/SIM
+2015,1100023,Ariquemes,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2015,1100023,Ariquemes,Tentativa de homicídio,174,Ministério da Justiça
+2015,1100452,Buritis,Homicídio doloso,43,Ministério da Justiça
+2015,1100452,Buritis,Lesão corporal seguida de morte,1,Ministério da Justiça
+2015,1100452,Buritis,Mortes por agressão (saúde),26,DATASUS/SIM
+2015,1100452,Buritis,Tentativa de homicídio,57,Ministério da Justiça
+2015,1100031,Cabixi,Mortes por agressão (saúde),2,DATASUS/SIM
+2015,1100601,Cacaulândia,Mortes por agressão (saúde),1,DATASUS/SIM
+2015,1100049,Cacoal,Homicídio doloso,22,Ministério da Justiça
+2015,1100049,Cacoal,Mortes por agressão (saúde),34,DATASUS/SIM
+2015,1100049,Cacoal,Tentativa de homicídio,66,Ministério da Justiça
+2015,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),7,DATASUS/SIM
+2015,1100809,Candeias do Jamari,Homicídio doloso,10,Ministério da Justiça
+2015,1100809,Candeias do Jamari,Mortes por agressão (saúde),12,DATASUS/SIM
+2015,1100809,Candeias do Jamari,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2015,1100809,Candeias do Jamari,Tentativa de homicídio,21,Ministério da Justiça
+2015,1100908,Castanheiras,Mortes por agressão (saúde),1,DATASUS/SIM
+2015,1100056,Cerejeiras,Homicídio doloso,5,Ministério da Justiça
+2015,1100056,Cerejeiras,Mortes por agressão (saúde),2,DATASUS/SIM
+2015,1100056,Cerejeiras,Tentativa de homicídio,10,Ministério da Justiça
+2015,1100924,Chupinguaia,Mortes por agressão (saúde),4,DATASUS/SIM
+2015,1100064,Colorado do Oeste,Homicídio doloso,3,Ministério da Justiça
+2015,1100064,Colorado do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2015,1100064,Colorado do Oeste,Tentativa de homicídio,9,Ministério da Justiça
+2015,1100072,Corumbiara,Mortes por agressão (saúde),2,DATASUS/SIM
+2015,1100080,Costa Marques,Homicídio doloso,4,Ministério da Justiça
+2015,1100080,Costa Marques,Mortes por agressão (saúde),3,DATASUS/SIM
+2015,1100080,Costa Marques,Tentativa de homicídio,11,Ministério da Justiça
+2015,1100940,Cujubim,Homicídio doloso,14,Ministério da Justiça
+2015,1100940,Cujubim,Mortes por agressão (saúde),1,DATASUS/SIM
+2015,1100098,Espigão D'Oeste,Homicídio doloso,3,Ministério da Justiça
+2015,1100098,Espigão D'Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2015,1100098,Espigão D'Oeste,Tentativa de homicídio,13,Ministério da Justiça
+2015,1100106,Guajará-Mirim,Homicídio doloso,8,Ministério da Justiça
+2015,1100106,Guajará-Mirim,Mortes por agressão (saúde),7,DATASUS/SIM
+2015,1100106,Guajará-Mirim,Tentativa de homicídio,16,Ministério da Justiça
+2015,1101104,Itapuã do Oeste,Homicídio doloso,3,Ministério da Justiça
+2015,1101104,Itapuã do Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2015,1101104,Itapuã do Oeste,Tentativa de homicídio,4,Ministério da Justiça
+2015,1100114,Jaru,Homicídio doloso,18,Ministério da Justiça
+2015,1100114,Jaru,Mortes por agressão (saúde),16,DATASUS/SIM
+2015,1100114,Jaru,Tentativa de homicídio,22,Ministério da Justiça
+2015,1100122,Ji-Paraná,Homicídio doloso,23,Ministério da Justiça
+2015,1100122,Ji-Paraná,Lesão corporal seguida de morte,1,Ministério da Justiça
+2015,1100122,Ji-Paraná,Mortes por agressão (saúde),28,DATASUS/SIM
+2015,1100122,Ji-Paraná,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2015,1100122,Ji-Paraná,Tentativa de homicídio,50,Ministério da Justiça
+2015,1100130,Machadinho D'Oeste,Homicídio doloso,18,Ministério da Justiça
+2015,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),15,DATASUS/SIM
+2015,1100130,Machadinho D'Oeste,Tentativa de homicídio,48,Ministério da Justiça
+2015,1101203,Ministro Andreazza,Homicídio doloso,7,Ministério da Justiça
+2015,1101203,Ministro Andreazza,Mortes por agressão (saúde),6,DATASUS/SIM
+2015,1101203,Ministro Andreazza,Tentativa de homicídio,7,Ministério da Justiça
+2015,1101302,Mirante da Serra,Homicídio doloso,3,Ministério da Justiça
+2015,1101302,Mirante da Serra,Mortes por agressão (saúde),1,DATASUS/SIM
+2015,1101302,Mirante da Serra,Tentativa de homicídio,6,Ministério da Justiça
+2015,1101401,Monte Negro,Homicídio doloso,2,Ministério da Justiça
+2015,1101401,Monte Negro,Mortes por agressão (saúde),15,DATASUS/SIM
+2015,1100148,Nova Brasilândia D'Oeste,Homicídio doloso,8,Ministério da Justiça
+2015,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+2015,1100148,Nova Brasilândia D'Oeste,Tentativa de homicídio,5,Ministério da Justiça
+2015,1100338,Nova Mamoré,Homicídio doloso,7,Ministério da Justiça
+2015,1100338,Nova Mamoré,Mortes por agressão (saúde),6,DATASUS/SIM
+2015,1100338,Nova Mamoré,Tentativa de homicídio,8,Ministério da Justiça
+2015,1101435,Nova União,Mortes por agressão (saúde),1,DATASUS/SIM
+2015,1100502,Novo Horizonte do Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2015,1100155,Ouro Preto do Oeste,Homicídio doloso,7,Ministério da Justiça
+2015,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+2015,1100155,Ouro Preto do Oeste,Tentativa de homicídio,22,Ministério da Justiça
+2015,1100189,Pimenta Bueno,Homicídio doloso,7,Ministério da Justiça
+2015,1100189,Pimenta Bueno,Mortes por agressão (saúde),10,DATASUS/SIM
+2015,1100189,Pimenta Bueno,Tentativa de homicídio,30,Ministério da Justiça
+2015,1101468,Pimenteiras do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2015,1100205,Porto Velho,Homicídio doloso,156,Ministério da Justiça
+2015,1100205,Porto Velho,Mortes por agressão (saúde),225,DATASUS/SIM
+2015,1100205,Porto Velho,Roubo seguido de morte (latrocínio),8,Ministério da Justiça
+2015,1100205,Porto Velho,Tentativa de homicídio,393,Ministério da Justiça
+2015,1100254,Presidente Médici,Homicídio doloso,6,Ministério da Justiça
+2015,1100254,Presidente Médici,Mortes por agressão (saúde),2,DATASUS/SIM
+2015,1100254,Presidente Médici,Tentativa de homicídio,9,Ministério da Justiça
+2015,1101476,Primavera de Rondônia,Mortes por agressão (saúde),1,DATASUS/SIM
+2015,1100288,Rolim de Moura,Homicídio doloso,6,Ministério da Justiça
+2015,1100288,Rolim de Moura,Mortes por agressão (saúde),9,DATASUS/SIM
+2015,1100288,Rolim de Moura,Tentativa de homicídio,26,Ministério da Justiça
+2015,1100296,Santa Luzia D'Oeste,Homicídio doloso,4,Ministério da Justiça
+2015,1100296,Santa Luzia D'Oeste,Tentativa de homicídio,4,Ministério da Justiça
+2015,1101500,Seringueiras,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2015,1101500,Seringueiras,Tentativa de homicídio,2,Ministério da Justiça
+2015,1101492,São Francisco do Guaporé,Homicídio doloso,4,Ministério da Justiça
+2015,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),5,DATASUS/SIM
+2015,1101492,São Francisco do Guaporé,Tentativa de homicídio,19,Ministério da Justiça
+2015,1100320,São Miguel do Guaporé,Homicídio doloso,4,Ministério da Justiça
+2015,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),6,DATASUS/SIM
+2015,1100320,São Miguel do Guaporé,Tentativa de homicídio,9,Ministério da Justiça
+2015,1101708,Urupá,Homicídio doloso,1,Ministério da Justiça
+2015,1101708,Urupá,Tentativa de homicídio,7,Ministério da Justiça
+2015,1100304,Vilhena,Homicídio doloso,49,Ministério da Justiça
+2015,1100304,Vilhena,Mortes por agressão (saúde),55,DATASUS/SIM
+2015,1100304,Vilhena,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2015,1100304,Vilhena,Tentativa de homicídio,93,Ministério da Justiça
+2016,1100015,Alta Floresta D'Oeste,Homicídio doloso,2,Ministério da Justiça
+2016,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2016,1100015,Alta Floresta D'Oeste,Tentativa de homicídio,5,Ministério da Justiça
+2016,1100379,Alto Alegre dos Parecis,Mortes por agressão (saúde),2,DATASUS/SIM
+2016,1100403,Alto Paraíso,Mortes por agressão (saúde),13,DATASUS/SIM
+2016,1100346,Alvorada D'Oeste,Homicídio doloso,3,Ministério da Justiça
+2016,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2016,1100346,Alvorada D'Oeste,Tentativa de homicídio,9,Ministério da Justiça
+2016,1100023,Ariquemes,Homicídio doloso,65,Ministério da Justiça
+2016,1100023,Ariquemes,Lesão corporal seguida de morte,1,Ministério da Justiça
+2016,1100023,Ariquemes,Mortes por agressão (saúde),58,DATASUS/SIM
+2016,1100023,Ariquemes,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2016,1100023,Ariquemes,Tentativa de homicídio,172,Ministério da Justiça
+2016,1100452,Buritis,Homicídio doloso,34,Ministério da Justiça
+2016,1100452,Buritis,Mortes por agressão (saúde),39,DATASUS/SIM
+2016,1100452,Buritis,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2016,1100452,Buritis,Tentativa de homicídio,68,Ministério da Justiça
+2016,1100031,Cabixi,Mortes por agressão (saúde),1,DATASUS/SIM
+2016,1100601,Cacaulândia,Mortes por agressão (saúde),1,DATASUS/SIM
+2016,1100049,Cacoal,Homicídio doloso,15,Ministério da Justiça
+2016,1100049,Cacoal,Mortes por agressão (saúde),40,DATASUS/SIM
+2016,1100049,Cacoal,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2016,1100049,Cacoal,Tentativa de homicídio,52,Ministério da Justiça
+2016,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),2,DATASUS/SIM
+2016,1100809,Candeias do Jamari,Homicídio doloso,19,Ministério da Justiça
+2016,1100809,Candeias do Jamari,Mortes por agressão (saúde),18,DATASUS/SIM
+2016,1100809,Candeias do Jamari,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2016,1100809,Candeias do Jamari,Tentativa de homicídio,34,Ministério da Justiça
+2016,1100056,Cerejeiras,Homicídio doloso,7,Ministério da Justiça
+2016,1100056,Cerejeiras,Mortes por agressão (saúde),5,DATASUS/SIM
+2016,1100056,Cerejeiras,Tentativa de homicídio,10,Ministério da Justiça
+2016,1100924,Chupinguaia,Mortes por agressão (saúde),4,DATASUS/SIM
+2016,1100924,Chupinguaia,Tentativa de homicídio,3,Ministério da Justiça
+2016,1100064,Colorado do Oeste,Homicídio doloso,1,Ministério da Justiça
+2016,1100064,Colorado do Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2016,1100064,Colorado do Oeste,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2016,1100064,Colorado do Oeste,Tentativa de homicídio,12,Ministério da Justiça
+2016,1100072,Corumbiara,Mortes por agressão (saúde),3,DATASUS/SIM
+2016,1100072,Corumbiara,Tentativa de homicídio,1,Ministério da Justiça
+2016,1100080,Costa Marques,Homicídio doloso,4,Ministério da Justiça
+2016,1100080,Costa Marques,Mortes por agressão (saúde),5,DATASUS/SIM
+2016,1100080,Costa Marques,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2016,1100080,Costa Marques,Tentativa de homicídio,11,Ministério da Justiça
+2016,1100940,Cujubim,Homicídio doloso,10,Ministério da Justiça
+2016,1100940,Cujubim,Mortes por agressão (saúde),7,DATASUS/SIM
+2016,1100098,Espigão D'Oeste,Homicídio doloso,10,Ministério da Justiça
+2016,1100098,Espigão D'Oeste,Mortes por agressão (saúde),7,DATASUS/SIM
+2016,1100098,Espigão D'Oeste,Tentativa de homicídio,11,Ministério da Justiça
+2016,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),6,DATASUS/SIM
+2016,1100106,Guajará-Mirim,Homicídio doloso,8,Ministério da Justiça
+2016,1100106,Guajará-Mirim,Mortes por agressão (saúde),12,DATASUS/SIM
+2016,1100106,Guajará-Mirim,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2016,1100106,Guajará-Mirim,Tentativa de homicídio,16,Ministério da Justiça
+2016,1101104,Itapuã do Oeste,Homicídio doloso,4,Ministério da Justiça
+2016,1101104,Itapuã do Oeste,Mortes por agressão (saúde),5,DATASUS/SIM
+2016,1101104,Itapuã do Oeste,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2016,1101104,Itapuã do Oeste,Tentativa de homicídio,9,Ministério da Justiça
+2016,1100114,Jaru,Homicídio doloso,36,Ministério da Justiça
+2016,1100114,Jaru,Mortes por agressão (saúde),27,DATASUS/SIM
+2016,1100114,Jaru,Tentativa de homicídio,34,Ministério da Justiça
+2016,1100122,Ji-Paraná,Homicídio doloso,26,Ministério da Justiça
+2016,1100122,Ji-Paraná,Mortes por agressão (saúde),35,DATASUS/SIM
+2016,1100122,Ji-Paraná,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2016,1100122,Ji-Paraná,Tentativa de homicídio,60,Ministério da Justiça
+2016,1100130,Machadinho D'Oeste,Homicídio doloso,22,Ministério da Justiça
+2016,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),17,DATASUS/SIM
+2016,1100130,Machadinho D'Oeste,Tentativa de homicídio,32,Ministério da Justiça
+2016,1101203,Ministro Andreazza,Homicídio doloso,5,Ministério da Justiça
+2016,1101203,Ministro Andreazza,Mortes por agressão (saúde),5,DATASUS/SIM
+2016,1101203,Ministro Andreazza,Tentativa de homicídio,5,Ministério da Justiça
+2016,1101302,Mirante da Serra,Homicídio doloso,4,Ministério da Justiça
+2016,1101302,Mirante da Serra,Mortes por agressão (saúde),4,DATASUS/SIM
+2016,1101302,Mirante da Serra,Tentativa de homicídio,7,Ministério da Justiça
+2016,1101401,Monte Negro,Mortes por agressão (saúde),3,DATASUS/SIM
+2016,1100148,Nova Brasilândia D'Oeste,Homicídio doloso,7,Ministério da Justiça
+2016,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),9,DATASUS/SIM
+2016,1100148,Nova Brasilândia D'Oeste,Tentativa de homicídio,8,Ministério da Justiça
+2016,1100338,Nova Mamoré,Homicídio doloso,7,Ministério da Justiça
+2016,1100338,Nova Mamoré,Mortes por agressão (saúde),7,DATASUS/SIM
+2016,1100338,Nova Mamoré,Tentativa de homicídio,6,Ministério da Justiça
+2016,1101435,Nova União,Mortes por agressão (saúde),1,DATASUS/SIM
+2016,1100502,Novo Horizonte do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2016,1100155,Ouro Preto do Oeste,Homicídio doloso,7,Ministério da Justiça
+2016,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),12,DATASUS/SIM
+2016,1100155,Ouro Preto do Oeste,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2016,1100155,Ouro Preto do Oeste,Tentativa de homicídio,24,Ministério da Justiça
+2016,1101450,Parecis,Mortes por agressão (saúde),2,DATASUS/SIM
+2016,1100189,Pimenta Bueno,Homicídio doloso,10,Ministério da Justiça
+2016,1100189,Pimenta Bueno,Mortes por agressão (saúde),11,DATASUS/SIM
+2016,1100189,Pimenta Bueno,Tentativa de homicídio,32,Ministério da Justiça
+2016,1100205,Porto Velho,Homicídio doloso,173,Ministério da Justiça
+2016,1100205,Porto Velho,Lesão corporal seguida de morte,1,Ministério da Justiça
+2016,1100205,Porto Velho,Mortes por agressão (saúde),241,DATASUS/SIM
+2016,1100205,Porto Velho,Roubo seguido de morte (latrocínio),17,Ministério da Justiça
+2016,1100205,Porto Velho,Tentativa de homicídio,322,Ministério da Justiça
+2016,1100254,Presidente Médici,Homicídio doloso,1,Ministério da Justiça
+2016,1100254,Presidente Médici,Mortes por agressão (saúde),3,DATASUS/SIM
+2016,1100254,Presidente Médici,Tentativa de homicídio,17,Ministério da Justiça
+2016,1100288,Rolim de Moura,Homicídio doloso,9,Ministério da Justiça
+2016,1100288,Rolim de Moura,Mortes por agressão (saúde),13,DATASUS/SIM
+2016,1100288,Rolim de Moura,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2016,1100288,Rolim de Moura,Tentativa de homicídio,22,Ministério da Justiça
+2016,1100296,Santa Luzia D'Oeste,Homicídio doloso,5,Ministério da Justiça
+2016,1100296,Santa Luzia D'Oeste,Tentativa de homicídio,1,Ministério da Justiça
+2016,1101500,Seringueiras,Tentativa de homicídio,8,Ministério da Justiça
+2016,1101484,São Felipe D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2016,1101492,São Francisco do Guaporé,Homicídio doloso,2,Ministério da Justiça
+2016,1101492,São Francisco do Guaporé,Tentativa de homicídio,8,Ministério da Justiça
+2016,1100320,São Miguel do Guaporé,Homicídio doloso,4,Ministério da Justiça
+2016,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),6,DATASUS/SIM
+2016,1100320,São Miguel do Guaporé,Tentativa de homicídio,15,Ministério da Justiça
+2016,1101559,Teixeirópolis,Mortes por agressão (saúde),2,DATASUS/SIM
+2016,1101609,Theobroma,Mortes por agressão (saúde),3,DATASUS/SIM
+2016,1101609,Theobroma,Tentativa de homicídio,1,Ministério da Justiça
+2016,1101708,Urupá,Tentativa de homicídio,6,Ministério da Justiça
+2016,1101757,Vale do Anari,Mortes por agressão (saúde),4,DATASUS/SIM
+2016,1100304,Vilhena,Homicídio doloso,45,Ministério da Justiça
+2016,1100304,Vilhena,Mortes por agressão (saúde),56,DATASUS/SIM
+2016,1100304,Vilhena,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2016,1100304,Vilhena,Tentativa de homicídio,115,Ministério da Justiça
+2017,1100015,Alta Floresta D'Oeste,Homicídio doloso,3,Ministério da Justiça
+2017,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
+2017,1100015,Alta Floresta D'Oeste,Tentativa de homicídio,3,Ministério da Justiça
+2017,1100403,Alto Paraíso,Mortes por agressão (saúde),11,DATASUS/SIM
+2017,1100403,Alto Paraíso,Tentativa de homicídio,5,Ministério da Justiça
+2017,1100346,Alvorada D'Oeste,Tentativa de homicídio,2,Ministério da Justiça
+2017,1100023,Ariquemes,Homicídio doloso,56,Ministério da Justiça
+2017,1100023,Ariquemes,Mortes por agressão (saúde),51,DATASUS/SIM
+2017,1100023,Ariquemes,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2017,1100023,Ariquemes,Tentativa de homicídio,39,Ministério da Justiça
+2017,1100452,Buritis,Homicídio doloso,23,Ministério da Justiça
+2017,1100452,Buritis,Mortes por agressão (saúde),19,DATASUS/SIM
+2017,1100452,Buritis,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2017,1100452,Buritis,Tentativa de homicídio,12,Ministério da Justiça
+2017,1100031,Cabixi,Mortes por agressão (saúde),5,DATASUS/SIM
+2017,1100031,Cabixi,Tentativa de homicídio,4,Ministério da Justiça
+2017,1100601,Cacaulândia,Mortes por agressão (saúde),1,DATASUS/SIM
+2017,1100049,Cacoal,Homicídio doloso,8,Ministério da Justiça
+2017,1100049,Cacoal,Lesão corporal seguida de morte,1,Ministério da Justiça
+2017,1100049,Cacoal,Mortes por agressão (saúde),23,DATASUS/SIM
+2017,1100049,Cacoal,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2017,1100049,Cacoal,Tentativa de homicídio,22,Ministério da Justiça
+2017,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),3,DATASUS/SIM
+2017,1100700,Campo Novo de Rondônia,Tentativa de homicídio,3,Ministério da Justiça
+2017,1100809,Candeias do Jamari,Homicídio doloso,17,Ministério da Justiça
+2017,1100809,Candeias do Jamari,Mortes por agressão (saúde),13,DATASUS/SIM
+2017,1100809,Candeias do Jamari,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2017,1100809,Candeias do Jamari,Tentativa de homicídio,26,Ministério da Justiça
+2017,1100908,Castanheiras,Homicídio doloso,1,Ministério da Justiça
+2017,1100908,Castanheiras,Mortes por agressão (saúde),1,DATASUS/SIM
+2017,1100056,Cerejeiras,Homicídio doloso,4,Ministério da Justiça
+2017,1100056,Cerejeiras,Mortes por agressão (saúde),4,DATASUS/SIM
+2017,1100056,Cerejeiras,Tentativa de homicídio,2,Ministério da Justiça
+2017,1100924,Chupinguaia,Homicídio doloso,1,Ministério da Justiça
+2017,1100924,Chupinguaia,Mortes por agressão (saúde),6,DATASUS/SIM
+2017,1100924,Chupinguaia,Tentativa de homicídio,6,Ministério da Justiça
+2017,1100064,Colorado do Oeste,Homicídio doloso,8,Ministério da Justiça
+2017,1100064,Colorado do Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2017,1100064,Colorado do Oeste,Tentativa de homicídio,5,Ministério da Justiça
+2017,1100072,Corumbiara,Tentativa de homicídio,3,Ministério da Justiça
+2017,1100080,Costa Marques,Homicídio doloso,5,Ministério da Justiça
+2017,1100080,Costa Marques,Mortes por agressão (saúde),2,DATASUS/SIM
+2017,1100080,Costa Marques,Tentativa de homicídio,2,Ministério da Justiça
+2017,1100940,Cujubim,Homicídio doloso,6,Ministério da Justiça
+2017,1100940,Cujubim,Mortes por agressão (saúde),2,DATASUS/SIM
+2017,1100940,Cujubim,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2017,1100940,Cujubim,Tentativa de homicídio,7,Ministério da Justiça
+2017,1100098,Espigão D'Oeste,Homicídio doloso,4,Ministério da Justiça
+2017,1100098,Espigão D'Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+2017,1100098,Espigão D'Oeste,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2017,1100098,Espigão D'Oeste,Tentativa de homicídio,4,Ministério da Justiça
+2017,1101005,Governador Jorge Teixeira,Homicídio doloso,1,Ministério da Justiça
+2017,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),1,DATASUS/SIM
+2017,1101005,Governador Jorge Teixeira,Tentativa de homicídio,1,Ministério da Justiça
+2017,1100106,Guajará-Mirim,Homicídio doloso,5,Ministério da Justiça
+2017,1100106,Guajará-Mirim,Mortes por agressão (saúde),5,DATASUS/SIM
+2017,1100106,Guajará-Mirim,Tentativa de homicídio,7,Ministério da Justiça
+2017,1101104,Itapuã do Oeste,Homicídio doloso,6,Ministério da Justiça
+2017,1101104,Itapuã do Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
+2017,1101104,Itapuã do Oeste,Tentativa de homicídio,2,Ministério da Justiça
+2017,1100114,Jaru,Homicídio doloso,17,Ministério da Justiça
+2017,1100114,Jaru,Mortes por agressão (saúde),27,DATASUS/SIM
+2017,1100114,Jaru,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2017,1100114,Jaru,Tentativa de homicídio,14,Ministério da Justiça
+2017,1100122,Ji-Paraná,Homicídio doloso,39,Ministério da Justiça
+2017,1100122,Ji-Paraná,Lesão corporal seguida de morte,2,Ministério da Justiça
+2017,1100122,Ji-Paraná,Mortes por agressão (saúde),36,DATASUS/SIM
+2017,1100122,Ji-Paraná,Tentativa de homicídio,14,Ministério da Justiça
+2017,1100130,Machadinho D'Oeste,Homicídio doloso,15,Ministério da Justiça
+2017,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),8,DATASUS/SIM
+2017,1100130,Machadinho D'Oeste,Tentativa de homicídio,12,Ministério da Justiça
+2017,1101203,Ministro Andreazza,Homicídio doloso,3,Ministério da Justiça
+2017,1101203,Ministro Andreazza,Mortes por agressão (saúde),3,DATASUS/SIM
+2017,1101203,Ministro Andreazza,Tentativa de homicídio,1,Ministério da Justiça
+2017,1101302,Mirante da Serra,Homicídio doloso,6,Ministério da Justiça
+2017,1101302,Mirante da Serra,Mortes por agressão (saúde),7,DATASUS/SIM
+2017,1101302,Mirante da Serra,Tentativa de homicídio,9,Ministério da Justiça
+2017,1101401,Monte Negro,Homicídio doloso,1,Ministério da Justiça
+2017,1101401,Monte Negro,Mortes por agressão (saúde),6,DATASUS/SIM
+2017,1101401,Monte Negro,Tentativa de homicídio,5,Ministério da Justiça
+2017,1100148,Nova Brasilândia D'Oeste,Homicídio doloso,5,Ministério da Justiça
+2017,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),5,DATASUS/SIM
+2017,1100148,Nova Brasilândia D'Oeste,Tentativa de homicídio,4,Ministério da Justiça
+2017,1100338,Nova Mamoré,Homicídio doloso,12,Ministério da Justiça
+2017,1100338,Nova Mamoré,Mortes por agressão (saúde),6,DATASUS/SIM
+2017,1100338,Nova Mamoré,Tentativa de homicídio,4,Ministério da Justiça
+2017,1101435,Nova União,Tentativa de homicídio,2,Ministério da Justiça
+2017,1100502,Novo Horizonte do Oeste,Tentativa de homicídio,4,Ministério da Justiça
+2017,1100155,Ouro Preto do Oeste,Homicídio doloso,6,Ministério da Justiça
+2017,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+2017,1100155,Ouro Preto do Oeste,Tentativa de homicídio,9,Ministério da Justiça
+2017,1101450,Parecis,Mortes por agressão (saúde),1,DATASUS/SIM
+2017,1100189,Pimenta Bueno,Homicídio doloso,8,Ministério da Justiça
+2017,1100189,Pimenta Bueno,Mortes por agressão (saúde),7,DATASUS/SIM
+2017,1100189,Pimenta Bueno,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2017,1100189,Pimenta Bueno,Tentativa de homicídio,15,Ministério da Justiça
+2017,1101468,Pimenteiras do Oeste,Homicídio doloso,1,Ministério da Justiça
+2017,1101468,Pimenteiras do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2017,1101468,Pimenteiras do Oeste,Tentativa de homicídio,1,Ministério da Justiça
+2017,1100205,Porto Velho,Homicídio doloso,334,Ministério da Justiça
+2017,1100205,Porto Velho,Lesão corporal seguida de morte,4,Ministério da Justiça
+2017,1100205,Porto Velho,Mortes por agressão (saúde),203,DATASUS/SIM
+2017,1100205,Porto Velho,Roubo seguido de morte (latrocínio),11,Ministério da Justiça
+2017,1100205,Porto Velho,Tentativa de homicídio,247,Ministério da Justiça
+2017,1100254,Presidente Médici,Homicídio doloso,5,Ministério da Justiça
+2017,1100254,Presidente Médici,Mortes por agressão (saúde),1,DATASUS/SIM
+2017,1100254,Presidente Médici,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2017,1100254,Presidente Médici,Tentativa de homicídio,7,Ministério da Justiça
+2017,1101476,Primavera de Rondônia,Tentativa de homicídio,1,Ministério da Justiça
+2017,1100262,Rio Crespo,Tentativa de homicídio,5,Ministério da Justiça
+2017,1100288,Rolim de Moura,Homicídio doloso,11,Ministério da Justiça
+2017,1100288,Rolim de Moura,Mortes por agressão (saúde),13,DATASUS/SIM
+2017,1100288,Rolim de Moura,Tentativa de homicídio,21,Ministério da Justiça
+2017,1100296,Santa Luzia D'Oeste,Homicídio doloso,2,Ministério da Justiça
+2017,1100296,Santa Luzia D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2017,1100296,Santa Luzia D'Oeste,Tentativa de homicídio,2,Ministério da Justiça
+2017,1101500,Seringueiras,Homicídio doloso,5,Ministério da Justiça
+2017,1101500,Seringueiras,Mortes por agressão (saúde),4,DATASUS/SIM
+2017,1101500,Seringueiras,Tentativa de homicídio,3,Ministério da Justiça
+2017,1101492,São Francisco do Guaporé,Homicídio doloso,6,Ministério da Justiça
+2017,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),6,DATASUS/SIM
+2017,1101492,São Francisco do Guaporé,Tentativa de homicídio,8,Ministério da Justiça
+2017,1100320,São Miguel do Guaporé,Homicídio doloso,6,Ministério da Justiça
+2017,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),8,DATASUS/SIM
+2017,1100320,São Miguel do Guaporé,Tentativa de homicídio,10,Ministério da Justiça
+2017,1101559,Teixeirópolis,Tentativa de homicídio,3,Ministério da Justiça
+2017,1101609,Theobroma,Homicídio doloso,1,Ministério da Justiça
+2017,1101609,Theobroma,Tentativa de homicídio,3,Ministério da Justiça
+2017,1101708,Urupá,Homicídio doloso,2,Ministério da Justiça
+2017,1101708,Urupá,Mortes por agressão (saúde),2,DATASUS/SIM
+2017,1101708,Urupá,Tentativa de homicídio,8,Ministério da Justiça
+2017,1101757,Vale do Anari,Mortes por agressão (saúde),2,DATASUS/SIM
+2017,1101757,Vale do Anari,Tentativa de homicídio,3,Ministério da Justiça
+2017,1101807,Vale do Paraíso,Mortes por agressão (saúde),2,DATASUS/SIM
+2017,1100304,Vilhena,Homicídio doloso,36,Ministério da Justiça
+2017,1100304,Vilhena,Lesão corporal seguida de morte,1,Ministério da Justiça
+2017,1100304,Vilhena,Mortes por agressão (saúde),38,DATASUS/SIM
+2017,1100304,Vilhena,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2017,1100304,Vilhena,Tentativa de homicídio,55,Ministério da Justiça
+2018,1100015,Alta Floresta D'Oeste,Homicídio doloso,6,Ministério da Justiça
+2018,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),7,DATASUS/SIM
+2018,1100015,Alta Floresta D'Oeste,Tentativa de homicídio,5,Ministério da Justiça
+2018,1100379,Alto Alegre dos Parecis,Mortes por agressão (saúde),2,DATASUS/SIM
+2018,1100379,Alto Alegre dos Parecis,Tentativa de homicídio,1,Ministério da Justiça
+2018,1100403,Alto Paraíso,Mortes por agressão (saúde),7,DATASUS/SIM
+2018,1100403,Alto Paraíso,Tentativa de homicídio,1,Ministério da Justiça
+2018,1100346,Alvorada D'Oeste,Homicídio doloso,3,Ministério da Justiça
+2018,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2018,1100023,Ariquemes,Homicídio doloso,49,Ministério da Justiça
+2018,1100023,Ariquemes,Mortes por agressão (saúde),44,DATASUS/SIM
+2018,1100023,Ariquemes,Roubo seguido de morte (latrocínio),4,Ministério da Justiça
+2018,1100023,Ariquemes,Tentativa de homicídio,76,Ministério da Justiça
+2018,1100452,Buritis,Homicídio doloso,13,Ministério da Justiça
+2018,1100452,Buritis,Mortes por agressão (saúde),8,DATASUS/SIM
+2018,1100452,Buritis,Tentativa de homicídio,21,Ministério da Justiça
+2018,1100601,Cacaulândia,Mortes por agressão (saúde),1,DATASUS/SIM
+2018,1100049,Cacoal,Homicídio doloso,13,Ministério da Justiça
+2018,1100049,Cacoal,Mortes por agressão (saúde),31,DATASUS/SIM
+2018,1100049,Cacoal,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2018,1100049,Cacoal,Tentativa de homicídio,24,Ministério da Justiça
+2018,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),4,DATASUS/SIM
+2018,1100700,Campo Novo de Rondônia,Tentativa de homicídio,8,Ministério da Justiça
+2018,1100809,Candeias do Jamari,Homicídio doloso,7,Ministério da Justiça
+2018,1100809,Candeias do Jamari,Mortes por agressão (saúde),7,DATASUS/SIM
+2018,1100809,Candeias do Jamari,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2018,1100809,Candeias do Jamari,Tentativa de homicídio,7,Ministério da Justiça
+2018,1100056,Cerejeiras,Homicídio doloso,5,Ministério da Justiça
+2018,1100056,Cerejeiras,Mortes por agressão (saúde),2,DATASUS/SIM
+2018,1100056,Cerejeiras,Tentativa de homicídio,10,Ministério da Justiça
+2018,1100924,Chupinguaia,Homicídio doloso,1,Ministério da Justiça
+2018,1100924,Chupinguaia,Mortes por agressão (saúde),9,DATASUS/SIM
+2018,1100924,Chupinguaia,Tentativa de homicídio,5,Ministério da Justiça
+2018,1100064,Colorado do Oeste,Homicídio doloso,1,Ministério da Justiça
+2018,1100064,Colorado do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2018,1100064,Colorado do Oeste,Tentativa de homicídio,3,Ministério da Justiça
+2018,1100072,Corumbiara,Mortes por agressão (saúde),3,DATASUS/SIM
+2018,1100072,Corumbiara,Tentativa de homicídio,2,Ministério da Justiça
+2018,1100080,Costa Marques,Homicídio doloso,2,Ministério da Justiça
+2018,1100080,Costa Marques,Mortes por agressão (saúde),1,DATASUS/SIM
+2018,1100080,Costa Marques,Tentativa de homicídio,3,Ministério da Justiça
+2018,1100940,Cujubim,Homicídio doloso,11,Ministério da Justiça
+2018,1100940,Cujubim,Mortes por agressão (saúde),2,DATASUS/SIM
+2018,1100940,Cujubim,Tentativa de homicídio,11,Ministério da Justiça
+2018,1100098,Espigão D'Oeste,Homicídio doloso,5,Ministério da Justiça
+2018,1100098,Espigão D'Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2018,1100098,Espigão D'Oeste,Tentativa de homicídio,7,Ministério da Justiça
+2018,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),2,DATASUS/SIM
+2018,1101005,Governador Jorge Teixeira,Tentativa de homicídio,1,Ministério da Justiça
+2018,1100106,Guajará-Mirim,Homicídio doloso,6,Ministério da Justiça
+2018,1100106,Guajará-Mirim,Mortes por agressão (saúde),6,DATASUS/SIM
+2018,1100106,Guajará-Mirim,Tentativa de homicídio,8,Ministério da Justiça
+2018,1101104,Itapuã do Oeste,Homicídio doloso,2,Ministério da Justiça
+2018,1101104,Itapuã do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2018,1101104,Itapuã do Oeste,Tentativa de homicídio,2,Ministério da Justiça
+2018,1100114,Jaru,Homicídio doloso,14,Ministério da Justiça
+2018,1100114,Jaru,Mortes por agressão (saúde),9,DATASUS/SIM
+2018,1100114,Jaru,Tentativa de homicídio,27,Ministério da Justiça
+2018,1100122,Ji-Paraná,Homicídio doloso,31,Ministério da Justiça
+2018,1100122,Ji-Paraná,Mortes por agressão (saúde),22,DATASUS/SIM
+2018,1100122,Ji-Paraná,Tentativa de homicídio,34,Ministério da Justiça
+2018,1100130,Machadinho D'Oeste,Homicídio doloso,8,Ministério da Justiça
+2018,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+2018,1100130,Machadinho D'Oeste,Tentativa de homicídio,19,Ministério da Justiça
+2018,1101203,Ministro Andreazza,Homicídio doloso,2,Ministério da Justiça
+2018,1101203,Ministro Andreazza,Mortes por agressão (saúde),2,DATASUS/SIM
+2018,1101203,Ministro Andreazza,Tentativa de homicídio,3,Ministério da Justiça
+2018,1101302,Mirante da Serra,Homicídio doloso,1,Ministério da Justiça
+2018,1101302,Mirante da Serra,Mortes por agressão (saúde),1,DATASUS/SIM
+2018,1101302,Mirante da Serra,Tentativa de homicídio,3,Ministério da Justiça
+2018,1101401,Monte Negro,Homicídio doloso,1,Ministério da Justiça
+2018,1101401,Monte Negro,Mortes por agressão (saúde),6,DATASUS/SIM
+2018,1101401,Monte Negro,Tentativa de homicídio,4,Ministério da Justiça
+2018,1100148,Nova Brasilândia D'Oeste,Homicídio doloso,6,Ministério da Justiça
+2018,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),5,DATASUS/SIM
+2018,1100148,Nova Brasilândia D'Oeste,Tentativa de homicídio,11,Ministério da Justiça
+2018,1100338,Nova Mamoré,Homicídio doloso,11,Ministério da Justiça
+2018,1100338,Nova Mamoré,Mortes por agressão (saúde),13,DATASUS/SIM
+2018,1100338,Nova Mamoré,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2018,1100338,Nova Mamoré,Tentativa de homicídio,15,Ministério da Justiça
+2018,1101435,Nova União,Tentativa de homicídio,2,Ministério da Justiça
+2018,1100502,Novo Horizonte do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2018,1100502,Novo Horizonte do Oeste,Tentativa de homicídio,3,Ministério da Justiça
+2018,1100155,Ouro Preto do Oeste,Homicídio doloso,7,Ministério da Justiça
+2018,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),8,DATASUS/SIM
+2018,1100155,Ouro Preto do Oeste,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2018,1100155,Ouro Preto do Oeste,Tentativa de homicídio,10,Ministério da Justiça
+2018,1101450,Parecis,Mortes por agressão (saúde),2,DATASUS/SIM
+2018,1101450,Parecis,Tentativa de homicídio,1,Ministério da Justiça
+2018,1100189,Pimenta Bueno,Homicídio doloso,5,Ministério da Justiça
+2018,1100189,Pimenta Bueno,Mortes por agressão (saúde),6,DATASUS/SIM
+2018,1100189,Pimenta Bueno,Tentativa de homicídio,15,Ministério da Justiça
+2018,1100205,Porto Velho,Homicídio doloso,148,Ministério da Justiça
+2018,1100205,Porto Velho,Mortes por agressão (saúde),188,DATASUS/SIM
+2018,1100205,Porto Velho,Roubo seguido de morte (latrocínio),8,Ministério da Justiça
+2018,1100205,Porto Velho,Tentativa de homicídio,261,Ministério da Justiça
+2018,1100254,Presidente Médici,Homicídio doloso,4,Ministério da Justiça
+2018,1100254,Presidente Médici,Mortes por agressão (saúde),3,DATASUS/SIM
+2018,1100254,Presidente Médici,Tentativa de homicídio,9,Ministério da Justiça
+2018,1100262,Rio Crespo,Mortes por agressão (saúde),4,DATASUS/SIM
+2018,1100262,Rio Crespo,Tentativa de homicídio,6,Ministério da Justiça
+2018,1100288,Rolim de Moura,Homicídio doloso,6,Ministério da Justiça
+2018,1100288,Rolim de Moura,Mortes por agressão (saúde),6,DATASUS/SIM
+2018,1100288,Rolim de Moura,Tentativa de homicídio,25,Ministério da Justiça
+2018,1100296,Santa Luzia D'Oeste,Homicídio doloso,4,Ministério da Justiça
+2018,1100296,Santa Luzia D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2018,1101500,Seringueiras,Homicídio doloso,4,Ministério da Justiça
+2018,1101500,Seringueiras,Mortes por agressão (saúde),2,DATASUS/SIM
+2018,1101500,Seringueiras,Tentativa de homicídio,2,Ministério da Justiça
+2018,1101492,São Francisco do Guaporé,Homicídio doloso,4,Ministério da Justiça
+2018,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),4,DATASUS/SIM
+2018,1101492,São Francisco do Guaporé,Tentativa de homicídio,14,Ministério da Justiça
+2018,1100320,São Miguel do Guaporé,Homicídio doloso,4,Ministério da Justiça
+2018,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),4,DATASUS/SIM
+2018,1100320,São Miguel do Guaporé,Tentativa de homicídio,8,Ministério da Justiça
+2018,1101559,Teixeirópolis,Tentativa de homicídio,2,Ministério da Justiça
+2018,1101609,Theobroma,Mortes por agressão (saúde),2,DATASUS/SIM
+2018,1101708,Urupá,Homicídio doloso,2,Ministério da Justiça
+2018,1101708,Urupá,Tentativa de homicídio,1,Ministério da Justiça
+2018,1101757,Vale do Anari,Mortes por agressão (saúde),1,DATASUS/SIM
+2018,1101757,Vale do Anari,Tentativa de homicídio,1,Ministério da Justiça
+2018,1101807,Vale do Paraíso,Tentativa de homicídio,7,Ministério da Justiça
+2018,1100304,Vilhena,Homicídio doloso,44,Ministério da Justiça
+2018,1100304,Vilhena,Mortes por agressão (saúde),40,DATASUS/SIM
+2018,1100304,Vilhena,Tentativa de homicídio,62,Ministério da Justiça
+2019,1100015,Alta Floresta D'Oeste,Homicídio doloso,8,Ministério da Justiça
+2019,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),8,DATASUS/SIM
+2019,1100015,Alta Floresta D'Oeste,Tentativa de homicídio,7,Ministério da Justiça
+2019,1100379,Alto Alegre dos Parecis,Homicídio doloso,4,Ministério da Justiça
+2019,1100379,Alto Alegre dos Parecis,Mortes por agressão (saúde),4,DATASUS/SIM
+2019,1100379,Alto Alegre dos Parecis,Tentativa de homicídio,3,Ministério da Justiça
+2019,1100403,Alto Paraíso,Homicídio doloso,4,Ministério da Justiça
+2019,1100403,Alto Paraíso,Mortes por agressão (saúde),5,DATASUS/SIM
+2019,1100403,Alto Paraíso,Tentativa de homicídio,4,Ministério da Justiça
+2019,1100346,Alvorada D'Oeste,Homicídio doloso,4,Ministério da Justiça
+2019,1100346,Alvorada D'Oeste,Tentativa de homicídio,10,Ministério da Justiça
+2019,1100023,Ariquemes,Homicídio doloso,24,Ministério da Justiça
+2019,1100023,Ariquemes,Lesão corporal seguida de morte,1,Ministério da Justiça
+2019,1100023,Ariquemes,Mortes por agressão (saúde),36,DATASUS/SIM
+2019,1100023,Ariquemes,Tentativa de homicídio,48,Ministério da Justiça
+2019,1100452,Buritis,Feminicídio,1,Ministério da Justiça
+2019,1100452,Buritis,Homicídio doloso,16,Ministério da Justiça
+2019,1100452,Buritis,Lesão corporal seguida de morte,1,Ministério da Justiça
+2019,1100452,Buritis,Mortes por agressão (saúde),14,DATASUS/SIM
+2019,1100452,Buritis,Tentativa de homicídio,12,Ministério da Justiça
+2019,1100031,Cabixi,Homicídio doloso,2,Ministério da Justiça
+2019,1100031,Cabixi,Mortes por agressão (saúde),2,DATASUS/SIM
+2019,1100601,Cacaulândia,Homicídio doloso,2,Ministério da Justiça
+2019,1100601,Cacaulândia,Mortes por agressão (saúde),1,DATASUS/SIM
+2019,1100601,Cacaulândia,Tentativa de homicídio,2,Ministério da Justiça
+2019,1100049,Cacoal,Feminicídio,2,Ministério da Justiça
+2019,1100049,Cacoal,Homicídio doloso,8,Ministério da Justiça
+2019,1100049,Cacoal,Mortes por agressão (saúde),23,DATASUS/SIM
+2019,1100049,Cacoal,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2019,1100049,Cacoal,Tentativa de homicídio,29,Ministério da Justiça
+2019,1100700,Campo Novo de Rondônia,Homicídio doloso,3,Ministério da Justiça
+2019,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),2,DATASUS/SIM
+2019,1100700,Campo Novo de Rondônia,Tentativa de homicídio,5,Ministério da Justiça
+2019,1100809,Candeias do Jamari,Feminicídio,1,Ministério da Justiça
+2019,1100809,Candeias do Jamari,Homicídio doloso,7,Ministério da Justiça
+2019,1100809,Candeias do Jamari,Mortes por agressão (saúde),5,DATASUS/SIM
+2019,1100809,Candeias do Jamari,Tentativa de homicídio,19,Ministério da Justiça
+2019,1100908,Castanheiras,Homicídio doloso,1,Ministério da Justiça
+2019,1100056,Cerejeiras,Homicídio doloso,2,Ministério da Justiça
+2019,1100056,Cerejeiras,Mortes por agressão (saúde),2,DATASUS/SIM
+2019,1100056,Cerejeiras,Tentativa de homicídio,1,Ministério da Justiça
+2019,1100924,Chupinguaia,Homicídio doloso,3,Ministério da Justiça
+2019,1100924,Chupinguaia,Mortes por agressão (saúde),3,DATASUS/SIM
+2019,1100924,Chupinguaia,Tentativa de homicídio,8,Ministério da Justiça
+2019,,Cidade não informada,Tentativa de homicídio,1,Ministério da Justiça
+2019,1100064,Colorado do Oeste,Homicídio doloso,1,Ministério da Justiça
+2019,1100064,Colorado do Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2019,1100064,Colorado do Oeste,Tentativa de homicídio,4,Ministério da Justiça
+2019,1100072,Corumbiara,Homicídio doloso,1,Ministério da Justiça
+2019,1100072,Corumbiara,Mortes por agressão (saúde),1,DATASUS/SIM
+2019,1100080,Costa Marques,Homicídio doloso,2,Ministério da Justiça
+2019,1100080,Costa Marques,Mortes por agressão (saúde),1,DATASUS/SIM
+2019,1100080,Costa Marques,Tentativa de homicídio,15,Ministério da Justiça
+2019,1100940,Cujubim,Homicídio doloso,4,Ministério da Justiça
+2019,1100940,Cujubim,Mortes por agressão (saúde),4,DATASUS/SIM
+2019,1100940,Cujubim,Tentativa de homicídio,9,Ministério da Justiça
+2019,1100098,Espigão D'Oeste,Homicídio doloso,4,Ministério da Justiça
+2019,1100098,Espigão D'Oeste,Mortes por agressão (saúde),7,DATASUS/SIM
+2019,1100098,Espigão D'Oeste,Tentativa de homicídio,12,Ministério da Justiça
+2019,1101005,Governador Jorge Teixeira,Homicídio doloso,2,Ministério da Justiça
+2019,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),2,DATASUS/SIM
+2019,1101005,Governador Jorge Teixeira,Tentativa de homicídio,6,Ministério da Justiça
+2019,1100106,Guajará-Mirim,Homicídio doloso,9,Ministério da Justiça
+2019,1100106,Guajará-Mirim,Mortes por agressão (saúde),10,DATASUS/SIM
+2019,1100106,Guajará-Mirim,Tentativa de homicídio,20,Ministério da Justiça
+2019,1101104,Itapuã do Oeste,Homicídio doloso,1,Ministério da Justiça
+2019,1101104,Itapuã do Oeste,Lesão corporal seguida de morte,1,Ministério da Justiça
+2019,1101104,Itapuã do Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2019,1101104,Itapuã do Oeste,Tentativa de homicídio,6,Ministério da Justiça
+2019,1100114,Jaru,Homicídio doloso,3,Ministério da Justiça
+2019,1100114,Jaru,Mortes por agressão (saúde),7,DATASUS/SIM
+2019,1100114,Jaru,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2019,1100114,Jaru,Tentativa de homicídio,13,Ministério da Justiça
+2019,1100122,Ji-Paraná,Homicídio doloso,25,Ministério da Justiça
+2019,1100122,Ji-Paraná,Mortes por agressão (saúde),18,DATASUS/SIM
+2019,1100122,Ji-Paraná,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2019,1100122,Ji-Paraná,Tentativa de homicídio,20,Ministério da Justiça
+2019,1100130,Machadinho D'Oeste,Homicídio doloso,8,Ministério da Justiça
+2019,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),8,DATASUS/SIM
+2019,1100130,Machadinho D'Oeste,Tentativa de homicídio,12,Ministério da Justiça
+2019,1101203,Ministro Andreazza,Homicídio doloso,4,Ministério da Justiça
+2019,1101203,Ministro Andreazza,Mortes por agressão (saúde),4,DATASUS/SIM
+2019,1101203,Ministro Andreazza,Tentativa de homicídio,2,Ministério da Justiça
+2019,1101302,Mirante da Serra,Homicídio doloso,5,Ministério da Justiça
+2019,1101302,Mirante da Serra,Lesão corporal seguida de morte,1,Ministério da Justiça
+2019,1101302,Mirante da Serra,Mortes por agressão (saúde),5,DATASUS/SIM
+2019,1101302,Mirante da Serra,Tentativa de homicídio,6,Ministério da Justiça
+2019,1101401,Monte Negro,Homicídio doloso,3,Ministério da Justiça
+2019,1101401,Monte Negro,Mortes por agressão (saúde),8,DATASUS/SIM
+2019,1101401,Monte Negro,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2019,1101401,Monte Negro,Tentativa de homicídio,5,Ministério da Justiça
+2019,1100148,Nova Brasilândia D'Oeste,Homicídio doloso,9,Ministério da Justiça
+2019,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+2019,1100148,Nova Brasilândia D'Oeste,Tentativa de homicídio,15,Ministério da Justiça
+2019,1100338,Nova Mamoré,Homicídio doloso,10,Ministério da Justiça
+2019,1100338,Nova Mamoré,Mortes por agressão (saúde),12,DATASUS/SIM
+2019,1100338,Nova Mamoré,Tentativa de homicídio,7,Ministério da Justiça
+2019,1101435,Nova União,Homicídio doloso,4,Ministério da Justiça
+2019,1101435,Nova União,Tentativa de homicídio,2,Ministério da Justiça
+2019,1100155,Ouro Preto do Oeste,Homicídio doloso,1,Ministério da Justiça
+2019,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+2019,1100155,Ouro Preto do Oeste,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2019,1100155,Ouro Preto do Oeste,Tentativa de homicídio,10,Ministério da Justiça
+2019,1101450,Parecis,Homicídio doloso,1,Ministério da Justiça
+2019,1101450,Parecis,Tentativa de homicídio,5,Ministério da Justiça
+2019,1100189,Pimenta Bueno,Feminicídio,1,Ministério da Justiça
+2019,1100189,Pimenta Bueno,Homicídio doloso,10,Ministério da Justiça
+2019,1100189,Pimenta Bueno,Mortes por agressão (saúde),9,DATASUS/SIM
+2019,1100189,Pimenta Bueno,Tentativa de homicídio,15,Ministério da Justiça
+2019,1101468,Pimenteiras do Oeste,Tentativa de homicídio,2,Ministério da Justiça
+2019,1100205,Porto Velho,Feminicídio,1,Ministério da Justiça
+2019,1100205,Porto Velho,Homicídio doloso,105,Ministério da Justiça
+2019,1100205,Porto Velho,Mortes por agressão (saúde),160,DATASUS/SIM
+2019,1100205,Porto Velho,Roubo seguido de morte (latrocínio),7,Ministério da Justiça
+2019,1100205,Porto Velho,Tentativa de homicídio,255,Ministério da Justiça
+2019,1100254,Presidente Médici,Homicídio doloso,5,Ministério da Justiça
+2019,1100254,Presidente Médici,Mortes por agressão (saúde),1,DATASUS/SIM
+2019,1100254,Presidente Médici,Tentativa de homicídio,5,Ministério da Justiça
+2019,1100262,Rio Crespo,Homicídio doloso,1,Ministério da Justiça
+2019,1100262,Rio Crespo,Mortes por agressão (saúde),1,DATASUS/SIM
+2019,1100262,Rio Crespo,Tentativa de homicídio,2,Ministério da Justiça
+2019,1100288,Rolim de Moura,Homicídio doloso,10,Ministério da Justiça
+2019,1100288,Rolim de Moura,Mortes por agressão (saúde),16,DATASUS/SIM
+2019,1100288,Rolim de Moura,Tentativa de homicídio,26,Ministério da Justiça
+2019,1100296,Santa Luzia D'Oeste,Homicídio doloso,2,Ministério da Justiça
+2019,1100296,Santa Luzia D'Oeste,Tentativa de homicídio,3,Ministério da Justiça
+2019,1101500,Seringueiras,Homicídio doloso,1,Ministério da Justiça
+2019,1101500,Seringueiras,Mortes por agressão (saúde),1,DATASUS/SIM
+2019,1101500,Seringueiras,Tentativa de homicídio,5,Ministério da Justiça
+2019,1101484,São Felipe D'Oeste,Homicídio doloso,1,Ministério da Justiça
+2019,1101484,São Felipe D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2019,1101492,São Francisco do Guaporé,Homicídio doloso,4,Ministério da Justiça
+2019,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),3,DATASUS/SIM
+2019,1101492,São Francisco do Guaporé,Tentativa de homicídio,8,Ministério da Justiça
+2019,1100320,São Miguel do Guaporé,Homicídio doloso,7,Ministério da Justiça
+2019,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),4,DATASUS/SIM
+2019,1100320,São Miguel do Guaporé,Tentativa de homicídio,4,Ministério da Justiça
+2019,1101559,Teixeirópolis,Homicídio doloso,1,Ministério da Justiça
+2019,1101708,Urupá,Mortes por agressão (saúde),1,DATASUS/SIM
+2019,1101708,Urupá,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2019,1101708,Urupá,Tentativa de homicídio,4,Ministério da Justiça
+2019,1101757,Vale do Anari,Homicídio doloso,1,Ministério da Justiça
+2019,1101757,Vale do Anari,Mortes por agressão (saúde),1,DATASUS/SIM
+2019,1101757,Vale do Anari,Tentativa de homicídio,6,Ministério da Justiça
+2019,1101807,Vale do Paraíso,Homicídio doloso,1,Ministério da Justiça
+2019,1101807,Vale do Paraíso,Mortes por agressão (saúde),1,DATASUS/SIM
+2019,1101807,Vale do Paraíso,Tentativa de homicídio,8,Ministério da Justiça
+2019,1100304,Vilhena,Feminicídio,1,Ministério da Justiça
+2019,1100304,Vilhena,Homicídio doloso,27,Ministério da Justiça
+2019,1100304,Vilhena,Mortes por agressão (saúde),32,DATASUS/SIM
+2019,1100304,Vilhena,Tentativa de homicídio,76,Ministério da Justiça
+2020,1100015,Alta Floresta D'Oeste,Homicídio doloso,3,Ministério da Justiça
+2020,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
+2020,1100015,Alta Floresta D'Oeste,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2020,1100015,Alta Floresta D'Oeste,Tentativa de homicídio,6,Ministério da Justiça
+2020,1100379,Alto Alegre dos Parecis,Feminicídio,1,Ministério da Justiça
+2020,1100379,Alto Alegre dos Parecis,Homicídio doloso,1,Ministério da Justiça
+2020,1100379,Alto Alegre dos Parecis,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1100403,Alto Paraíso,Homicídio doloso,3,Ministério da Justiça
+2020,1100403,Alto Paraíso,Mortes por agressão (saúde),3,DATASUS/SIM
+2020,1100403,Alto Paraíso,Tentativa de homicídio,5,Ministério da Justiça
+2020,1100346,Alvorada D'Oeste,Homicídio doloso,3,Ministério da Justiça
+2020,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2020,1100346,Alvorada D'Oeste,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2020,1100346,Alvorada D'Oeste,Tentativa de homicídio,7,Ministério da Justiça
+2020,1100023,Ariquemes,Feminicídio,2,Ministério da Justiça
+2020,1100023,Ariquemes,Homicídio doloso,13,Ministério da Justiça
+2020,1100023,Ariquemes,Morte por intervenção policial,2,SESDEC-RO
+2020,1100023,Ariquemes,Mortes por agressão (saúde),27,DATASUS/SIM
+2020,1100023,Ariquemes,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2020,1100023,Ariquemes,Tentativa de homicídio,47,Ministério da Justiça
+2020,1100452,Buritis,Feminicídio,1,Ministério da Justiça
+2020,1100452,Buritis,Homicídio doloso,8,Ministério da Justiça
+2020,1100452,Buritis,Mortes por agressão (saúde),6,DATASUS/SIM
+2020,1100452,Buritis,Tentativa de homicídio,13,Ministério da Justiça
+2020,1100031,Cabixi,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1100031,Cabixi,Tentativa de homicídio,6,Ministério da Justiça
+2020,1100601,Cacaulândia,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1100601,Cacaulândia,Tentativa de homicídio,2,Ministério da Justiça
+2020,1100049,Cacoal,Homicídio doloso,5,Ministério da Justiça
+2020,1100049,Cacoal,Mortes por agressão (saúde),16,DATASUS/SIM
+2020,1100049,Cacoal,Tentativa de homicídio,24,Ministério da Justiça
+2020,1100700,Campo Novo de Rondônia,Homicídio doloso,2,Ministério da Justiça
+2020,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),2,DATASUS/SIM
+2020,1100700,Campo Novo de Rondônia,Tentativa de homicídio,2,Ministério da Justiça
+2020,1100809,Candeias do Jamari,Homicídio doloso,8,Ministério da Justiça
+2020,1100809,Candeias do Jamari,Mortes por agressão (saúde),8,DATASUS/SIM
+2020,1100809,Candeias do Jamari,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2020,1100809,Candeias do Jamari,Tentativa de homicídio,25,Ministério da Justiça
+2020,1100908,Castanheiras,Homicídio doloso,1,Ministério da Justiça
+2020,1100908,Castanheiras,Tentativa de homicídio,2,Ministério da Justiça
+2020,1100056,Cerejeiras,Feminicídio,2,Ministério da Justiça
+2020,1100056,Cerejeiras,Homicídio doloso,3,Ministério da Justiça
+2020,1100056,Cerejeiras,Mortes por agressão (saúde),5,DATASUS/SIM
+2020,1100056,Cerejeiras,Tentativa de homicídio,9,Ministério da Justiça
+2020,1100924,Chupinguaia,Homicídio doloso,3,Ministério da Justiça
+2020,1100924,Chupinguaia,Mortes por agressão (saúde),3,DATASUS/SIM
+2020,1100924,Chupinguaia,Tentativa de homicídio,6,Ministério da Justiça
+2020,1100064,Colorado do Oeste,Homicídio doloso,1,Ministério da Justiça
+2020,1100064,Colorado do Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
+2020,1100064,Colorado do Oeste,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2020,1100064,Colorado do Oeste,Tentativa de homicídio,5,Ministério da Justiça
+2020,1100072,Corumbiara,Homicídio doloso,1,Ministério da Justiça
+2020,1100072,Corumbiara,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1100072,Corumbiara,Tentativa de homicídio,7,Ministério da Justiça
+2020,1100080,Costa Marques,Homicídio doloso,3,Ministério da Justiça
+2020,1100080,Costa Marques,Mortes por agressão (saúde),3,DATASUS/SIM
+2020,1100080,Costa Marques,Tentativa de homicídio,17,Ministério da Justiça
+2020,1100940,Cujubim,Homicídio doloso,13,Ministério da Justiça
+2020,1100940,Cujubim,Mortes por agressão (saúde),13,DATASUS/SIM
+2020,1100940,Cujubim,Tentativa de homicídio,12,Ministério da Justiça
+2020,1100098,Espigão D'Oeste,Homicídio doloso,6,Ministério da Justiça
+2020,1100098,Espigão D'Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+2020,1100098,Espigão D'Oeste,Tentativa de homicídio,4,Ministério da Justiça
+2020,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1101005,Governador Jorge Teixeira,Tentativa de homicídio,2,Ministério da Justiça
+2020,1100106,Guajará-Mirim,Homicídio doloso,1,Ministério da Justiça
+2020,1100106,Guajará-Mirim,Mortes por agressão (saúde),2,DATASUS/SIM
+2020,1100106,Guajará-Mirim,Tentativa de homicídio,22,Ministério da Justiça
+2020,1101104,Itapuã do Oeste,Tentativa de homicídio,6,Ministério da Justiça
+2020,1100114,Jaru,Homicídio doloso,10,Ministério da Justiça
+2020,1100114,Jaru,Mortes por agressão (saúde),11,DATASUS/SIM
+2020,1100114,Jaru,Tentativa de homicídio,18,Ministério da Justiça
+2020,1100122,Ji-Paraná,Feminicídio,1,Ministério da Justiça
+2020,1100122,Ji-Paraná,Homicídio doloso,46,Ministério da Justiça
+2020,1100122,Ji-Paraná,Mortes por agressão (saúde),25,DATASUS/SIM
+2020,1100122,Ji-Paraná,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2020,1100122,Ji-Paraná,Tentativa de homicídio,36,Ministério da Justiça
+2020,1100130,Machadinho D'Oeste,Homicídio doloso,5,Ministério da Justiça
+2020,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+2020,1100130,Machadinho D'Oeste,Tentativa de homicídio,23,Ministério da Justiça
+2020,1101203,Ministro Andreazza,Homicídio doloso,1,Ministério da Justiça
+2020,1101203,Ministro Andreazza,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1101203,Ministro Andreazza,Tentativa de homicídio,1,Ministério da Justiça
+2020,1101302,Mirante da Serra,Homicídio doloso,3,Ministério da Justiça
+2020,1101302,Mirante da Serra,Mortes por agressão (saúde),3,DATASUS/SIM
+2020,1101302,Mirante da Serra,Tentativa de homicídio,2,Ministério da Justiça
+2020,1101401,Monte Negro,Homicídio doloso,10,Ministério da Justiça
+2020,1101401,Monte Negro,Mortes por agressão (saúde),9,DATASUS/SIM
+2020,1101401,Monte Negro,Tentativa de homicídio,13,Ministério da Justiça
+2020,1100148,Nova Brasilândia D'Oeste,Homicídio doloso,1,Ministério da Justiça
+2020,1100148,Nova Brasilândia D'Oeste,Tentativa de homicídio,2,Ministério da Justiça
+2020,1100338,Nova Mamoré,Homicídio doloso,8,Ministério da Justiça
+2020,1100338,Nova Mamoré,Mortes por agressão (saúde),5,DATASUS/SIM
+2020,1100338,Nova Mamoré,Tentativa de homicídio,8,Ministério da Justiça
+2020,1101435,Nova União,Homicídio doloso,3,Ministério da Justiça
+2020,1101435,Nova União,Mortes por agressão (saúde),3,DATASUS/SIM
+2020,1101435,Nova União,Tentativa de homicídio,1,Ministério da Justiça
+2020,1100502,Novo Horizonte do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1100502,Novo Horizonte do Oeste,Tentativa de homicídio,3,Ministério da Justiça
+2020,1100155,Ouro Preto do Oeste,Homicídio doloso,5,Ministério da Justiça
+2020,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),9,DATASUS/SIM
+2020,1100155,Ouro Preto do Oeste,Tentativa de homicídio,21,Ministério da Justiça
+2020,1101450,Parecis,Homicídio doloso,1,Ministério da Justiça
+2020,1101450,Parecis,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1101450,Parecis,Tentativa de homicídio,1,Ministério da Justiça
+2020,1100189,Pimenta Bueno,Homicídio doloso,9,Ministério da Justiça
+2020,1100189,Pimenta Bueno,Mortes por agressão (saúde),10,DATASUS/SIM
+2020,1100189,Pimenta Bueno,Tentativa de homicídio,14,Ministério da Justiça
+2020,1101468,Pimenteiras do Oeste,Tentativa de homicídio,1,Ministério da Justiça
+2020,1100205,Porto Velho,Feminicídio,5,Ministério da Justiça
+2020,1100205,Porto Velho,Homicídio doloso,123,Ministério da Justiça
+2020,1100205,Porto Velho,Morte por intervenção policial,2,SESDEC-RO
+2020,1100205,Porto Velho,Mortes por agressão (saúde),171,DATASUS/SIM
+2020,1100205,Porto Velho,Roubo seguido de morte (latrocínio),7,Ministério da Justiça
+2020,1100205,Porto Velho,Tentativa de homicídio,265,Ministério da Justiça
+2020,1100254,Presidente Médici,Homicídio doloso,2,Ministério da Justiça
+2020,1100254,Presidente Médici,Mortes por agressão (saúde),3,DATASUS/SIM
+2020,1100254,Presidente Médici,Tentativa de homicídio,7,Ministério da Justiça
+2020,1101476,Primavera de Rondônia,Homicídio doloso,1,Ministério da Justiça
+2020,1100262,Rio Crespo,Homicídio doloso,2,Ministério da Justiça
+2020,1100262,Rio Crespo,Mortes por agressão (saúde),2,DATASUS/SIM
+2020,1100262,Rio Crespo,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2020,1100262,Rio Crespo,Tentativa de homicídio,3,Ministério da Justiça
+2020,1100288,Rolim de Moura,Homicídio doloso,12,Ministério da Justiça
+2020,1100288,Rolim de Moura,Mortes por agressão (saúde),19,DATASUS/SIM
+2020,1100288,Rolim de Moura,Tentativa de homicídio,26,Ministério da Justiça
+2020,1100296,Santa Luzia D'Oeste,Feminicídio,1,Ministério da Justiça
+2020,1100296,Santa Luzia D'Oeste,Homicídio doloso,1,Ministério da Justiça
+2020,1100296,Santa Luzia D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1100296,Santa Luzia D'Oeste,Tentativa de homicídio,2,Ministério da Justiça
+2020,1101500,Seringueiras,Homicídio doloso,4,Ministério da Justiça
+2020,1101500,Seringueiras,Mortes por agressão (saúde),3,DATASUS/SIM
+2020,1101500,Seringueiras,Tentativa de homicídio,4,Ministério da Justiça
+2020,1101484,São Felipe D'Oeste,Homicídio doloso,1,Ministério da Justiça
+2020,1101484,São Felipe D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1101484,São Felipe D'Oeste,Tentativa de homicídio,1,Ministério da Justiça
+2020,1101492,São Francisco do Guaporé,Homicídio doloso,1,Ministério da Justiça
+2020,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),2,DATASUS/SIM
+2020,1101492,São Francisco do Guaporé,Tentativa de homicídio,8,Ministério da Justiça
+2020,1100320,São Miguel do Guaporé,Homicídio doloso,3,Ministério da Justiça
+2020,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),3,DATASUS/SIM
+2020,1100320,São Miguel do Guaporé,Tentativa de homicídio,5,Ministério da Justiça
+2020,1101559,Teixeirópolis,Homicídio doloso,2,Ministério da Justiça
+2020,1101559,Teixeirópolis,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1101609,Theobroma,Feminicídio,1,Ministério da Justiça
+2020,1101609,Theobroma,Homicídio doloso,3,Ministério da Justiça
+2020,1101609,Theobroma,Mortes por agressão (saúde),3,DATASUS/SIM
+2020,1101609,Theobroma,Tentativa de homicídio,2,Ministério da Justiça
+2020,1101708,Urupá,Homicídio doloso,2,Ministério da Justiça
+2020,1101708,Urupá,Mortes por agressão (saúde),2,DATASUS/SIM
+2020,1101708,Urupá,Tentativa de homicídio,4,Ministério da Justiça
+2020,1101757,Vale do Anari,Homicídio doloso,3,Ministério da Justiça
+2020,1101757,Vale do Anari,Mortes por agressão (saúde),3,DATASUS/SIM
+2020,1101757,Vale do Anari,Tentativa de homicídio,2,Ministério da Justiça
+2020,1101807,Vale do Paraíso,Homicídio doloso,2,Ministério da Justiça
+2020,1101807,Vale do Paraíso,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1100304,Vilhena,Homicídio doloso,33,Ministério da Justiça
+2020,1100304,Vilhena,Lesão corporal seguida de morte,1,Ministério da Justiça
+2020,1100304,Vilhena,Mortes por agressão (saúde),41,DATASUS/SIM
+2020,1100304,Vilhena,Tentativa de homicídio,81,Ministério da Justiça
+2021,1100015,Alta Floresta D'Oeste,Homicídio doloso,2,Ministério da Justiça
+2021,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2021,1100015,Alta Floresta D'Oeste,Tentativa de homicídio,5,Ministério da Justiça
+2021,1100379,Alto Alegre dos Parecis,Homicídio doloso,1,Ministério da Justiça
+2021,1100379,Alto Alegre dos Parecis,Mortes por agressão (saúde),2,DATASUS/SIM
+2021,1100403,Alto Paraíso,Homicídio doloso,5,Ministério da Justiça
+2021,1100403,Alto Paraíso,Mortes por agressão (saúde),4,DATASUS/SIM
+2021,1100403,Alto Paraíso,Tentativa de homicídio,4,Ministério da Justiça
+2021,1100346,Alvorada D'Oeste,Homicídio doloso,1,Ministério da Justiça
+2021,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2021,1100346,Alvorada D'Oeste,Tentativa de homicídio,8,Ministério da Justiça
+2021,1100023,Ariquemes,Feminicídio,1,Ministério da Justiça
+2021,1100023,Ariquemes,Homicídio doloso,19,Ministério da Justiça
+2021,1100023,Ariquemes,Morte por intervenção policial,5,SESDEC-RO
+2021,1100023,Ariquemes,Mortes por agressão (saúde),22,DATASUS/SIM
+2021,1100023,Ariquemes,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2021,1100023,Ariquemes,Tentativa de homicídio,35,Ministério da Justiça
+2021,1100452,Buritis,Homicídio doloso,15,Ministério da Justiça
+2021,1100452,Buritis,Mortes por agressão (saúde),15,DATASUS/SIM
+2021,1100452,Buritis,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2021,1100452,Buritis,Tentativa de homicídio,25,Ministério da Justiça
+2021,1100031,Cabixi,Homicídio doloso,1,Ministério da Justiça
+2021,1100031,Cabixi,Mortes por agressão (saúde),1,DATASUS/SIM
+2021,1100031,Cabixi,Tentativa de homicídio,5,Ministério da Justiça
+2021,1100049,Cacoal,Homicídio doloso,18,Ministério da Justiça
+2021,1100049,Cacoal,Mortes por agressão (saúde),34,DATASUS/SIM
+2021,1100049,Cacoal,Tentativa de homicídio,27,Ministério da Justiça
+2021,1100700,Campo Novo de Rondônia,Homicídio doloso,1,Ministério da Justiça
+2021,1100700,Campo Novo de Rondônia,Tentativa de homicídio,5,Ministério da Justiça
+2021,1100809,Candeias do Jamari,Homicídio doloso,11,Ministério da Justiça
+2021,1100809,Candeias do Jamari,Mortes por agressão (saúde),11,DATASUS/SIM
+2021,1100809,Candeias do Jamari,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2021,1100809,Candeias do Jamari,Tentativa de homicídio,12,Ministério da Justiça
+2021,1100908,Castanheiras,Feminicídio,1,Ministério da Justiça
+2021,1100056,Cerejeiras,Homicídio doloso,6,Ministério da Justiça
+2021,1100056,Cerejeiras,Mortes por agressão (saúde),6,DATASUS/SIM
+2021,1100056,Cerejeiras,Tentativa de homicídio,7,Ministério da Justiça
+2021,1100924,Chupinguaia,Homicídio doloso,5,Ministério da Justiça
+2021,1100924,Chupinguaia,Mortes por agressão (saúde),7,DATASUS/SIM
+2021,1100924,Chupinguaia,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2021,1100924,Chupinguaia,Tentativa de homicídio,6,Ministério da Justiça
+2021,,Cidade não informada,Tentativa de homicídio,2,Ministério da Justiça
+2021,1100064,Colorado do Oeste,Feminicídio,1,Ministério da Justiça
+2021,1100064,Colorado do Oeste,Homicídio doloso,3,Ministério da Justiça
+2021,1100064,Colorado do Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
+2021,1100064,Colorado do Oeste,Tentativa de homicídio,5,Ministério da Justiça
+2021,1100072,Corumbiara,Mortes por agressão (saúde),1,DATASUS/SIM
+2021,1100072,Corumbiara,Tentativa de homicídio,11,Ministério da Justiça
+2021,1100080,Costa Marques,Homicídio doloso,1,Ministério da Justiça
+2021,1100080,Costa Marques,Tentativa de homicídio,9,Ministério da Justiça
+2021,1100940,Cujubim,Feminicídio,1,Ministério da Justiça
+2021,1100940,Cujubim,Homicídio doloso,9,Ministério da Justiça
+2021,1100940,Cujubim,Mortes por agressão (saúde),10,DATASUS/SIM
+2021,1100940,Cujubim,Tentativa de homicídio,7,Ministério da Justiça
+2021,1100098,Espigão D'Oeste,Homicídio doloso,12,Ministério da Justiça
+2021,1100098,Espigão D'Oeste,Mortes por agressão (saúde),11,DATASUS/SIM
+2021,1100098,Espigão D'Oeste,Tentativa de homicídio,10,Ministério da Justiça
+2021,1101005,Governador Jorge Teixeira,Homicídio doloso,1,Ministério da Justiça
+2021,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),2,DATASUS/SIM
+2021,1101005,Governador Jorge Teixeira,Tentativa de homicídio,7,Ministério da Justiça
+2021,1100106,Guajará-Mirim,Homicídio doloso,4,Ministério da Justiça
+2021,1100106,Guajará-Mirim,Mortes por agressão (saúde),6,DATASUS/SIM
+2021,1100106,Guajará-Mirim,Roubo seguido de morte (latrocínio),3,Ministério da Justiça
+2021,1100106,Guajará-Mirim,Tentativa de homicídio,20,Ministério da Justiça
+2021,1101104,Itapuã do Oeste,Homicídio doloso,1,Ministério da Justiça
+2021,1101104,Itapuã do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2021,1101104,Itapuã do Oeste,Tentativa de homicídio,2,Ministério da Justiça
+2021,1100114,Jaru,Homicídio doloso,1,Ministério da Justiça
+2021,1100114,Jaru,Mortes por agressão (saúde),2,DATASUS/SIM
+2021,1100114,Jaru,Tentativa de homicídio,14,Ministério da Justiça
+2021,1100122,Ji-Paraná,Feminicídio,1,Ministério da Justiça
+2021,1100122,Ji-Paraná,Homicídio doloso,36,Ministério da Justiça
+2021,1100122,Ji-Paraná,Lesão corporal seguida de morte,1,Ministério da Justiça
+2021,1100122,Ji-Paraná,Mortes por agressão (saúde),44,DATASUS/SIM
+2021,1100122,Ji-Paraná,Tentativa de homicídio,29,Ministério da Justiça
+2021,1100130,Machadinho D'Oeste,Homicídio doloso,5,Ministério da Justiça
+2021,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),7,DATASUS/SIM
+2021,1100130,Machadinho D'Oeste,Tentativa de homicídio,17,Ministério da Justiça
+2021,1101203,Ministro Andreazza,Tentativa de homicídio,1,Ministério da Justiça
+2021,1101302,Mirante da Serra,Homicídio doloso,4,Ministério da Justiça
+2021,1101302,Mirante da Serra,Mortes por agressão (saúde),4,DATASUS/SIM
+2021,1101302,Mirante da Serra,Tentativa de homicídio,1,Ministério da Justiça
+2021,1101401,Monte Negro,Homicídio doloso,2,Ministério da Justiça
+2021,1101401,Monte Negro,Mortes por agressão (saúde),3,DATASUS/SIM
+2021,1101401,Monte Negro,Tentativa de homicídio,9,Ministério da Justiça
+2021,1100148,Nova Brasilândia D'Oeste,Homicídio doloso,7,Ministério da Justiça
+2021,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),5,DATASUS/SIM
+2021,1100148,Nova Brasilândia D'Oeste,Tentativa de homicídio,7,Ministério da Justiça
+2021,1100338,Nova Mamoré,Homicídio doloso,4,Ministério da Justiça
+2021,1100338,Nova Mamoré,Mortes por agressão (saúde),8,DATASUS/SIM
+2021,1100338,Nova Mamoré,Tentativa de homicídio,8,Ministério da Justiça
+2021,1100502,Novo Horizonte do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2021,1100502,Novo Horizonte do Oeste,Tentativa de homicídio,2,Ministério da Justiça
+2021,1100155,Ouro Preto do Oeste,Feminicídio,3,Ministério da Justiça
+2021,1100155,Ouro Preto do Oeste,Homicídio doloso,3,Ministério da Justiça
+2021,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),5,DATASUS/SIM
+2021,1100155,Ouro Preto do Oeste,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2021,1100155,Ouro Preto do Oeste,Tentativa de homicídio,5,Ministério da Justiça
+2021,1101450,Parecis,Tentativa de homicídio,1,Ministério da Justiça
+2021,1100189,Pimenta Bueno,Feminicídio,1,Ministério da Justiça
+2021,1100189,Pimenta Bueno,Homicídio doloso,4,Ministério da Justiça
+2021,1100189,Pimenta Bueno,Mortes por agressão (saúde),5,DATASUS/SIM
+2021,1100189,Pimenta Bueno,Tentativa de homicídio,14,Ministério da Justiça
+2021,1101468,Pimenteiras do Oeste,Homicídio doloso,1,Ministério da Justiça
+2021,1101468,Pimenteiras do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2021,1101468,Pimenteiras do Oeste,Tentativa de homicídio,1,Ministério da Justiça
+2021,1100205,Porto Velho,Feminicídio,4,Ministério da Justiça
+2021,1100205,Porto Velho,Homicídio doloso,165,Ministério da Justiça
+2021,1100205,Porto Velho,Lesão corporal seguida de morte,2,Ministério da Justiça
+2021,1100205,Porto Velho,Morte por intervenção policial,3,SESDEC-RO
+2021,1100205,Porto Velho,Mortes por agressão (saúde),197,DATASUS/SIM
+2021,1100205,Porto Velho,Roubo seguido de morte (latrocínio),3,Ministério da Justiça
+2021,1100205,Porto Velho,Tentativa de homicídio,285,Ministério da Justiça
+2021,1100254,Presidente Médici,Homicídio doloso,5,Ministério da Justiça
+2021,1100254,Presidente Médici,Mortes por agressão (saúde),1,DATASUS/SIM
+2021,1100254,Presidente Médici,Tentativa de homicídio,3,Ministério da Justiça
+2021,1100288,Rolim de Moura,Feminicídio,1,Ministério da Justiça
+2021,1100288,Rolim de Moura,Homicídio doloso,10,Ministério da Justiça
+2021,1100288,Rolim de Moura,Mortes por agressão (saúde),17,DATASUS/SIM
+2021,1100288,Rolim de Moura,Tentativa de homicídio,13,Ministério da Justiça
+2021,1100296,Santa Luzia D'Oeste,Homicídio doloso,3,Ministério da Justiça
+2021,1100296,Santa Luzia D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2021,1100296,Santa Luzia D'Oeste,Tentativa de homicídio,1,Ministério da Justiça
+2021,1101500,Seringueiras,Homicídio doloso,4,Ministério da Justiça
+2021,1101500,Seringueiras,Mortes por agressão (saúde),3,DATASUS/SIM
+2021,1101500,Seringueiras,Tentativa de homicídio,7,Ministério da Justiça
+2021,1101484,São Felipe D'Oeste,Homicídio doloso,3,Ministério da Justiça
+2021,1101484,São Felipe D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2021,1101492,São Francisco do Guaporé,Feminicídio,1,Ministério da Justiça
+2021,1101492,São Francisco do Guaporé,Homicídio doloso,3,Ministério da Justiça
+2021,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),3,DATASUS/SIM
+2021,1101492,São Francisco do Guaporé,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2021,1101492,São Francisco do Guaporé,Tentativa de homicídio,2,Ministério da Justiça
+2021,1100320,São Miguel do Guaporé,Homicídio doloso,3,Ministério da Justiça
+2021,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),3,DATASUS/SIM
+2021,1100320,São Miguel do Guaporé,Tentativa de homicídio,7,Ministério da Justiça
+2021,1101559,Teixeirópolis,Homicídio doloso,2,Ministério da Justiça
+2021,1101559,Teixeirópolis,Mortes por agressão (saúde),1,DATASUS/SIM
+2021,1101559,Teixeirópolis,Tentativa de homicídio,2,Ministério da Justiça
+2021,1101609,Theobroma,Homicídio doloso,1,Ministério da Justiça
+2021,1101609,Theobroma,Mortes por agressão (saúde),1,DATASUS/SIM
+2021,1101609,Theobroma,Tentativa de homicídio,1,Ministério da Justiça
+2021,1101708,Urupá,Feminicídio,1,Ministério da Justiça
+2021,1101708,Urupá,Homicídio doloso,7,Ministério da Justiça
+2021,1101708,Urupá,Mortes por agressão (saúde),7,DATASUS/SIM
+2021,1101708,Urupá,Tentativa de homicídio,5,Ministério da Justiça
+2021,1101757,Vale do Anari,Homicídio doloso,3,Ministério da Justiça
+2021,1101757,Vale do Anari,Mortes por agressão (saúde),3,DATASUS/SIM
+2021,1101757,Vale do Anari,Tentativa de homicídio,1,Ministério da Justiça
+2021,1101807,Vale do Paraíso,Homicídio doloso,1,Ministério da Justiça
+2021,1101807,Vale do Paraíso,Mortes por agressão (saúde),1,DATASUS/SIM
+2021,1101807,Vale do Paraíso,Tentativa de homicídio,1,Ministério da Justiça
+2021,1100304,Vilhena,Feminicídio,1,Ministério da Justiça
+2021,1100304,Vilhena,Homicídio doloso,28,Ministério da Justiça
+2021,1100304,Vilhena,Mortes por agressão (saúde),46,DATASUS/SIM
+2021,1100304,Vilhena,Roubo seguido de morte (latrocínio),6,Ministério da Justiça
+2021,1100304,Vilhena,Tentativa de homicídio,63,Ministério da Justiça
+2022,1100015,Alta Floresta D'Oeste,Feminicídio,2,Ministério da Justiça
+2022,1100015,Alta Floresta D'Oeste,Homicídio doloso,2,Ministério da Justiça
+2022,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2022,1100015,Alta Floresta D'Oeste,Tentativa de homicídio,4,Ministério da Justiça
+2022,1100379,Alto Alegre dos Parecis,Feminicídio,1,Ministério da Justiça
+2022,1100379,Alto Alegre dos Parecis,Homicídio doloso,1,Ministério da Justiça
+2022,1100379,Alto Alegre dos Parecis,Mortes por agressão (saúde),2,DATASUS/SIM
+2022,1100403,Alto Paraíso,Homicídio doloso,8,Ministério da Justiça
+2022,1100403,Alto Paraíso,Mortes por agressão (saúde),8,DATASUS/SIM
+2022,1100403,Alto Paraíso,Tentativa de homicídio,7,Ministério da Justiça
+2022,1100346,Alvorada D'Oeste,Feminicídio,5,Ministério da Justiça
+2022,1100346,Alvorada D'Oeste,Homicídio doloso,3,Ministério da Justiça
+2022,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2022,1100346,Alvorada D'Oeste,Tentativa de homicídio,6,Ministério da Justiça
+2022,1100023,Ariquemes,Homicídio doloso,11,Ministério da Justiça
+2022,1100023,Ariquemes,Morte por intervenção policial,1,SESDEC-RO
+2022,1100023,Ariquemes,Mortes por agressão (saúde),26,DATASUS/SIM
+2022,1100023,Ariquemes,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2022,1100023,Ariquemes,Tentativa de homicídio,22,Ministério da Justiça
+2022,1100452,Buritis,Homicídio doloso,7,Ministério da Justiça
+2022,1100452,Buritis,Mortes por agressão (saúde),11,DATASUS/SIM
+2022,1100452,Buritis,Tentativa de homicídio,10,Ministério da Justiça
+2022,1100031,Cabixi,Homicídio doloso,2,Ministério da Justiça
+2022,1100031,Cabixi,Mortes por agressão (saúde),2,DATASUS/SIM
+2022,1100601,Cacaulândia,Tentativa de homicídio,3,Ministério da Justiça
+2022,1100049,Cacoal,Feminicídio,1,Ministério da Justiça
+2022,1100049,Cacoal,Homicídio doloso,7,Ministério da Justiça
+2022,1100049,Cacoal,Mortes por agressão (saúde),13,DATASUS/SIM
+2022,1100049,Cacoal,Tentativa de homicídio,21,Ministério da Justiça
+2022,1100700,Campo Novo de Rondônia,Homicídio doloso,1,Ministério da Justiça
+2022,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),1,DATASUS/SIM
+2022,1100700,Campo Novo de Rondônia,Tentativa de homicídio,1,Ministério da Justiça
+2022,1100809,Candeias do Jamari,Homicídio doloso,11,Ministério da Justiça
+2022,1100809,Candeias do Jamari,Lesão corporal seguida de morte,1,Ministério da Justiça
+2022,1100809,Candeias do Jamari,Morte por intervenção policial,1,SESDEC-RO
+2022,1100809,Candeias do Jamari,Mortes por agressão (saúde),12,DATASUS/SIM
+2022,1100809,Candeias do Jamari,Tentativa de homicídio,19,Ministério da Justiça
+2022,1100056,Cerejeiras,Homicídio doloso,3,Ministério da Justiça
+2022,1100056,Cerejeiras,Mortes por agressão (saúde),4,DATASUS/SIM
+2022,1100056,Cerejeiras,Tentativa de homicídio,6,Ministério da Justiça
+2022,1100924,Chupinguaia,Homicídio doloso,3,Ministério da Justiça
+2022,1100924,Chupinguaia,Mortes por agressão (saúde),4,DATASUS/SIM
+2022,1100924,Chupinguaia,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2022,1100924,Chupinguaia,Tentativa de homicídio,8,Ministério da Justiça
+2022,,Cidade não informada,Tentativa de homicídio,3,Ministério da Justiça
+2022,1100064,Colorado do Oeste,Homicídio doloso,3,Ministério da Justiça
+2022,1100064,Colorado do Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2022,1100064,Colorado do Oeste,Tentativa de homicídio,3,Ministério da Justiça
+2022,1100072,Corumbiara,Tentativa de homicídio,3,Ministério da Justiça
+2022,1100080,Costa Marques,Homicídio doloso,4,Ministério da Justiça
+2022,1100080,Costa Marques,Mortes por agressão (saúde),3,DATASUS/SIM
+2022,1100080,Costa Marques,Tentativa de homicídio,9,Ministério da Justiça
+2022,1100940,Cujubim,Homicídio doloso,6,Ministério da Justiça
+2022,1100940,Cujubim,Mortes por agressão (saúde),7,DATASUS/SIM
+2022,1100940,Cujubim,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2022,1100940,Cujubim,Tentativa de homicídio,7,Ministério da Justiça
+2022,1100098,Espigão D'Oeste,Feminicídio,1,Ministério da Justiça
+2022,1100098,Espigão D'Oeste,Homicídio doloso,7,Ministério da Justiça
+2022,1100098,Espigão D'Oeste,Mortes por agressão (saúde),7,DATASUS/SIM
+2022,1100098,Espigão D'Oeste,Tentativa de homicídio,7,Ministério da Justiça
+2022,1101005,Governador Jorge Teixeira,Feminicídio,1,Ministério da Justiça
+2022,1101005,Governador Jorge Teixeira,Homicídio doloso,2,Ministério da Justiça
+2022,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),3,DATASUS/SIM
+2022,1101005,Governador Jorge Teixeira,Tentativa de homicídio,2,Ministério da Justiça
+2022,1100106,Guajará-Mirim,Homicídio doloso,5,Ministério da Justiça
+2022,1100106,Guajará-Mirim,Lesão corporal seguida de morte,1,Ministério da Justiça
+2022,1100106,Guajará-Mirim,Mortes por agressão (saúde),6,DATASUS/SIM
+2022,1100106,Guajará-Mirim,Tentativa de homicídio,16,Ministério da Justiça
+2022,1101104,Itapuã do Oeste,Homicídio doloso,5,Ministério da Justiça
+2022,1101104,Itapuã do Oeste,Mortes por agressão (saúde),5,DATASUS/SIM
+2022,1101104,Itapuã do Oeste,Tentativa de homicídio,3,Ministério da Justiça
+2022,1100114,Jaru,Homicídio doloso,5,Ministério da Justiça
+2022,1100114,Jaru,Mortes por agressão (saúde),7,DATASUS/SIM
+2022,1100114,Jaru,Tentativa de homicídio,23,Ministério da Justiça
+2022,1100122,Ji-Paraná,Feminicídio,1,Ministério da Justiça
+2022,1100122,Ji-Paraná,Homicídio doloso,51,Ministério da Justiça
+2022,1100122,Ji-Paraná,Mortes por agressão (saúde),57,DATASUS/SIM
+2022,1100122,Ji-Paraná,Tentativa de homicídio,21,Ministério da Justiça
+2022,1100130,Machadinho D'Oeste,Homicídio doloso,11,Ministério da Justiça
+2022,1100130,Machadinho D'Oeste,Morte por intervenção policial,1,SESDEC-RO
+2022,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),17,DATASUS/SIM
+2022,1100130,Machadinho D'Oeste,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2022,1100130,Machadinho D'Oeste,Tentativa de homicídio,13,Ministério da Justiça
+2022,1101302,Mirante da Serra,Feminicídio,1,Ministério da Justiça
+2022,1101302,Mirante da Serra,Homicídio doloso,2,Ministério da Justiça
+2022,1101302,Mirante da Serra,Mortes por agressão (saúde),3,DATASUS/SIM
+2022,1101302,Mirante da Serra,Tentativa de homicídio,1,Ministério da Justiça
+2022,1101401,Monte Negro,Homicídio doloso,7,Ministério da Justiça
+2022,1101401,Monte Negro,Mortes por agressão (saúde),8,DATASUS/SIM
+2022,1101401,Monte Negro,Tentativa de homicídio,10,Ministério da Justiça
+2022,1100148,Nova Brasilândia D'Oeste,Homicídio doloso,10,Ministério da Justiça
+2022,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),8,DATASUS/SIM
+2022,1100148,Nova Brasilândia D'Oeste,Tentativa de homicídio,3,Ministério da Justiça
+2022,1100338,Nova Mamoré,Feminicídio,1,Ministério da Justiça
+2022,1100338,Nova Mamoré,Homicídio doloso,11,Ministério da Justiça
+2022,1100338,Nova Mamoré,Morte por intervenção policial,1,SESDEC-RO
+2022,1100338,Nova Mamoré,Mortes por agressão (saúde),12,DATASUS/SIM
+2022,1100338,Nova Mamoré,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2022,1100338,Nova Mamoré,Tentativa de homicídio,14,Ministério da Justiça
+2022,1101435,Nova União,Homicídio doloso,2,Ministério da Justiça
+2022,1101435,Nova União,Mortes por agressão (saúde),2,DATASUS/SIM
+2022,1101435,Nova União,Tentativa de homicídio,4,Ministério da Justiça
+2022,1100502,Novo Horizonte do Oeste,Homicídio doloso,3,Ministério da Justiça
+2022,1100502,Novo Horizonte do Oeste,Morte por intervenção policial,1,SESDEC-RO
+2022,1100502,Novo Horizonte do Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
+2022,1100502,Novo Horizonte do Oeste,Tentativa de homicídio,4,Ministério da Justiça
+2022,1100155,Ouro Preto do Oeste,Feminicídio,1,Ministério da Justiça
+2022,1100155,Ouro Preto do Oeste,Homicídio doloso,9,Ministério da Justiça
+2022,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),10,DATASUS/SIM
+2022,1100155,Ouro Preto do Oeste,Tentativa de homicídio,17,Ministério da Justiça
+2022,1101450,Parecis,Homicídio doloso,2,Ministério da Justiça
+2022,1101450,Parecis,Mortes por agressão (saúde),1,DATASUS/SIM
+2022,1100189,Pimenta Bueno,Feminicídio,2,Ministério da Justiça
+2022,1100189,Pimenta Bueno,Homicídio doloso,6,Ministério da Justiça
+2022,1100189,Pimenta Bueno,Morte por intervenção policial,1,SESDEC-RO
+2022,1100189,Pimenta Bueno,Mortes por agressão (saúde),8,DATASUS/SIM
+2022,1100189,Pimenta Bueno,Tentativa de homicídio,12,Ministério da Justiça
+2022,1101468,Pimenteiras do Oeste,Homicídio doloso,2,Ministério da Justiça
+2022,1101468,Pimenteiras do Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2022,1101468,Pimenteiras do Oeste,Tentativa de homicídio,3,Ministério da Justiça
+2022,1100205,Porto Velho,Feminicídio,6,Ministério da Justiça
+2022,1100205,Porto Velho,Homicídio doloso,175,Ministério da Justiça
+2022,1100205,Porto Velho,Lesão corporal seguida de morte,1,Ministério da Justiça
+2022,1100205,Porto Velho,Morte por intervenção policial,12,SESDEC-RO
+2022,1100205,Porto Velho,Mortes por agressão (saúde),215,DATASUS/SIM
+2022,1100205,Porto Velho,Roubo seguido de morte (latrocínio),7,Ministério da Justiça
+2022,1100205,Porto Velho,Tentativa de homicídio,286,Ministério da Justiça
+2022,1100254,Presidente Médici,Homicídio doloso,4,Ministério da Justiça
+2022,1100254,Presidente Médici,Mortes por agressão (saúde),4,DATASUS/SIM
+2022,1100254,Presidente Médici,Tentativa de homicídio,13,Ministério da Justiça
+2022,1100262,Rio Crespo,Tentativa de homicídio,2,Ministério da Justiça
+2022,1100288,Rolim de Moura,Homicídio doloso,14,Ministério da Justiça
+2022,1100288,Rolim de Moura,Morte por intervenção policial,1,SESDEC-RO
+2022,1100288,Rolim de Moura,Mortes por agressão (saúde),24,DATASUS/SIM
+2022,1100288,Rolim de Moura,Tentativa de homicídio,24,Ministério da Justiça
+2022,1100296,Santa Luzia D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2022,1100296,Santa Luzia D'Oeste,Tentativa de homicídio,2,Ministério da Justiça
+2022,1101500,Seringueiras,Homicídio doloso,11,Ministério da Justiça
+2022,1101500,Seringueiras,Mortes por agressão (saúde),8,DATASUS/SIM
+2022,1101500,Seringueiras,Tentativa de homicídio,10,Ministério da Justiça
+2022,1101492,São Francisco do Guaporé,Homicídio doloso,6,Ministério da Justiça
+2022,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),7,DATASUS/SIM
+2022,1101492,São Francisco do Guaporé,Tentativa de homicídio,7,Ministério da Justiça
+2022,1100320,São Miguel do Guaporé,Homicídio doloso,8,Ministério da Justiça
+2022,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),7,DATASUS/SIM
+2022,1100320,São Miguel do Guaporé,Tentativa de homicídio,11,Ministério da Justiça
+2022,1101559,Teixeirópolis,Homicídio doloso,1,Ministério da Justiça
+2022,1101559,Teixeirópolis,Mortes por agressão (saúde),1,DATASUS/SIM
+2022,1101559,Teixeirópolis,Tentativa de homicídio,1,Ministério da Justiça
+2022,1101609,Theobroma,Homicídio doloso,2,Ministério da Justiça
+2022,1101609,Theobroma,Mortes por agressão (saúde),2,DATASUS/SIM
+2022,1101609,Theobroma,Tentativa de homicídio,1,Ministério da Justiça
+2022,1101708,Urupá,Homicídio doloso,5,Ministério da Justiça
+2022,1101708,Urupá,Mortes por agressão (saúde),5,DATASUS/SIM
+2022,1101708,Urupá,Tentativa de homicídio,2,Ministério da Justiça
+2022,1101757,Vale do Anari,Homicídio doloso,3,Ministério da Justiça
+2022,1101757,Vale do Anari,Mortes por agressão (saúde),2,DATASUS/SIM
+2022,1101757,Vale do Anari,Tentativa de homicídio,1,Ministério da Justiça
+2022,1101807,Vale do Paraíso,Homicídio doloso,1,Ministério da Justiça
+2022,1101807,Vale do Paraíso,Mortes por agressão (saúde),1,DATASUS/SIM
+2022,1101807,Vale do Paraíso,Tentativa de homicídio,1,Ministério da Justiça
+2022,1100304,Vilhena,Homicídio doloso,30,Ministério da Justiça
+2022,1100304,Vilhena,Mortes por agressão (saúde),39,DATASUS/SIM
+2022,1100304,Vilhena,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2022,1100304,Vilhena,Tentativa de homicídio,61,Ministério da Justiça
+2023,1100015,Alta Floresta D'Oeste,Homicídio doloso,7,Ministério da Justiça
+2023,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
+2023,1100015,Alta Floresta D'Oeste,Tentativa de homicídio,10,Ministério da Justiça
+2023,1100379,Alto Alegre dos Parecis,Homicídio doloso,2,Ministério da Justiça
+2023,1100379,Alto Alegre dos Parecis,Morte por intervenção policial,1,SESDEC-RO
+2023,1100379,Alto Alegre dos Parecis,Mortes por agressão (saúde),3,DATASUS/SIM
+2023,1100379,Alto Alegre dos Parecis,Tentativa de homicídio,2,Ministério da Justiça
+2023,1100403,Alto Paraíso,Homicídio doloso,6,Ministério da Justiça
+2023,1100403,Alto Paraíso,Mortes por agressão (saúde),6,DATASUS/SIM
+2023,1100403,Alto Paraíso,Tentativa de homicídio,6,Ministério da Justiça
+2023,1100346,Alvorada D'Oeste,Feminicídio,2,Ministério da Justiça
+2023,1100346,Alvorada D'Oeste,Homicídio doloso,1,Ministério da Justiça
+2023,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2023,1100346,Alvorada D'Oeste,Tentativa de homicídio,10,Ministério da Justiça
+2023,1100023,Ariquemes,Homicídio doloso,12,Ministério da Justiça
+2023,1100023,Ariquemes,Mortes por agressão (saúde),21,DATASUS/SIM
+2023,1100023,Ariquemes,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2023,1100023,Ariquemes,Tentativa de homicídio,48,Ministério da Justiça
+2023,1100452,Buritis,Homicídio doloso,9,Ministério da Justiça
+2023,1100452,Buritis,Mortes por agressão (saúde),11,DATASUS/SIM
+2023,1100452,Buritis,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2023,1100452,Buritis,Tentativa de homicídio,11,Ministério da Justiça
+2023,1100031,Cabixi,Homicídio doloso,1,Ministério da Justiça
+2023,1100031,Cabixi,Mortes por agressão (saúde),1,DATASUS/SIM
+2023,1100031,Cabixi,Tentativa de homicídio,1,Ministério da Justiça
+2023,1100049,Cacoal,Homicídio doloso,9,Ministério da Justiça
+2023,1100049,Cacoal,Mortes por agressão (saúde),18,DATASUS/SIM
+2023,1100049,Cacoal,Tentativa de homicídio,25,Ministério da Justiça
+2023,1100700,Campo Novo de Rondônia,Homicídio doloso,4,Ministério da Justiça
+2023,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),4,DATASUS/SIM
+2023,1100700,Campo Novo de Rondônia,Tentativa de homicídio,2,Ministério da Justiça
+2023,1100809,Candeias do Jamari,Feminicídio,1,Ministério da Justiça
+2023,1100809,Candeias do Jamari,Homicídio doloso,9,Ministério da Justiça
+2023,1100809,Candeias do Jamari,Mortes por agressão (saúde),9,DATASUS/SIM
+2023,1100809,Candeias do Jamari,Tentativa de homicídio,20,Ministério da Justiça
+2023,1100056,Cerejeiras,Homicídio doloso,4,Ministério da Justiça
+2023,1100056,Cerejeiras,Mortes por agressão (saúde),4,DATASUS/SIM
+2023,1100056,Cerejeiras,Tentativa de homicídio,9,Ministério da Justiça
+2023,1100924,Chupinguaia,Homicídio doloso,4,Ministério da Justiça
+2023,1100924,Chupinguaia,Mortes por agressão (saúde),6,DATASUS/SIM
+2023,1100924,Chupinguaia,Tentativa de homicídio,9,Ministério da Justiça
+2023,1100064,Colorado do Oeste,Homicídio doloso,2,Ministério da Justiça
+2023,1100064,Colorado do Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2023,1100064,Colorado do Oeste,Tentativa de homicídio,4,Ministério da Justiça
+2023,1100072,Corumbiara,Homicídio doloso,1,Ministério da Justiça
+2023,1100072,Corumbiara,Mortes por agressão (saúde),2,DATASUS/SIM
+2023,1100072,Corumbiara,Tentativa de homicídio,2,Ministério da Justiça
+2023,1100080,Costa Marques,Feminicídio,2,Ministério da Justiça
+2023,1100080,Costa Marques,Homicídio doloso,3,Ministério da Justiça
+2023,1100080,Costa Marques,Mortes por agressão (saúde),5,DATASUS/SIM
+2023,1100080,Costa Marques,Tentativa de homicídio,7,Ministério da Justiça
+2023,1100940,Cujubim,Homicídio doloso,15,Ministério da Justiça
+2023,1100940,Cujubim,Mortes por agressão (saúde),18,DATASUS/SIM
+2023,1100940,Cujubim,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2023,1100940,Cujubim,Tentativa de homicídio,11,Ministério da Justiça
+2023,1100098,Espigão D'Oeste,Homicídio doloso,3,Ministério da Justiça
+2023,1100098,Espigão D'Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
+2023,1100098,Espigão D'Oeste,Tentativa de homicídio,6,Ministério da Justiça
+2023,1101005,Governador Jorge Teixeira,Feminicídio,1,Ministério da Justiça
+2023,1101005,Governador Jorge Teixeira,Homicídio doloso,2,Ministério da Justiça
+2023,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),4,DATASUS/SIM
+2023,1101005,Governador Jorge Teixeira,Tentativa de homicídio,1,Ministério da Justiça
+2023,1100106,Guajará-Mirim,Homicídio doloso,3,Ministério da Justiça
+2023,1100106,Guajará-Mirim,Mortes por agressão (saúde),4,DATASUS/SIM
+2023,1100106,Guajará-Mirim,Tentativa de homicídio,11,Ministério da Justiça
+2023,1101104,Itapuã do Oeste,Homicídio doloso,2,Ministério da Justiça
+2023,1101104,Itapuã do Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2023,1101104,Itapuã do Oeste,Tentativa de homicídio,2,Ministério da Justiça
+2023,1100114,Jaru,Feminicídio,1,Ministério da Justiça
+2023,1100114,Jaru,Homicídio doloso,8,Ministério da Justiça
+2023,1100114,Jaru,Morte por intervenção policial,1,SESDEC-RO
+2023,1100114,Jaru,Mortes por agressão (saúde),10,DATASUS/SIM
+2023,1100114,Jaru,Tentativa de homicídio,16,Ministério da Justiça
+2023,1100122,Ji-Paraná,Feminicídio,1,Ministério da Justiça
+2023,1100122,Ji-Paraná,Homicídio doloso,36,Ministério da Justiça
+2023,1100122,Ji-Paraná,Mortes por agressão (saúde),41,DATASUS/SIM
+2023,1100122,Ji-Paraná,Tentativa de homicídio,32,Ministério da Justiça
+2023,1100130,Machadinho D'Oeste,Feminicídio,2,Ministério da Justiça
+2023,1100130,Machadinho D'Oeste,Homicídio doloso,11,Ministério da Justiça
+2023,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),12,DATASUS/SIM
+2023,1100130,Machadinho D'Oeste,Tentativa de homicídio,7,Ministério da Justiça
+2023,1101203,Ministro Andreazza,Homicídio doloso,1,Ministério da Justiça
+2023,1101203,Ministro Andreazza,Mortes por agressão (saúde),1,DATASUS/SIM
+2023,1101302,Mirante da Serra,Feminicídio,1,Ministério da Justiça
+2023,1101302,Mirante da Serra,Homicídio doloso,1,Ministério da Justiça
+2023,1101302,Mirante da Serra,Mortes por agressão (saúde),1,DATASUS/SIM
+2023,1101302,Mirante da Serra,Tentativa de homicídio,2,Ministério da Justiça
+2023,1101401,Monte Negro,Tentativa de homicídio,9,Ministério da Justiça
+2023,1100148,Nova Brasilândia D'Oeste,Homicídio doloso,3,Ministério da Justiça
+2023,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2023,1100148,Nova Brasilândia D'Oeste,Tentativa de homicídio,5,Ministério da Justiça
+2023,1100338,Nova Mamoré,Feminicídio,1,Ministério da Justiça
+2023,1100338,Nova Mamoré,Homicídio doloso,5,Ministério da Justiça
+2023,1100338,Nova Mamoré,Mortes por agressão (saúde),8,DATASUS/SIM
+2023,1100338,Nova Mamoré,Tentativa de homicídio,14,Ministério da Justiça
+2023,1101435,Nova União,Tentativa de homicídio,2,Ministério da Justiça
+2023,1100502,Novo Horizonte do Oeste,Tentativa de homicídio,2,Ministério da Justiça
+2023,1100155,Ouro Preto do Oeste,Homicídio doloso,12,Ministério da Justiça
+2023,1100155,Ouro Preto do Oeste,Morte por intervenção policial,1,SESDEC-RO
+2023,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),9,DATASUS/SIM
+2023,1100155,Ouro Preto do Oeste,Tentativa de homicídio,11,Ministério da Justiça
+2023,1101450,Parecis,Homicídio doloso,3,Ministério da Justiça
+2023,1101450,Parecis,Mortes por agressão (saúde),2,DATASUS/SIM
+2023,1101450,Parecis,Tentativa de homicídio,1,Ministério da Justiça
+2023,1100189,Pimenta Bueno,Homicídio doloso,8,Ministério da Justiça
+2023,1100189,Pimenta Bueno,Mortes por agressão (saúde),8,DATASUS/SIM
+2023,1100189,Pimenta Bueno,Tentativa de homicídio,17,Ministério da Justiça
+2023,1101468,Pimenteiras do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2023,1101468,Pimenteiras do Oeste,Tentativa de homicídio,1,Ministério da Justiça
+2023,1100205,Porto Velho,Feminicídio,4,Ministério da Justiça
+2023,1100205,Porto Velho,Homicídio doloso,164,Ministério da Justiça
+2023,1100205,Porto Velho,Morte por intervenção policial,4,SESDEC-RO
+2023,1100205,Porto Velho,Mortes por agressão (saúde),210,DATASUS/SIM
+2023,1100205,Porto Velho,Roubo seguido de morte (latrocínio),3,Ministério da Justiça
+2023,1100205,Porto Velho,Tentativa de homicídio,217,Ministério da Justiça
+2023,1100254,Presidente Médici,Homicídio doloso,5,Ministério da Justiça
+2023,1100254,Presidente Médici,Mortes por agressão (saúde),5,DATASUS/SIM
+2023,1100254,Presidente Médici,Tentativa de homicídio,9,Ministério da Justiça
+2023,1100262,Rio Crespo,Mortes por agressão (saúde),1,DATASUS/SIM
+2023,1100288,Rolim de Moura,Homicídio doloso,10,Ministério da Justiça
+2023,1100288,Rolim de Moura,Morte por intervenção policial,2,SESDEC-RO
+2023,1100288,Rolim de Moura,Mortes por agressão (saúde),19,DATASUS/SIM
+2023,1100288,Rolim de Moura,Tentativa de homicídio,8,Ministério da Justiça
+2023,1100296,Santa Luzia D'Oeste,Homicídio doloso,1,Ministério da Justiça
+2023,1100296,Santa Luzia D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2023,1100296,Santa Luzia D'Oeste,Tentativa de homicídio,3,Ministério da Justiça
+2023,1101500,Seringueiras,Homicídio doloso,1,Ministério da Justiça
+2023,1101500,Seringueiras,Mortes por agressão (saúde),1,DATASUS/SIM
+2023,1101500,Seringueiras,Tentativa de homicídio,11,Ministério da Justiça
+2023,1101492,São Francisco do Guaporé,Homicídio doloso,5,Ministério da Justiça
+2023,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),6,DATASUS/SIM
+2023,1101492,São Francisco do Guaporé,Tentativa de homicídio,7,Ministério da Justiça
+2023,1100320,São Miguel do Guaporé,Homicídio doloso,3,Ministério da Justiça
+2023,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),3,DATASUS/SIM
+2023,1100320,São Miguel do Guaporé,Tentativa de homicídio,4,Ministério da Justiça
+2023,1101559,Teixeirópolis,Homicídio doloso,2,Ministério da Justiça
+2023,1101559,Teixeirópolis,Mortes por agressão (saúde),3,DATASUS/SIM
+2023,1101609,Theobroma,Homicídio doloso,1,Ministério da Justiça
+2023,1101609,Theobroma,Mortes por agressão (saúde),1,DATASUS/SIM
+2023,1101609,Theobroma,Tentativa de homicídio,7,Ministério da Justiça
+2023,1101708,Urupá,Homicídio doloso,3,Ministério da Justiça
+2023,1101708,Urupá,Mortes por agressão (saúde),1,DATASUS/SIM
+2023,1101708,Urupá,Tentativa de homicídio,2,Ministério da Justiça
+2023,1101757,Vale do Anari,Homicídio doloso,3,Ministério da Justiça
+2023,1101757,Vale do Anari,Mortes por agressão (saúde),2,DATASUS/SIM
+2023,1101807,Vale do Paraíso,Mortes por agressão (saúde),1,DATASUS/SIM
+2023,1100304,Vilhena,Feminicídio,5,Ministério da Justiça
+2023,1100304,Vilhena,Homicídio doloso,33,Ministério da Justiça
+2023,1100304,Vilhena,Mortes por agressão (saúde),44,DATASUS/SIM
+2023,1100304,Vilhena,Tentativa de homicídio,44,Ministério da Justiça
+2024,1100015,Alta Floresta D'Oeste,Homicídio doloso,4,Ministério da Justiça
+2024,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+2024,1100015,Alta Floresta D'Oeste,Tentativa de homicídio,11,Ministério da Justiça
+2024,1100403,Alto Paraíso,Homicídio doloso,2,Ministério da Justiça
+2024,1100403,Alto Paraíso,Mortes por agressão (saúde),4,DATASUS/SIM
+2024,1100403,Alto Paraíso,Tentativa de feminicídio,1,Ministério da Justiça
+2024,1100403,Alto Paraíso,Tentativa de homicídio,12,Ministério da Justiça
+2024,1100346,Alvorada D'Oeste,Homicídio doloso,2,Ministério da Justiça
+2024,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2024,1100346,Alvorada D'Oeste,Tentativa de homicídio,7,Ministério da Justiça
+2024,1100023,Ariquemes,Feminicídio,1,Ministério da Justiça
+2024,1100023,Ariquemes,Homicídio doloso,21,Ministério da Justiça
+2024,1100023,Ariquemes,Mortes por agressão (saúde),29,DATASUS/SIM
+2024,1100023,Ariquemes,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2024,1100023,Ariquemes,Tentativa de feminicídio,4,Ministério da Justiça
+2024,1100023,Ariquemes,Tentativa de homicídio,52,Ministério da Justiça
+2024,1100452,Buritis,Homicídio doloso,11,Ministério da Justiça
+2024,1100452,Buritis,Morte por intervenção policial,2,SESDEC-RO
+2024,1100452,Buritis,Mortes por agressão (saúde),15,DATASUS/SIM
+2024,1100452,Buritis,Tentativa de homicídio,34,Ministério da Justiça
+2024,1100031,Cabixi,Homicídio doloso,1,Ministério da Justiça
+2024,1100031,Cabixi,Mortes por agressão (saúde),1,DATASUS/SIM
+2024,1100031,Cabixi,Tentativa de homicídio,1,Ministério da Justiça
+2024,1100601,Cacaulândia,Homicídio doloso,1,Ministério da Justiça
+2024,1100601,Cacaulândia,Mortes por agressão (saúde),1,DATASUS/SIM
+2024,1100601,Cacaulândia,Tentativa de feminicídio,1,Ministério da Justiça
+2024,1100601,Cacaulândia,Tentativa de homicídio,3,Ministério da Justiça
+2024,1100049,Cacoal,Feminicídio,1,Ministério da Justiça
+2024,1100049,Cacoal,Homicídio doloso,10,Ministério da Justiça
+2024,1100049,Cacoal,Mortes por agressão (saúde),27,DATASUS/SIM
+2024,1100049,Cacoal,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2024,1100049,Cacoal,Tentativa de feminicídio,3,Ministério da Justiça
+2024,1100049,Cacoal,Tentativa de homicídio,25,Ministério da Justiça
+2024,1100700,Campo Novo de Rondônia,Homicídio doloso,2,Ministério da Justiça
+2024,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),4,DATASUS/SIM
+2024,1100700,Campo Novo de Rondônia,Tentativa de homicídio,1,Ministério da Justiça
+2024,1100809,Candeias do Jamari,Homicídio doloso,15,Ministério da Justiça
+2024,1100809,Candeias do Jamari,Mortes por agressão (saúde),17,DATASUS/SIM
+2024,1100809,Candeias do Jamari,Tentativa de feminicídio,2,Ministério da Justiça
+2024,1100809,Candeias do Jamari,Tentativa de homicídio,31,Ministério da Justiça
+2024,1100908,Castanheiras,Feminicídio,1,Ministério da Justiça
+2024,1100908,Castanheiras,Mortes por agressão (saúde),1,DATASUS/SIM
+2024,1100908,Castanheiras,Tentativa de homicídio,1,Ministério da Justiça
+2024,1100056,Cerejeiras,Feminicídio,1,Ministério da Justiça
+2024,1100056,Cerejeiras,Homicídio doloso,3,Ministério da Justiça
+2024,1100056,Cerejeiras,Mortes por agressão (saúde),5,DATASUS/SIM
+2024,1100056,Cerejeiras,Tentativa de feminicídio,2,Ministério da Justiça
+2024,1100056,Cerejeiras,Tentativa de homicídio,3,Ministério da Justiça
+2024,1100924,Chupinguaia,Homicídio doloso,2,Ministério da Justiça
+2024,1100924,Chupinguaia,Mortes por agressão (saúde),2,DATASUS/SIM
+2024,1100924,Chupinguaia,Tentativa de homicídio,6,Ministério da Justiça
+2024,,Cidade não informada,Mortes por agressão (saúde),1,DATASUS/SIM
+2024,1100064,Colorado do Oeste,Homicídio doloso,4,Ministério da Justiça
+2024,1100064,Colorado do Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+2024,1100064,Colorado do Oeste,Tentativa de homicídio,6,Ministério da Justiça
+2024,1100072,Corumbiara,Homicídio doloso,2,Ministério da Justiça
+2024,1100072,Corumbiara,Mortes por agressão (saúde),1,DATASUS/SIM
+2024,1100072,Corumbiara,Tentativa de homicídio,3,Ministério da Justiça
+2024,1100080,Costa Marques,Feminicídio,1,Ministério da Justiça
+2024,1100080,Costa Marques,Homicídio doloso,6,Ministério da Justiça
+2024,1100080,Costa Marques,Mortes por agressão (saúde),7,DATASUS/SIM
+2024,1100080,Costa Marques,Tentativa de feminicídio,2,Ministério da Justiça
+2024,1100080,Costa Marques,Tentativa de homicídio,8,Ministério da Justiça
+2024,1100940,Cujubim,Homicídio doloso,7,Ministério da Justiça
+2024,1100940,Cujubim,Mortes por agressão (saúde),8,DATASUS/SIM
+2024,1100940,Cujubim,Tentativa de feminicídio,3,Ministério da Justiça
+2024,1100940,Cujubim,Tentativa de homicídio,19,Ministério da Justiça
+2024,1100098,Espigão D'Oeste,Homicídio doloso,2,Ministério da Justiça
+2024,1100098,Espigão D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2024,1100098,Espigão D'Oeste,Tentativa de feminicídio,1,Ministério da Justiça
+2024,1100098,Espigão D'Oeste,Tentativa de homicídio,7,Ministério da Justiça
+2024,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),1,DATASUS/SIM
+2024,1101005,Governador Jorge Teixeira,Tentativa de homicídio,9,Ministério da Justiça
+2024,1100106,Guajará-Mirim,Homicídio doloso,16,Ministério da Justiça
+2024,1100106,Guajará-Mirim,Mortes por agressão (saúde),15,DATASUS/SIM
+2024,1100106,Guajará-Mirim,Tentativa de feminicídio,2,Ministério da Justiça
+2024,1100106,Guajará-Mirim,Tentativa de homicídio,11,Ministério da Justiça
+2024,1101104,Itapuã do Oeste,Homicídio doloso,4,Ministério da Justiça
+2024,1101104,Itapuã do Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
+2024,1101104,Itapuã do Oeste,Tentativa de homicídio,1,Ministério da Justiça
+2024,1100114,Jaru,Feminicídio,1,Ministério da Justiça
+2024,1100114,Jaru,Homicídio doloso,6,Ministério da Justiça
+2024,1100114,Jaru,Morte por intervenção policial,1,SESDEC-RO
+2024,1100114,Jaru,Mortes por agressão (saúde),6,DATASUS/SIM
+2024,1100114,Jaru,Tentativa de homicídio,15,Ministério da Justiça
+2024,1100122,Ji-Paraná,Feminicídio,2,Ministério da Justiça
+2024,1100122,Ji-Paraná,Homicídio doloso,19,Ministério da Justiça
+2024,1100122,Ji-Paraná,Mortes por agressão (saúde),22,DATASUS/SIM
+2024,1100122,Ji-Paraná,Tentativa de feminicídio,2,Ministério da Justiça
+2024,1100122,Ji-Paraná,Tentativa de homicídio,36,Ministério da Justiça
+2024,1100130,Machadinho D'Oeste,Homicídio doloso,6,Ministério da Justiça
+2024,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),9,DATASUS/SIM
+2024,1100130,Machadinho D'Oeste,Tentativa de homicídio,10,Ministério da Justiça
+2024,1101203,Ministro Andreazza,Homicídio doloso,1,Ministério da Justiça
+2024,1101203,Ministro Andreazza,Mortes por agressão (saúde),1,DATASUS/SIM
+2024,1101302,Mirante da Serra,Homicídio doloso,2,Ministério da Justiça
+2024,1101302,Mirante da Serra,Mortes por agressão (saúde),2,DATASUS/SIM
+2024,1101302,Mirante da Serra,Tentativa de homicídio,1,Ministério da Justiça
+2024,1101401,Monte Negro,Feminicídio,1,Ministério da Justiça
+2024,1101401,Monte Negro,Homicídio doloso,1,Ministério da Justiça
+2024,1101401,Monte Negro,Mortes por agressão (saúde),3,DATASUS/SIM
+2024,1101401,Monte Negro,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2024,1101401,Monte Negro,Tentativa de feminicídio,2,Ministério da Justiça
+2024,1101401,Monte Negro,Tentativa de homicídio,11,Ministério da Justiça
+2024,1100148,Nova Brasilândia D'Oeste,Feminicídio,1,Ministério da Justiça
+2024,1100148,Nova Brasilândia D'Oeste,Homicídio doloso,5,Ministério da Justiça
+2024,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+2024,1100148,Nova Brasilândia D'Oeste,Tentativa de feminicídio,1,Ministério da Justiça
+2024,1100148,Nova Brasilândia D'Oeste,Tentativa de homicídio,6,Ministério da Justiça
+2024,1100338,Nova Mamoré,Homicídio doloso,4,Ministério da Justiça
+2024,1100338,Nova Mamoré,Mortes por agressão (saúde),4,DATASUS/SIM
+2024,1100338,Nova Mamoré,Tentativa de homicídio,5,Ministério da Justiça
+2024,1101435,Nova União,Homicídio doloso,1,Ministério da Justiça
+2024,1101435,Nova União,Mortes por agressão (saúde),1,DATASUS/SIM
+2024,1101435,Nova União,Tentativa de homicídio,1,Ministério da Justiça
+2024,1100502,Novo Horizonte do Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2024,1100502,Novo Horizonte do Oeste,Tentativa de homicídio,1,Ministério da Justiça
+2024,1100155,Ouro Preto do Oeste,Homicídio doloso,13,Ministério da Justiça
+2024,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),12,DATASUS/SIM
+2024,1100155,Ouro Preto do Oeste,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2024,1100155,Ouro Preto do Oeste,Tentativa de homicídio,6,Ministério da Justiça
+2024,1101450,Parecis,Tentativa de homicídio,3,Ministério da Justiça
+2024,1100189,Pimenta Bueno,Feminicídio,1,Ministério da Justiça
+2024,1100189,Pimenta Bueno,Homicídio doloso,1,Ministério da Justiça
+2024,1100189,Pimenta Bueno,Mortes por agressão (saúde),2,DATASUS/SIM
+2024,1100189,Pimenta Bueno,Tentativa de feminicídio,4,Ministério da Justiça
+2024,1100189,Pimenta Bueno,Tentativa de homicídio,19,Ministério da Justiça
+2024,1100205,Porto Velho,Feminicídio,1,Ministério da Justiça
+2024,1100205,Porto Velho,Homicídio doloso,173,Ministério da Justiça
+2024,1100205,Porto Velho,Lesão corporal seguida de morte,4,Ministério da Justiça
+2024,1100205,Porto Velho,Morte por intervenção policial,5,SESDEC-RO
+2024,1100205,Porto Velho,Mortes por agressão (saúde),192,DATASUS/SIM
+2024,1100205,Porto Velho,Roubo seguido de morte (latrocínio),5,Ministério da Justiça
+2024,1100205,Porto Velho,Tentativa de feminicídio,20,Ministério da Justiça
+2024,1100205,Porto Velho,Tentativa de homicídio,347,Ministério da Justiça
+2024,1100254,Presidente Médici,Homicídio doloso,2,Ministério da Justiça
+2024,1100254,Presidente Médici,Mortes por agressão (saúde),3,DATASUS/SIM
+2024,1100254,Presidente Médici,Tentativa de homicídio,8,Ministério da Justiça
+2024,1100262,Rio Crespo,Tentativa de homicídio,2,Ministério da Justiça
+2024,1100288,Rolim de Moura,Feminicídio,1,Ministério da Justiça
+2024,1100288,Rolim de Moura,Homicídio doloso,6,Ministério da Justiça
+2024,1100288,Rolim de Moura,Mortes por agressão (saúde),9,DATASUS/SIM
+2024,1100288,Rolim de Moura,Tentativa de feminicídio,2,Ministério da Justiça
+2024,1100288,Rolim de Moura,Tentativa de homicídio,15,Ministério da Justiça
+2024,1100296,Santa Luzia D'Oeste,Homicídio doloso,1,Ministério da Justiça
+2024,1100296,Santa Luzia D'Oeste,Mortes por agressão (saúde),1,DATASUS/SIM
+2024,1100296,Santa Luzia D'Oeste,Tentativa de homicídio,2,Ministério da Justiça
+2024,1101500,Seringueiras,Lesão corporal seguida de morte,1,Ministério da Justiça
+2024,1101500,Seringueiras,Tentativa de homicídio,4,Ministério da Justiça
+2024,1101484,São Felipe D'Oeste,Tentativa de feminicídio,1,Ministério da Justiça
+2024,1101492,São Francisco do Guaporé,Homicídio doloso,5,Ministério da Justiça
+2024,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),4,DATASUS/SIM
+2024,1101492,São Francisco do Guaporé,Tentativa de feminicídio,1,Ministério da Justiça
+2024,1101492,São Francisco do Guaporé,Tentativa de homicídio,5,Ministério da Justiça
+2024,1100320,São Miguel do Guaporé,Homicídio doloso,3,Ministério da Justiça
+2024,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),3,DATASUS/SIM
+2024,1100320,São Miguel do Guaporé,Tentativa de homicídio,15,Ministério da Justiça
+2024,1101559,Teixeirópolis,Feminicídio,1,Ministério da Justiça
+2024,1101559,Teixeirópolis,Mortes por agressão (saúde),1,DATASUS/SIM
+2024,1101559,Teixeirópolis,Tentativa de feminicídio,1,Ministério da Justiça
+2024,1101609,Theobroma,Homicídio doloso,1,Ministério da Justiça
+2024,1101609,Theobroma,Mortes por agressão (saúde),1,DATASUS/SIM
+2024,1101609,Theobroma,Tentativa de homicídio,1,Ministério da Justiça
+2024,1101708,Urupá,Homicídio doloso,2,Ministério da Justiça
+2024,1101708,Urupá,Mortes por agressão (saúde),2,DATASUS/SIM
+2024,1101708,Urupá,Tentativa de homicídio,3,Ministério da Justiça
+2024,1101757,Vale do Anari,Mortes por agressão (saúde),2,DATASUS/SIM
+2024,1101807,Vale do Paraíso,Homicídio doloso,1,Ministério da Justiça
+2024,1101807,Vale do Paraíso,Mortes por agressão (saúde),1,DATASUS/SIM
+2024,1101807,Vale do Paraíso,Tentativa de homicídio,1,Ministério da Justiça
+2024,1100304,Vilhena,Feminicídio,1,Ministério da Justiça
+2024,1100304,Vilhena,Homicídio doloso,50,Ministério da Justiça
+2024,1100304,Vilhena,Lesão corporal seguida de morte,1,Ministério da Justiça
+2024,1100304,Vilhena,Mortes por agressão (saúde),55,DATASUS/SIM
+2024,1100304,Vilhena,Tentativa de feminicídio,3,Ministério da Justiça
+2024,1100304,Vilhena,Tentativa de homicídio,64,Ministério da Justiça
+2025,1100015,Alta Floresta D'Oeste,Homicídio doloso,7,Ministério da Justiça
+2025,1100015,Alta Floresta D'Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+2025,1100015,Alta Floresta D'Oeste,Tentativa de homicídio,13,Ministério da Justiça
+2025,1100379,Alto Alegre dos Parecis,Homicídio doloso,2,Ministério da Justiça
+2025,1100379,Alto Alegre dos Parecis,Mortes por agressão (saúde),1,DATASUS/SIM
+2025,1100379,Alto Alegre dos Parecis,Tentativa de homicídio,2,Ministério da Justiça
+2025,1100403,Alto Paraíso,Mortes por agressão (saúde),1,DATASUS/SIM
+2025,1100403,Alto Paraíso,Tentativa de homicídio,1,Ministério da Justiça
+2025,1100346,Alvorada D'Oeste,Homicídio doloso,1,Ministério da Justiça
+2025,1100346,Alvorada D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2025,1100346,Alvorada D'Oeste,Tentativa de feminicídio,2,Ministério da Justiça
+2025,1100346,Alvorada D'Oeste,Tentativa de homicídio,9,Ministério da Justiça
+2025,1100023,Ariquemes,Homicídio doloso,20,Ministério da Justiça
+2025,1100023,Ariquemes,Morte por intervenção policial,1,SESDEC-RO
+2025,1100023,Ariquemes,Mortes por agressão (saúde),22,DATASUS/SIM
+2025,1100023,Ariquemes,Tentativa de feminicídio,12,Ministério da Justiça
+2025,1100023,Ariquemes,Tentativa de homicídio,34,Ministério da Justiça
+2025,1100452,Buritis,Feminicídio,2,Ministério da Justiça
+2025,1100452,Buritis,Homicídio doloso,10,Ministério da Justiça
+2025,1100452,Buritis,Mortes por agressão (saúde),11,DATASUS/SIM
+2025,1100452,Buritis,Tentativa de homicídio,10,Ministério da Justiça
+2025,1100031,Cabixi,Tentativa de homicídio,3,Ministério da Justiça
+2025,1100601,Cacaulândia,Homicídio doloso,2,Ministério da Justiça
+2025,1100601,Cacaulândia,Mortes por agressão (saúde),2,DATASUS/SIM
+2025,1100601,Cacaulândia,Tentativa de homicídio,4,Ministério da Justiça
+2025,1100049,Cacoal,Homicídio doloso,13,Ministério da Justiça
+2025,1100049,Cacoal,Morte por intervenção policial,1,SESDEC-RO
+2025,1100049,Cacoal,Mortes por agressão (saúde),23,DATASUS/SIM
+2025,1100049,Cacoal,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2025,1100049,Cacoal,Tentativa de feminicídio,2,Ministério da Justiça
+2025,1100049,Cacoal,Tentativa de homicídio,23,Ministério da Justiça
+2025,1100700,Campo Novo de Rondônia,Homicídio doloso,2,Ministério da Justiça
+2025,1100700,Campo Novo de Rondônia,Mortes por agressão (saúde),3,DATASUS/SIM
+2025,1100700,Campo Novo de Rondônia,Tentativa de homicídio,5,Ministério da Justiça
+2025,1100809,Candeias do Jamari,Homicídio doloso,11,Ministério da Justiça
+2025,1100809,Candeias do Jamari,Mortes por agressão (saúde),11,DATASUS/SIM
+2025,1100809,Candeias do Jamari,Tentativa de homicídio,14,Ministério da Justiça
+2025,1100908,Castanheiras,Homicídio doloso,3,Ministério da Justiça
+2025,1100908,Castanheiras,Mortes por agressão (saúde),3,DATASUS/SIM
+2025,1100908,Castanheiras,Tentativa de homicídio,1,Ministério da Justiça
+2025,1100056,Cerejeiras,Homicídio doloso,3,Ministério da Justiça
+2025,1100056,Cerejeiras,Mortes por agressão (saúde),3,DATASUS/SIM
+2025,1100056,Cerejeiras,Tentativa de feminicídio,2,Ministério da Justiça
+2025,1100056,Cerejeiras,Tentativa de homicídio,5,Ministério da Justiça
+2025,1100924,Chupinguaia,Homicídio doloso,4,Ministério da Justiça
+2025,1100924,Chupinguaia,Mortes por agressão (saúde),3,DATASUS/SIM
+2025,1100924,Chupinguaia,Tentativa de homicídio,5,Ministério da Justiça
+2025,1100064,Colorado do Oeste,Homicídio doloso,1,Ministério da Justiça
+2025,1100064,Colorado do Oeste,Tentativa de homicídio,7,Ministério da Justiça
+2025,1100072,Corumbiara,Homicídio doloso,1,Ministério da Justiça
+2025,1100072,Corumbiara,Mortes por agressão (saúde),1,DATASUS/SIM
+2025,1100072,Corumbiara,Tentativa de homicídio,6,Ministério da Justiça
+2025,1100080,Costa Marques,Feminicídio,1,Ministério da Justiça
+2025,1100080,Costa Marques,Homicídio doloso,2,Ministério da Justiça
+2025,1100080,Costa Marques,Morte por intervenção policial,1,SESDEC-RO
+2025,1100080,Costa Marques,Mortes por agressão (saúde),5,DATASUS/SIM
+2025,1100080,Costa Marques,Tentativa de homicídio,4,Ministério da Justiça
+2025,1100940,Cujubim,Feminicídio,1,Ministério da Justiça
+2025,1100940,Cujubim,Homicídio doloso,3,Ministério da Justiça
+2025,1100940,Cujubim,Mortes por agressão (saúde),5,DATASUS/SIM
+2025,1100940,Cujubim,Tentativa de feminicídio,2,Ministério da Justiça
+2025,1100940,Cujubim,Tentativa de homicídio,3,Ministério da Justiça
+2025,1100098,Espigão D'Oeste,Homicídio doloso,6,Ministério da Justiça
+2025,1100098,Espigão D'Oeste,Morte por intervenção policial,1,SESDEC-RO
+2025,1100098,Espigão D'Oeste,Mortes por agressão (saúde),7,DATASUS/SIM
+2025,1100098,Espigão D'Oeste,Tentativa de feminicídio,1,Ministério da Justiça
+2025,1100098,Espigão D'Oeste,Tentativa de homicídio,16,Ministério da Justiça
+2025,1101005,Governador Jorge Teixeira,Feminicídio,1,Ministério da Justiça
+2025,1101005,Governador Jorge Teixeira,Homicídio doloso,2,Ministério da Justiça
+2025,1101005,Governador Jorge Teixeira,Mortes por agressão (saúde),2,DATASUS/SIM
+2025,1101005,Governador Jorge Teixeira,Tentativa de feminicídio,1,Ministério da Justiça
+2025,1101005,Governador Jorge Teixeira,Tentativa de homicídio,3,Ministério da Justiça
+2025,1100106,Guajará-Mirim,Homicídio doloso,2,Ministério da Justiça
+2025,1100106,Guajará-Mirim,Morte por intervenção policial,1,SESDEC-RO
+2025,1100106,Guajará-Mirim,Mortes por agressão (saúde),1,DATASUS/SIM
+2025,1100106,Guajará-Mirim,Tentativa de homicídio,22,Ministério da Justiça
+2025,1101104,Itapuã do Oeste,Feminicídio,2,Ministério da Justiça
+2025,1101104,Itapuã do Oeste,Homicídio doloso,5,Ministério da Justiça
+2025,1101104,Itapuã do Oeste,Mortes por agressão (saúde),6,DATASUS/SIM
+2025,1101104,Itapuã do Oeste,Tentativa de homicídio,9,Ministério da Justiça
+2025,1100114,Jaru,Feminicídio,1,Ministério da Justiça
+2025,1100114,Jaru,Homicídio doloso,8,Ministério da Justiça
+2025,1100114,Jaru,Mortes por agressão (saúde),6,DATASUS/SIM
+2025,1100114,Jaru,Tentativa de feminicídio,3,Ministério da Justiça
+2025,1100114,Jaru,Tentativa de homicídio,13,Ministério da Justiça
+2025,1100122,Ji-Paraná,Feminicídio,3,Ministério da Justiça
+2025,1100122,Ji-Paraná,Homicídio doloso,19,Ministério da Justiça
+2025,1100122,Ji-Paraná,Mortes por agressão (saúde),31,DATASUS/SIM
+2025,1100122,Ji-Paraná,Tentativa de feminicídio,4,Ministério da Justiça
+2025,1100122,Ji-Paraná,Tentativa de homicídio,41,Ministério da Justiça
+2025,1100130,Machadinho D'Oeste,Homicídio doloso,12,Ministério da Justiça
+2025,1100130,Machadinho D'Oeste,Morte por intervenção policial,4,SESDEC-RO
+2025,1100130,Machadinho D'Oeste,Mortes por agressão (saúde),16,DATASUS/SIM
+2025,1100130,Machadinho D'Oeste,Tentativa de homicídio,28,Ministério da Justiça
+2025,1101203,Ministro Andreazza,Tentativa de homicídio,1,Ministério da Justiça
+2025,1101302,Mirante da Serra,Feminicídio,1,Ministério da Justiça
+2025,1101302,Mirante da Serra,Homicídio doloso,7,Ministério da Justiça
+2025,1101302,Mirante da Serra,Mortes por agressão (saúde),6,DATASUS/SIM
+2025,1101302,Mirante da Serra,Tentativa de homicídio,4,Ministério da Justiça
+2025,1101401,Monte Negro,Morte por intervenção policial,1,SESDEC-RO
+2025,1101401,Monte Negro,Mortes por agressão (saúde),1,DATASUS/SIM
+2025,1101401,Monte Negro,Tentativa de feminicídio,2,Ministério da Justiça
+2025,1101401,Monte Negro,Tentativa de homicídio,4,Ministério da Justiça
+2025,1100148,Nova Brasilândia D'Oeste,Homicídio doloso,2,Ministério da Justiça
+2025,1100148,Nova Brasilândia D'Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
+2025,1100148,Nova Brasilândia D'Oeste,Tentativa de homicídio,9,Ministério da Justiça
+2025,1100338,Nova Mamoré,Homicídio doloso,16,Ministério da Justiça
+2025,1100338,Nova Mamoré,Mortes por agressão (saúde),16,DATASUS/SIM
+2025,1100338,Nova Mamoré,Tentativa de homicídio,11,Ministério da Justiça
+2025,1101435,Nova União,Mortes por agressão (saúde),1,DATASUS/SIM
+2025,1101435,Nova União,Tentativa de homicídio,1,Ministério da Justiça
+2025,1100502,Novo Horizonte do Oeste,Tentativa de homicídio,2,Ministério da Justiça
+2025,1100155,Ouro Preto do Oeste,Homicídio doloso,12,Ministério da Justiça
+2025,1100155,Ouro Preto do Oeste,Mortes por agressão (saúde),10,DATASUS/SIM
+2025,1100155,Ouro Preto do Oeste,Tentativa de homicídio,20,Ministério da Justiça
+2025,1101450,Parecis,Tentativa de homicídio,1,Ministério da Justiça
+2025,1100189,Pimenta Bueno,Homicídio doloso,12,Ministério da Justiça
+2025,1100189,Pimenta Bueno,Morte por intervenção policial,1,SESDEC-RO
+2025,1100189,Pimenta Bueno,Mortes por agressão (saúde),11,DATASUS/SIM
+2025,1100189,Pimenta Bueno,Tentativa de homicídio,23,Ministério da Justiça
+2025,1101468,Pimenteiras do Oeste,Tentativa de homicídio,2,Ministério da Justiça
+2025,1100205,Porto Velho,Feminicídio,7,Ministério da Justiça
+2025,1100205,Porto Velho,Homicídio doloso,140,Ministério da Justiça
+2025,1100205,Porto Velho,Lesão corporal seguida de morte,2,Ministério da Justiça
+2025,1100205,Porto Velho,Morte por intervenção policial,29,SESDEC-RO
+2025,1100205,Porto Velho,Mortes por agressão (saúde),165,DATASUS/SIM
+2025,1100205,Porto Velho,Roubo seguido de morte (latrocínio),3,Ministério da Justiça
+2025,1100205,Porto Velho,Tentativa de feminicídio,17,Ministério da Justiça
+2025,1100205,Porto Velho,Tentativa de homicídio,221,Ministério da Justiça
+2025,1100254,Presidente Médici,Feminicídio,2,Ministério da Justiça
+2025,1100254,Presidente Médici,Homicídio doloso,12,Ministério da Justiça
+2025,1100254,Presidente Médici,Mortes por agressão (saúde),13,DATASUS/SIM
+2025,1100254,Presidente Médici,Tentativa de homicídio,9,Ministério da Justiça
+2025,1101476,Primavera de Rondônia,Tentativa de feminicídio,1,Ministério da Justiça
+2025,1101476,Primavera de Rondônia,Tentativa de homicídio,1,Ministério da Justiça
+2025,1100262,Rio Crespo,Homicídio doloso,1,Ministério da Justiça
+2025,1100262,Rio Crespo,Mortes por agressão (saúde),1,DATASUS/SIM
+2025,1100288,Rolim de Moura,Homicídio doloso,9,Ministério da Justiça
+2025,1100288,Rolim de Moura,Morte por intervenção policial,2,SESDEC-RO
+2025,1100288,Rolim de Moura,Mortes por agressão (saúde),13,DATASUS/SIM
+2025,1100288,Rolim de Moura,Tentativa de homicídio,17,Ministério da Justiça
+2025,1100296,Santa Luzia D'Oeste,Feminicídio,1,Ministério da Justiça
+2025,1100296,Santa Luzia D'Oeste,Homicídio doloso,3,Ministério da Justiça
+2025,1100296,Santa Luzia D'Oeste,Mortes por agressão (saúde),3,DATASUS/SIM
+2025,1101500,Seringueiras,Homicídio doloso,4,Ministério da Justiça
+2025,1101500,Seringueiras,Mortes por agressão (saúde),4,DATASUS/SIM
+2025,1101500,Seringueiras,Tentativa de homicídio,3,Ministério da Justiça
+2025,1101492,São Francisco do Guaporé,Homicídio doloso,6,Ministério da Justiça
+2025,1101492,São Francisco do Guaporé,Mortes por agressão (saúde),6,DATASUS/SIM
+2025,1101492,São Francisco do Guaporé,Tentativa de homicídio,3,Ministério da Justiça
+2025,1100320,São Miguel do Guaporé,Homicídio doloso,3,Ministério da Justiça
+2025,1100320,São Miguel do Guaporé,Mortes por agressão (saúde),5,DATASUS/SIM
+2025,1100320,São Miguel do Guaporé,Tentativa de homicídio,4,Ministério da Justiça
+2025,1101559,Teixeirópolis,Homicídio doloso,1,Ministério da Justiça
+2025,1101559,Teixeirópolis,Mortes por agressão (saúde),1,DATASUS/SIM
+2025,1101559,Teixeirópolis,Tentativa de homicídio,1,Ministério da Justiça
+2025,1101609,Theobroma,Homicídio doloso,1,Ministério da Justiça
+2025,1101609,Theobroma,Mortes por agressão (saúde),1,DATASUS/SIM
+2025,1101708,Urupá,Homicídio doloso,2,Ministério da Justiça
+2025,1101708,Urupá,Mortes por agressão (saúde),1,DATASUS/SIM
+2025,1101708,Urupá,Tentativa de feminicídio,1,Ministério da Justiça
+2025,1101708,Urupá,Tentativa de homicídio,4,Ministério da Justiça
+2025,1101757,Vale do Anari,Homicídio doloso,2,Ministério da Justiça
+2025,1101757,Vale do Anari,Mortes por agressão (saúde),1,DATASUS/SIM
+2025,1101807,Vale do Paraíso,Homicídio doloso,1,Ministério da Justiça
+2025,1101807,Vale do Paraíso,Mortes por agressão (saúde),2,DATASUS/SIM
+2025,1101807,Vale do Paraíso,Tentativa de homicídio,1,Ministério da Justiça
+2025,1100304,Vilhena,Feminicídio,3,Ministério da Justiça
+2025,1100304,Vilhena,Homicídio doloso,41,Ministério da Justiça
+2025,1100304,Vilhena,Morte por intervenção policial,5,SESDEC-RO
+2025,1100304,Vilhena,Mortes por agressão (saúde),54,DATASUS/SIM
+2025,1100304,Vilhena,Tentativa de feminicídio,6,Ministério da Justiça
+2025,1100304,Vilhena,Tentativa de homicídio,50,Ministério da Justiça
+2026,1100015,Alta Floresta D'Oeste,Homicídio doloso,9,Ministério da Justiça
+2026,1100015,Alta Floresta D'Oeste,Tentativa de feminicídio,2,Ministério da Justiça
+2026,1100015,Alta Floresta D'Oeste,Tentativa de homicídio,10,Ministério da Justiça
+2026,1100379,Alto Alegre dos Parecis,Homicídio doloso,2,Ministério da Justiça
+2026,1100379,Alto Alegre dos Parecis,Tentativa de homicídio,8,Ministério da Justiça
+2026,1100403,Alto Paraíso,Homicídio doloso,2,Ministério da Justiça
+2026,1100403,Alto Paraíso,Tentativa de homicídio,2,Ministério da Justiça
+2026,1100346,Alvorada D'Oeste,Homicídio doloso,9,Ministério da Justiça
+2026,1100346,Alvorada D'Oeste,Tentativa de homicídio,6,Ministério da Justiça
+2026,1100023,Ariquemes,Homicídio doloso,13,Ministério da Justiça
+2026,1100023,Ariquemes,Tentativa de feminicídio,6,Ministério da Justiça
+2026,1100023,Ariquemes,Tentativa de homicídio,34,Ministério da Justiça
+2026,1100452,Buritis,Homicídio doloso,5,Ministério da Justiça
+2026,1100452,Buritis,Tentativa de feminicídio,2,Ministério da Justiça
+2026,1100452,Buritis,Tentativa de homicídio,9,Ministério da Justiça
+2026,1100031,Cabixi,Tentativa de homicídio,1,Ministério da Justiça
+2026,1100601,Cacaulândia,Tentativa de homicídio,2,Ministério da Justiça
+2026,1100049,Cacoal,Feminicídio,2,Ministério da Justiça
+2026,1100049,Cacoal,Homicídio doloso,11,Ministério da Justiça
+2026,1100049,Cacoal,Tentativa de feminicídio,5,Ministério da Justiça
+2026,1100049,Cacoal,Tentativa de homicídio,40,Ministério da Justiça
+2026,1100700,Campo Novo de Rondônia,Homicídio doloso,3,Ministério da Justiça
+2026,1100700,Campo Novo de Rondônia,Tentativa de feminicídio,1,Ministério da Justiça
+2026,1100700,Campo Novo de Rondônia,Tentativa de homicídio,1,Ministério da Justiça
+2026,1100809,Candeias do Jamari,Homicídio doloso,11,Ministério da Justiça
+2026,1100809,Candeias do Jamari,Tentativa de feminicídio,4,Ministério da Justiça
+2026,1100809,Candeias do Jamari,Tentativa de homicídio,15,Ministério da Justiça
+2026,1100056,Cerejeiras,Homicídio doloso,5,Ministério da Justiça
+2026,1100056,Cerejeiras,Tentativa de feminicídio,1,Ministério da Justiça
+2026,1100056,Cerejeiras,Tentativa de homicídio,10,Ministério da Justiça
+2026,1100924,Chupinguaia,Homicídio doloso,3,Ministério da Justiça
+2026,1100924,Chupinguaia,Tentativa de feminicídio,1,Ministério da Justiça
+2026,1100924,Chupinguaia,Tentativa de homicídio,19,Ministério da Justiça
+2026,1100064,Colorado do Oeste,Tentativa de homicídio,5,Ministério da Justiça
+2026,1100072,Corumbiara,Homicídio doloso,1,Ministério da Justiça
+2026,1100072,Corumbiara,Tentativa de homicídio,10,Ministério da Justiça
+2026,1100080,Costa Marques,Homicídio doloso,1,Ministério da Justiça
+2026,1100080,Costa Marques,Tentativa de homicídio,13,Ministério da Justiça
+2026,1100940,Cujubim,Feminicídio,1,Ministério da Justiça
+2026,1100940,Cujubim,Homicídio doloso,4,Ministério da Justiça
+2026,1100940,Cujubim,Tentativa de feminicídio,3,Ministério da Justiça
+2026,1100098,Espigão D'Oeste,Homicídio doloso,4,Ministério da Justiça
+2026,1100098,Espigão D'Oeste,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2026,1100098,Espigão D'Oeste,Tentativa de feminicídio,1,Ministério da Justiça
+2026,1100098,Espigão D'Oeste,Tentativa de homicídio,13,Ministério da Justiça
+2026,1101005,Governador Jorge Teixeira,Homicídio doloso,2,Ministério da Justiça
+2026,1101005,Governador Jorge Teixeira,Tentativa de homicídio,2,Ministério da Justiça
+2026,1100106,Guajará-Mirim,Homicídio doloso,4,Ministério da Justiça
+2026,1100106,Guajará-Mirim,Tentativa de homicídio,18,Ministério da Justiça
+2026,1101104,Itapuã do Oeste,Homicídio doloso,1,Ministério da Justiça
+2026,1101104,Itapuã do Oeste,Tentativa de homicídio,8,Ministério da Justiça
+2026,1100114,Jaru,Homicídio doloso,3,Ministério da Justiça
+2026,1100114,Jaru,Lesão corporal seguida de morte,1,Ministério da Justiça
+2026,1100114,Jaru,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2026,1100114,Jaru,Tentativa de homicídio,24,Ministério da Justiça
+2026,1100122,Ji-Paraná,Homicídio doloso,14,Ministério da Justiça
+2026,1100122,Ji-Paraná,Tentativa de feminicídio,3,Ministério da Justiça
+2026,1100122,Ji-Paraná,Tentativa de homicídio,23,Ministério da Justiça
+2026,1100130,Machadinho D'Oeste,Homicídio doloso,8,Ministério da Justiça
+2026,1100130,Machadinho D'Oeste,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2026,1100130,Machadinho D'Oeste,Tentativa de feminicídio,1,Ministério da Justiça
+2026,1100130,Machadinho D'Oeste,Tentativa de homicídio,28,Ministério da Justiça
+2026,1101203,Ministro Andreazza,Tentativa de homicídio,1,Ministério da Justiça
+2026,1101302,Mirante da Serra,Homicídio doloso,3,Ministério da Justiça
+2026,1101302,Mirante da Serra,Tentativa de homicídio,1,Ministério da Justiça
+2026,1101401,Monte Negro,Homicídio doloso,1,Ministério da Justiça
+2026,1101401,Monte Negro,Tentativa de feminicídio,1,Ministério da Justiça
+2026,1101401,Monte Negro,Tentativa de homicídio,3,Ministério da Justiça
+2026,1100148,Nova Brasilândia D'Oeste,Homicídio doloso,5,Ministério da Justiça
+2026,1100148,Nova Brasilândia D'Oeste,Tentativa de homicídio,4,Ministério da Justiça
+2026,1100338,Nova Mamoré,Homicídio doloso,2,Ministério da Justiça
+2026,1100338,Nova Mamoré,Tentativa de homicídio,19,Ministério da Justiça
+2026,1101435,Nova União,Homicídio doloso,1,Ministério da Justiça
+2026,1101435,Nova União,Tentativa de homicídio,1,Ministério da Justiça
+2026,1100502,Novo Horizonte do Oeste,Tentativa de homicídio,1,Ministério da Justiça
+2026,1100155,Ouro Preto do Oeste,Homicídio doloso,3,Ministério da Justiça
+2026,1100155,Ouro Preto do Oeste,Tentativa de feminicídio,3,Ministério da Justiça
+2026,1100155,Ouro Preto do Oeste,Tentativa de homicídio,12,Ministério da Justiça
+2026,1101450,Parecis,Homicídio doloso,2,Ministério da Justiça
+2026,1101450,Parecis,Tentativa de homicídio,1,Ministério da Justiça
+2026,1100189,Pimenta Bueno,Homicídio doloso,7,Ministério da Justiça
+2026,1100189,Pimenta Bueno,Tentativa de feminicídio,1,Ministério da Justiça
+2026,1100189,Pimenta Bueno,Tentativa de homicídio,13,Ministério da Justiça
+2026,1100205,Porto Velho,Feminicídio,6,Ministério da Justiça
+2026,1100205,Porto Velho,Homicídio doloso,91,Ministério da Justiça
+2026,1100205,Porto Velho,Lesão corporal seguida de morte,1,Ministério da Justiça
+2026,1100205,Porto Velho,Roubo seguido de morte (latrocínio),3,Ministério da Justiça
+2026,1100205,Porto Velho,Tentativa de feminicídio,11,Ministério da Justiça
+2026,1100205,Porto Velho,Tentativa de homicídio,234,Ministério da Justiça
+2026,1100254,Presidente Médici,Homicídio doloso,5,Ministério da Justiça
+2026,1100254,Presidente Médici,Tentativa de homicídio,10,Ministério da Justiça
+2026,1101476,Primavera de Rondônia,Tentativa de homicídio,1,Ministério da Justiça
+2026,1100262,Rio Crespo,Tentativa de homicídio,5,Ministério da Justiça
+2026,1100288,Rolim de Moura,Feminicídio,1,Ministério da Justiça
+2026,1100288,Rolim de Moura,Homicídio doloso,7,Ministério da Justiça
+2026,1100288,Rolim de Moura,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2026,1100288,Rolim de Moura,Tentativa de feminicídio,1,Ministério da Justiça
+2026,1100288,Rolim de Moura,Tentativa de homicídio,51,Ministério da Justiça
+2026,1100296,Santa Luzia D'Oeste,Homicídio doloso,1,Ministério da Justiça
+2026,1100296,Santa Luzia D'Oeste,Tentativa de homicídio,1,Ministério da Justiça
+2026,1101500,Seringueiras,Homicídio doloso,3,Ministério da Justiça
+2026,1101500,Seringueiras,Tentativa de feminicídio,3,Ministério da Justiça
+2026,1101500,Seringueiras,Tentativa de homicídio,8,Ministério da Justiça
+2026,1101484,São Felipe D'Oeste,Tentativa de homicídio,1,Ministério da Justiça
+2026,1101492,São Francisco do Guaporé,Homicídio doloso,4,Ministério da Justiça
+2026,1101492,São Francisco do Guaporé,Tentativa de homicídio,4,Ministério da Justiça
+2026,1100320,São Miguel do Guaporé,Feminicídio,1,Ministério da Justiça
+2026,1100320,São Miguel do Guaporé,Homicídio doloso,8,Ministério da Justiça
+2026,1100320,São Miguel do Guaporé,Tentativa de homicídio,12,Ministério da Justiça
+2026,1101559,Teixeirópolis,Homicídio doloso,1,Ministério da Justiça
+2026,1101559,Teixeirópolis,Tentativa de homicídio,1,Ministério da Justiça
+2026,1101708,Urupá,Homicídio doloso,1,Ministério da Justiça
+2026,1101708,Urupá,Tentativa de feminicídio,1,Ministério da Justiça
+2026,1101708,Urupá,Tentativa de homicídio,4,Ministério da Justiça
+2026,1101757,Vale do Anari,Tentativa de homicídio,1,Ministério da Justiça
+2026,1101807,Vale do Paraíso,Tentativa de homicídio,4,Ministério da Justiça
+2026,1100304,Vilhena,Homicídio doloso,29,Ministério da Justiça
+2026,1100304,Vilhena,Tentativa de feminicídio,6,Ministério da Justiça
+2026,1100304,Vilhena,Tentativa de homicídio,71,Ministério da Justiça

@@ -1,0 +1,889 @@
+ano,codigo,area,crime,total,fonte
+1996,1600105,Amapá,Mortes por agressão (saúde),1,DATASUS/SIM
+1996,1600204,Calçoene,Mortes por agressão (saúde),1,DATASUS/SIM
+1996,1600238,Ferreira Gomes,Mortes por agressão (saúde),1,DATASUS/SIM
+1996,1600279,Laranjal do Jari,Mortes por agressão (saúde),1,DATASUS/SIM
+1996,1600303,Macapá,Mortes por agressão (saúde),136,DATASUS/SIM
+1996,1600402,Mazagão,Mortes por agressão (saúde),1,DATASUS/SIM
+1996,1600501,Oiapoque,Mortes por agressão (saúde),1,DATASUS/SIM
+1996,1600535,Porto Grande,Mortes por agressão (saúde),3,DATASUS/SIM
+1996,1600600,Santana,Mortes por agressão (saúde),18,DATASUS/SIM
+1996,1600709,Tartarugalzinho,Mortes por agressão (saúde),1,DATASUS/SIM
+1997,1600212,Cutias,Mortes por agressão (saúde),2,DATASUS/SIM
+1997,1600303,Macapá,Mortes por agressão (saúde),109,DATASUS/SIM
+1997,1600600,Santana,Mortes por agressão (saúde),26,DATASUS/SIM
+1998,1600204,Calçoene,Mortes por agressão (saúde),1,DATASUS/SIM
+1998,1600253,Itaubal,Mortes por agressão (saúde),1,DATASUS/SIM
+1998,1600279,Laranjal do Jari,Mortes por agressão (saúde),1,DATASUS/SIM
+1998,1600303,Macapá,Mortes por agressão (saúde),125,DATASUS/SIM
+1998,1600402,Mazagão,Mortes por agressão (saúde),2,DATASUS/SIM
+1998,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),1,DATASUS/SIM
+1998,1600535,Porto Grande,Mortes por agressão (saúde),7,DATASUS/SIM
+1998,1600600,Santana,Mortes por agressão (saúde),21,DATASUS/SIM
+1998,1600709,Tartarugalzinho,Mortes por agressão (saúde),4,DATASUS/SIM
+1999,1600204,Calçoene,Mortes por agressão (saúde),5,DATASUS/SIM
+1999,1600279,Laranjal do Jari,Mortes por agressão (saúde),5,DATASUS/SIM
+1999,1600303,Macapá,Mortes por agressão (saúde),164,DATASUS/SIM
+1999,1600501,Oiapoque,Mortes por agressão (saúde),1,DATASUS/SIM
+1999,1600535,Porto Grande,Mortes por agressão (saúde),2,DATASUS/SIM
+1999,1600600,Santana,Mortes por agressão (saúde),16,DATASUS/SIM
+2000,1600303,Macapá,Mortes por agressão (saúde),131,DATASUS/SIM
+2000,1600402,Mazagão,Mortes por agressão (saúde),1,DATASUS/SIM
+2000,1600501,Oiapoque,Mortes por agressão (saúde),1,DATASUS/SIM
+2000,1600600,Santana,Mortes por agressão (saúde),21,DATASUS/SIM
+2000,1600055,Serra do Navio,Mortes por agressão (saúde),1,DATASUS/SIM
+2001,1600105,Amapá,Mortes por agressão (saúde),2,DATASUS/SIM
+2001,1600238,Ferreira Gomes,Mortes por agressão (saúde),3,DATASUS/SIM
+2001,1600253,Itaubal,Mortes por agressão (saúde),1,DATASUS/SIM
+2001,1600279,Laranjal do Jari,Mortes por agressão (saúde),14,DATASUS/SIM
+2001,1600303,Macapá,Mortes por agressão (saúde),131,DATASUS/SIM
+2001,1600535,Porto Grande,Mortes por agressão (saúde),3,DATASUS/SIM
+2001,1600600,Santana,Mortes por agressão (saúde),28,DATASUS/SIM
+2001,1600709,Tartarugalzinho,Mortes por agressão (saúde),2,DATASUS/SIM
+2002,1600105,Amapá,Mortes por agressão (saúde),2,DATASUS/SIM
+2002,1600204,Calçoene,Mortes por agressão (saúde),2,DATASUS/SIM
+2002,1600238,Ferreira Gomes,Mortes por agressão (saúde),1,DATASUS/SIM
+2002,1600279,Laranjal do Jari,Mortes por agressão (saúde),1,DATASUS/SIM
+2002,1600303,Macapá,Mortes por agressão (saúde),135,DATASUS/SIM
+2002,1600402,Mazagão,Mortes por agressão (saúde),4,DATASUS/SIM
+2002,1600535,Porto Grande,Mortes por agressão (saúde),1,DATASUS/SIM
+2002,1600600,Santana,Mortes por agressão (saúde),31,DATASUS/SIM
+2002,1600709,Tartarugalzinho,Mortes por agressão (saúde),4,DATASUS/SIM
+2003,1600204,Calçoene,Mortes por agressão (saúde),1,DATASUS/SIM
+2003,1600238,Ferreira Gomes,Mortes por agressão (saúde),2,DATASUS/SIM
+2003,1600253,Itaubal,Mortes por agressão (saúde),1,DATASUS/SIM
+2003,1600279,Laranjal do Jari,Mortes por agressão (saúde),4,DATASUS/SIM
+2003,1600303,Macapá,Mortes por agressão (saúde),140,DATASUS/SIM
+2003,1600402,Mazagão,Mortes por agressão (saúde),1,DATASUS/SIM
+2003,1600501,Oiapoque,Mortes por agressão (saúde),3,DATASUS/SIM
+2003,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),1,DATASUS/SIM
+2003,1600535,Porto Grande,Mortes por agressão (saúde),5,DATASUS/SIM
+2003,1600600,Santana,Mortes por agressão (saúde),27,DATASUS/SIM
+2003,1600709,Tartarugalzinho,Mortes por agressão (saúde),3,DATASUS/SIM
+2003,1600808,Vitória do Jari,Mortes por agressão (saúde),2,DATASUS/SIM
+2004,1600204,Calçoene,Mortes por agressão (saúde),1,DATASUS/SIM
+2004,1600212,Cutias,Mortes por agressão (saúde),1,DATASUS/SIM
+2004,1600238,Ferreira Gomes,Mortes por agressão (saúde),2,DATASUS/SIM
+2004,1600279,Laranjal do Jari,Mortes por agressão (saúde),1,DATASUS/SIM
+2004,1600303,Macapá,Mortes por agressão (saúde),127,DATASUS/SIM
+2004,1600402,Mazagão,Mortes por agressão (saúde),3,DATASUS/SIM
+2004,1600501,Oiapoque,Mortes por agressão (saúde),4,DATASUS/SIM
+2004,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),1,DATASUS/SIM
+2004,1600535,Porto Grande,Mortes por agressão (saúde),3,DATASUS/SIM
+2004,1600550,Pracuúba,Mortes por agressão (saúde),1,DATASUS/SIM
+2004,1600600,Santana,Mortes por agressão (saúde),26,DATASUS/SIM
+2004,1600055,Serra do Navio,Mortes por agressão (saúde),2,DATASUS/SIM
+2004,1600709,Tartarugalzinho,Mortes por agressão (saúde),1,DATASUS/SIM
+2005,1600204,Calçoene,Mortes por agressão (saúde),5,DATASUS/SIM
+2005,1600279,Laranjal do Jari,Mortes por agressão (saúde),15,DATASUS/SIM
+2005,1600303,Macapá,Mortes por agressão (saúde),135,DATASUS/SIM
+2005,1600402,Mazagão,Mortes por agressão (saúde),2,DATASUS/SIM
+2005,1600501,Oiapoque,Mortes por agressão (saúde),4,DATASUS/SIM
+2005,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),5,DATASUS/SIM
+2005,1600535,Porto Grande,Mortes por agressão (saúde),4,DATASUS/SIM
+2005,1600600,Santana,Mortes por agressão (saúde),22,DATASUS/SIM
+2005,1600055,Serra do Navio,Mortes por agressão (saúde),1,DATASUS/SIM
+2005,1600709,Tartarugalzinho,Mortes por agressão (saúde),1,DATASUS/SIM
+2005,1600808,Vitória do Jari,Mortes por agressão (saúde),2,DATASUS/SIM
+2006,1600105,Amapá,Mortes por agressão (saúde),3,DATASUS/SIM
+2006,1600204,Calçoene,Mortes por agressão (saúde),2,DATASUS/SIM
+2006,1600238,Ferreira Gomes,Mortes por agressão (saúde),2,DATASUS/SIM
+2006,1600253,Itaubal,Mortes por agressão (saúde),1,DATASUS/SIM
+2006,1600279,Laranjal do Jari,Mortes por agressão (saúde),17,DATASUS/SIM
+2006,1600303,Macapá,Mortes por agressão (saúde),132,DATASUS/SIM
+2006,1600402,Mazagão,Mortes por agressão (saúde),1,DATASUS/SIM
+2006,1600501,Oiapoque,Mortes por agressão (saúde),2,DATASUS/SIM
+2006,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),3,DATASUS/SIM
+2006,1600535,Porto Grande,Mortes por agressão (saúde),11,DATASUS/SIM
+2006,1600550,Pracuúba,Mortes por agressão (saúde),2,DATASUS/SIM
+2006,1600600,Santana,Mortes por agressão (saúde),24,DATASUS/SIM
+2006,1600055,Serra do Navio,Mortes por agressão (saúde),1,DATASUS/SIM
+2006,1600709,Tartarugalzinho,Mortes por agressão (saúde),1,DATASUS/SIM
+2006,1600808,Vitória do Jari,Mortes por agressão (saúde),1,DATASUS/SIM
+2007,1600204,Calçoene,Mortes por agressão (saúde),2,DATASUS/SIM
+2007,1600212,Cutias,Mortes por agressão (saúde),1,DATASUS/SIM
+2007,1600238,Ferreira Gomes,Mortes por agressão (saúde),2,DATASUS/SIM
+2007,1600279,Laranjal do Jari,Mortes por agressão (saúde),5,DATASUS/SIM
+2007,1600303,Macapá,Mortes por agressão (saúde),123,DATASUS/SIM
+2007,1600501,Oiapoque,Mortes por agressão (saúde),4,DATASUS/SIM
+2007,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),2,DATASUS/SIM
+2007,1600550,Pracuúba,Mortes por agressão (saúde),2,DATASUS/SIM
+2007,1600600,Santana,Mortes por agressão (saúde),25,DATASUS/SIM
+2007,1600709,Tartarugalzinho,Mortes por agressão (saúde),3,DATASUS/SIM
+2007,1600808,Vitória do Jari,Mortes por agressão (saúde),2,DATASUS/SIM
+2008,1600105,Amapá,Mortes por agressão (saúde),1,DATASUS/SIM
+2008,1600204,Calçoene,Mortes por agressão (saúde),4,DATASUS/SIM
+2008,1600212,Cutias,Mortes por agressão (saúde),2,DATASUS/SIM
+2008,1600238,Ferreira Gomes,Mortes por agressão (saúde),3,DATASUS/SIM
+2008,1600279,Laranjal do Jari,Mortes por agressão (saúde),4,DATASUS/SIM
+2008,1600303,Macapá,Mortes por agressão (saúde),151,DATASUS/SIM
+2008,1600402,Mazagão,Mortes por agressão (saúde),5,DATASUS/SIM
+2008,1600501,Oiapoque,Mortes por agressão (saúde),6,DATASUS/SIM
+2008,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),2,DATASUS/SIM
+2008,1600535,Porto Grande,Mortes por agressão (saúde),3,DATASUS/SIM
+2008,1600550,Pracuúba,Mortes por agressão (saúde),1,DATASUS/SIM
+2008,1600600,Santana,Mortes por agressão (saúde),26,DATASUS/SIM
+2008,1600709,Tartarugalzinho,Mortes por agressão (saúde),3,DATASUS/SIM
+2009,1600204,Calçoene,Mortes por agressão (saúde),1,DATASUS/SIM
+2009,1600212,Cutias,Mortes por agressão (saúde),1,DATASUS/SIM
+2009,1600238,Ferreira Gomes,Mortes por agressão (saúde),5,DATASUS/SIM
+2009,1600253,Itaubal,Mortes por agressão (saúde),2,DATASUS/SIM
+2009,1600279,Laranjal do Jari,Mortes por agressão (saúde),15,DATASUS/SIM
+2009,1600303,Macapá,Mortes por agressão (saúde),116,DATASUS/SIM
+2009,1600402,Mazagão,Mortes por agressão (saúde),4,DATASUS/SIM
+2009,1600501,Oiapoque,Mortes por agressão (saúde),11,DATASUS/SIM
+2009,1600535,Porto Grande,Mortes por agressão (saúde),5,DATASUS/SIM
+2009,1600550,Pracuúba,Mortes por agressão (saúde),1,DATASUS/SIM
+2009,1600600,Santana,Mortes por agressão (saúde),25,DATASUS/SIM
+2009,1600709,Tartarugalzinho,Mortes por agressão (saúde),3,DATASUS/SIM
+2009,1600808,Vitória do Jari,Mortes por agressão (saúde),2,DATASUS/SIM
+2010,1600105,Amapá,Mortes por agressão (saúde),1,DATASUS/SIM
+2010,1600204,Calçoene,Mortes por agressão (saúde),2,DATASUS/SIM
+2010,1600212,Cutias,Mortes por agressão (saúde),1,DATASUS/SIM
+2010,1600238,Ferreira Gomes,Mortes por agressão (saúde),1,DATASUS/SIM
+2010,1600279,Laranjal do Jari,Mortes por agressão (saúde),14,DATASUS/SIM
+2010,1600303,Macapá,Mortes por agressão (saúde),194,DATASUS/SIM
+2010,1600402,Mazagão,Mortes por agressão (saúde),3,DATASUS/SIM
+2010,1600501,Oiapoque,Mortes por agressão (saúde),4,DATASUS/SIM
+2010,1600535,Porto Grande,Mortes por agressão (saúde),8,DATASUS/SIM
+2010,1600600,Santana,Mortes por agressão (saúde),29,DATASUS/SIM
+2010,1600709,Tartarugalzinho,Mortes por agressão (saúde),1,DATASUS/SIM
+2011,1600105,Amapá,Mortes por agressão (saúde),1,DATASUS/SIM
+2011,1600204,Calçoene,Mortes por agressão (saúde),1,DATASUS/SIM
+2011,1600212,Cutias,Mortes por agressão (saúde),1,DATASUS/SIM
+2011,1600238,Ferreira Gomes,Mortes por agressão (saúde),4,DATASUS/SIM
+2011,1600253,Itaubal,Mortes por agressão (saúde),1,DATASUS/SIM
+2011,1600279,Laranjal do Jari,Mortes por agressão (saúde),22,DATASUS/SIM
+2011,1600303,Macapá,Mortes por agressão (saúde),135,DATASUS/SIM
+2011,1600402,Mazagão,Mortes por agressão (saúde),1,DATASUS/SIM
+2011,1600501,Oiapoque,Mortes por agressão (saúde),5,DATASUS/SIM
+2011,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),2,DATASUS/SIM
+2011,1600535,Porto Grande,Mortes por agressão (saúde),2,DATASUS/SIM
+2011,1600600,Santana,Mortes por agressão (saúde),32,DATASUS/SIM
+2011,1600709,Tartarugalzinho,Mortes por agressão (saúde),1,DATASUS/SIM
+2012,1600105,Amapá,Mortes por agressão (saúde),2,DATASUS/SIM
+2012,1600204,Calçoene,Mortes por agressão (saúde),1,DATASUS/SIM
+2012,1600238,Ferreira Gomes,Mortes por agressão (saúde),2,DATASUS/SIM
+2012,1600253,Itaubal,Mortes por agressão (saúde),2,DATASUS/SIM
+2012,1600279,Laranjal do Jari,Mortes por agressão (saúde),17,DATASUS/SIM
+2012,1600303,Macapá,Mortes por agressão (saúde),153,DATASUS/SIM
+2012,1600402,Mazagão,Mortes por agressão (saúde),3,DATASUS/SIM
+2012,1600501,Oiapoque,Mortes por agressão (saúde),10,DATASUS/SIM
+2012,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),6,DATASUS/SIM
+2012,1600535,Porto Grande,Mortes por agressão (saúde),8,DATASUS/SIM
+2012,1600550,Pracuúba,Mortes por agressão (saúde),1,DATASUS/SIM
+2012,1600600,Santana,Mortes por agressão (saúde),37,DATASUS/SIM
+2012,1600709,Tartarugalzinho,Mortes por agressão (saúde),5,DATASUS/SIM
+2012,1600808,Vitória do Jari,Mortes por agressão (saúde),4,DATASUS/SIM
+2013,1600105,Amapá,Mortes por agressão (saúde),2,DATASUS/SIM
+2013,1600204,Calçoene,Mortes por agressão (saúde),5,DATASUS/SIM
+2013,1600238,Ferreira Gomes,Mortes por agressão (saúde),3,DATASUS/SIM
+2013,1600253,Itaubal,Mortes por agressão (saúde),1,DATASUS/SIM
+2013,1600279,Laranjal do Jari,Mortes por agressão (saúde),9,DATASUS/SIM
+2013,1600303,Macapá,Mortes por agressão (saúde),143,DATASUS/SIM
+2013,1600402,Mazagão,Mortes por agressão (saúde),3,DATASUS/SIM
+2013,1600501,Oiapoque,Mortes por agressão (saúde),8,DATASUS/SIM
+2013,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),3,DATASUS/SIM
+2013,1600535,Porto Grande,Mortes por agressão (saúde),7,DATASUS/SIM
+2013,1600600,Santana,Mortes por agressão (saúde),33,DATASUS/SIM
+2013,1600055,Serra do Navio,Mortes por agressão (saúde),1,DATASUS/SIM
+2013,1600709,Tartarugalzinho,Mortes por agressão (saúde),1,DATASUS/SIM
+2014,1600105,Amapá,Mortes por agressão (saúde),2,DATASUS/SIM
+2014,1600204,Calçoene,Mortes por agressão (saúde),6,DATASUS/SIM
+2014,1600238,Ferreira Gomes,Mortes por agressão (saúde),3,DATASUS/SIM
+2014,1600279,Laranjal do Jari,Mortes por agressão (saúde),6,DATASUS/SIM
+2014,1600303,Macapá,Mortes por agressão (saúde),173,DATASUS/SIM
+2014,1600402,Mazagão,Mortes por agressão (saúde),3,DATASUS/SIM
+2014,1600501,Oiapoque,Mortes por agressão (saúde),8,DATASUS/SIM
+2014,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),5,DATASUS/SIM
+2014,1600535,Porto Grande,Mortes por agressão (saúde),14,DATASUS/SIM
+2014,1600550,Pracuúba,Mortes por agressão (saúde),2,DATASUS/SIM
+2014,1600600,Santana,Mortes por agressão (saúde),28,DATASUS/SIM
+2014,1600055,Serra do Navio,Mortes por agressão (saúde),1,DATASUS/SIM
+2014,1600709,Tartarugalzinho,Mortes por agressão (saúde),4,DATASUS/SIM
+2014,1600808,Vitória do Jari,Mortes por agressão (saúde),1,DATASUS/SIM
+2015,1600105,Amapá,Homicídio doloso,5,Ministério da Justiça
+2015,1600105,Amapá,Mortes por agressão (saúde),2,DATASUS/SIM
+2015,1600105,Amapá,Tentativa de homicídio,8,Ministério da Justiça
+2015,1600204,Calçoene,Homicídio doloso,5,Ministério da Justiça
+2015,1600204,Calçoene,Mortes por agressão (saúde),1,DATASUS/SIM
+2015,1600204,Calçoene,Tentativa de homicídio,2,Ministério da Justiça
+2015,1600212,Cutias,Feminicídio,1,Ministério da Justiça
+2015,1600238,Ferreira Gomes,Homicídio doloso,3,Ministério da Justiça
+2015,1600238,Ferreira Gomes,Mortes por agressão (saúde),2,DATASUS/SIM
+2015,1600238,Ferreira Gomes,Tentativa de homicídio,5,Ministério da Justiça
+2015,1600253,Itaubal,Homicídio doloso,1,Ministério da Justiça
+2015,1600253,Itaubal,Mortes por agressão (saúde),1,DATASUS/SIM
+2015,1600253,Itaubal,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2015,1600279,Laranjal do Jari,Feminicídio,2,Ministério da Justiça
+2015,1600279,Laranjal do Jari,Homicídio doloso,14,Ministério da Justiça
+2015,1600279,Laranjal do Jari,Mortes por agressão (saúde),21,DATASUS/SIM
+2015,1600279,Laranjal do Jari,Tentativa de homicídio,12,Ministério da Justiça
+2015,1600303,Macapá,Feminicídio,2,Ministério da Justiça
+2015,1600303,Macapá,Homicídio doloso,131,Ministério da Justiça
+2015,1600303,Macapá,Lesão corporal seguida de morte,2,Ministério da Justiça
+2015,1600303,Macapá,Mortes por agressão (saúde),196,DATASUS/SIM
+2015,1600303,Macapá,Roubo seguido de morte (latrocínio),11,Ministério da Justiça
+2015,1600303,Macapá,Tentativa de homicídio,232,Ministério da Justiça
+2015,1600402,Mazagão,Homicídio doloso,6,Ministério da Justiça
+2015,1600402,Mazagão,Mortes por agressão (saúde),6,DATASUS/SIM
+2015,1600402,Mazagão,Tentativa de homicídio,5,Ministério da Justiça
+2015,1600501,Oiapoque,Feminicídio,1,Ministério da Justiça
+2015,1600501,Oiapoque,Homicídio doloso,12,Ministério da Justiça
+2015,1600501,Oiapoque,Mortes por agressão (saúde),12,DATASUS/SIM
+2015,1600501,Oiapoque,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2015,1600501,Oiapoque,Tentativa de homicídio,5,Ministério da Justiça
+2015,1600154,Pedra Branca do Amapari,Homicídio doloso,1,Ministério da Justiça
+2015,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),1,DATASUS/SIM
+2015,1600535,Porto Grande,Homicídio doloso,12,Ministério da Justiça
+2015,1600535,Porto Grande,Lesão corporal seguida de morte,1,Ministério da Justiça
+2015,1600535,Porto Grande,Mortes por agressão (saúde),9,DATASUS/SIM
+2015,1600535,Porto Grande,Roubo seguido de morte (latrocínio),3,Ministério da Justiça
+2015,1600535,Porto Grande,Tentativa de homicídio,8,Ministério da Justiça
+2015,1600550,Pracuúba,Homicídio doloso,1,Ministério da Justiça
+2015,1600550,Pracuúba,Tentativa de homicídio,4,Ministério da Justiça
+2015,1600600,Santana,Feminicídio,1,Ministério da Justiça
+2015,1600600,Santana,Homicídio doloso,34,Ministério da Justiça
+2015,1600600,Santana,Mortes por agressão (saúde),32,DATASUS/SIM
+2015,1600600,Santana,Roubo seguido de morte (latrocínio),4,Ministério da Justiça
+2015,1600600,Santana,Tentativa de homicídio,50,Ministério da Justiça
+2015,1600055,Serra do Navio,Homicídio doloso,1,Ministério da Justiça
+2015,1600055,Serra do Navio,Mortes por agressão (saúde),1,DATASUS/SIM
+2015,1600055,Serra do Navio,Tentativa de homicídio,2,Ministério da Justiça
+2015,1600709,Tartarugalzinho,Homicídio doloso,5,Ministério da Justiça
+2015,1600709,Tartarugalzinho,Mortes por agressão (saúde),2,DATASUS/SIM
+2015,1600808,Vitória do Jari,Homicídio doloso,4,Ministério da Justiça
+2016,1600105,Amapá,Homicídio doloso,1,Ministério da Justiça
+2016,1600105,Amapá,Mortes por agressão (saúde),2,DATASUS/SIM
+2016,1600204,Calçoene,Homicídio doloso,9,Ministério da Justiça
+2016,1600204,Calçoene,Lesão corporal seguida de morte,1,Ministério da Justiça
+2016,1600204,Calçoene,Mortes por agressão (saúde),3,DATASUS/SIM
+2016,1600204,Calçoene,Tentativa de homicídio,6,Ministério da Justiça
+2016,1600238,Ferreira Gomes,Homicídio doloso,6,Ministério da Justiça
+2016,1600238,Ferreira Gomes,Mortes por agressão (saúde),2,DATASUS/SIM
+2016,1600238,Ferreira Gomes,Tentativa de homicídio,4,Ministério da Justiça
+2016,1600253,Itaubal,Homicídio doloso,2,Ministério da Justiça
+2016,1600253,Itaubal,Mortes por agressão (saúde),1,DATASUS/SIM
+2016,1600279,Laranjal do Jari,Homicídio doloso,10,Ministério da Justiça
+2016,1600279,Laranjal do Jari,Lesão corporal seguida de morte,2,Ministério da Justiça
+2016,1600279,Laranjal do Jari,Mortes por agressão (saúde),9,DATASUS/SIM
+2016,1600279,Laranjal do Jari,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2016,1600279,Laranjal do Jari,Tentativa de homicídio,27,Ministério da Justiça
+2016,1600303,Macapá,Feminicídio,5,Ministério da Justiça
+2016,1600303,Macapá,Homicídio doloso,148,Ministério da Justiça
+2016,1600303,Macapá,Lesão corporal seguida de morte,11,Ministério da Justiça
+2016,1600303,Macapá,Mortes por agressão (saúde),271,DATASUS/SIM
+2016,1600303,Macapá,Roubo seguido de morte (latrocínio),19,Ministério da Justiça
+2016,1600303,Macapá,Tentativa de homicídio,212,Ministério da Justiça
+2016,1600402,Mazagão,Homicídio doloso,1,Ministério da Justiça
+2016,1600402,Mazagão,Mortes por agressão (saúde),2,DATASUS/SIM
+2016,1600501,Oiapoque,Homicídio doloso,5,Ministério da Justiça
+2016,1600501,Oiapoque,Mortes por agressão (saúde),7,DATASUS/SIM
+2016,1600501,Oiapoque,Tentativa de homicídio,7,Ministério da Justiça
+2016,1600154,Pedra Branca do Amapari,Homicídio doloso,6,Ministério da Justiça
+2016,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),3,DATASUS/SIM
+2016,1600154,Pedra Branca do Amapari,Tentativa de homicídio,1,Ministério da Justiça
+2016,1600535,Porto Grande,Homicídio doloso,16,Ministério da Justiça
+2016,1600535,Porto Grande,Lesão corporal seguida de morte,1,Ministério da Justiça
+2016,1600535,Porto Grande,Mortes por agressão (saúde),10,DATASUS/SIM
+2016,1600535,Porto Grande,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2016,1600535,Porto Grande,Tentativa de homicídio,6,Ministério da Justiça
+2016,1600550,Pracuúba,Homicídio doloso,1,Ministério da Justiça
+2016,1600550,Pracuúba,Mortes por agressão (saúde),1,DATASUS/SIM
+2016,1600550,Pracuúba,Tentativa de homicídio,2,Ministério da Justiça
+2016,1600600,Santana,Feminicídio,1,Ministério da Justiça
+2016,1600600,Santana,Homicídio doloso,43,Ministério da Justiça
+2016,1600600,Santana,Lesão corporal seguida de morte,4,Ministério da Justiça
+2016,1600600,Santana,Mortes por agressão (saúde),59,DATASUS/SIM
+2016,1600600,Santana,Roubo seguido de morte (latrocínio),3,Ministério da Justiça
+2016,1600600,Santana,Tentativa de homicídio,42,Ministério da Justiça
+2016,1600055,Serra do Navio,Homicídio doloso,3,Ministério da Justiça
+2016,1600055,Serra do Navio,Mortes por agressão (saúde),1,DATASUS/SIM
+2016,1600709,Tartarugalzinho,Homicídio doloso,6,Ministério da Justiça
+2016,1600709,Tartarugalzinho,Lesão corporal seguida de morte,1,Ministério da Justiça
+2016,1600709,Tartarugalzinho,Mortes por agressão (saúde),5,DATASUS/SIM
+2016,1600709,Tartarugalzinho,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2016,1600709,Tartarugalzinho,Tentativa de homicídio,4,Ministério da Justiça
+2016,1600808,Vitória do Jari,Homicídio doloso,1,Ministério da Justiça
+2016,1600808,Vitória do Jari,Tentativa de homicídio,3,Ministério da Justiça
+2017,1600105,Amapá,Homicídio doloso,1,Ministério da Justiça
+2017,1600204,Calçoene,Homicídio doloso,4,Ministério da Justiça
+2017,1600204,Calçoene,Mortes por agressão (saúde),5,DATASUS/SIM
+2017,1600204,Calçoene,Tentativa de homicídio,7,Ministério da Justiça
+2017,1600212,Cutias,Feminicídio,1,Ministério da Justiça
+2017,1600212,Cutias,Homicídio doloso,1,Ministério da Justiça
+2017,1600212,Cutias,Mortes por agressão (saúde),1,DATASUS/SIM
+2017,1600238,Ferreira Gomes,Homicídio doloso,6,Ministério da Justiça
+2017,1600238,Ferreira Gomes,Mortes por agressão (saúde),5,DATASUS/SIM
+2017,1600238,Ferreira Gomes,Tentativa de homicídio,1,Ministério da Justiça
+2017,1600279,Laranjal do Jari,Feminicídio,1,Ministério da Justiça
+2017,1600279,Laranjal do Jari,Homicídio doloso,8,Ministério da Justiça
+2017,1600279,Laranjal do Jari,Lesão corporal seguida de morte,1,Ministério da Justiça
+2017,1600279,Laranjal do Jari,Mortes por agressão (saúde),15,DATASUS/SIM
+2017,1600279,Laranjal do Jari,Roubo seguido de morte (latrocínio),3,Ministério da Justiça
+2017,1600279,Laranjal do Jari,Tentativa de homicídio,17,Ministério da Justiça
+2017,1600303,Macapá,Feminicídio,2,Ministério da Justiça
+2017,1600303,Macapá,Homicídio doloso,157,Ministério da Justiça
+2017,1600303,Macapá,Lesão corporal seguida de morte,15,Ministério da Justiça
+2017,1600303,Macapá,Mortes por agressão (saúde),228,DATASUS/SIM
+2017,1600303,Macapá,Roubo seguido de morte (latrocínio),13,Ministério da Justiça
+2017,1600303,Macapá,Tentativa de homicídio,172,Ministério da Justiça
+2017,1600402,Mazagão,Homicídio doloso,5,Ministério da Justiça
+2017,1600402,Mazagão,Mortes por agressão (saúde),2,DATASUS/SIM
+2017,1600402,Mazagão,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2017,1600402,Mazagão,Tentativa de homicídio,4,Ministério da Justiça
+2017,1600501,Oiapoque,Homicídio doloso,6,Ministério da Justiça
+2017,1600501,Oiapoque,Mortes por agressão (saúde),7,DATASUS/SIM
+2017,1600501,Oiapoque,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2017,1600501,Oiapoque,Tentativa de homicídio,10,Ministério da Justiça
+2017,1600154,Pedra Branca do Amapari,Homicídio doloso,7,Ministério da Justiça
+2017,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),3,DATASUS/SIM
+2017,1600535,Porto Grande,Homicídio doloso,8,Ministério da Justiça
+2017,1600535,Porto Grande,Lesão corporal seguida de morte,1,Ministério da Justiça
+2017,1600535,Porto Grande,Mortes por agressão (saúde),6,DATASUS/SIM
+2017,1600535,Porto Grande,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2017,1600535,Porto Grande,Tentativa de homicídio,5,Ministério da Justiça
+2017,1600550,Pracuúba,Tentativa de homicídio,2,Ministério da Justiça
+2017,1600600,Santana,Feminicídio,3,Ministério da Justiça
+2017,1600600,Santana,Homicídio doloso,50,Ministério da Justiça
+2017,1600600,Santana,Lesão corporal seguida de morte,5,Ministério da Justiça
+2017,1600600,Santana,Mortes por agressão (saúde),57,DATASUS/SIM
+2017,1600600,Santana,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2017,1600600,Santana,Tentativa de homicídio,57,Ministério da Justiça
+2017,1600055,Serra do Navio,Homicídio doloso,1,Ministério da Justiça
+2017,1600055,Serra do Navio,Mortes por agressão (saúde),1,DATASUS/SIM
+2017,1600055,Serra do Navio,Tentativa de homicídio,3,Ministério da Justiça
+2017,1600709,Tartarugalzinho,Homicídio doloso,10,Ministério da Justiça
+2017,1600709,Tartarugalzinho,Mortes por agressão (saúde),7,DATASUS/SIM
+2017,1600709,Tartarugalzinho,Tentativa de homicídio,10,Ministério da Justiça
+2017,1600808,Vitória do Jari,Homicídio doloso,1,Ministério da Justiça
+2017,1600808,Vitória do Jari,Mortes por agressão (saúde),1,DATASUS/SIM
+2017,1600808,Vitória do Jari,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2017,1600808,Vitória do Jari,Tentativa de homicídio,5,Ministério da Justiça
+2018,1600204,Calçoene,Homicídio doloso,1,Ministério da Justiça
+2018,1600212,Cutias,Mortes por agressão (saúde),1,DATASUS/SIM
+2018,1600212,Cutias,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2018,1600238,Ferreira Gomes,Homicídio doloso,2,Ministério da Justiça
+2018,1600238,Ferreira Gomes,Mortes por agressão (saúde),1,DATASUS/SIM
+2018,1600238,Ferreira Gomes,Tentativa de homicídio,1,Ministério da Justiça
+2018,1600253,Itaubal,Homicídio doloso,1,Ministério da Justiça
+2018,1600253,Itaubal,Lesão corporal seguida de morte,1,Ministério da Justiça
+2018,1600279,Laranjal do Jari,Homicídio doloso,7,Ministério da Justiça
+2018,1600279,Laranjal do Jari,Mortes por agressão (saúde),9,DATASUS/SIM
+2018,1600279,Laranjal do Jari,Tentativa de homicídio,17,Ministério da Justiça
+2018,1600303,Macapá,Feminicídio,2,Ministério da Justiça
+2018,1600303,Macapá,Homicídio doloso,193,Ministério da Justiça
+2018,1600303,Macapá,Lesão corporal seguida de morte,25,Ministério da Justiça
+2018,1600303,Macapá,Mortes por agressão (saúde),276,DATASUS/SIM
+2018,1600303,Macapá,Roubo seguido de morte (latrocínio),11,Ministério da Justiça
+2018,1600303,Macapá,Tentativa de feminicídio,2,Ministério da Justiça
+2018,1600303,Macapá,Tentativa de homicídio,78,Ministério da Justiça
+2018,1600402,Mazagão,Homicídio doloso,3,Ministério da Justiça
+2018,1600402,Mazagão,Mortes por agressão (saúde),1,DATASUS/SIM
+2018,1600402,Mazagão,Tentativa de homicídio,1,Ministério da Justiça
+2018,1600501,Oiapoque,Homicídio doloso,8,Ministério da Justiça
+2018,1600501,Oiapoque,Lesão corporal seguida de morte,1,Ministério da Justiça
+2018,1600501,Oiapoque,Mortes por agressão (saúde),10,DATASUS/SIM
+2018,1600501,Oiapoque,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2018,1600154,Pedra Branca do Amapari,Homicídio doloso,1,Ministério da Justiça
+2018,1600154,Pedra Branca do Amapari,Lesão corporal seguida de morte,1,Ministério da Justiça
+2018,1600535,Porto Grande,Homicídio doloso,9,Ministério da Justiça
+2018,1600535,Porto Grande,Mortes por agressão (saúde),6,DATASUS/SIM
+2018,1600550,Pracuúba,Feminicídio,1,Ministério da Justiça
+2018,1600550,Pracuúba,Mortes por agressão (saúde),1,DATASUS/SIM
+2018,1600600,Santana,Feminicídio,1,Ministério da Justiça
+2018,1600600,Santana,Homicídio doloso,62,Ministério da Justiça
+2018,1600600,Santana,Lesão corporal seguida de morte,8,Ministério da Justiça
+2018,1600600,Santana,Mortes por agressão (saúde),58,DATASUS/SIM
+2018,1600600,Santana,Roubo seguido de morte (latrocínio),6,Ministério da Justiça
+2018,1600600,Santana,Tentativa de feminicídio,1,Ministério da Justiça
+2018,1600600,Santana,Tentativa de homicídio,10,Ministério da Justiça
+2018,1600055,Serra do Navio,Homicídio doloso,3,Ministério da Justiça
+2018,1600055,Serra do Navio,Mortes por agressão (saúde),1,DATASUS/SIM
+2018,1600709,Tartarugalzinho,Homicídio doloso,5,Ministério da Justiça
+2018,1600709,Tartarugalzinho,Lesão corporal seguida de morte,1,Ministério da Justiça
+2018,1600709,Tartarugalzinho,Mortes por agressão (saúde),4,DATASUS/SIM
+2018,1600709,Tartarugalzinho,Tentativa de feminicídio,1,Ministério da Justiça
+2018,1600709,Tartarugalzinho,Tentativa de homicídio,3,Ministério da Justiça
+2018,1600808,Vitória do Jari,Homicídio doloso,3,Ministério da Justiça
+2018,1600808,Vitória do Jari,Mortes por agressão (saúde),3,DATASUS/SIM
+2019,1600105,Amapá,Homicídio doloso,1,Ministério da Justiça
+2019,1600105,Amapá,Mortes por agressão (saúde),1,DATASUS/SIM
+2019,1600105,Amapá,Tentativa de feminicídio,1,Ministério da Justiça
+2019,1600105,Amapá,Tentativa de homicídio,2,Ministério da Justiça
+2019,1600204,Calçoene,Homicídio doloso,4,Ministério da Justiça
+2019,1600204,Calçoene,Lesão corporal seguida de morte,1,Ministério da Justiça
+2019,1600204,Calçoene,Mortes por agressão (saúde),3,DATASUS/SIM
+2019,1600204,Calçoene,Tentativa de homicídio,2,Ministério da Justiça
+2019,1600212,Cutias,Homicídio doloso,2,Ministério da Justiça
+2019,1600212,Cutias,Mortes por agressão (saúde),1,DATASUS/SIM
+2019,1600212,Cutias,Tentativa de homicídio,2,Ministério da Justiça
+2019,1600238,Ferreira Gomes,Homicídio doloso,3,Ministério da Justiça
+2019,1600238,Ferreira Gomes,Mortes por agressão (saúde),2,DATASUS/SIM
+2019,1600238,Ferreira Gomes,Tentativa de homicídio,10,Ministério da Justiça
+2019,1600253,Itaubal,Homicídio doloso,4,Ministério da Justiça
+2019,1600253,Itaubal,Mortes por agressão (saúde),3,DATASUS/SIM
+2019,1600279,Laranjal do Jari,Homicídio doloso,11,Ministério da Justiça
+2019,1600279,Laranjal do Jari,Mortes por agressão (saúde),14,DATASUS/SIM
+2019,1600279,Laranjal do Jari,Tentativa de feminicídio,1,Ministério da Justiça
+2019,1600279,Laranjal do Jari,Tentativa de homicídio,15,Ministério da Justiça
+2019,1600303,Macapá,Feminicídio,5,Ministério da Justiça
+2019,1600303,Macapá,Homicídio doloso,133,Ministério da Justiça
+2019,1600303,Macapá,Lesão corporal seguida de morte,12,Ministério da Justiça
+2019,1600303,Macapá,Mortes por agressão (saúde),229,DATASUS/SIM
+2019,1600303,Macapá,Roubo seguido de morte (latrocínio),8,Ministério da Justiça
+2019,1600303,Macapá,Tentativa de feminicídio,4,Ministério da Justiça
+2019,1600303,Macapá,Tentativa de homicídio,148,Ministério da Justiça
+2019,1600402,Mazagão,Homicídio doloso,5,Ministério da Justiça
+2019,1600402,Mazagão,Mortes por agressão (saúde),7,DATASUS/SIM
+2019,1600501,Oiapoque,Homicídio doloso,7,Ministério da Justiça
+2019,1600501,Oiapoque,Mortes por agressão (saúde),14,DATASUS/SIM
+2019,1600501,Oiapoque,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2019,1600154,Pedra Branca do Amapari,Homicídio doloso,1,Ministério da Justiça
+2019,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),2,DATASUS/SIM
+2019,1600154,Pedra Branca do Amapari,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2019,1600535,Porto Grande,Feminicídio,1,Ministério da Justiça
+2019,1600535,Porto Grande,Homicídio doloso,6,Ministério da Justiça
+2019,1600535,Porto Grande,Mortes por agressão (saúde),5,DATASUS/SIM
+2019,1600535,Porto Grande,Tentativa de feminicídio,1,Ministério da Justiça
+2019,1600535,Porto Grande,Tentativa de homicídio,13,Ministério da Justiça
+2019,1600600,Santana,Feminicídio,1,Ministério da Justiça
+2019,1600600,Santana,Homicídio doloso,40,Ministério da Justiça
+2019,1600600,Santana,Lesão corporal seguida de morte,4,Ministério da Justiça
+2019,1600600,Santana,Mortes por agressão (saúde),50,DATASUS/SIM
+2019,1600600,Santana,Roubo seguido de morte (latrocínio),4,Ministério da Justiça
+2019,1600600,Santana,Tentativa de homicídio,39,Ministério da Justiça
+2019,1600055,Serra do Navio,Homicídio doloso,1,Ministério da Justiça
+2019,1600055,Serra do Navio,Mortes por agressão (saúde),1,DATASUS/SIM
+2019,1600709,Tartarugalzinho,Homicídio doloso,6,Ministério da Justiça
+2019,1600709,Tartarugalzinho,Lesão corporal seguida de morte,2,Ministério da Justiça
+2019,1600709,Tartarugalzinho,Mortes por agressão (saúde),6,DATASUS/SIM
+2019,1600709,Tartarugalzinho,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2019,1600709,Tartarugalzinho,Tentativa de homicídio,9,Ministério da Justiça
+2019,1600808,Vitória do Jari,Homicídio doloso,1,Ministério da Justiça
+2019,1600808,Vitória do Jari,Mortes por agressão (saúde),1,DATASUS/SIM
+2019,1600808,Vitória do Jari,Tentativa de homicídio,1,Ministério da Justiça
+2020,1600105,Amapá,Homicídio doloso,1,Ministério da Justiça
+2020,1600105,Amapá,Lesão corporal seguida de morte,1,Ministério da Justiça
+2020,1600105,Amapá,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1600105,Amapá,Tentativa de homicídio,9,Ministério da Justiça
+2020,1600204,Calçoene,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1600204,Calçoene,Tentativa de feminicídio,1,Ministério da Justiça
+2020,1600204,Calçoene,Tentativa de homicídio,6,Ministério da Justiça
+2020,1600212,Cutias,Homicídio doloso,1,Ministério da Justiça
+2020,1600212,Cutias,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1600238,Ferreira Gomes,Homicídio doloso,3,Ministério da Justiça
+2020,1600238,Ferreira Gomes,Mortes por agressão (saúde),3,DATASUS/SIM
+2020,1600238,Ferreira Gomes,Tentativa de homicídio,5,Ministério da Justiça
+2020,1600253,Itaubal,Homicídio doloso,1,Ministério da Justiça
+2020,1600253,Itaubal,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1600253,Itaubal,Tentativa de feminicídio,1,Ministério da Justiça
+2020,1600253,Itaubal,Tentativa de homicídio,3,Ministério da Justiça
+2020,1600279,Laranjal do Jari,Feminicídio,1,Ministério da Justiça
+2020,1600279,Laranjal do Jari,Homicídio doloso,9,Ministério da Justiça
+2020,1600279,Laranjal do Jari,Mortes por agressão (saúde),15,DATASUS/SIM
+2020,1600279,Laranjal do Jari,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2020,1600279,Laranjal do Jari,Tentativa de feminicídio,1,Ministério da Justiça
+2020,1600279,Laranjal do Jari,Tentativa de homicídio,17,Ministério da Justiça
+2020,1600303,Macapá,Feminicídio,3,Ministério da Justiça
+2020,1600303,Macapá,Homicídio doloso,149,Ministério da Justiça
+2020,1600303,Macapá,Lesão corporal seguida de morte,12,Ministério da Justiça
+2020,1600303,Macapá,Mortes por agressão (saúde),217,DATASUS/SIM
+2020,1600303,Macapá,Roubo seguido de morte (latrocínio),9,Ministério da Justiça
+2020,1600303,Macapá,Tentativa de feminicídio,14,Ministério da Justiça
+2020,1600303,Macapá,Tentativa de homicídio,132,Ministério da Justiça
+2020,1600402,Mazagão,Homicídio doloso,2,Ministério da Justiça
+2020,1600402,Mazagão,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1600402,Mazagão,Tentativa de feminicídio,1,Ministério da Justiça
+2020,1600402,Mazagão,Tentativa de homicídio,13,Ministério da Justiça
+2020,1600501,Oiapoque,Homicídio doloso,9,Ministério da Justiça
+2020,1600501,Oiapoque,Mortes por agressão (saúde),13,DATASUS/SIM
+2020,1600501,Oiapoque,Tentativa de homicídio,1,Ministério da Justiça
+2020,1600154,Pedra Branca do Amapari,Homicídio doloso,2,Ministério da Justiça
+2020,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),2,DATASUS/SIM
+2020,1600535,Porto Grande,Homicídio doloso,8,Ministério da Justiça
+2020,1600535,Porto Grande,Mortes por agressão (saúde),10,DATASUS/SIM
+2020,1600535,Porto Grande,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2020,1600535,Porto Grande,Tentativa de feminicídio,1,Ministério da Justiça
+2020,1600535,Porto Grande,Tentativa de homicídio,8,Ministério da Justiça
+2020,1600550,Pracuúba,Homicídio doloso,2,Ministério da Justiça
+2020,1600550,Pracuúba,Mortes por agressão (saúde),1,DATASUS/SIM
+2020,1600600,Santana,Feminicídio,1,Ministério da Justiça
+2020,1600600,Santana,Homicídio doloso,40,Ministério da Justiça
+2020,1600600,Santana,Lesão corporal seguida de morte,1,Ministério da Justiça
+2020,1600600,Santana,Mortes por agressão (saúde),40,DATASUS/SIM
+2020,1600600,Santana,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2020,1600600,Santana,Tentativa de feminicídio,1,Ministério da Justiça
+2020,1600600,Santana,Tentativa de homicídio,38,Ministério da Justiça
+2020,1600055,Serra do Navio,Tentativa de homicídio,1,Ministério da Justiça
+2020,1600709,Tartarugalzinho,Homicídio doloso,6,Ministério da Justiça
+2020,1600709,Tartarugalzinho,Mortes por agressão (saúde),7,DATASUS/SIM
+2020,1600709,Tartarugalzinho,Tentativa de feminicídio,2,Ministério da Justiça
+2020,1600709,Tartarugalzinho,Tentativa de homicídio,18,Ministério da Justiça
+2020,1600808,Vitória do Jari,Homicídio doloso,1,Ministério da Justiça
+2020,1600808,Vitória do Jari,Mortes por agressão (saúde),2,DATASUS/SIM
+2020,1600808,Vitória do Jari,Tentativa de homicídio,6,Ministério da Justiça
+2021,1600105,Amapá,Homicídio doloso,1,Ministério da Justiça
+2021,1600105,Amapá,Lesão corporal seguida de morte,1,Ministério da Justiça
+2021,1600105,Amapá,Tentativa de feminicídio,1,Ministério da Justiça
+2021,1600105,Amapá,Tentativa de homicídio,2,Ministério da Justiça
+2021,1600204,Calçoene,Homicídio doloso,3,Ministério da Justiça
+2021,1600204,Calçoene,Mortes por agressão (saúde),6,DATASUS/SIM
+2021,1600204,Calçoene,Tentativa de feminicídio,2,Ministério da Justiça
+2021,1600204,Calçoene,Tentativa de homicídio,14,Ministério da Justiça
+2021,1600212,Cutias,Tentativa de feminicídio,1,Ministério da Justiça
+2021,1600212,Cutias,Tentativa de homicídio,1,Ministério da Justiça
+2021,1600238,Ferreira Gomes,Homicídio doloso,3,Ministério da Justiça
+2021,1600238,Ferreira Gomes,Mortes por agressão (saúde),1,DATASUS/SIM
+2021,1600238,Ferreira Gomes,Tentativa de homicídio,1,Ministério da Justiça
+2021,1600253,Itaubal,Homicídio doloso,1,Ministério da Justiça
+2021,1600253,Itaubal,Tentativa de feminicídio,1,Ministério da Justiça
+2021,1600253,Itaubal,Tentativa de homicídio,2,Ministério da Justiça
+2021,1600279,Laranjal do Jari,Homicídio doloso,10,Ministério da Justiça
+2021,1600279,Laranjal do Jari,Mortes por agressão (saúde),14,DATASUS/SIM
+2021,1600279,Laranjal do Jari,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2021,1600279,Laranjal do Jari,Tentativa de feminicídio,2,Ministério da Justiça
+2021,1600279,Laranjal do Jari,Tentativa de homicídio,31,Ministério da Justiça
+2021,1600303,Macapá,Feminicídio,2,Ministério da Justiça
+2021,1600303,Macapá,Homicídio doloso,170,Ministério da Justiça
+2021,1600303,Macapá,Lesão corporal seguida de morte,17,Ministério da Justiça
+2021,1600303,Macapá,Mortes por agressão (saúde),281,DATASUS/SIM
+2021,1600303,Macapá,Roubo seguido de morte (latrocínio),16,Ministério da Justiça
+2021,1600303,Macapá,Tentativa de feminicídio,17,Ministério da Justiça
+2021,1600303,Macapá,Tentativa de homicídio,154,Ministério da Justiça
+2021,1600402,Mazagão,Feminicídio,1,Ministério da Justiça
+2021,1600402,Mazagão,Homicídio doloso,4,Ministério da Justiça
+2021,1600402,Mazagão,Mortes por agressão (saúde),5,DATASUS/SIM
+2021,1600402,Mazagão,Tentativa de feminicídio,3,Ministério da Justiça
+2021,1600402,Mazagão,Tentativa de homicídio,14,Ministério da Justiça
+2021,1600501,Oiapoque,Homicídio doloso,8,Ministério da Justiça
+2021,1600501,Oiapoque,Mortes por agressão (saúde),9,DATASUS/SIM
+2021,1600501,Oiapoque,Tentativa de feminicídio,1,Ministério da Justiça
+2021,1600501,Oiapoque,Tentativa de homicídio,22,Ministério da Justiça
+2021,1600154,Pedra Branca do Amapari,Homicídio doloso,2,Ministério da Justiça
+2021,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),2,DATASUS/SIM
+2021,1600154,Pedra Branca do Amapari,Tentativa de homicídio,11,Ministério da Justiça
+2021,1600535,Porto Grande,Homicídio doloso,7,Ministério da Justiça
+2021,1600535,Porto Grande,Mortes por agressão (saúde),4,DATASUS/SIM
+2021,1600535,Porto Grande,Tentativa de feminicídio,1,Ministério da Justiça
+2021,1600535,Porto Grande,Tentativa de homicídio,24,Ministério da Justiça
+2021,1600550,Pracuúba,Homicídio doloso,2,Ministério da Justiça
+2021,1600550,Pracuúba,Mortes por agressão (saúde),2,DATASUS/SIM
+2021,1600550,Pracuúba,Tentativa de homicídio,5,Ministério da Justiça
+2021,1600600,Santana,Homicídio doloso,54,Ministério da Justiça
+2021,1600600,Santana,Lesão corporal seguida de morte,4,Ministério da Justiça
+2021,1600600,Santana,Mortes por agressão (saúde),70,DATASUS/SIM
+2021,1600600,Santana,Roubo seguido de morte (latrocínio),3,Ministério da Justiça
+2021,1600600,Santana,Tentativa de homicídio,46,Ministério da Justiça
+2021,1600709,Tartarugalzinho,Homicídio doloso,6,Ministério da Justiça
+2021,1600709,Tartarugalzinho,Mortes por agressão (saúde),1,DATASUS/SIM
+2021,1600709,Tartarugalzinho,Tentativa de feminicídio,1,Ministério da Justiça
+2021,1600709,Tartarugalzinho,Tentativa de homicídio,29,Ministério da Justiça
+2021,1600808,Vitória do Jari,Lesão corporal seguida de morte,1,Ministério da Justiça
+2021,1600808,Vitória do Jari,Mortes por agressão (saúde),1,DATASUS/SIM
+2021,1600808,Vitória do Jari,Tentativa de feminicídio,1,Ministério da Justiça
+2021,1600808,Vitória do Jari,Tentativa de homicídio,14,Ministério da Justiça
+2022,1600105,Amapá,Homicídio doloso,2,Ministério da Justiça
+2022,1600105,Amapá,Mortes por agressão (saúde),2,DATASUS/SIM
+2022,1600105,Amapá,Tentativa de homicídio,2,Ministério da Justiça
+2022,1600204,Calçoene,Homicídio doloso,8,Ministério da Justiça
+2022,1600204,Calçoene,Mortes por agressão (saúde),7,DATASUS/SIM
+2022,1600204,Calçoene,Tentativa de feminicídio,1,Ministério da Justiça
+2022,1600204,Calçoene,Tentativa de homicídio,10,Ministério da Justiça
+2022,1600212,Cutias,Homicídio doloso,1,Ministério da Justiça
+2022,1600212,Cutias,Tentativa de homicídio,3,Ministério da Justiça
+2022,1600238,Ferreira Gomes,Homicídio doloso,2,Ministério da Justiça
+2022,1600238,Ferreira Gomes,Mortes por agressão (saúde),1,DATASUS/SIM
+2022,1600238,Ferreira Gomes,Tentativa de homicídio,1,Ministério da Justiça
+2022,1600253,Itaubal,Mortes por agressão (saúde),2,DATASUS/SIM
+2022,1600253,Itaubal,Tentativa de homicídio,2,Ministério da Justiça
+2022,1600279,Laranjal do Jari,Feminicídio,1,Ministério da Justiça
+2022,1600279,Laranjal do Jari,Homicídio doloso,10,Ministério da Justiça
+2022,1600279,Laranjal do Jari,Mortes por agressão (saúde),13,DATASUS/SIM
+2022,1600279,Laranjal do Jari,Tentativa de feminicídio,6,Ministério da Justiça
+2022,1600279,Laranjal do Jari,Tentativa de homicídio,35,Ministério da Justiça
+2022,1600303,Macapá,Feminicídio,4,Ministério da Justiça
+2022,1600303,Macapá,Homicídio doloso,103,Ministério da Justiça
+2022,1600303,Macapá,Lesão corporal seguida de morte,7,Ministério da Justiça
+2022,1600303,Macapá,Mortes por agressão (saúde),192,DATASUS/SIM
+2022,1600303,Macapá,Roubo seguido de morte (latrocínio),18,Ministério da Justiça
+2022,1600303,Macapá,Tentativa de feminicídio,30,Ministério da Justiça
+2022,1600303,Macapá,Tentativa de homicídio,117,Ministério da Justiça
+2022,1600402,Mazagão,Homicídio doloso,2,Ministério da Justiça
+2022,1600402,Mazagão,Mortes por agressão (saúde),4,DATASUS/SIM
+2022,1600402,Mazagão,Tentativa de homicídio,22,Ministério da Justiça
+2022,1600501,Oiapoque,Homicídio doloso,8,Ministério da Justiça
+2022,1600501,Oiapoque,Lesão corporal seguida de morte,1,Ministério da Justiça
+2022,1600501,Oiapoque,Mortes por agressão (saúde),13,DATASUS/SIM
+2022,1600501,Oiapoque,Tentativa de feminicídio,2,Ministério da Justiça
+2022,1600501,Oiapoque,Tentativa de homicídio,11,Ministério da Justiça
+2022,1600154,Pedra Branca do Amapari,Homicídio doloso,5,Ministério da Justiça
+2022,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),4,DATASUS/SIM
+2022,1600154,Pedra Branca do Amapari,Tentativa de homicídio,6,Ministério da Justiça
+2022,1600535,Porto Grande,Feminicídio,1,Ministério da Justiça
+2022,1600535,Porto Grande,Homicídio doloso,2,Ministério da Justiça
+2022,1600535,Porto Grande,Mortes por agressão (saúde),5,DATASUS/SIM
+2022,1600535,Porto Grande,Tentativa de feminicídio,2,Ministério da Justiça
+2022,1600535,Porto Grande,Tentativa de homicídio,7,Ministério da Justiça
+2022,1600550,Pracuúba,Mortes por agressão (saúde),3,DATASUS/SIM
+2022,1600550,Pracuúba,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2022,1600550,Pracuúba,Tentativa de homicídio,1,Ministério da Justiça
+2022,1600600,Santana,Feminicídio,2,Ministério da Justiça
+2022,1600600,Santana,Homicídio doloso,44,Ministério da Justiça
+2022,1600600,Santana,Lesão corporal seguida de morte,1,Ministério da Justiça
+2022,1600600,Santana,Mortes por agressão (saúde),51,DATASUS/SIM
+2022,1600600,Santana,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2022,1600600,Santana,Tentativa de feminicídio,3,Ministério da Justiça
+2022,1600600,Santana,Tentativa de homicídio,28,Ministério da Justiça
+2022,1600709,Tartarugalzinho,Feminicídio,1,Ministério da Justiça
+2022,1600709,Tartarugalzinho,Homicídio doloso,1,Ministério da Justiça
+2022,1600709,Tartarugalzinho,Lesão corporal seguida de morte,1,Ministério da Justiça
+2022,1600709,Tartarugalzinho,Mortes por agressão (saúde),2,DATASUS/SIM
+2022,1600709,Tartarugalzinho,Tentativa de homicídio,5,Ministério da Justiça
+2022,1600808,Vitória do Jari,Homicídio doloso,2,Ministério da Justiça
+2022,1600808,Vitória do Jari,Mortes por agressão (saúde),2,DATASUS/SIM
+2022,1600808,Vitória do Jari,Tentativa de homicídio,5,Ministério da Justiça
+2023,1600105,Amapá,Mortes por agressão (saúde),2,DATASUS/SIM
+2023,1600105,Amapá,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2023,1600105,Amapá,Tentativa de feminicídio,1,Ministério da Justiça
+2023,1600105,Amapá,Tentativa de homicídio,5,Ministério da Justiça
+2023,1600204,Calçoene,Homicídio doloso,7,Ministério da Justiça
+2023,1600204,Calçoene,Mortes por agressão (saúde),11,DATASUS/SIM
+2023,1600204,Calçoene,Tentativa de feminicídio,4,Ministério da Justiça
+2023,1600204,Calçoene,Tentativa de homicídio,12,Ministério da Justiça
+2023,1600212,Cutias,Tentativa de homicídio,1,Ministério da Justiça
+2023,1600238,Ferreira Gomes,Homicídio doloso,1,Ministério da Justiça
+2023,1600238,Ferreira Gomes,Mortes por agressão (saúde),1,DATASUS/SIM
+2023,1600238,Ferreira Gomes,Tentativa de feminicídio,1,Ministério da Justiça
+2023,1600238,Ferreira Gomes,Tentativa de homicídio,1,Ministério da Justiça
+2023,1600253,Itaubal,Homicídio doloso,1,Ministério da Justiça
+2023,1600253,Itaubal,Lesão corporal seguida de morte,1,Ministério da Justiça
+2023,1600253,Itaubal,Tentativa de homicídio,4,Ministério da Justiça
+2023,1600279,Laranjal do Jari,Feminicídio,1,Ministério da Justiça
+2023,1600279,Laranjal do Jari,Homicídio doloso,13,Ministério da Justiça
+2023,1600279,Laranjal do Jari,Lesão corporal seguida de morte,1,Ministério da Justiça
+2023,1600279,Laranjal do Jari,Mortes por agressão (saúde),18,DATASUS/SIM
+2023,1600279,Laranjal do Jari,Tentativa de feminicídio,4,Ministério da Justiça
+2023,1600279,Laranjal do Jari,Tentativa de homicídio,9,Ministério da Justiça
+2023,1600303,Macapá,Feminicídio,1,Ministério da Justiça
+2023,1600303,Macapá,Homicídio doloso,176,Ministério da Justiça
+2023,1600303,Macapá,Lesão corporal seguida de morte,10,Ministério da Justiça
+2023,1600303,Macapá,Mortes por agressão (saúde),239,DATASUS/SIM
+2023,1600303,Macapá,Roubo seguido de morte (latrocínio),11,Ministério da Justiça
+2023,1600303,Macapá,Tentativa de feminicídio,21,Ministério da Justiça
+2023,1600303,Macapá,Tentativa de homicídio,89,Ministério da Justiça
+2023,1600402,Mazagão,Feminicídio,1,Ministério da Justiça
+2023,1600402,Mazagão,Homicídio doloso,8,Ministério da Justiça
+2023,1600402,Mazagão,Lesão corporal seguida de morte,2,Ministério da Justiça
+2023,1600402,Mazagão,Mortes por agressão (saúde),7,DATASUS/SIM
+2023,1600402,Mazagão,Tentativa de feminicídio,1,Ministério da Justiça
+2023,1600402,Mazagão,Tentativa de homicídio,13,Ministério da Justiça
+2023,1600501,Oiapoque,Feminicídio,1,Ministério da Justiça
+2023,1600501,Oiapoque,Homicídio doloso,5,Ministério da Justiça
+2023,1600501,Oiapoque,Mortes por agressão (saúde),6,DATASUS/SIM
+2023,1600501,Oiapoque,Tentativa de feminicídio,3,Ministério da Justiça
+2023,1600501,Oiapoque,Tentativa de homicídio,10,Ministério da Justiça
+2023,1600154,Pedra Branca do Amapari,Homicídio doloso,5,Ministério da Justiça
+2023,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),6,DATASUS/SIM
+2023,1600154,Pedra Branca do Amapari,Tentativa de homicídio,2,Ministério da Justiça
+2023,1600535,Porto Grande,Homicídio doloso,6,Ministério da Justiça
+2023,1600535,Porto Grande,Lesão corporal seguida de morte,1,Ministério da Justiça
+2023,1600535,Porto Grande,Mortes por agressão (saúde),5,DATASUS/SIM
+2023,1600535,Porto Grande,Tentativa de feminicídio,2,Ministério da Justiça
+2023,1600535,Porto Grande,Tentativa de homicídio,7,Ministério da Justiça
+2023,1600550,Pracuúba,Homicídio doloso,2,Ministério da Justiça
+2023,1600550,Pracuúba,Tentativa de homicídio,1,Ministério da Justiça
+2023,1600600,Santana,Feminicídio,1,Ministério da Justiça
+2023,1600600,Santana,Homicídio doloso,71,Ministério da Justiça
+2023,1600600,Santana,Lesão corporal seguida de morte,1,Ministério da Justiça
+2023,1600600,Santana,Mortes por agressão (saúde),83,DATASUS/SIM
+2023,1600600,Santana,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2023,1600600,Santana,Tentativa de feminicídio,6,Ministério da Justiça
+2023,1600600,Santana,Tentativa de homicídio,29,Ministério da Justiça
+2023,1600055,Serra do Navio,Homicídio doloso,2,Ministério da Justiça
+2023,1600055,Serra do Navio,Mortes por agressão (saúde),1,DATASUS/SIM
+2023,1600055,Serra do Navio,Tentativa de homicídio,1,Ministério da Justiça
+2023,1600709,Tartarugalzinho,Homicídio doloso,5,Ministério da Justiça
+2023,1600709,Tartarugalzinho,Mortes por agressão (saúde),4,DATASUS/SIM
+2023,1600709,Tartarugalzinho,Tentativa de homicídio,8,Ministério da Justiça
+2023,1600808,Vitória do Jari,Tentativa de feminicídio,1,Ministério da Justiça
+2023,1600808,Vitória do Jari,Tentativa de homicídio,5,Ministério da Justiça
+2024,1600105,Amapá,Homicídio doloso,1,Ministério da Justiça
+2024,1600105,Amapá,Mortes por agressão (saúde),3,DATASUS/SIM
+2024,1600105,Amapá,Tentativa de homicídio,4,Ministério da Justiça
+2024,1600204,Calçoene,Homicídio doloso,10,Ministério da Justiça
+2024,1600204,Calçoene,Mortes por agressão (saúde),7,DATASUS/SIM
+2024,1600204,Calçoene,Tentativa de feminicídio,1,Ministério da Justiça
+2024,1600204,Calçoene,Tentativa de homicídio,10,Ministério da Justiça
+2024,1600212,Cutias,Homicídio doloso,1,Ministério da Justiça
+2024,1600212,Cutias,Tentativa de homicídio,4,Ministério da Justiça
+2024,1600238,Ferreira Gomes,Homicídio doloso,2,Ministério da Justiça
+2024,1600238,Ferreira Gomes,Mortes por agressão (saúde),4,DATASUS/SIM
+2024,1600238,Ferreira Gomes,Tentativa de feminicídio,1,Ministério da Justiça
+2024,1600238,Ferreira Gomes,Tentativa de homicídio,7,Ministério da Justiça
+2024,1600253,Itaubal,Homicídio doloso,1,Ministério da Justiça
+2024,1600253,Itaubal,Mortes por agressão (saúde),1,DATASUS/SIM
+2024,1600253,Itaubal,Tentativa de homicídio,3,Ministério da Justiça
+2024,1600279,Laranjal do Jari,Feminicídio,1,Ministério da Justiça
+2024,1600279,Laranjal do Jari,Homicídio doloso,8,Ministério da Justiça
+2024,1600279,Laranjal do Jari,Mortes por agressão (saúde),10,DATASUS/SIM
+2024,1600279,Laranjal do Jari,Tentativa de feminicídio,1,Ministério da Justiça
+2024,1600279,Laranjal do Jari,Tentativa de homicídio,19,Ministério da Justiça
+2024,1600303,Macapá,Homicídio doloso,120,Ministério da Justiça
+2024,1600303,Macapá,Lesão corporal seguida de morte,3,Ministério da Justiça
+2024,1600303,Macapá,Mortes por agressão (saúde),152,DATASUS/SIM
+2024,1600303,Macapá,Roubo seguido de morte (latrocínio),4,Ministério da Justiça
+2024,1600303,Macapá,Tentativa de feminicídio,21,Ministério da Justiça
+2024,1600303,Macapá,Tentativa de homicídio,139,Ministério da Justiça
+2024,1600402,Mazagão,Homicídio doloso,6,Ministério da Justiça
+2024,1600402,Mazagão,Mortes por agressão (saúde),8,DATASUS/SIM
+2024,1600402,Mazagão,Tentativa de feminicídio,2,Ministério da Justiça
+2024,1600402,Mazagão,Tentativa de homicídio,20,Ministério da Justiça
+2024,1600501,Oiapoque,Homicídio doloso,4,Ministério da Justiça
+2024,1600501,Oiapoque,Mortes por agressão (saúde),8,DATASUS/SIM
+2024,1600501,Oiapoque,Tentativa de feminicídio,6,Ministério da Justiça
+2024,1600501,Oiapoque,Tentativa de homicídio,27,Ministério da Justiça
+2024,1600154,Pedra Branca do Amapari,Homicídio doloso,1,Ministério da Justiça
+2024,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),2,DATASUS/SIM
+2024,1600154,Pedra Branca do Amapari,Tentativa de feminicídio,1,Ministério da Justiça
+2024,1600154,Pedra Branca do Amapari,Tentativa de homicídio,4,Ministério da Justiça
+2024,1600535,Porto Grande,Homicídio doloso,10,Ministério da Justiça
+2024,1600535,Porto Grande,Mortes por agressão (saúde),12,DATASUS/SIM
+2024,1600535,Porto Grande,Tentativa de feminicídio,3,Ministério da Justiça
+2024,1600535,Porto Grande,Tentativa de homicídio,14,Ministério da Justiça
+2024,1600550,Pracuúba,Mortes por agressão (saúde),1,DATASUS/SIM
+2024,1600550,Pracuúba,Tentativa de homicídio,3,Ministério da Justiça
+2024,1600600,Santana,Homicídio doloso,44,Ministério da Justiça
+2024,1600600,Santana,Mortes por agressão (saúde),42,DATASUS/SIM
+2024,1600600,Santana,Tentativa de feminicídio,17,Ministério da Justiça
+2024,1600600,Santana,Tentativa de homicídio,55,Ministério da Justiça
+2024,1600055,Serra do Navio,Homicídio doloso,1,Ministério da Justiça
+2024,1600055,Serra do Navio,Mortes por agressão (saúde),2,DATASUS/SIM
+2024,1600055,Serra do Navio,Tentativa de homicídio,1,Ministério da Justiça
+2024,1600709,Tartarugalzinho,Feminicídio,1,Ministério da Justiça
+2024,1600709,Tartarugalzinho,Homicídio doloso,5,Ministério da Justiça
+2024,1600709,Tartarugalzinho,Mortes por agressão (saúde),1,DATASUS/SIM
+2024,1600709,Tartarugalzinho,Tentativa de feminicídio,1,Ministério da Justiça
+2024,1600709,Tartarugalzinho,Tentativa de homicídio,18,Ministério da Justiça
+2024,1600808,Vitória do Jari,Homicídio doloso,3,Ministério da Justiça
+2024,1600808,Vitória do Jari,Mortes por agressão (saúde),2,DATASUS/SIM
+2024,1600808,Vitória do Jari,Tentativa de homicídio,10,Ministério da Justiça
+2025,1600105,Amapá,Homicídio doloso,1,Ministério da Justiça
+2025,1600105,Amapá,Mortes por agressão (saúde),1,DATASUS/SIM
+2025,1600204,Calçoene,Feminicídio,1,Ministério da Justiça
+2025,1600204,Calçoene,Homicídio doloso,14,Ministério da Justiça
+2025,1600204,Calçoene,Mortes por agressão (saúde),12,DATASUS/SIM
+2025,1600204,Calçoene,Tentativa de homicídio,15,Ministério da Justiça
+2025,1600212,Cutias,Feminicídio,1,Ministério da Justiça
+2025,1600212,Cutias,Homicídio doloso,3,Ministério da Justiça
+2025,1600212,Cutias,Mortes por agressão (saúde),3,DATASUS/SIM
+2025,1600212,Cutias,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2025,1600212,Cutias,Tentativa de feminicídio,1,Ministério da Justiça
+2025,1600212,Cutias,Tentativa de homicídio,3,Ministério da Justiça
+2025,1600238,Ferreira Gomes,Mortes por agressão (saúde),1,DATASUS/SIM
+2025,1600238,Ferreira Gomes,Tentativa de feminicídio,2,Ministério da Justiça
+2025,1600238,Ferreira Gomes,Tentativa de homicídio,4,Ministério da Justiça
+2025,1600253,Itaubal,Homicídio doloso,2,Ministério da Justiça
+2025,1600253,Itaubal,Mortes por agressão (saúde),3,DATASUS/SIM
+2025,1600253,Itaubal,Tentativa de feminicídio,1,Ministério da Justiça
+2025,1600253,Itaubal,Tentativa de homicídio,1,Ministério da Justiça
+2025,1600279,Laranjal do Jari,Feminicídio,1,Ministério da Justiça
+2025,1600279,Laranjal do Jari,Homicídio doloso,14,Ministério da Justiça
+2025,1600279,Laranjal do Jari,Lesão corporal seguida de morte,1,Ministério da Justiça
+2025,1600279,Laranjal do Jari,Mortes por agressão (saúde),25,DATASUS/SIM
+2025,1600279,Laranjal do Jari,Tentativa de feminicídio,1,Ministério da Justiça
+2025,1600279,Laranjal do Jari,Tentativa de homicídio,10,Ministério da Justiça
+2025,1600303,Macapá,Feminicídio,2,Ministério da Justiça
+2025,1600303,Macapá,Homicídio doloso,85,Ministério da Justiça
+2025,1600303,Macapá,Lesão corporal seguida de morte,5,Ministério da Justiça
+2025,1600303,Macapá,Mortes por agressão (saúde),114,DATASUS/SIM
+2025,1600303,Macapá,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2025,1600303,Macapá,Tentativa de feminicídio,32,Ministério da Justiça
+2025,1600303,Macapá,Tentativa de homicídio,115,Ministério da Justiça
+2025,1600402,Mazagão,Homicídio doloso,4,Ministério da Justiça
+2025,1600402,Mazagão,Mortes por agressão (saúde),6,DATASUS/SIM
+2025,1600402,Mazagão,Tentativa de feminicídio,2,Ministério da Justiça
+2025,1600402,Mazagão,Tentativa de homicídio,11,Ministério da Justiça
+2025,1600501,Oiapoque,Homicídio doloso,7,Ministério da Justiça
+2025,1600501,Oiapoque,Mortes por agressão (saúde),7,DATASUS/SIM
+2025,1600501,Oiapoque,Tentativa de feminicídio,5,Ministério da Justiça
+2025,1600501,Oiapoque,Tentativa de homicídio,14,Ministério da Justiça
+2025,1600154,Pedra Branca do Amapari,Homicídio doloso,2,Ministério da Justiça
+2025,1600154,Pedra Branca do Amapari,Mortes por agressão (saúde),3,DATASUS/SIM
+2025,1600154,Pedra Branca do Amapari,Tentativa de feminicídio,1,Ministério da Justiça
+2025,1600154,Pedra Branca do Amapari,Tentativa de homicídio,4,Ministério da Justiça
+2025,1600535,Porto Grande,Homicídio doloso,13,Ministério da Justiça
+2025,1600535,Porto Grande,Mortes por agressão (saúde),18,DATASUS/SIM
+2025,1600535,Porto Grande,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2025,1600535,Porto Grande,Tentativa de feminicídio,2,Ministério da Justiça
+2025,1600535,Porto Grande,Tentativa de homicídio,15,Ministério da Justiça
+2025,1600550,Pracuúba,Homicídio doloso,1,Ministério da Justiça
+2025,1600550,Pracuúba,Mortes por agressão (saúde),1,DATASUS/SIM
+2025,1600550,Pracuúba,Tentativa de feminicídio,1,Ministério da Justiça
+2025,1600550,Pracuúba,Tentativa de homicídio,1,Ministério da Justiça
+2025,1600600,Santana,Feminicídio,1,Ministério da Justiça
+2025,1600600,Santana,Homicídio doloso,35,Ministério da Justiça
+2025,1600600,Santana,Mortes por agressão (saúde),35,DATASUS/SIM
+2025,1600600,Santana,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2025,1600600,Santana,Tentativa de feminicídio,9,Ministério da Justiça
+2025,1600600,Santana,Tentativa de homicídio,45,Ministério da Justiça
+2025,1600055,Serra do Navio,Homicídio doloso,2,Ministério da Justiça
+2025,1600055,Serra do Navio,Mortes por agressão (saúde),2,DATASUS/SIM
+2025,1600055,Serra do Navio,Tentativa de homicídio,1,Ministério da Justiça
+2025,1600709,Tartarugalzinho,Feminicídio,1,Ministério da Justiça
+2025,1600709,Tartarugalzinho,Homicídio doloso,1,Ministério da Justiça
+2025,1600709,Tartarugalzinho,Mortes por agressão (saúde),3,DATASUS/SIM
+2025,1600709,Tartarugalzinho,Tentativa de feminicídio,1,Ministério da Justiça
+2025,1600709,Tartarugalzinho,Tentativa de homicídio,2,Ministério da Justiça
+2025,1600808,Vitória do Jari,Feminicídio,2,Ministério da Justiça
+2025,1600808,Vitória do Jari,Homicídio doloso,1,Ministério da Justiça
+2025,1600808,Vitória do Jari,Mortes por agressão (saúde),1,DATASUS/SIM
+2025,1600808,Vitória do Jari,Tentativa de feminicídio,2,Ministério da Justiça
+2025,1600808,Vitória do Jari,Tentativa de homicídio,7,Ministério da Justiça
+2026,1600105,Amapá,Homicídio doloso,2,Ministério da Justiça
+2026,1600105,Amapá,Tentativa de homicídio,3,Ministério da Justiça
+2026,1600204,Calçoene,Feminicídio,1,Ministério da Justiça
+2026,1600204,Calçoene,Homicídio doloso,9,Ministério da Justiça
+2026,1600204,Calçoene,Tentativa de feminicídio,2,Ministério da Justiça
+2026,1600204,Calçoene,Tentativa de homicídio,17,Ministério da Justiça
+2026,1600212,Cutias,Homicídio doloso,2,Ministério da Justiça
+2026,1600212,Cutias,Tentativa de homicídio,2,Ministério da Justiça
+2026,1600238,Ferreira Gomes,Homicídio doloso,2,Ministério da Justiça
+2026,1600238,Ferreira Gomes,Tentativa de feminicídio,2,Ministério da Justiça
+2026,1600238,Ferreira Gomes,Tentativa de homicídio,1,Ministério da Justiça
+2026,1600279,Laranjal do Jari,Homicídio doloso,15,Ministério da Justiça
+2026,1600279,Laranjal do Jari,Tentativa de homicídio,18,Ministério da Justiça
+2026,1600303,Macapá,Feminicídio,5,Ministério da Justiça
+2026,1600303,Macapá,Homicídio doloso,97,Ministério da Justiça
+2026,1600303,Macapá,Lesão corporal seguida de morte,1,Ministério da Justiça
+2026,1600303,Macapá,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2026,1600303,Macapá,Tentativa de feminicídio,38,Ministério da Justiça
+2026,1600303,Macapá,Tentativa de homicídio,118,Ministério da Justiça
+2026,1600402,Mazagão,Homicídio doloso,2,Ministério da Justiça
+2026,1600402,Mazagão,Tentativa de feminicídio,1,Ministério da Justiça
+2026,1600402,Mazagão,Tentativa de homicídio,11,Ministério da Justiça
+2026,1600501,Oiapoque,Feminicídio,1,Ministério da Justiça
+2026,1600501,Oiapoque,Homicídio doloso,5,Ministério da Justiça
+2026,1600501,Oiapoque,Tentativa de feminicídio,2,Ministério da Justiça
+2026,1600501,Oiapoque,Tentativa de homicídio,16,Ministério da Justiça
+2026,1600154,Pedra Branca do Amapari,Homicídio doloso,2,Ministério da Justiça
+2026,1600154,Pedra Branca do Amapari,Tentativa de homicídio,2,Ministério da Justiça
+2026,1600535,Porto Grande,Homicídio doloso,2,Ministério da Justiça
+2026,1600535,Porto Grande,Tentativa de feminicídio,4,Ministério da Justiça
+2026,1600535,Porto Grande,Tentativa de homicídio,11,Ministério da Justiça
+2026,1600550,Pracuúba,Tentativa de homicídio,4,Ministério da Justiça
+2026,1600600,Santana,Feminicídio,3,Ministério da Justiça
+2026,1600600,Santana,Homicídio doloso,30,Ministério da Justiça
+2026,1600600,Santana,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2026,1600600,Santana,Tentativa de feminicídio,6,Ministério da Justiça
+2026,1600600,Santana,Tentativa de homicídio,61,Ministério da Justiça
+2026,1600055,Serra do Navio,Homicídio doloso,1,Ministério da Justiça
+2026,1600055,Serra do Navio,Lesão corporal seguida de morte,1,Ministério da Justiça
+2026,1600055,Serra do Navio,Tentativa de homicídio,2,Ministério da Justiça
+2026,1600709,Tartarugalzinho,Homicídio doloso,2,Ministério da Justiça
+2026,1600709,Tartarugalzinho,Tentativa de feminicídio,1,Ministério da Justiça
+2026,1600709,Tartarugalzinho,Tentativa de homicídio,3,Ministério da Justiça
+2026,1600808,Vitória do Jari,Feminicídio,1,Ministério da Justiça
+2026,1600808,Vitória do Jari,Homicídio doloso,1,Ministério da Justiça
+2026,1600808,Vitória do Jari,Tentativa de feminicídio,1,Ministério da Justiça
+2026,1600808,Vitória do Jari,Tentativa de homicídio,3,Ministério da Justiça

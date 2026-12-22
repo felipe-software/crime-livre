@@ -1,0 +1,1663 @@
+ano,codigo,area,bairro,crime,total,fonte
+2025,5000252,Alcinópolis,Jardim Bom Sucesso,Tráfico de drogas,1,SEJUSP-MS
+2025,5000609,Amambai,Centro,Furto de veículo,10,SEJUSP-MS
+2025,5000609,Amambai,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5000609,Amambai,Centro,Tráfico de drogas,2,SEJUSP-MS
+2025,5000609,Amambai,Conjunto Caiuas,Furto de veículo,2,SEJUSP-MS
+2025,5000609,Amambai,Jardim Panorama,Furto de veículo,1,SEJUSP-MS
+2025,5000609,Amambai,Jardim Panorama,Tráfico de drogas,1,SEJUSP-MS
+2025,5000609,Amambai,Nossa Senhora Aparecida,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5000609,Amambai,Vila Cristina,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5000609,Amambai,Vila Cristina,Tráfico de drogas,2,SEJUSP-MS
+2025,5000609,Amambai,Vila Cruzeiro,Furto de veículo,1,SEJUSP-MS
+2025,5000609,Amambai,Vila Indiana,Tráfico de drogas,1,SEJUSP-MS
+2025,5000609,Amambai,Vila Jardim Paulista,Tráfico de drogas,1,SEJUSP-MS
+2025,5000609,Amambai,Vila Jussara,Tráfico de drogas,1,SEJUSP-MS
+2025,5000609,Amambai,Vila Limeira,Furto de veículo,1,SEJUSP-MS
+2025,5000609,Amambai,Vila Limeira,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5000609,Amambai,Vila Martins,Tráfico de drogas,1,SEJUSP-MS
+2025,5000609,Amambai,Vila Pazeto,Furto de veículo,1,SEJUSP-MS
+2025,5000609,Amambai,Vila Presidente Vargas,Furto de veículo,1,SEJUSP-MS
+2025,5000609,Amambai,Vila Sao Jorge,Tráfico de drogas,1,SEJUSP-MS
+2025,5000609,Amambai,Zona Rural,Furto de veículo,1,SEJUSP-MS
+2025,5000609,Amambai,Zona Rural,Tráfico de drogas,40,SEJUSP-MS
+2025,5000708,Anastácio,Afonso Paim,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5000708,Anastácio,Afonso Paim,Tráfico de drogas,3,SEJUSP-MS
+2025,5000708,Anastácio,Altos Da Cidade,Tráfico de drogas,4,SEJUSP-MS
+2025,5000708,Anastácio,Centro,Furto de veículo,1,SEJUSP-MS
+2025,5000708,Anastácio,Centro,Tráfico de drogas,14,SEJUSP-MS
+2025,5000708,Anastácio,Cohab,Tráfico de drogas,1,SEJUSP-MS
+2025,5000708,Anastácio,Cristo Rei,Tráfico de drogas,2,SEJUSP-MS
+2025,5000708,Anastácio,Jardim Campanario,Tráfico de drogas,1,SEJUSP-MS
+2025,5000708,Anastácio,Jardim Nanamaria,Furto de veículo,1,SEJUSP-MS
+2025,5000708,Anastácio,Loteamento Taruma,Tráfico de drogas,1,SEJUSP-MS
+2025,5000708,Anastácio,Vila Maior,Tráfico de drogas,1,SEJUSP-MS
+2025,5000708,Anastácio,Vila Pedreira,Roubo de veículo,1,SEJUSP-MS
+2025,5000708,Anastácio,Zona Rural,Tráfico de drogas,2,SEJUSP-MS
+2025,5000807,Anaurilândia,Centro,Furto de veículo,1,SEJUSP-MS
+2025,5000807,Anaurilândia,Jardim Esperanca,Furto de veículo,1,SEJUSP-MS
+2025,5000807,Anaurilândia,Zona Rural,Tráfico de drogas,3,SEJUSP-MS
+2025,5000856,Angélica,Centro,Furto de veículo,3,SEJUSP-MS
+2025,5000856,Angélica,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5000856,Angélica,Centro,Tráfico de drogas,1,SEJUSP-MS
+2025,5000856,Angélica,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2025,5000906,Antônio João,Centro,Furto de veículo,1,SEJUSP-MS
+2025,5000906,Antônio João,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Centro,Furto de veículo,2,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Centro,Roubo de veículo,1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Centro,Tráfico de drogas,1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Chacara Boa Vista,Furto de veículo,1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Chacara Boa Vista,Tráfico de drogas,1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Jardim Das Flores,Tráfico de drogas,1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Jardim Imperial,Furto de veículo,1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Jardim Imperial,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Jardim Imperial,Tráfico de drogas,1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Jardim Ipacarai,Furto de veículo,1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Jardim Ipacarai,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Jardim Priscila,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Jardim Redentora,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Jardim Redentora,Tráfico de drogas,3,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Jardim Sao Vicente Um,Tráfico de drogas,1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Jardim Wilson Lucas De Oliveira Um,Tráfico de drogas,1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Sao Luiz,Tráfico de drogas,1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Vila Barbosa,Tráfico de drogas,5,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Vila Pereira,Tráfico de drogas,1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Vila Real,Tráfico de drogas,1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Vila Rodrigues,Furto de veículo,1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Vila Sao Lazaro,Furto de veículo,1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Vila Sao Luiz,Furto de veículo,1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Vila Sao Luiz,Tráfico de drogas,1,SEJUSP-MS
+2025,5001003,Aparecida do Taboado,Zona Rural,Roubo de veículo,1,SEJUSP-MS
+2025,5001102,Aquidauana,Aeroporto,Tráfico de drogas,2,SEJUSP-MS
+2025,5001102,Aquidauana,Aeroporto 2,Tráfico de drogas,1,SEJUSP-MS
+2025,5001102,Aquidauana,Alto,Furto de veículo,7,SEJUSP-MS
+2025,5001102,Aquidauana,Alto,Tráfico de drogas,14,SEJUSP-MS
+2025,5001102,Aquidauana,Arara Azul,Tráfico de drogas,2,SEJUSP-MS
+2025,5001102,Aquidauana,Bertolino,Tráfico de drogas,1,SEJUSP-MS
+2025,5001102,Aquidauana,Centro,Furto de veículo,2,SEJUSP-MS
+2025,5001102,Aquidauana,Centro,Tráfico de drogas,4,SEJUSP-MS
+2025,5001102,Aquidauana,Cidade Nova,Tráfico de drogas,2,SEJUSP-MS
+2025,5001102,Aquidauana,Conjunto Habitacional Sao Jose,Tráfico de drogas,1,SEJUSP-MS
+2025,5001102,Aquidauana,Cristovao 1,Furto de veículo,1,SEJUSP-MS
+2025,5001102,Aquidauana,Dona Nene,Tráfico de drogas,2,SEJUSP-MS
+2025,5001102,Aquidauana,Exposicao,Furto de veículo,1,SEJUSP-MS
+2025,5001102,Aquidauana,Guanandy,Furto de veículo,1,SEJUSP-MS
+2025,5001102,Aquidauana,Guanandy,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5001102,Aquidauana,Guanandy,Tráfico de drogas,1,SEJUSP-MS
+2025,5001102,Aquidauana,Jardim Aeroporto,Tráfico de drogas,2,SEJUSP-MS
+2025,5001102,Aquidauana,Jardim Planalto,Tráfico de drogas,2,SEJUSP-MS
+2025,5001102,Aquidauana,Nova Aquidauana,Tráfico de drogas,10,SEJUSP-MS
+2025,5001102,Aquidauana,Ovidio Costa Um,Furto de veículo,1,SEJUSP-MS
+2025,5001102,Aquidauana,Paraiso,Tráfico de drogas,1,SEJUSP-MS
+2025,5001102,Aquidauana,Previsul,Tráfico de drogas,1,SEJUSP-MS
+2025,5001102,Aquidauana,Princesa Do Sul,Tráfico de drogas,1,SEJUSP-MS
+2025,5001102,Aquidauana,Sao Francisco,Tráfico de drogas,1,SEJUSP-MS
+2025,5001102,Aquidauana,Sao Pedro,Tráfico de drogas,4,SEJUSP-MS
+2025,5001102,Aquidauana,Serraria,Furto de veículo,2,SEJUSP-MS
+2025,5001102,Aquidauana,Serraria,Tráfico de drogas,1,SEJUSP-MS
+2025,5001102,Aquidauana,Vila Pinheiro,Tráfico de drogas,5,SEJUSP-MS
+2025,5001102,Aquidauana,Vila Trindade,Furto de veículo,3,SEJUSP-MS
+2025,5001102,Aquidauana,Vila Trindade,Tráfico de drogas,1,SEJUSP-MS
+2025,5001102,Aquidauana,Zona Rural,Tráfico de drogas,2,SEJUSP-MS
+2025,5001243,Aral Moreira,Centro,Tráfico de drogas,2,SEJUSP-MS
+2025,5001243,Aral Moreira,Vila Satelite,Furto de veículo,1,SEJUSP-MS
+2025,5001243,Aral Moreira,Vila Satelite,Tráfico de drogas,1,SEJUSP-MS
+2025,5001243,Aral Moreira,Zona Rural,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5001243,Aral Moreira,Zona Rural,Roubo de veículo,2,SEJUSP-MS
+2025,5001243,Aral Moreira,Zona Rural,Tráfico de drogas,2,SEJUSP-MS
+2025,5001508,Bandeirantes,Centro,Furto de veículo,1,SEJUSP-MS
+2025,5001508,Bandeirantes,Centro,Tráfico de drogas,3,SEJUSP-MS
+2025,5001508,Bandeirantes,Distrito De Congonhas,Tráfico de drogas,1,SEJUSP-MS
+2025,5001508,Bandeirantes,Silvino De Barros,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5001508,Bandeirantes,Silvino De Barros,Tráfico de drogas,3,SEJUSP-MS
+2025,5001508,Bandeirantes,Zona Rural,Tráfico de drogas,2,SEJUSP-MS
+2025,5001904,Bataguassu,Centro,Furto de veículo,2,SEJUSP-MS
+2025,5001904,Bataguassu,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5001904,Bataguassu,Centro,Tráfico de drogas,8,SEJUSP-MS
+2025,5001904,Bataguassu,Jardim Acapulco,Furto de veículo,1,SEJUSP-MS
+2025,5001904,Bataguassu,Jardim America Ii,Furto de veículo,2,SEJUSP-MS
+2025,5001904,Bataguassu,Jardim Bom Giovanni,Tráfico de drogas,1,SEJUSP-MS
+2025,5001904,Bataguassu,Jardim Campo Grande,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5001904,Bataguassu,Jardim Campo Grande,Tráfico de drogas,4,SEJUSP-MS
+2025,5001904,Bataguassu,Jardim Irmaos Solito,Tráfico de drogas,1,SEJUSP-MS
+2025,5001904,Bataguassu,Jardim Real,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5001904,Bataguassu,Jardim Santa Luzia,Tráfico de drogas,3,SEJUSP-MS
+2025,5001904,Bataguassu,Jardim Santa Maria,Furto de veículo,1,SEJUSP-MS
+2025,5001904,Bataguassu,Jardim Santa Maria,Tráfico de drogas,1,SEJUSP-MS
+2025,5001904,Bataguassu,Jardim Santa Rosa,Furto de veículo,1,SEJUSP-MS
+2025,5001904,Bataguassu,Jardim Santa Rosa,Tráfico de drogas,4,SEJUSP-MS
+2025,5001904,Bataguassu,Jardim Sao Francisco De Assis,Furto de veículo,2,SEJUSP-MS
+2025,5001904,Bataguassu,Jardim Sao Joao,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5001904,Bataguassu,Jardim Sao Joao,Tráfico de drogas,1,SEJUSP-MS
+2025,5001904,Bataguassu,Residencial Modelo Ii,Tráfico de drogas,2,SEJUSP-MS
+2025,5001904,Bataguassu,Zona Rural,Furto de veículo,1,SEJUSP-MS
+2025,5001904,Bataguassu,Zona Rural,Tráfico de drogas,16,SEJUSP-MS
+2025,5002001,Batayporã,Atilio Monteiro Da Rocha,Tráfico de drogas,1,SEJUSP-MS
+2025,5002001,Batayporã,Centro,Furto de veículo,2,SEJUSP-MS
+2025,5002001,Batayporã,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002001,Batayporã,Centro,Tráfico de drogas,2,SEJUSP-MS
+2025,5002001,Batayporã,Vila Militar,Furto de veículo,1,SEJUSP-MS
+2025,5002001,Batayporã,Zona Rural,Tráfico de drogas,3,SEJUSP-MS
+2025,5002100,Bela Vista,Agua Doce,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002100,Bela Vista,Agua Doce,Tráfico de drogas,1,SEJUSP-MS
+2025,5002100,Bela Vista,Canaa,Furto de veículo,1,SEJUSP-MS
+2025,5002100,Bela Vista,Centro,Furto de veículo,1,SEJUSP-MS
+2025,5002100,Bela Vista,Centro I,Roubo de veículo,1,SEJUSP-MS
+2025,5002100,Bela Vista,Costa E Silva,Furto de veículo,3,SEJUSP-MS
+2025,5002100,Bela Vista,Costa E Silva,Tráfico de drogas,1,SEJUSP-MS
+2025,5002100,Bela Vista,Espirito Santo,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002100,Bela Vista,Espirito Santo,Tráfico de drogas,1,SEJUSP-MS
+2025,5002100,Bela Vista,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2025,5002159,Bodoquena,Centro,Contrabando,1,SEJUSP-MS
+2025,5002159,Bodoquena,Centro,Furto de veículo,1,SEJUSP-MS
+2025,5002159,Bodoquena,Centro,Tráfico de drogas,5,SEJUSP-MS
+2025,5002159,Bodoquena,Jardim Aeroporto,Contrabando,1,SEJUSP-MS
+2025,5002159,Bodoquena,Jardim Aeroporto,Tráfico de drogas,1,SEJUSP-MS
+2025,5002159,Bodoquena,Jardim Carvalho,Tráfico de drogas,1,SEJUSP-MS
+2025,5002209,Bonito,Centro,Furto de veículo,3,SEJUSP-MS
+2025,5002209,Bonito,Centro,Roubo de veículo,1,SEJUSP-MS
+2025,5002209,Bonito,Centro,Tráfico de drogas,2,SEJUSP-MS
+2025,5002209,Bonito,Jardim Taruma,Tráfico de drogas,1,SEJUSP-MS
+2025,5002209,Bonito,Nossa Senhora Aparecida,Tráfico de drogas,1,SEJUSP-MS
+2025,5002209,Bonito,Rio Formoso,Furto de veículo,1,SEJUSP-MS
+2025,5002209,Bonito,Rio Formoso,Roubo de veículo,1,SEJUSP-MS
+2025,5002209,Bonito,Vila Donaria,Tráfico de drogas,1,SEJUSP-MS
+2025,5002209,Bonito,Vila Machado,Tráfico de drogas,1,SEJUSP-MS
+2025,5002209,Bonito,Vila Planalto,Roubo de veículo,1,SEJUSP-MS
+2025,5002209,Bonito,Zona Rural,Tráfico de drogas,2,SEJUSP-MS
+2025,5002308,Brasilândia,Centro,Furto de veículo,3,SEJUSP-MS
+2025,5002308,Brasilândia,Centro,Tráfico de drogas,2,SEJUSP-MS
+2025,5002308,Brasilândia,Flavio Derzi,Tráfico de drogas,2,SEJUSP-MS
+2025,5002308,Brasilândia,Jardim Brasilia,Furto de veículo,2,SEJUSP-MS
+2025,5002308,Brasilândia,Jose Rodrigues Da Silva,Tráfico de drogas,1,SEJUSP-MS
+2025,5002308,Brasilândia,Parque J.A. I,Furto de veículo,1,SEJUSP-MS
+2025,5002308,Brasilândia,Vale Verde 2,Furto de veículo,1,SEJUSP-MS
+2025,5002407,Caarapó,Centro,Furto de veículo,8,SEJUSP-MS
+2025,5002407,Caarapó,Centro,Mortes violentas (CVLI),3,SEJUSP-MS
+2025,5002407,Caarapó,Centro,Tráfico de drogas,4,SEJUSP-MS
+2025,5002407,Caarapó,Jardim Aprazivel,Tráfico de drogas,1,SEJUSP-MS
+2025,5002407,Caarapó,Vila Jatoba,Tráfico de drogas,1,SEJUSP-MS
+2025,5002407,Caarapó,Vila Planalto,Furto de veículo,1,SEJUSP-MS
+2025,5002407,Caarapó,Vila Planalto,Tráfico de drogas,1,SEJUSP-MS
+2025,5002407,Caarapó,Vila Setenta,Tráfico de drogas,1,SEJUSP-MS
+2025,5002407,Caarapó,Zona Rural,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002407,Caarapó,Zona Rural,Tráfico de drogas,21,SEJUSP-MS
+2025,5002605,Camapuã,Bairro Alto,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002605,Camapuã,Centro,Furto de veículo,2,SEJUSP-MS
+2025,5002605,Camapuã,Centro,Tráfico de drogas,1,SEJUSP-MS
+2025,5002605,Camapuã,Vila Bartira,Furto de veículo,1,SEJUSP-MS
+2025,5002605,Camapuã,Vila Industrial,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002605,Camapuã,Vila Izolina Araujo De Barros,Furto de veículo,1,SEJUSP-MS
+2025,5002605,Camapuã,Vila Jardim Dos Palmares,Furto de veículo,1,SEJUSP-MS
+2025,5002605,Camapuã,Vila Pedro Luiz Amorim,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Aero Rancho,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Aero Rancho,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Almeida Lima,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Almeida Lima,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Almeida Lima,Tráfico de drogas,3,SEJUSP-MS
+2025,5002704,Campo Grande,Alves Pereira,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Amambai,Furto de veículo,27,SEJUSP-MS
+2025,5002704,Campo Grande,Amambai,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Amambai,Tráfico de drogas,30,SEJUSP-MS
+2025,5002704,Campo Grande,Aquarius Ii,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Aquarius Ii,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Aquarius Ii,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Autonomista,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Bandeirantes,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Batistao,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Bela Laguna,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Bom Jardim,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Bosque Da Esperanca,Tráfico de drogas,5,SEJUSP-MS
+2025,5002704,Campo Grande,Bosque Da Saudade,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Bosque De Avilan,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Bosque Santa Monica Ii,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Bota Fogo,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Cabreuva,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Cabreuva,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Caicara,Furto de veículo,5,SEJUSP-MS
+2025,5002704,Campo Grande,Caicara,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Caicara,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Caioba,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Caioba,Tráfico de drogas,5,SEJUSP-MS
+2025,5002704,Campo Grande,Caioba Iii,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5002704,Campo Grande,Caranda,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Caranda Bosque,Furto de veículo,7,SEJUSP-MS
+2025,5002704,Campo Grande,Caranda Bosque,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Caranda Bosque Tres,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Carlota,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Cel. Antonino,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Centenario,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Centenario,Descaminho,2,SEJUSP-MS
+2025,5002704,Campo Grande,Centenario,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Centenario,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Centro,Contrabando,3,SEJUSP-MS
+2025,5002704,Campo Grande,Centro,Descaminho,5,SEJUSP-MS
+2025,5002704,Campo Grande,Centro,Furto de veículo,226,SEJUSP-MS
+2025,5002704,Campo Grande,Centro,Mortes violentas (CVLI),11,SEJUSP-MS
+2025,5002704,Campo Grande,Centro,Roubo de veículo,11,SEJUSP-MS
+2025,5002704,Campo Grande,Centro,Tráfico de drogas,30,SEJUSP-MS
+2025,5002704,Campo Grande,Centro Oeste,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Centro Oeste,Furto de veículo,4,SEJUSP-MS
+2025,5002704,Campo Grande,Centro Oeste,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5002704,Campo Grande,Centro Oeste,Roubo de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Centro Oeste,Tráfico de drogas,7,SEJUSP-MS
+2025,5002704,Campo Grande,Chacara Cachoeira,Furto de veículo,25,SEJUSP-MS
+2025,5002704,Campo Grande,Chacara Cachoeira,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Chacara Das Mansoes,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Chacara Das Mansoes,Tráfico de drogas,4,SEJUSP-MS
+2025,5002704,Campo Grande,Chacara Dos Poderes,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Chacara Dos Poderes,Roubo de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Chacara Dos Poderes,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Cidade Jardim,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Cidade Jardim,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Cohafama,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Conjunto Aero Rancho,Furto de veículo,20,SEJUSP-MS
+2025,5002704,Campo Grande,Conjunto Aero Rancho,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Conjunto Aero Rancho,Roubo de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Conjunto Aero Rancho,Tráfico de drogas,9,SEJUSP-MS
+2025,5002704,Campo Grande,Conjunto Habitacional Estrela D Alva Ii,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Conjunto Habitacional Jardim Talisma,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Conjunto Jose Abrao,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Conjunto Residencial Estrela Do Sul,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Conjunto Residencial Estrela Do Sul,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Conjunto Residencial Estrela Do Sul,Tráfico de drogas,7,SEJUSP-MS
+2025,5002704,Campo Grande,Conjunto Residencial Mata Do Jacinto,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Conjunto Residencial Recanto Dos Rouxinois,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Conjunto Uniao Ii,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Coophafe,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Coophamat,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Coopharadio,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Coophasul,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Coophatrabalho,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Coophatrabalho,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Coophatrabalho,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Coophavila Ii,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Coophavila Ii,Descaminho,1,SEJUSP-MS
+2025,5002704,Campo Grande,Coophavila Ii,Furto de veículo,19,SEJUSP-MS
+2025,5002704,Campo Grande,Coophavila Ii,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5002704,Campo Grande,Coophavila Ii,Roubo de veículo,4,SEJUSP-MS
+2025,5002704,Campo Grande,Coophavila Ii,Tráfico de drogas,6,SEJUSP-MS
+2025,5002704,Campo Grande,Coronel Antonino,Furto de veículo,9,SEJUSP-MS
+2025,5002704,Campo Grande,Coronel Antonino,Tráfico de drogas,15,SEJUSP-MS
+2025,5002704,Campo Grande,Estrela Dalva,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Estrela Dalva,Tráfico de drogas,4,SEJUSP-MS
+2025,5002704,Campo Grande,Guanandi,Furto de veículo,27,SEJUSP-MS
+2025,5002704,Campo Grande,Guanandi,Roubo de veículo,5,SEJUSP-MS
+2025,5002704,Campo Grande,Guanandi,Tráfico de drogas,5,SEJUSP-MS
+2025,5002704,Campo Grande,Guanandi Ii,Furto de veículo,9,SEJUSP-MS
+2025,5002704,Campo Grande,Guanandi Ii,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Guanandi Ii,Roubo de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Guanandi Ii,Tráfico de drogas,4,SEJUSP-MS
+2025,5002704,Campo Grande,Itanhanga Park,Furto de veículo,12,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Aero Rancho,Furto de veículo,21,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Aero Rancho,Mortes violentas (CVLI),3,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Aero Rancho,Roubo de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Aero Rancho,Tráfico de drogas,12,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Aeroporto,Furto de veículo,5,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Aeroporto,Mortes violentas (CVLI),3,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Aeroporto,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Aeroporto,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim America,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Anache,Furto de veículo,4,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Anache,Tráfico de drogas,3,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Autonomista,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Auxiliadora,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Batistao,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Bela Vista,Furto de veículo,6,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Bonanca,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Botafogo,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Botanico,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Campo Alto,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Campo Alto,Descaminho,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Campo Alto,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Campo Alto,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Campo Nobre,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Campo Nobre,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Campo Nobre,Tráfico de drogas,7,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Canguru,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Canguru,Furto de veículo,9,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Canguru,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Canguru,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Canguru,Tráfico de drogas,9,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Carioca,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Carioca,Tráfico de drogas,4,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Centenario,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Centenario,Furto de veículo,5,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Centenario,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Centenario,Roubo de veículo,4,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Centenario,Tráfico de drogas,5,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Centro Oeste,Contrabando,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Centro Oeste,Furto de veículo,7,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Centro Oeste,Mortes violentas (CVLI),3,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Centro Oeste,Tráfico de drogas,6,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Colibri,Furto de veículo,4,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Colibri,Mortes violentas (CVLI),5,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Colibri,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Colibri,Tráfico de drogas,4,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Colorado,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Columbia,Furto de veículo,4,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Columbia,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Columbia,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Columbia,Tráfico de drogas,3,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Corcovado,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Corcovado,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Corcovado,Tráfico de drogas,3,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Das Cerejeiras,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Das Hortencias,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Das Macaubas,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Das Macaubas,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Das Macaubas,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Das Meninas,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Das Nacoes,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Das Nacoes,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Das Nacoes,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Dos Estados,Furto de veículo,5,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Ima,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Ima,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Inapolis,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Indianapolis,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Italia,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Itamaraca,Furto de veículo,8,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Itamaraca,Mortes violentas (CVLI),3,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Itamaraca,Roubo de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Itamaraca,Tráfico de drogas,8,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Itatiaia,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Itatiaia,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Jacy,Furto de veículo,8,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Jacy,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Joquei Club,Furto de veículo,20,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Joquei Club,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Joquei Club,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Joquei Club,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Leblon,Furto de veículo,12,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Leblon,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Leblon,Roubo de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Los Angeles,Furto de veículo,11,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Los Angeles,Mortes violentas (CVLI),5,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Los Angeles,Roubo de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Los Angeles,Tráfico de drogas,10,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Mansur,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Moema,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Monte Alegre,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Monte Alegre,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Monte Alegre,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Monte Libano,Furto de veículo,8,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Monte Libano,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Monte Libano,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Montevideu,Tráfico de drogas,4,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Monumento,Furto de veículo,4,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Monumento,Roubo de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Monumento,Tráfico de drogas,13,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Morenao,Furto de veículo,4,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Morenao,Tráfico de drogas,3,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Nashiville,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Nhanha,Furto de veículo,13,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Nhanha,Mortes violentas (CVLI),4,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Nhanha,Roubo de veículo,5,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Nhanha,Tráfico de drogas,23,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Noroeste,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Noroeste,Descaminho,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Noroeste,Furto de veículo,21,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Noroeste,Mortes violentas (CVLI),3,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Noroeste,Roubo de veículo,4,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Noroeste,Tráfico de drogas,117,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Nossa Senhora Do Perpetuo Socorro,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Nossa Senhora Do Perpetuo Socorro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Nossa Senhora Do Perpetuo Socorro,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Nova Sao Bento,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Panama,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Parati,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Parati,Descaminho,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Parati,Furto de veículo,8,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Parati,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Paulista,Furto de veículo,9,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Paulo Coelho Machado,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Penfigo,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Penfigo,Descaminho,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Penfigo,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Penfigo,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Petropolis,Furto de veículo,5,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Presidente,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Presidente,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Radialista,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Samambaia,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Samambaia,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Santa Emilia,Descaminho,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Santa Emilia,Furto de veículo,4,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Santa Emilia,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Santa Emilia,Roubo de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Santa Emilia,Tráfico de drogas,6,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Santa Felicidade,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Santa Felicidade,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Sao Bento,Furto de veículo,6,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Sao Bento,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Sao Conrado,Furto de veículo,21,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Sao Conrado,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Sao Conrado,Tráfico de drogas,8,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Sao Lourenco,Furto de veículo,5,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Sao Lourenco,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Sao Lourenco,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Sayonara,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Sayonara,Tráfico de drogas,9,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Seminario,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Seminario,Tráfico de drogas,4,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Sumatra,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Taruma,Furto de veículo,5,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Taruma,Mortes violentas (CVLI),4,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Taruma,Tráfico de drogas,10,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Tijuca,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Tijuca,Furto de veículo,21,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Tijuca,Roubo de veículo,6,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Tijuca,Tráfico de drogas,16,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Tijuca Ii,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Tv Morena,Furto de veículo,5,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Tv Morena,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Uirapuru,Tráfico de drogas,5,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Veraneio,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Veraneio,Tráfico de drogas,3,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Vida Nova,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Vida Nova,Tráfico de drogas,3,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Ze Pereira,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Jardim Ze Pereira,Tráfico de drogas,14,SEJUSP-MS
+2025,5002704,Campo Grande,Jockey Club,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Jockey Club,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Jockey Club,Tráfico de drogas,3,SEJUSP-MS
+2025,5002704,Campo Grande,Jose Abrao,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Jose Abrao,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Lageado,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Lageado,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5002704,Campo Grande,Lageado,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Lageado,Tráfico de drogas,7,SEJUSP-MS
+2025,5002704,Campo Grande,Lagoa Rica,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Lar Do Trabalhador,Furto de veículo,5,SEJUSP-MS
+2025,5002704,Campo Grande,Lar Do Trabalhador,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Leblon,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Leblon,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Leblon,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Loteamento Bosque Da Esperanca,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Loteamento Costa Verde,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Loteamento Cristo Redentor,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Loteamento Jose Tavares Do Couto,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Loteamento Nova Serrana,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Loteamento Rancho Alegre Ii,Tráfico de drogas,3,SEJUSP-MS
+2025,5002704,Campo Grande,Loteamento Vespasiano Martins,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Maria Aparecida Pedrossian,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Mata Do Jacinto,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Mata Do Segredo,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Monte Carlo,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Monte Castelo,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Monte Castelo,Furto de veículo,22,SEJUSP-MS
+2025,5002704,Campo Grande,Monte Castelo,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5002704,Campo Grande,Monte Castelo,Roubo de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Monte Castelo,Tráfico de drogas,11,SEJUSP-MS
+2025,5002704,Campo Grande,Monte Rei,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Morada Do Sol,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Morada Do Sossego,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Morada Verde,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Morada Verde,Tráfico de drogas,8,SEJUSP-MS
+2025,5002704,Campo Grande,Moreninha,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Moreninha,Descaminho,1,SEJUSP-MS
+2025,5002704,Campo Grande,Moreninha,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Moreninha,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Moreninha,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Nascente Do Segredo,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Nasser,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Nasser,Tráfico de drogas,3,SEJUSP-MS
+2025,5002704,Campo Grande,Nova Bahia,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Nova Campo Grande,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Nova Campo Grande,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Nova Campo Grande,Tráfico de drogas,3,SEJUSP-MS
+2025,5002704,Campo Grande,Nova Lima,Furto de veículo,8,SEJUSP-MS
+2025,5002704,Campo Grande,Nova Lima,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5002704,Campo Grande,Nova Lima,Roubo de veículo,5,SEJUSP-MS
+2025,5002704,Campo Grande,Nova Lima,Tráfico de drogas,11,SEJUSP-MS
+2025,5002704,Campo Grande,Novo Seculo,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Novos Estados,Furto de veículo,4,SEJUSP-MS
+2025,5002704,Campo Grande,Novos Estados,Tráfico de drogas,9,SEJUSP-MS
+2025,5002704,Campo Grande,Nucleo Habitacional Buriti,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Nucleo Habitacional Buriti,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Nucleo Habitacional Universitarias,Furto de veículo,4,SEJUSP-MS
+2025,5002704,Campo Grande,Nucleo Habitacional Universitarias,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Nucleo Industrial,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Nucleo Industrial,Tráfico de drogas,3,SEJUSP-MS
+2025,5002704,Campo Grande,Oliveira Iii,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Panorama,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Panorama,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Parati,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Do Lageado,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Do Lageado,Furto de veículo,8,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Do Lageado,Mortes violentas (CVLI),3,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Do Lageado,Tráfico de drogas,45,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Do Sol,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Do Sol,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Dos Laranjais,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Dos Novos Estados,Furto de veículo,7,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Dos Novos Estados,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Dos Novos Estados,Tráfico de drogas,3,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Novo Seculo,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Residencial Dos Girassois,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Residencial Maria Aparecida Pedrossian,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Residencial Maria Aparecida Pedrossian,Descaminho,1,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Residencial Maria Aparecida Pedrossian,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Residencial Maria Aparecida Pedrossian,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Residencial Maria Aparecida Pedrossian,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Residencial Rita Vieira,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Residencial Rita Vieira,Furto de veículo,4,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Residencial Rita Vieira,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Residencial Uniao,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Residencial Uniao,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Parque Residencial Uniao,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Paulo Coelho Machado,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Paulo Coelho Machado,Roubo de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Pioneiros,Furto de veículo,7,SEJUSP-MS
+2025,5002704,Campo Grande,Pioneiros,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Pioneiros,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Piratininga,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Popular,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Portal Caioba,Contrabando,2,SEJUSP-MS
+2025,5002704,Campo Grande,Portal Caioba,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Portal Caioba,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Portal Caioba,Roubo de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Portal Caioba,Tráfico de drogas,3,SEJUSP-MS
+2025,5002704,Campo Grande,Portal Caioba Ii,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Portal Caioba Ii,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Portal Caioba Ii,Tráfico de drogas,6,SEJUSP-MS
+2025,5002704,Campo Grande,Praia Da Urca,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Residencial Ana Maria Do Couto,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Residencial Ana Maria Do Couto,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Residencial Atlantico Sul,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Residencial Betaville,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Residencial Betaville,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Residencial Buzios,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Residencial Estrela Park,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Residencial Mario Covas,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Residencial Mario Covas,Tráfico de drogas,3,SEJUSP-MS
+2025,5002704,Campo Grande,Residencial Oliveira,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Residencial Radialista,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Residencial Ramez Tebet,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Rita Vieira,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Royal Park,Furto de veículo,7,SEJUSP-MS
+2025,5002704,Campo Grande,Santa Fe,Furto de veículo,33,SEJUSP-MS
+2025,5002704,Campo Grande,Santo Amaro,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Santo Amaro,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Santo Antonio,Furto de veículo,6,SEJUSP-MS
+2025,5002704,Campo Grande,Santo Antonio,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Santo Antonio,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Sao Conrado,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Sao Conrado,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Sao Francisco,Furto de veículo,8,SEJUSP-MS
+2025,5002704,Campo Grande,Sao Francisco,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Serraville,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Sirio Libanes Ii,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Sobrinho,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Taquaral Bosque,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Taquaral Bosque,Tráfico de drogas,4,SEJUSP-MS
+2025,5002704,Campo Grande,Tarcila Do Amaral,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Tarcila Do Amaral,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Taruma,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Taruma,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Taveiropolis,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Tayana Park,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Tijuca,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Tijuca,Tráfico de drogas,5,SEJUSP-MS
+2025,5002704,Campo Grande,Tiradentes,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Tiradentes,Furto de veículo,21,SEJUSP-MS
+2025,5002704,Campo Grande,Tiradentes,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Tiradentes,Roubo de veículo,7,SEJUSP-MS
+2025,5002704,Campo Grande,Tiradentes,Tráfico de drogas,15,SEJUSP-MS
+2025,5002704,Campo Grande,Universitario,Descaminho,1,SEJUSP-MS
+2025,5002704,Campo Grande,Universitario,Furto de veículo,22,SEJUSP-MS
+2025,5002704,Campo Grande,Universitario,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Universitario,Roubo de veículo,4,SEJUSP-MS
+2025,5002704,Campo Grande,Universitario,Tráfico de drogas,34,SEJUSP-MS
+2025,5002704,Campo Grande,Varandas Do Campo,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vida Nova Iii,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Adelina,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Aimore,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Aimore,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Alba,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Alba,Furto de veículo,8,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Alba,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Alba,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Alba,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Albuquerque,Furto de veículo,7,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Albuquerque,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Almeida,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Almeida,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Anahy,Furto de veículo,5,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Anahy,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Anahy,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Antonio Vendas,Furto de veículo,4,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Bandeirante,Furto de veículo,22,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Belo Horizonte,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Bordon,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Carlota,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Carvalho,Furto de veículo,13,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Carvalho,Mortes violentas (CVLI),3,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Carvalho,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Cidade Morena,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Cidade Morena,Descaminho,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Cidade Morena,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Cidade Morena,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Cidade Morena,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Cidade Morena,Tráfico de drogas,3,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Danubio Azul,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Danubio Azul,Mortes violentas (CVLI),4,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Danubio Azul,Tráfico de drogas,6,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Do Polones,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Duque De Caxias,Furto de veículo,5,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Duque De Caxias,Roubo de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Eliane,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Entroncamento,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Florio,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Giocondo Orsi,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Gloria,Furto de veículo,12,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Gloria,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Gomes,Descaminho,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Gomes,Furto de veículo,4,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Ieda,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Ipiranga,Furto de veículo,12,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Ipiranga,Roubo de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Ipiranga,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Julieta,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Maciel,Tráfico de drogas,6,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Manoel Da Costa Lima,Furto de veículo,12,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Manoel Taveira,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Manoel Taveira,Tráfico de drogas,3,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Marcos Roberto,Furto de veículo,5,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Marcos Roberto,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Marcos Roberto,Roubo de veículo,5,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Marcos Roberto,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Margarida,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Margarida,Mortes violentas (CVLI),3,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Margarida,Tráfico de drogas,8,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Marli,Furto de veículo,4,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Marli,Roubo de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Marli,Tráfico de drogas,5,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Moreninha Ii,Furto de veículo,4,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Moreninha Ii,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Moreninha Ii,Tráfico de drogas,9,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Moreninha Iii,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Moreninha Iii,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Moreninha Iii,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Moreninha Iii,Tráfico de drogas,4,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Moreninha Iv,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Moreninha Iv,Descaminho,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Moreninha Iv,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Morumbi,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Morumbi,Tráfico de drogas,3,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Nasser,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Nasser,Tráfico de drogas,8,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Natalia,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Neusa,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Nossa Senhora Das Gracas,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Nossa Senhora Das Gracas,Tráfico de drogas,3,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Nova Campo Grande,Furto de veículo,8,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Nova Campo Grande,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Nova Campo Grande,Roubo de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Nova Campo Grande,Tráfico de drogas,9,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Olinda,Furto de veículo,6,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Palmira,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Palmira,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Piratininga,Furto de veículo,10,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Piratininga,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Piratininga,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Piratininga,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Planalto,Furto de veículo,6,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Planalto,Roubo de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Popular,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Popular,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Popular,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Progresso,Furto de veículo,12,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Progresso,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Progresso,Roubo de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Progresso,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Rica,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Romana,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Rosa,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Santa Luzia,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Santa Luzia,Descaminho,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Santa Luzia,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Santa Luzia,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Santa Luzia,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Santa Luzia,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Santo Amaro,Furto de veículo,4,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Santo Eugenio,Descaminho,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Santo Eugenio,Furto de veículo,5,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Santo Eugenio,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Santo Eugenio,Tráfico de drogas,6,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Sao Jorge Da Lagoa,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Sao Jorge Da Lagoa,Descaminho,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Sao Jorge Da Lagoa,Furto de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Sao Jorge Da Lagoa,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Sao Jorge Da Lagoa,Tráfico de drogas,4,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Serradinho,Furto de veículo,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Serradinho,Tráfico de drogas,3,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Silvia Regina,Furto de veículo,4,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Sobrinho,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Sobrinho,Furto de veículo,11,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Taquarussu,Furto de veículo,6,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Taquarussu,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Taquarussu,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Taveiropolis,Furto de veículo,8,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Taveiropolis,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Taveiropolis,Roubo de veículo,3,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Vilas Boas,Furto de veículo,7,SEJUSP-MS
+2025,5002704,Campo Grande,Vila Vilas Boas,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Vivenda Do Bosque,Furto de veículo,5,SEJUSP-MS
+2025,5002704,Campo Grande,Vivendas Do Parque,Tráfico de drogas,2,SEJUSP-MS
+2025,5002704,Campo Grande,Zona Rural,Contrabando,1,SEJUSP-MS
+2025,5002704,Campo Grande,Zona Rural,Descaminho,1,SEJUSP-MS
+2025,5002704,Campo Grande,Zona Rural,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Zona Rural,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5002704,Campo Grande,Zona Rural,Tráfico de drogas,7,SEJUSP-MS
+2025,5002704,Campo Grande,Zona Rural Area 2 - Ru Do Segredo,Descaminho,2,SEJUSP-MS
+2025,5002704,Campo Grande,Zona Rural Area 2 - Ru Do Segredo,Furto de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Zona Rural Area 2 - Ru Do Segredo,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Zona Rural Area 2 - Ru Do Segredo,Tráfico de drogas,9,SEJUSP-MS
+2025,5002704,Campo Grande,Zona Rural Area 3 - Ru Do Prosa,Tráfico de drogas,1,SEJUSP-MS
+2025,5002704,Campo Grande,Zona Rural Area 5 - Do Anhanduizinho,Descaminho,1,SEJUSP-MS
+2025,5002704,Campo Grande,Zona Rural Area 5 - Do Anhanduizinho,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002704,Campo Grande,Zona Rural Area 5 - Do Anhanduizinho,Roubo de veículo,1,SEJUSP-MS
+2025,5002704,Campo Grande,Zona Rural Area 5 - Do Anhanduizinho,Tráfico de drogas,13,SEJUSP-MS
+2025,5002704,Campo Grande,Zona Rural Area 6 - Ru Do Lagoa,Tráfico de drogas,5,SEJUSP-MS
+2025,5002902,Cassilândia,Centro,Descaminho,1,SEJUSP-MS
+2025,5002902,Cassilândia,Centro,Furto de veículo,7,SEJUSP-MS
+2025,5002902,Cassilândia,Centro,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5002902,Cassilândia,Centro,Tráfico de drogas,13,SEJUSP-MS
+2025,5002902,Cassilândia,Laranjeiras Iii,Furto de veículo,1,SEJUSP-MS
+2025,5002902,Cassilândia,Vila Pernambuco,Tráfico de drogas,1,SEJUSP-MS
+2025,5002951,Chapadão do Sul,Centro,Furto de veículo,3,SEJUSP-MS
+2025,5002951,Chapadão do Sul,Centro,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5002951,Chapadão do Sul,Centro,Tráfico de drogas,9,SEJUSP-MS
+2025,5002951,Chapadão do Sul,Espatodia,Furto de veículo,3,SEJUSP-MS
+2025,5002951,Chapadão do Sul,Espatodia,Tráfico de drogas,2,SEJUSP-MS
+2025,5002951,Chapadão do Sul,Esperanca,Tráfico de drogas,2,SEJUSP-MS
+2025,5002951,Chapadão do Sul,Esplanada,Furto de veículo,1,SEJUSP-MS
+2025,5002951,Chapadão do Sul,Esplanada,Tráfico de drogas,4,SEJUSP-MS
+2025,5002951,Chapadão do Sul,Esplanada Ii,Furto de veículo,2,SEJUSP-MS
+2025,5002951,Chapadão do Sul,Esplanada Ii,Tráfico de drogas,2,SEJUSP-MS
+2025,5002951,Chapadão do Sul,Esplanada V,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002951,Chapadão do Sul,Esplanada V,Tráfico de drogas,1,SEJUSP-MS
+2025,5002951,Chapadão do Sul,Flamboyant,Tráfico de drogas,3,SEJUSP-MS
+2025,5002951,Chapadão do Sul,Flamboyant Ii,Tráfico de drogas,1,SEJUSP-MS
+2025,5002951,Chapadão do Sul,Planalto,Furto de veículo,2,SEJUSP-MS
+2025,5002951,Chapadão do Sul,Planalto,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5002951,Chapadão do Sul,Planalto,Tráfico de drogas,3,SEJUSP-MS
+2025,5002951,Chapadão do Sul,Sibipiruna,Tráfico de drogas,10,SEJUSP-MS
+2025,5002951,Chapadão do Sul,Zona Rural,Tráfico de drogas,6,SEJUSP-MS
+2025,5003108,Corguinho,Centro,Furto de veículo,2,SEJUSP-MS
+2025,5003108,Corguinho,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003157,Coronel Sapucaia,Centro,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5003157,Coronel Sapucaia,Centro,Tráfico de drogas,3,SEJUSP-MS
+2025,5003157,Coronel Sapucaia,Jardim Albatroz,Tráfico de drogas,1,SEJUSP-MS
+2025,5003157,Coronel Sapucaia,Jardim Antunes,Tráfico de drogas,1,SEJUSP-MS
+2025,5003157,Coronel Sapucaia,Jardim Brasilia,Tráfico de drogas,1,SEJUSP-MS
+2025,5003157,Coronel Sapucaia,Jardim Da Lagoa,Tráfico de drogas,1,SEJUSP-MS
+2025,5003157,Coronel Sapucaia,Jardim Ipê,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003157,Coronel Sapucaia,Jardim Montivideo,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003157,Coronel Sapucaia,Vila Industrial,Tráfico de drogas,2,SEJUSP-MS
+2025,5003157,Coronel Sapucaia,Vila Mariano,Furto de veículo,1,SEJUSP-MS
+2025,5003157,Coronel Sapucaia,Zona Rural,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003157,Coronel Sapucaia,Zona Rural,Roubo de veículo,1,SEJUSP-MS
+2025,5003157,Coronel Sapucaia,Zona Rural,Tráfico de drogas,5,SEJUSP-MS
+2025,5003207,Corumbá,Aeroporto,Furto de veículo,7,SEJUSP-MS
+2025,5003207,Corumbá,Aeroporto,Tráfico de drogas,1,SEJUSP-MS
+2025,5003207,Corumbá,Centro,Furto de veículo,16,SEJUSP-MS
+2025,5003207,Corumbá,Centro,Mortes violentas (CVLI),5,SEJUSP-MS
+2025,5003207,Corumbá,Centro,Roubo de veículo,2,SEJUSP-MS
+2025,5003207,Corumbá,Centro,Tráfico de drogas,25,SEJUSP-MS
+2025,5003207,Corumbá,Centro America,Furto de veículo,2,SEJUSP-MS
+2025,5003207,Corumbá,Centro America,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5003207,Corumbá,Centro America,Roubo de veículo,2,SEJUSP-MS
+2025,5003207,Corumbá,Centro America,Tráfico de drogas,2,SEJUSP-MS
+2025,5003207,Corumbá,Conjunto Guana Ii,Furto de veículo,1,SEJUSP-MS
+2025,5003207,Corumbá,Conjunto Guatos,Furto de veículo,2,SEJUSP-MS
+2025,5003207,Corumbá,Conjunto Guatos,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003207,Corumbá,Conjunto Guatos,Tráfico de drogas,5,SEJUSP-MS
+2025,5003207,Corumbá,Cravo Vermelho Ii,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003207,Corumbá,Cristo Redentor,Furto de veículo,4,SEJUSP-MS
+2025,5003207,Corumbá,Cristo Redentor,Tráfico de drogas,1,SEJUSP-MS
+2025,5003207,Corumbá,Dom Bosco,Furto de veículo,5,SEJUSP-MS
+2025,5003207,Corumbá,Dom Bosco,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003207,Corumbá,Dom Bosco,Tráfico de drogas,3,SEJUSP-MS
+2025,5003207,Corumbá,Generoso,Tráfico de drogas,1,SEJUSP-MS
+2025,5003207,Corumbá,Guaicurus,Furto de veículo,2,SEJUSP-MS
+2025,5003207,Corumbá,Guaicurus,Roubo de veículo,1,SEJUSP-MS
+2025,5003207,Corumbá,Jardim Dos Estados,Furto de veículo,1,SEJUSP-MS
+2025,5003207,Corumbá,Loteamento Pantanal,Tráfico de drogas,1,SEJUSP-MS
+2025,5003207,Corumbá,Maria Leite,Furto de veículo,3,SEJUSP-MS
+2025,5003207,Corumbá,Maria Leite,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5003207,Corumbá,Maria Leite,Tráfico de drogas,3,SEJUSP-MS
+2025,5003207,Corumbá,Nova Corumba,Tráfico de drogas,1,SEJUSP-MS
+2025,5003207,Corumbá,Popular Nova,Furto de veículo,2,SEJUSP-MS
+2025,5003207,Corumbá,Popular Nova,Mortes violentas (CVLI),3,SEJUSP-MS
+2025,5003207,Corumbá,Popular Nova,Roubo de veículo,2,SEJUSP-MS
+2025,5003207,Corumbá,Popular Nova,Tráfico de drogas,1,SEJUSP-MS
+2025,5003207,Corumbá,Popular Velha,Furto de veículo,5,SEJUSP-MS
+2025,5003207,Corumbá,Popular Velha,Roubo de veículo,1,SEJUSP-MS
+2025,5003207,Corumbá,Popular Velha,Tráfico de drogas,2,SEJUSP-MS
+2025,5003207,Corumbá,Previsul,Tráfico de drogas,3,SEJUSP-MS
+2025,5003207,Corumbá,Universitario,Furto de veículo,1,SEJUSP-MS
+2025,5003207,Corumbá,Vila Guarani,Roubo de veículo,1,SEJUSP-MS
+2025,5003207,Corumbá,Vila Mamona,Furto de veículo,2,SEJUSP-MS
+2025,5003207,Corumbá,Vila Mamona,Tráfico de drogas,1,SEJUSP-MS
+2025,5003256,Costa Rica,Centro,Furto de veículo,7,SEJUSP-MS
+2025,5003256,Costa Rica,Centro,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5003256,Costa Rica,Centro,Tráfico de drogas,14,SEJUSP-MS
+2025,5003256,Costa Rica,Fazenda Sao Paulo,Tráfico de drogas,1,SEJUSP-MS
+2025,5003256,Costa Rica,Jardim Afonso,Tráfico de drogas,1,SEJUSP-MS
+2025,5003256,Costa Rica,Sao Francisco,Tráfico de drogas,1,SEJUSP-MS
+2025,5003256,Costa Rica,Vale Do Amanhecer,Tráfico de drogas,1,SEJUSP-MS
+2025,5003306,Coxim,Centro,Furto de veículo,2,SEJUSP-MS
+2025,5003306,Coxim,Centro,Mortes violentas (CVLI),3,SEJUSP-MS
+2025,5003306,Coxim,Centro,Roubo de veículo,1,SEJUSP-MS
+2025,5003306,Coxim,Centro,Tráfico de drogas,2,SEJUSP-MS
+2025,5003306,Coxim,Flavio Garcia,Furto de veículo,1,SEJUSP-MS
+2025,5003306,Coxim,Flavio Garcia,Tráfico de drogas,1,SEJUSP-MS
+2025,5003306,Coxim,Jardim Das Estrelas,Furto de veículo,1,SEJUSP-MS
+2025,5003306,Coxim,Mendes Mourao,Furto de veículo,1,SEJUSP-MS
+2025,5003306,Coxim,Mendes Mourao,Tráfico de drogas,1,SEJUSP-MS
+2025,5003306,Coxim,Morada Altos De Sao Pedro,Furto de veículo,1,SEJUSP-MS
+2025,5003306,Coxim,Morada Altos De Sao Pedro,Tráfico de drogas,1,SEJUSP-MS
+2025,5003306,Coxim,Morada Altos Do Sao Pedro,Tráfico de drogas,1,SEJUSP-MS
+2025,5003306,Coxim,Piracema,Furto de veículo,5,SEJUSP-MS
+2025,5003306,Coxim,Piracema,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003306,Coxim,Residencial Vale Do Taquari,Furto de veículo,1,SEJUSP-MS
+2025,5003306,Coxim,Santa Maria,Furto de veículo,1,SEJUSP-MS
+2025,5003306,Coxim,Santa Maria,Tráfico de drogas,1,SEJUSP-MS
+2025,5003306,Coxim,Santo Andre,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003306,Coxim,Senhor Divino,Furto de veículo,4,SEJUSP-MS
+2025,5003306,Coxim,Senhor Divino,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003306,Coxim,Vale Do Taquari,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003306,Coxim,Vila Bela,Furto de veículo,1,SEJUSP-MS
+2025,5003306,Coxim,Vila Da Barra,Furto de veículo,1,SEJUSP-MS
+2025,5003306,Coxim,Vila Mariana,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003306,Coxim,Vila Piqui I E Ii,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003306,Coxim,Vila Piqui I E Ii,Tráfico de drogas,2,SEJUSP-MS
+2025,5003306,Coxim,Zona Rural,Tráfico de drogas,5,SEJUSP-MS
+2025,5003454,Deodápolis,Centro,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5003454,Deodápolis,Centro,Tráfico de drogas,4,SEJUSP-MS
+2025,5003454,Deodápolis,Zona Rural,Tráfico de drogas,2,SEJUSP-MS
+2025,5003488,Dois Irmãos do Buriti,Centro,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5003488,Dois Irmãos do Buriti,Centro,Tráfico de drogas,2,SEJUSP-MS
+2025,5003488,Dois Irmãos do Buriti,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2025,5003504,Douradina,Centro,Furto de veículo,3,SEJUSP-MS
+2025,5003504,Douradina,Centro,Tráfico de drogas,1,SEJUSP-MS
+2025,5003504,Douradina,Parque Das Araras,Furto de veículo,1,SEJUSP-MS
+2025,5003504,Douradina,Zona Rural,Roubo de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Aldeia Bororo,Mortes violentas (CVLI),3,SEJUSP-MS
+2025,5003702,Dourados,Aldeia Jaguapiru,Furto de veículo,2,SEJUSP-MS
+2025,5003702,Dourados,Aldeia Jaguapiru,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5003702,Dourados,Aldeia Jaguapiru,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Alto Da Boa Vista,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Alto Das Paineiras,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Alto Do Indaia,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Bnh I Plano,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Bnh Ii Plano,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Bnh Iii Plano,Furto de veículo,2,SEJUSP-MS
+2025,5003702,Dourados,Bnh Iv Plano,Furto de veículo,3,SEJUSP-MS
+2025,5003702,Dourados,Bnh Iv Plano,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Bonanza,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Cabeceira Alegre,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Campo Dourado,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Canaa Iii,Furto de veículo,3,SEJUSP-MS
+2025,5003702,Dourados,Canaa Iv,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Centro,Descaminho,2,SEJUSP-MS
+2025,5003702,Dourados,Centro,Furto de veículo,40,SEJUSP-MS
+2025,5003702,Dourados,Centro,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5003702,Dourados,Centro,Roubo de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Centro,Tráfico de drogas,5,SEJUSP-MS
+2025,5003702,Dourados,Chacara California,Tráfico de drogas,2,SEJUSP-MS
+2025,5003702,Dourados,Chacara Castelo Ii,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Chacara Cidelis,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Chacaras Caiuas,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Chacaras California,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Cidade Jardim 1,Furto de veículo,2,SEJUSP-MS
+2025,5003702,Dourados,Cidade Jardim 1,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Cohab Ii,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Conjunto Habitacional Estrela Pora,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003702,Dourados,Conjunto Habitacional Estrela Pora,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Deltapark,Tráfico de drogas,2,SEJUSP-MS
+2025,5003702,Dourados,Dioclecio Artuzi 1,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Dioclecio Artuzi I,Roubo de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Dioclecio Artuzi I,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Dioclecio Artuzi Ii,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Dioclecio Artuzi Ii,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Distrito De Vila Vargas,Contrabando,1,SEJUSP-MS
+2025,5003702,Dourados,Distrito De Vila Vargas,Descaminho,1,SEJUSP-MS
+2025,5003702,Dourados,Distrito De Vila Vargas,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Distrito De Vila Vargas,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Esplanada,Contrabando,1,SEJUSP-MS
+2025,5003702,Dourados,Esplanada,Descaminho,1,SEJUSP-MS
+2025,5003702,Dourados,Esplanada,Furto de veículo,4,SEJUSP-MS
+2025,5003702,Dourados,Estrela Do Leste,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Estrela Poravi,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Estrela Tovy,Tráfico de drogas,3,SEJUSP-MS
+2025,5003702,Dourados,Flor De Lis,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Harrison De Figueredo,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Harrison Figueiredo I,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Izidoro Pedroso,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Agua Boa,Descaminho,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Agua Boa,Furto de veículo,10,SEJUSP-MS
+2025,5003702,Dourados,Jardim Agua Boa,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Agua Boa,Tráfico de drogas,3,SEJUSP-MS
+2025,5003702,Dourados,Jardim Alhambra,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Alhambra,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim America,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Canaa Iii,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Caramuru,Furto de veículo,3,SEJUSP-MS
+2025,5003702,Dourados,Jardim Central,Furto de veículo,2,SEJUSP-MS
+2025,5003702,Dourados,Jardim Climax,Furto de veículo,9,SEJUSP-MS
+2025,5003702,Dourados,Jardim Climax,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Climax,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Colibri,Furto de veículo,2,SEJUSP-MS
+2025,5003702,Dourados,Jardim Colibri,Roubo de veículo,2,SEJUSP-MS
+2025,5003702,Dourados,Jardim Dos Estados,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Dos Estados,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Europa,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Europa,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Florida,Furto de veículo,2,SEJUSP-MS
+2025,5003702,Dourados,Jardim Florida Ii,Furto de veículo,2,SEJUSP-MS
+2025,5003702,Dourados,Jardim Florida Ii,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Guaicurus,Furto de veículo,3,SEJUSP-MS
+2025,5003702,Dourados,Jardim Guaicurus,Tráfico de drogas,3,SEJUSP-MS
+2025,5003702,Dourados,Jardim Guanabara,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Ibirapuera,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Independencia,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Independencia,Tráfico de drogas,3,SEJUSP-MS
+2025,5003702,Dourados,Jardim Italia,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5003702,Dourados,Jardim Italia,Tráfico de drogas,4,SEJUSP-MS
+2025,5003702,Dourados,Jardim Joquei Clube,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Londrina,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Marcia,Furto de veículo,2,SEJUSP-MS
+2025,5003702,Dourados,Jardim Maringa,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Mato Grosso,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Monte Libano,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Novo Horizonte,Furto de veículo,2,SEJUSP-MS
+2025,5003702,Dourados,Jardim Novo Horizonte,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Novo Horizonte,Tráfico de drogas,3,SEJUSP-MS
+2025,5003702,Dourados,Jardim Ouro Verde,Furto de veículo,2,SEJUSP-MS
+2025,5003702,Dourados,Jardim Pantanal,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Paulista,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Piratininga,Furto de veículo,2,SEJUSP-MS
+2025,5003702,Dourados,Jardim Rasslem,Descaminho,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Rasslem,Furto de veículo,3,SEJUSP-MS
+2025,5003702,Dourados,Jardim Rasslem,Tráfico de drogas,4,SEJUSP-MS
+2025,5003702,Dourados,Jardim Santa Brigida,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Santa Herminia,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Santa Maria,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Santa Maria,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Santo Andre,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Santo Antonio,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Sao Pedro,Contrabando,1,SEJUSP-MS
+2025,5003702,Dourados,Jardim Sao Pedro,Descaminho,2,SEJUSP-MS
+2025,5003702,Dourados,Jardim Tropical,Furto de veículo,3,SEJUSP-MS
+2025,5003702,Dourados,Joao Paulo Ii,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003702,Dourados,Joao Paulo Ii,Tráfico de drogas,3,SEJUSP-MS
+2025,5003702,Dourados,Loteamento Social Canaa Iii,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Parque Alvorada,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Parque Alvorada,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Parque Das Nacoes I,Furto de veículo,2,SEJUSP-MS
+2025,5003702,Dourados,Parque Das Nacoes I,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003702,Dourados,Parque Das Nacoes I,Tráfico de drogas,2,SEJUSP-MS
+2025,5003702,Dourados,Parque Das Nacoes Ii,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Parque Das Nacoes Ii,Tráfico de drogas,3,SEJUSP-MS
+2025,5003702,Dourados,Parque Dos Coqueiros,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Parque Dos Coqueiros,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Parque Dos Jequitibas,Furto de veículo,3,SEJUSP-MS
+2025,5003702,Dourados,Parque Dos Jequitibas,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Parque Nova Dourados,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Parque Nova Dourados,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Parque Rincao 2,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Phac,Tráfico de drogas,9,SEJUSP-MS
+2025,5003702,Dourados,Posto Da Prf,Tráfico de drogas,2,SEJUSP-MS
+2025,5003702,Dourados,Residencial Bonanza,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Residencial Esplanada,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Residencial Esplanada,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Residencial Ildefonso Pedroso,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Residencial Parque Do Lago,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Residencial Parque Do Lago,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003702,Dourados,Residencial Parque Do Lago Ii,Furto de veículo,3,SEJUSP-MS
+2025,5003702,Dourados,Residencial Parque Do Lago Ii,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003702,Dourados,Residencial Pelicano,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Santa Felicidade,Tráfico de drogas,2,SEJUSP-MS
+2025,5003702,Dourados,Sitioca Alvorada,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Sitioca Campina Verde,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Sitiocas Campina Verde,Contrabando,1,SEJUSP-MS
+2025,5003702,Dourados,Sitiocas Campina Verde,Furto de veículo,5,SEJUSP-MS
+2025,5003702,Dourados,Sitiocas Campina Verde,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Terra Roxa,Furto de veículo,2,SEJUSP-MS
+2025,5003702,Dourados,Terra Roxa,Tráfico de drogas,3,SEJUSP-MS
+2025,5003702,Dourados,Vera,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Vila Adelina I,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Vila Aurora,Contrabando,1,SEJUSP-MS
+2025,5003702,Dourados,Vila Aurora,Descaminho,1,SEJUSP-MS
+2025,5003702,Dourados,Vila Bela,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Vila Cachoeirinha,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Vila Cachoeirinha,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5003702,Dourados,Vila Cachoeirinha,Tráfico de drogas,10,SEJUSP-MS
+2025,5003702,Dourados,Vila Erondina,Furto de veículo,2,SEJUSP-MS
+2025,5003702,Dourados,Vila Esperanca,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Vila Esperanca,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Vila Guarani,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Vila Industrial,Furto de veículo,3,SEJUSP-MS
+2025,5003702,Dourados,Vila Industrial,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Vila Matos,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003702,Dourados,Vila Nova Esperanca,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Vila Progresso,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Vila Santa Catarina,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Vila Santo Andre,Furto de veículo,1,SEJUSP-MS
+2025,5003702,Dourados,Vila Sao Francisco,Tráfico de drogas,4,SEJUSP-MS
+2025,5003702,Dourados,Vila Sulmat,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003702,Dourados,Vila Toscana 2,Furto de veículo,2,SEJUSP-MS
+2025,5003702,Dourados,Vila Ubiratan,Furto de veículo,2,SEJUSP-MS
+2025,5003702,Dourados,Vila Ubiratan,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Vival Dos Ipês,Furto de veículo,5,SEJUSP-MS
+2025,5003702,Dourados,Vival Dos Ipês,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5003702,Dourados,Vival Dos Ipês,Tráfico de drogas,1,SEJUSP-MS
+2025,5003702,Dourados,Zona Rural,Furto de veículo,3,SEJUSP-MS
+2025,5003702,Dourados,Zona Rural,Tráfico de drogas,21,SEJUSP-MS
+2025,5003751,Eldorado,Carlos Prado,Tráfico de drogas,1,SEJUSP-MS
+2025,5003751,Eldorado,Centro,Furto de veículo,2,SEJUSP-MS
+2025,5003751,Eldorado,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003751,Eldorado,Centro,Tráfico de drogas,18,SEJUSP-MS
+2025,5003751,Eldorado,Ceramica,Furto de veículo,1,SEJUSP-MS
+2025,5003751,Eldorado,Conjunto Jose Cicero,Furto de veículo,1,SEJUSP-MS
+2025,5003751,Eldorado,Conjunto Jose Cicero,Tráfico de drogas,3,SEJUSP-MS
+2025,5003751,Eldorado,Jardim Dos Ipes,Contrabando,1,SEJUSP-MS
+2025,5003751,Eldorado,Manoel Farias,Furto de veículo,2,SEJUSP-MS
+2025,5003751,Eldorado,Manoel Gomes,Furto de veículo,1,SEJUSP-MS
+2025,5003751,Eldorado,Manoel Gomes,Tráfico de drogas,2,SEJUSP-MS
+2025,5003751,Eldorado,Novo Eldorado,Furto de veículo,2,SEJUSP-MS
+2025,5003751,Eldorado,Novo Eldorado,Tráfico de drogas,1,SEJUSP-MS
+2025,5003751,Eldorado,Rui Barbosa,Tráfico de drogas,1,SEJUSP-MS
+2025,5003751,Eldorado,Zona Rural,Tráfico de drogas,5,SEJUSP-MS
+2025,5003900,Figueirão,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003900,Figueirão,Centro,Tráfico de drogas,1,SEJUSP-MS
+2025,5003801,Fátima do Sul,Centro,Tráfico de drogas,3,SEJUSP-MS
+2025,5003801,Fátima do Sul,Centro Educacional,Furto de veículo,1,SEJUSP-MS
+2025,5003801,Fátima do Sul,Centro Educacional,Tráfico de drogas,3,SEJUSP-MS
+2025,5003801,Fátima do Sul,Jardim Bela Vista,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003801,Fátima do Sul,Jardim Brasil,Tráfico de drogas,1,SEJUSP-MS
+2025,5003801,Fátima do Sul,Jardim Brasilandia,Furto de veículo,1,SEJUSP-MS
+2025,5003801,Fátima do Sul,Jardim Dos Ipês,Tráfico de drogas,3,SEJUSP-MS
+2025,5003801,Fátima do Sul,Jardim Eliana,Tráfico de drogas,3,SEJUSP-MS
+2025,5003801,Fátima do Sul,Jardim O Pioneiro,Tráfico de drogas,2,SEJUSP-MS
+2025,5003801,Fátima do Sul,Jardim Paraiso,Tráfico de drogas,1,SEJUSP-MS
+2025,5003801,Fátima do Sul,Jardim Pioneiro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5003801,Fátima do Sul,Jardim Pioneiro,Tráfico de drogas,1,SEJUSP-MS
+2025,5003801,Fátima do Sul,Jardim Sao Paulo,Tráfico de drogas,1,SEJUSP-MS
+2025,5003801,Fátima do Sul,Jardim Tatiane,Contrabando,1,SEJUSP-MS
+2025,5003801,Fátima do Sul,Vila Educacional Um,Tráfico de drogas,1,SEJUSP-MS
+2025,5003801,Fátima do Sul,Vila Rosana,Tráfico de drogas,1,SEJUSP-MS
+2025,5003801,Fátima do Sul,Zona Rural,Tráfico de drogas,2,SEJUSP-MS
+2025,5004007,Glória de Dourados,Centro,Furto de veículo,2,SEJUSP-MS
+2025,5004007,Glória de Dourados,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5004007,Glória de Dourados,Centro,Tráfico de drogas,6,SEJUSP-MS
+2025,5004106,Guia Lopes da Laguna,Centro,Furto de veículo,2,SEJUSP-MS
+2025,5004106,Guia Lopes da Laguna,Centro,Tráfico de drogas,7,SEJUSP-MS
+2025,5004106,Guia Lopes da Laguna,Sao Cristovao,Tráfico de drogas,1,SEJUSP-MS
+2025,5004106,Guia Lopes da Laguna,Zona Rural,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5004304,Iguatemi,Centro,Furto de veículo,4,SEJUSP-MS
+2025,5004304,Iguatemi,Centro,Tráfico de drogas,1,SEJUSP-MS
+2025,5004304,Iguatemi,Jardim Aeroporto,Furto de veículo,1,SEJUSP-MS
+2025,5004304,Iguatemi,Jardim Aeroporto,Tráfico de drogas,1,SEJUSP-MS
+2025,5004304,Iguatemi,Vila Nova,Furto de veículo,2,SEJUSP-MS
+2025,5004304,Iguatemi,Vila Operaria,Furto de veículo,3,SEJUSP-MS
+2025,5004304,Iguatemi,Vila Operaria,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5004304,Iguatemi,Vila Operaria,Tráfico de drogas,1,SEJUSP-MS
+2025,5004304,Iguatemi,Vila Rosa,Furto de veículo,2,SEJUSP-MS
+2025,5004304,Iguatemi,Vila Rosa,Mortes violentas (CVLI),3,SEJUSP-MS
+2025,5004304,Iguatemi,Vila Rosa,Tráfico de drogas,1,SEJUSP-MS
+2025,5004304,Iguatemi,Waloszek Konrad,Furto de veículo,1,SEJUSP-MS
+2025,5004304,Iguatemi,Zona Rural,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5004304,Iguatemi,Zona Rural,Tráfico de drogas,7,SEJUSP-MS
+2025,5004403,Inocência,Area Rural,Tráfico de drogas,2,SEJUSP-MS
+2025,5004403,Inocência,Centro,Tráfico de drogas,14,SEJUSP-MS
+2025,5004403,Inocência,Jardim Pantanal,Tráfico de drogas,3,SEJUSP-MS
+2025,5004403,Inocência,Zona Rural,Tráfico de drogas,2,SEJUSP-MS
+2025,5004502,Itaporã,Centro,Furto de veículo,1,SEJUSP-MS
+2025,5004502,Itaporã,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5004502,Itaporã,Centro,Tráfico de drogas,9,SEJUSP-MS
+2025,5004502,Itaporã,Jardim Santa Maria,Furto de veículo,2,SEJUSP-MS
+2025,5004502,Itaporã,Jardim Santa Maria,Tráfico de drogas,2,SEJUSP-MS
+2025,5004502,Itaporã,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2025,5004601,Itaquiraí,Centro,Furto de veículo,6,SEJUSP-MS
+2025,5004601,Itaquiraí,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5004601,Itaquiraí,Centro,Tráfico de drogas,1,SEJUSP-MS
+2025,5004601,Itaquiraí,Cidade Jardim,Furto de veículo,1,SEJUSP-MS
+2025,5004601,Itaquiraí,Cidade Jardim,Tráfico de drogas,1,SEJUSP-MS
+2025,5004601,Itaquiraí,Jardim Ipanema,Furto de veículo,1,SEJUSP-MS
+2025,5004601,Itaquiraí,Jardim Ipê,Tráfico de drogas,1,SEJUSP-MS
+2025,5004601,Itaquiraí,Jardim Nova Esperança,Furto de veículo,1,SEJUSP-MS
+2025,5004700,Ivinhema,Agua Azul,Furto de veículo,1,SEJUSP-MS
+2025,5004700,Ivinhema,Centro,Furto de veículo,4,SEJUSP-MS
+2025,5004700,Ivinhema,Distrito De Amandina,Tráfico de drogas,2,SEJUSP-MS
+2025,5004700,Ivinhema,Eco Park Residence,Furto de veículo,1,SEJUSP-MS
+2025,5004700,Ivinhema,Guiray,Furto de veículo,2,SEJUSP-MS
+2025,5004700,Ivinhema,Itapoa,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5004700,Ivinhema,Piraveve,Furto de veículo,4,SEJUSP-MS
+2025,5004700,Ivinhema,Piraveve,Tráfico de drogas,1,SEJUSP-MS
+2025,5004700,Ivinhema,Residencial Solar Do Vale,Furto de veículo,1,SEJUSP-MS
+2025,5004700,Ivinhema,Residencial Solar Do Vale,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5004700,Ivinhema,Triguina,Furto de veículo,1,SEJUSP-MS
+2025,5004700,Ivinhema,Vitoria,Furto de veículo,2,SEJUSP-MS
+2025,5004700,Ivinhema,Vitoria,Tráfico de drogas,1,SEJUSP-MS
+2025,5004700,Ivinhema,Zona Rural,Tráfico de drogas,5,SEJUSP-MS
+2025,5004809,Japorã,Zona Rural,Furto de veículo,3,SEJUSP-MS
+2025,5004809,Japorã,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2025,5004908,Jaraguari,Centro,Furto de veículo,1,SEJUSP-MS
+2025,5004908,Jaraguari,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2025,5005004,Jardim,Bairro Cachoeirinha,Furto de veículo,1,SEJUSP-MS
+2025,5005004,Jardim,Centro,Furto de veículo,3,SEJUSP-MS
+2025,5005004,Jardim,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005004,Jardim,Centro,Tráfico de drogas,5,SEJUSP-MS
+2025,5005004,Jardim,Jardim Recinto Feliz,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005004,Jardim,Osvaldo Monteiro,Tráfico de drogas,1,SEJUSP-MS
+2025,5005004,Jardim,Panorama,Tráfico de drogas,2,SEJUSP-MS
+2025,5005004,Jardim,Santa Luzia,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005004,Jardim,Vila Angelica,Descaminho,1,SEJUSP-MS
+2025,5005004,Jardim,Vila Angelica,Furto de veículo,1,SEJUSP-MS
+2025,5005004,Jardim,Vila Angelica,Tráfico de drogas,5,SEJUSP-MS
+2025,5005004,Jardim,Vila Angelica Dois,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5005004,Jardim,Vila Angelica Dois,Tráfico de drogas,1,SEJUSP-MS
+2025,5005004,Jardim,Vila Brasil,Tráfico de drogas,2,SEJUSP-MS
+2025,5005004,Jardim,Vila Carolina,Tráfico de drogas,2,SEJUSP-MS
+2025,5005103,Jateí,Centro,Tráfico de drogas,1,SEJUSP-MS
+2025,5005152,Juti,Centro,Furto de veículo,4,SEJUSP-MS
+2025,5005152,Juti,Centro,Mortes violentas (CVLI),3,SEJUSP-MS
+2025,5005152,Juti,Centro,Tráfico de drogas,4,SEJUSP-MS
+2025,5005202,Ladário,Alta Floresta I,Furto de veículo,1,SEJUSP-MS
+2025,5005202,Ladário,Alta Floresta Ii,Furto de veículo,1,SEJUSP-MS
+2025,5005202,Ladário,Alta Floresta Ii,Tráfico de drogas,2,SEJUSP-MS
+2025,5005202,Ladário,Boa Esperança,Furto de veículo,1,SEJUSP-MS
+2025,5005202,Ladário,Ceac,Tráfico de drogas,2,SEJUSP-MS
+2025,5005202,Ladário,Centro,Furto de veículo,1,SEJUSP-MS
+2025,5005202,Ladário,Centro,Roubo de veículo,1,SEJUSP-MS
+2025,5005202,Ladário,Santo Antonio,Furto de veículo,2,SEJUSP-MS
+2025,5005202,Ladário,Santo Antonio,Roubo de veículo,1,SEJUSP-MS
+2025,5005202,Ladário,Santo Antonio,Tráfico de drogas,2,SEJUSP-MS
+2025,5005251,Laguna Carapã,Centro,Furto de veículo,1,SEJUSP-MS
+2025,5005251,Laguna Carapã,Monte Alegre,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005251,Laguna Carapã,Nossa Senhora Da Aparecida,Tráfico de drogas,2,SEJUSP-MS
+2025,5005251,Laguna Carapã,Zona Rural,Tráfico de drogas,5,SEJUSP-MS
+2025,5005400,Maracaju,Cambarai,Furto de veículo,1,SEJUSP-MS
+2025,5005400,Maracaju,Cambarai,Tráfico de drogas,1,SEJUSP-MS
+2025,5005400,Maracaju,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005400,Maracaju,Centro,Tráfico de drogas,1,SEJUSP-MS
+2025,5005400,Maracaju,Conjunto Coqueiral,Furto de veículo,1,SEJUSP-MS
+2025,5005400,Maracaju,Conjunto Ema Rigo,Tráfico de drogas,1,SEJUSP-MS
+2025,5005400,Maracaju,Conjunto Inacinha Rocha,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005400,Maracaju,Distrito - Vista Alegre,Tráfico de drogas,1,SEJUSP-MS
+2025,5005400,Maracaju,Giazone Oliveira De Lima,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005400,Maracaju,Ilha Bela,Furto de veículo,1,SEJUSP-MS
+2025,5005400,Maracaju,Ilha Bela,Tráfico de drogas,3,SEJUSP-MS
+2025,5005400,Maracaju,Ilha Bela Ii,Tráfico de drogas,1,SEJUSP-MS
+2025,5005400,Maracaju,Loteamento Fortaleza I,Tráfico de drogas,1,SEJUSP-MS
+2025,5005400,Maracaju,Vila Adrien,Tráfico de drogas,2,SEJUSP-MS
+2025,5005400,Maracaju,Vila Juquita,Furto de veículo,1,SEJUSP-MS
+2025,5005400,Maracaju,Vila Juquita,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5005400,Maracaju,Vila Juquita,Tráfico de drogas,16,SEJUSP-MS
+2025,5005400,Maracaju,Vila Margarida,Tráfico de drogas,1,SEJUSP-MS
+2025,5005400,Maracaju,Vila Prateada,Tráfico de drogas,1,SEJUSP-MS
+2025,5005400,Maracaju,Zona Rural,Furto de veículo,1,SEJUSP-MS
+2025,5005400,Maracaju,Zona Rural,Roubo de veículo,1,SEJUSP-MS
+2025,5005400,Maracaju,Zona Rural,Tráfico de drogas,29,SEJUSP-MS
+2025,5005608,Miranda,Centro,Furto de veículo,1,SEJUSP-MS
+2025,5005608,Miranda,Centro,Tráfico de drogas,2,SEJUSP-MS
+2025,5005608,Miranda,Jardim Caranda,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005608,Miranda,Nossa Senhora Aparecida,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005608,Miranda,Nossa Senhora Aparecida,Roubo de veículo,1,SEJUSP-MS
+2025,5005608,Miranda,Nossa Senhora Aparecida,Tráfico de drogas,5,SEJUSP-MS
+2025,5005608,Miranda,Zona Rural,Roubo de veículo,1,SEJUSP-MS
+2025,5005608,Miranda,Zona Rural,Tráfico de drogas,18,SEJUSP-MS
+2025,5005681,Mundo Novo,Berneck,Furto de veículo,2,SEJUSP-MS
+2025,5005681,Mundo Novo,Berneck,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005681,Mundo Novo,Berneck,Tráfico de drogas,6,SEJUSP-MS
+2025,5005681,Mundo Novo,Centro,Furto de veículo,7,SEJUSP-MS
+2025,5005681,Mundo Novo,Centro,Tráfico de drogas,2,SEJUSP-MS
+2025,5005681,Mundo Novo,Copagril,Descaminho,1,SEJUSP-MS
+2025,5005681,Mundo Novo,Copagril,Furto de veículo,1,SEJUSP-MS
+2025,5005681,Mundo Novo,Copagril,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005681,Mundo Novo,Copagril,Roubo de veículo,1,SEJUSP-MS
+2025,5005681,Mundo Novo,Fleck,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5005681,Mundo Novo,Fleck,Roubo de veículo,1,SEJUSP-MS
+2025,5005681,Mundo Novo,Itaipu,Furto de veículo,1,SEJUSP-MS
+2025,5005681,Mundo Novo,Sao Jorge,Descaminho,1,SEJUSP-MS
+2025,5005681,Mundo Novo,Sao Jorge,Furto de veículo,1,SEJUSP-MS
+2025,5005681,Mundo Novo,Sao Jorge,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005681,Mundo Novo,Sao Jorge,Roubo de veículo,1,SEJUSP-MS
+2025,5005681,Mundo Novo,Sao Jorge,Tráfico de drogas,3,SEJUSP-MS
+2025,5005681,Mundo Novo,Tapajos,Furto de veículo,1,SEJUSP-MS
+2025,5005681,Mundo Novo,Tapajos,Roubo de veículo,1,SEJUSP-MS
+2025,5005681,Mundo Novo,Vila Nova,Furto de veículo,2,SEJUSP-MS
+2025,5005681,Mundo Novo,Vila Nova,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005681,Mundo Novo,Vila Nova,Tráfico de drogas,2,SEJUSP-MS
+2025,5005681,Mundo Novo,Zona Rural,Tráfico de drogas,2,SEJUSP-MS
+2025,5005707,Naviraí,BELO HORIZONTE 1º PLANO,Furto de veículo,1,SEJUSP-MS
+2025,5005707,Naviraí,BELO HORIZONTE 1º PLANO,Tráfico de drogas,2,SEJUSP-MS
+2025,5005707,Naviraí,Bnh Cohab,Furto de veículo,1,SEJUSP-MS
+2025,5005707,Naviraí,Bnh Cohab,Tráfico de drogas,1,SEJUSP-MS
+2025,5005707,Naviraí,Centro,Furto de veículo,8,SEJUSP-MS
+2025,5005707,Naviraí,Centro,Roubo de veículo,1,SEJUSP-MS
+2025,5005707,Naviraí,Centro,Tráfico de drogas,2,SEJUSP-MS
+2025,5005707,Naviraí,Centro Setor 1,Furto de veículo,7,SEJUSP-MS
+2025,5005707,Naviraí,Centro Setor 1,Tráfico de drogas,1,SEJUSP-MS
+2025,5005707,Naviraí,Centro Setor 2,Furto de veículo,7,SEJUSP-MS
+2025,5005707,Naviraí,Centro Setor 2,Roubo de veículo,2,SEJUSP-MS
+2025,5005707,Naviraí,Centro Setor 2,Tráfico de drogas,3,SEJUSP-MS
+2025,5005707,Naviraí,Centro Setor 3,Furto de veículo,7,SEJUSP-MS
+2025,5005707,Naviraí,Centro Setor 3,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5005707,Naviraí,Centro Setor 3,Tráfico de drogas,10,SEJUSP-MS
+2025,5005707,Naviraí,Centro Setor 4,Furto de veículo,9,SEJUSP-MS
+2025,5005707,Naviraí,Centro Setor 4,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005707,Naviraí,Centro Setor 4,Tráfico de drogas,4,SEJUSP-MS
+2025,5005707,Naviraí,Classe A Residence,Furto de veículo,1,SEJUSP-MS
+2025,5005707,Naviraí,Cojunto Habitacional Harry Amorim Costa,Furto de veículo,1,SEJUSP-MS
+2025,5005707,Naviraí,Conjunto Habitacional Odercio N De Matos,Furto de veículo,1,SEJUSP-MS
+2025,5005707,Naviraí,Jardim Oasis,Furto de veículo,1,SEJUSP-MS
+2025,5005707,Naviraí,Jardim Paraiso,Furto de veículo,2,SEJUSP-MS
+2025,5005707,Naviraí,Jardim Paraiso,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005707,Naviraí,Jardim Paraiso,Tráfico de drogas,3,SEJUSP-MS
+2025,5005707,Naviraí,Jardim Paraiso Ii,Furto de veículo,1,SEJUSP-MS
+2025,5005707,Naviraí,Jardim Progresso,Furto de veículo,3,SEJUSP-MS
+2025,5005707,Naviraí,Jardim Progresso,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005707,Naviraí,Jardim Taruma,Furto de veículo,1,SEJUSP-MS
+2025,5005707,Naviraí,Jardim Uniao,Furto de veículo,1,SEJUSP-MS
+2025,5005707,Naviraí,Portal Residence,Furto de veículo,4,SEJUSP-MS
+2025,5005707,Naviraí,Residencial Cidade Jardim,Furto de veículo,1,SEJUSP-MS
+2025,5005707,Naviraí,Residencial Deputado Federal Nelson Trad,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005707,Naviraí,Residencial Ipe,Furto de veículo,3,SEJUSP-MS
+2025,5005707,Naviraí,Residencial Ipe,Roubo de veículo,1,SEJUSP-MS
+2025,5005707,Naviraí,Residencial Jardim Italia,Furto de veículo,1,SEJUSP-MS
+2025,5005707,Naviraí,Residencial Monaco,Furto de veículo,1,SEJUSP-MS
+2025,5005707,Naviraí,Residencial Sol Nascent,Furto de veículo,1,SEJUSP-MS
+2025,5005707,Naviraí,Residencial Sol Nascente,Furto de veículo,3,SEJUSP-MS
+2025,5005707,Naviraí,Residencial Sol Nascente,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005707,Naviraí,Residencial Sol Nascente,Roubo de veículo,2,SEJUSP-MS
+2025,5005707,Naviraí,Royal Park Residence,Furto de veículo,1,SEJUSP-MS
+2025,5005707,Naviraí,Vila Alta,Tráfico de drogas,2,SEJUSP-MS
+2025,5005707,Naviraí,Vila Joao De Barro,Tráfico de drogas,1,SEJUSP-MS
+2025,5005707,Naviraí,Vila Nova,Furto de veículo,1,SEJUSP-MS
+2025,5005707,Naviraí,Zona Rural,Furto de veículo,1,SEJUSP-MS
+2025,5005707,Naviraí,Zona Rural,Roubo de veículo,1,SEJUSP-MS
+2025,5005707,Naviraí,Zona Rural,Tráfico de drogas,7,SEJUSP-MS
+2025,5005806,Nioaque,Baia,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005806,Nioaque,Centro,Furto de veículo,1,SEJUSP-MS
+2025,5005806,Nioaque,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005806,Nioaque,Centro,Roubo de veículo,1,SEJUSP-MS
+2025,5005806,Nioaque,Centro,Tráfico de drogas,3,SEJUSP-MS
+2025,5005806,Nioaque,Sao Miguel,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5005806,Nioaque,Sao Miguel,Tráfico de drogas,2,SEJUSP-MS
+2025,5005806,Nioaque,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2025,5006002,Nova Alvorada do Sul,Centro,Contrabando,2,SEJUSP-MS
+2025,5006002,Nova Alvorada do Sul,Centro,Furto de veículo,6,SEJUSP-MS
+2025,5006002,Nova Alvorada do Sul,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5006002,Nova Alvorada do Sul,Centro,Tráfico de drogas,9,SEJUSP-MS
+2025,5006002,Nova Alvorada do Sul,Maria De Lourde,Contrabando,1,SEJUSP-MS
+2025,5006002,Nova Alvorada do Sul,Maria De Lourde,Descaminho,1,SEJUSP-MS
+2025,5006002,Nova Alvorada do Sul,Maria De Lourde,Tráfico de drogas,1,SEJUSP-MS
+2025,5006002,Nova Alvorada do Sul,Maria De Lourdes,Furto de veículo,1,SEJUSP-MS
+2025,5006002,Nova Alvorada do Sul,Maria De Lourdes,Tráfico de drogas,1,SEJUSP-MS
+2025,5006002,Nova Alvorada do Sul,Maria De Lourdes Stradiotti 2,Furto de veículo,1,SEJUSP-MS
+2025,5006002,Nova Alvorada do Sul,Maria De Lourdes Stradiotti 2,Tráfico de drogas,1,SEJUSP-MS
+2025,5006002,Nova Alvorada do Sul,Maria De Lurdes Stradiott,Tráfico de drogas,1,SEJUSP-MS
+2025,5006002,Nova Alvorada do Sul,Vacilio Dias,Tráfico de drogas,2,SEJUSP-MS
+2025,5006002,Nova Alvorada do Sul,Vila Zulu,Roubo de veículo,1,SEJUSP-MS
+2025,5006002,Nova Alvorada do Sul,Vila Zulu,Tráfico de drogas,3,SEJUSP-MS
+2025,5006200,Nova Andradina,Argemiro Ortega,Tráfico de drogas,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Beatriz,Furto de veículo,2,SEJUSP-MS
+2025,5006200,Nova Andradina,Campo Verde,Furto de veículo,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Centro,Furto de veículo,8,SEJUSP-MS
+2025,5006200,Nova Andradina,Centro,Tráfico de drogas,5,SEJUSP-MS
+2025,5006200,Nova Andradina,Centro Educacional,Furto de veículo,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Centro Educacional,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5006200,Nova Andradina,Conjunto Habitacional Argemiro Ortega Gutierrez,Tráfico de drogas,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Conjunto Habitacional Durval Andrade Filho,Furto de veículo,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Conjunto Habitacional Durval Andrade Filho,Tráfico de drogas,2,SEJUSP-MS
+2025,5006200,Nova Andradina,Conjunto Habitacional Pedro Pedrossian,Tráfico de drogas,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Conjunto Habitacional Professor Edson Zanata,Tráfico de drogas,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Cristo Rei,Furto de veículo,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Cristo Rei,Tráfico de drogas,2,SEJUSP-MS
+2025,5006200,Nova Andradina,Distrito Nova Casa Verde,Contrabando,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Distrito Nova Casa Verde,Furto de veículo,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Distrito Nova Casa Verde,Tráfico de drogas,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Durval Andrade Filho,Furto de veículo,4,SEJUSP-MS
+2025,5006200,Nova Andradina,Durval Andrade Filho,Tráfico de drogas,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Guiomar Soares Andrade,Furto de veículo,2,SEJUSP-MS
+2025,5006200,Nova Andradina,Guiomar Soares Andrade,Tráfico de drogas,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Jardim Monte Carlo,Furto de veículo,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Jardim Monte Carlo,Tráfico de drogas,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Mambare Ii,Tráfico de drogas,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Residencial Antonio Ulisses Pinheiro,Tráfico de drogas,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Residencial Jardim Imperial,Furto de veículo,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Sao Vicente De Paula,Contrabando,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Sao Vicente De Paula,Furto de veículo,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Sao Vicente De Paula,Tráfico de drogas,2,SEJUSP-MS
+2025,5006200,Nova Andradina,Sao Vicente De Paulo,Tráfico de drogas,2,SEJUSP-MS
+2025,5006200,Nova Andradina,Vila Beatriz,Tráfico de drogas,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Vila Operaria,Furto de veículo,2,SEJUSP-MS
+2025,5006200,Nova Andradina,Vila Operaria,Tráfico de drogas,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Zona Rural,Furto de veículo,1,SEJUSP-MS
+2025,5006200,Nova Andradina,Zona Rural,Tráfico de drogas,10,SEJUSP-MS
+2025,5006259,Novo Horizonte do Sul,Centro,Furto de veículo,2,SEJUSP-MS
+2025,5006259,Novo Horizonte do Sul,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5006259,Novo Horizonte do Sul,Centro,Tráfico de drogas,3,SEJUSP-MS
+2025,5006309,Paranaíba,Centro,Contrabando,1,SEJUSP-MS
+2025,5006309,Paranaíba,Centro,Furto de veículo,13,SEJUSP-MS
+2025,5006309,Paranaíba,Centro,Mortes violentas (CVLI),3,SEJUSP-MS
+2025,5006309,Paranaíba,Centro,Tráfico de drogas,21,SEJUSP-MS
+2025,5006309,Paranaíba,Chácara,Tráfico de drogas,1,SEJUSP-MS
+2025,5006309,Paranaíba,Cohab,Furto de veículo,1,SEJUSP-MS
+2025,5006309,Paranaíba,De Lourdes,Furto de veículo,1,SEJUSP-MS
+2025,5006309,Paranaíba,De Lourdes,Roubo de veículo,1,SEJUSP-MS
+2025,5006309,Paranaíba,Industrial De Lourdes,Tráfico de drogas,1,SEJUSP-MS
+2025,5006309,Paranaíba,Jardim America,Tráfico de drogas,3,SEJUSP-MS
+2025,5006309,Paranaíba,Jardim Das Paineiras,Tráfico de drogas,1,SEJUSP-MS
+2025,5006309,Paranaíba,Jardim Inocência,Furto de veículo,1,SEJUSP-MS
+2025,5006309,Paranaíba,Jardim Ipiranga,Furto de veículo,1,SEJUSP-MS
+2025,5006309,Paranaíba,Jardim Ipiranga,Roubo de veículo,1,SEJUSP-MS
+2025,5006309,Paranaíba,Jardim Redentora,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5006309,Paranaíba,Jardim Redentora,Tráfico de drogas,1,SEJUSP-MS
+2025,5006309,Paranaíba,Ramalho,Furto de veículo,1,SEJUSP-MS
+2025,5006309,Paranaíba,Santo Antonio,Furto de veículo,3,SEJUSP-MS
+2025,5006309,Paranaíba,Santo Antonio,Tráfico de drogas,2,SEJUSP-MS
+2025,5006358,Paranhos,Centro,Furto de veículo,2,SEJUSP-MS
+2025,5006358,Paranhos,Centro,Mortes violentas (CVLI),3,SEJUSP-MS
+2025,5006358,Paranhos,Centro,Tráfico de drogas,3,SEJUSP-MS
+2025,5006358,Paranhos,Vila Nova,Tráfico de drogas,1,SEJUSP-MS
+2025,5006358,Paranhos,Zona Rural,Mortes violentas (CVLI),3,SEJUSP-MS
+2025,5006358,Paranhos,Zona Rural,Tráfico de drogas,4,SEJUSP-MS
+2025,5006275,Paraíso das Águas,Centro,Tráfico de drogas,1,SEJUSP-MS
+2025,5006275,Paraíso das Águas,Zona Rural,Tráfico de drogas,2,SEJUSP-MS
+2025,5006408,Pedro Gomes,Centro,Tráfico de drogas,1,SEJUSP-MS
+2025,5006408,Pedro Gomes,Santo Antonio,Tráfico de drogas,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Area Urbana,Tráfico de drogas,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Assentamento Itamarati,Furto de veículo,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Assentamento Itamarati,Roubo de veículo,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Assentamento Itamarati,Tráfico de drogas,2,SEJUSP-MS
+2025,5006606,Ponta Porã,Bosque Caranda,Tráfico de drogas,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Bosque De Ponta Pora,Tráfico de drogas,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Centro,Contrabando,2,SEJUSP-MS
+2025,5006606,Ponta Porã,Centro,Furto de veículo,24,SEJUSP-MS
+2025,5006606,Ponta Porã,Centro,Mortes violentas (CVLI),5,SEJUSP-MS
+2025,5006606,Ponta Porã,Centro,Roubo de veículo,10,SEJUSP-MS
+2025,5006606,Ponta Porã,Centro,Tráfico de drogas,13,SEJUSP-MS
+2025,5006606,Ponta Porã,Coophafronteira,Roubo de veículo,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Da Granja,Descaminho,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Da Granja,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5006606,Ponta Porã,Da Granja,Tráfico de drogas,2,SEJUSP-MS
+2025,5006606,Ponta Porã,Da Mooca,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5006606,Ponta Porã,Da Mooca,Tráfico de drogas,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim Altos Da Gloria,Mortes violentas (CVLI),3,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim Altos Da Gloria,Tráfico de drogas,3,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim America,Furto de veículo,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim Botanico,Tráfico de drogas,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim Das Flores,Tráfico de drogas,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim Dos Estados,Furto de veículo,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim Estoril,Furto de veículo,2,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim Ipanema,Furto de veículo,2,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim Ipanema,Tráfico de drogas,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim Ivone,Furto de veículo,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim Ivone,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim Marambaia,Tráfico de drogas,2,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim Monte Alto,Tráfico de drogas,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim Nossa Senhora De Fatima,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim Nossa Senhora De Fatima,Tráfico de drogas,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim Nova Ponta Porã,Tráfico de drogas,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim Panambi,Tráfico de drogas,3,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim Universitario,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim Universitario,Roubo de veículo,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim Universitario,Tráfico de drogas,5,SEJUSP-MS
+2025,5006606,Ponta Porã,Jardim Vitoria,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5006606,Ponta Porã,Parque Jardim Exposicoes,Furto de veículo,3,SEJUSP-MS
+2025,5006606,Ponta Porã,Residencial Julia O. Cardinal,Tráfico de drogas,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Residencial Ponta Pora Dois,Roubo de veículo,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Residencial Ponta Pora Dois,Tráfico de drogas,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Residencial Ponta Pora Hum,Furto de veículo,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Residencial Ponta Pora Hum,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5006606,Ponta Porã,Residencial Ponta Pora Hum,Tráfico de drogas,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Santa Isabel,Roubo de veículo,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Vila Aquidabam,Tráfico de drogas,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Vila Aurea,Furto de veículo,2,SEJUSP-MS
+2025,5006606,Ponta Porã,Vila Aurea,Roubo de veículo,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Vila Aurea,Tráfico de drogas,2,SEJUSP-MS
+2025,5006606,Ponta Porã,Vila B N H,Furto de veículo,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Vila Maisa,Tráfico de drogas,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Vila Maria Auxiliadora,Roubo de veículo,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Vila Ministro Salgado Filho,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5006606,Ponta Porã,Vila Reno,Roubo de veículo,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Vila Reno,Tráfico de drogas,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Vila Rodoviaria Dois,Contrabando,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Vila Rodoviaria Dois,Descaminho,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Vila Vitoria,Roubo de veículo,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Vila Vitoria,Tráfico de drogas,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Zona Rural,Contrabando,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Zona Rural,Descaminho,1,SEJUSP-MS
+2025,5006606,Ponta Porã,Zona Rural,Furto de veículo,3,SEJUSP-MS
+2025,5006606,Ponta Porã,Zona Rural,Mortes violentas (CVLI),7,SEJUSP-MS
+2025,5006606,Ponta Porã,Zona Rural,Roubo de veículo,7,SEJUSP-MS
+2025,5006606,Ponta Porã,Zona Rural,Tráfico de drogas,100,SEJUSP-MS
+2025,5006903,Porto Murtinho,Centro,Furto de veículo,1,SEJUSP-MS
+2025,5006903,Porto Murtinho,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5006903,Porto Murtinho,Dom Pepe I,Tráfico de drogas,1,SEJUSP-MS
+2025,5006903,Porto Murtinho,Nossa Senhora Da Aparecida,Tráfico de drogas,2,SEJUSP-MS
+2025,5006903,Porto Murtinho,Pantanal,Furto de veículo,1,SEJUSP-MS
+2025,5007109,Ribas do Rio Pardo,Bairro Parque Estoril Iv,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5007109,Ribas do Rio Pardo,Boa Vista,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5007109,Ribas do Rio Pardo,Boa Vista,Tráfico de drogas,2,SEJUSP-MS
+2025,5007109,Ribas do Rio Pardo,Centro,Furto de veículo,4,SEJUSP-MS
+2025,5007109,Ribas do Rio Pardo,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5007109,Ribas do Rio Pardo,Centro,Tráfico de drogas,4,SEJUSP-MS
+2025,5007109,Ribas do Rio Pardo,Conjunto Habitacional Sao Joao,Tráfico de drogas,2,SEJUSP-MS
+2025,5007109,Ribas do Rio Pardo,Jardim Dos Trabalhadores,Furto de veículo,1,SEJUSP-MS
+2025,5007109,Ribas do Rio Pardo,Jardim Vista Alegre,Furto de veículo,3,SEJUSP-MS
+2025,5007109,Ribas do Rio Pardo,Jardim Vista Alegre,Tráfico de drogas,1,SEJUSP-MS
+2025,5007109,Ribas do Rio Pardo,Nova Noroeste,Tráfico de drogas,1,SEJUSP-MS
+2025,5007109,Ribas do Rio Pardo,Parque Estoril,Furto de veículo,2,SEJUSP-MS
+2025,5007109,Ribas do Rio Pardo,Parque Estoril I,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5007109,Ribas do Rio Pardo,Parque Estoril I,Tráfico de drogas,1,SEJUSP-MS
+2025,5007109,Ribas do Rio Pardo,Parque Estoril Iii,Tráfico de drogas,2,SEJUSP-MS
+2025,5007109,Ribas do Rio Pardo,Santo Andre,Furto de veículo,2,SEJUSP-MS
+2025,5007109,Ribas do Rio Pardo,Santo Andre,Tráfico de drogas,6,SEJUSP-MS
+2025,5007109,Ribas do Rio Pardo,Sao Joaquim,Tráfico de drogas,1,SEJUSP-MS
+2025,5007109,Ribas do Rio Pardo,Vila Vitoria,Tráfico de drogas,1,SEJUSP-MS
+2025,5007109,Ribas do Rio Pardo,Zona Rural Area 3 - Ru Do Prosa,Tráfico de drogas,2,SEJUSP-MS
+2025,5007208,Rio Brilhante,Agrovila Jose Cardoso,Furto de veículo,1,SEJUSP-MS
+2025,5007208,Rio Brilhante,Bairro Pro-Moradia Xiv,Furto de veículo,1,SEJUSP-MS
+2025,5007208,Rio Brilhante,Centro,Furto de veículo,5,SEJUSP-MS
+2025,5007208,Rio Brilhante,Centro,Mortes violentas (CVLI),3,SEJUSP-MS
+2025,5007208,Rio Brilhante,Centro,Roubo de veículo,1,SEJUSP-MS
+2025,5007208,Rio Brilhante,Centro,Tráfico de drogas,7,SEJUSP-MS
+2025,5007208,Rio Brilhante,Manoel Das Neves,Furto de veículo,1,SEJUSP-MS
+2025,5007208,Rio Brilhante,Manoel Das Neves,Tráfico de drogas,1,SEJUSP-MS
+2025,5007208,Rio Brilhante,Morada Do Sol,Tráfico de drogas,1,SEJUSP-MS
+2025,5007208,Rio Brilhante,Nery Lima,Furto de veículo,1,SEJUSP-MS
+2025,5007208,Rio Brilhante,Pro Moradia Sete,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5007208,Rio Brilhante,Progresso,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5007208,Rio Brilhante,Vila Fatima,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5007208,Rio Brilhante,Vila Fatima,Tráfico de drogas,3,SEJUSP-MS
+2025,5007208,Rio Brilhante,Vila Maria,Tráfico de drogas,1,SEJUSP-MS
+2025,5007208,Rio Brilhante,Vila Nova Esperanca,Tráfico de drogas,1,SEJUSP-MS
+2025,5007208,Rio Brilhante,Vila Progresso,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5007208,Rio Brilhante,Zona Rural,Roubo de veículo,1,SEJUSP-MS
+2025,5007208,Rio Brilhante,Zona Rural,Tráfico de drogas,4,SEJUSP-MS
+2025,5007307,Rio Negro,Centro,Tráfico de drogas,3,SEJUSP-MS
+2025,5007307,Rio Negro,Conjunto Novo Horizonte,Furto de veículo,1,SEJUSP-MS
+2025,5007307,Rio Negro,Santa Fe,Furto de veículo,1,SEJUSP-MS
+2025,5007307,Rio Negro,Santa Fe,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5007406,Rio Verde de Mato Grosso,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5007406,Rio Verde de Mato Grosso,Centro,Tráfico de drogas,3,SEJUSP-MS
+2025,5007406,Rio Verde de Mato Grosso,Jardim Jose Antonio,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5007406,Rio Verde de Mato Grosso,Nhecolandia,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5007406,Rio Verde de Mato Grosso,Vila Nova,Tráfico de drogas,1,SEJUSP-MS
+2025,5007406,Rio Verde de Mato Grosso,Zona Rural,Tráfico de drogas,1,SEJUSP-MS
+2025,5007505,Rochedo,Centro,Tráfico de drogas,2,SEJUSP-MS
+2025,5007505,Rochedo,Jose Carrilho Arantes,Tráfico de drogas,2,SEJUSP-MS
+2025,5007505,Rochedo,Parque Dos Diamantes,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5007554,Santa Rita do Pardo,Centro,Furto de veículo,1,SEJUSP-MS
+2025,5007554,Santa Rita do Pardo,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5007554,Santa Rita do Pardo,Centro,Tráfico de drogas,2,SEJUSP-MS
+2025,5007554,Santa Rita do Pardo,Nova Esperanca,Furto de veículo,1,SEJUSP-MS
+2025,5007554,Santa Rita do Pardo,Novo Horizonte,Furto de veículo,2,SEJUSP-MS
+2025,5007554,Santa Rita do Pardo,Novo Horizonte,Tráfico de drogas,1,SEJUSP-MS
+2025,5007554,Santa Rita do Pardo,Zona Rural,Tráfico de drogas,2,SEJUSP-MS
+2025,5007802,Selvíria,Centro,Furto de veículo,3,SEJUSP-MS
+2025,5007802,Selvíria,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5007802,Selvíria,Centro,Roubo de veículo,2,SEJUSP-MS
+2025,5007802,Selvíria,Centro,Tráfico de drogas,1,SEJUSP-MS
+2025,5007703,Sete Quedas,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5007703,Sete Quedas,Centro,Roubo de veículo,1,SEJUSP-MS
+2025,5007703,Sete Quedas,Centro,Tráfico de drogas,3,SEJUSP-MS
+2025,5007901,Sidrolândia,Centro,Descaminho,1,SEJUSP-MS
+2025,5007901,Sidrolândia,Centro,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5007901,Sidrolândia,Centro,Roubo de veículo,1,SEJUSP-MS
+2025,5007901,Sidrolândia,Centro,Tráfico de drogas,8,SEJUSP-MS
+2025,5007901,Sidrolândia,Distrito Industrial,Tráfico de drogas,7,SEJUSP-MS
+2025,5007901,Sidrolândia,Jardim Alfa,Furto de veículo,1,SEJUSP-MS
+2025,5007901,Sidrolândia,Residencial Cascatinha Dois,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5007901,Sidrolândia,Residencial Pindorama,Tráfico de drogas,2,SEJUSP-MS
+2025,5007901,Sidrolândia,Sao Bento,Furto de veículo,3,SEJUSP-MS
+2025,5007901,Sidrolândia,Sao Bento,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5007901,Sidrolândia,Sao Bento,Tráfico de drogas,6,SEJUSP-MS
+2025,5007901,Sidrolândia,Vila Terere,Tráfico de drogas,1,SEJUSP-MS
+2025,5007901,Sidrolândia,Zona Rural,Furto de veículo,1,SEJUSP-MS
+2025,5007901,Sidrolândia,Zona Rural,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5007901,Sidrolândia,Zona Rural,Tráfico de drogas,7,SEJUSP-MS
+2025,5007935,Sonora,Centro,Contrabando,1,SEJUSP-MS
+2025,5007935,Sonora,Centro,Furto de veículo,3,SEJUSP-MS
+2025,5007935,Sonora,Centro,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5007935,Sonora,Centro,Tráfico de drogas,9,SEJUSP-MS
+2025,5007935,Sonora,Vila Nova,Tráfico de drogas,2,SEJUSP-MS
+2025,5007695,São Gabriel do Oeste,Centro,Furto de veículo,6,SEJUSP-MS
+2025,5007695,São Gabriel do Oeste,Centro,Mortes violentas (CVLI),4,SEJUSP-MS
+2025,5007695,São Gabriel do Oeste,Centro,Tráfico de drogas,5,SEJUSP-MS
+2025,5007695,São Gabriel do Oeste,Centro Setor 4,Tráfico de drogas,1,SEJUSP-MS
+2025,5007695,São Gabriel do Oeste,Conjunto Fenix,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5007695,São Gabriel do Oeste,Jardim Dos Passaros,Tráfico de drogas,1,SEJUSP-MS
+2025,5007695,São Gabriel do Oeste,Jardim Gramado,Furto de veículo,1,SEJUSP-MS
+2025,5007695,São Gabriel do Oeste,Jardim Gramado,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5007950,Tacuru,Centro,Furto de veículo,3,SEJUSP-MS
+2025,5007950,Tacuru,Centro,Tráfico de drogas,3,SEJUSP-MS
+2025,5007950,Tacuru,Zona Rural,Tráfico de drogas,10,SEJUSP-MS
+2025,5008008,Terenos,Alto,Tráfico de drogas,1,SEJUSP-MS
+2025,5008008,Terenos,Centro,Furto de veículo,4,SEJUSP-MS
+2025,5008008,Terenos,Centro,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5008008,Terenos,Centro,Roubo de veículo,1,SEJUSP-MS
+2025,5008008,Terenos,Centro,Tráfico de drogas,7,SEJUSP-MS
+2025,5008008,Terenos,Jardim Bodoquena,Furto de veículo,1,SEJUSP-MS
+2025,5008008,Terenos,Jardim Garcia Leal,Furto de veículo,1,SEJUSP-MS
+2025,5008008,Terenos,Residencial Leandro Correa De Oliveira,Furto de veículo,1,SEJUSP-MS
+2025,5008008,Terenos,Vila Ferreira,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5008008,Terenos,Vila Ferreira,Tráfico de drogas,2,SEJUSP-MS
+2025,5008305,Três Lagoas,Bairro Santos Dumont,Tráfico de drogas,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Carioca,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Carioca,Tráfico de drogas,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Centro,Furto de veículo,15,SEJUSP-MS
+2025,5008305,Três Lagoas,Centro,Tráfico de drogas,3,SEJUSP-MS
+2025,5008305,Três Lagoas,Cinturao Verde,Roubo de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Cohab Jardim Caçula,Tráfico de drogas,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Colinos,Furto de veículo,2,SEJUSP-MS
+2025,5008305,Três Lagoas,Conjunto Habitacional Imperial,Tráfico de drogas,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Distrito Industrial Ii,Roubo de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Industrial,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Interlagos,Furto de veículo,3,SEJUSP-MS
+2025,5008305,Três Lagoas,Ipe,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Alvorada,Furto de veículo,7,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Alvorada,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Alvorada,Roubo de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Alvorada,Tráfico de drogas,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Angelica,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Angelica,Tráfico de drogas,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Bela Vista,Furto de veículo,2,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Cangalha,Furto de veículo,4,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Cangalha,Tráfico de drogas,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Capile,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Capile,Tráfico de drogas,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Caranda,Roubo de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Caranda,Tráfico de drogas,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Das Oliveiras,Furto de veículo,3,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Das Orquideas,Tráfico de drogas,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Das Violetas,Furto de veículo,2,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Das Violetas,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Dourados,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Eldorado,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Flamboyant,Furto de veículo,3,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Guapore,Roubo de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Mocambique,Tráfico de drogas,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Nova Ipanema,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Nova Ipanema,Tráfico de drogas,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Novo Aeroporto,Furto de veículo,2,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Novo Aeroporto,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Oiti,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Paranapunga,Furto de veículo,2,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Paranapunga,Roubo de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Paranapunga,Tráfico de drogas,7,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Primaveril,Furto de veículo,2,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Primaveril,Tráfico de drogas,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Progresso,Tráfico de drogas,2,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Santa Aurelia,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Jardim Santo Andre,Tráfico de drogas,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Lapa,Furto de veículo,2,SEJUSP-MS
+2025,5008305,Três Lagoas,Nossa Senhora Aparecida,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Nossa Senhora Aparecida,Tráfico de drogas,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Nova Americana,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Nova Europa,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Nova Europa,Roubo de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Nova Europa,Tráfico de drogas,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Novo Ipanema,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Novo Oeste,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Novo Oeste,Tráfico de drogas,8,SEJUSP-MS
+2025,5008305,Três Lagoas,Novo Oeste 2,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Parque Residencial Jamel Ville Ii,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Parque Residencial Jamel Ville Ii,Tráfico de drogas,2,SEJUSP-MS
+2025,5008305,Três Lagoas,Parque Residencial Orestes Prata Tibery Junior,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5008305,Três Lagoas,Parque Residencial Quinta Da Lagoa,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Parque Sao Carlos,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Parque Sao Carlos,Tráfico de drogas,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Residencial Montanini,Contrabando,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Santa Luzia,Roubo de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Santa Luzia,Tráfico de drogas,8,SEJUSP-MS
+2025,5008305,Três Lagoas,Santa Rita,Furto de veículo,3,SEJUSP-MS
+2025,5008305,Três Lagoas,Santos Dumont,Furto de veículo,11,SEJUSP-MS
+2025,5008305,Três Lagoas,Santos Dumont,Roubo de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Santos Dumont,Tráfico de drogas,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Sao Jorge,Furto de veículo,3,SEJUSP-MS
+2025,5008305,Três Lagoas,Sao Jorge,Tráfico de drogas,3,SEJUSP-MS
+2025,5008305,Três Lagoas,Vila Alegre,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Vila Coimbra,Tráfico de drogas,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Vila Dos Ferroviarios,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Vila Dos Ferroviarios,Tráfico de drogas,14,SEJUSP-MS
+2025,5008305,Três Lagoas,Vila Guanabara,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Vila Guanabara,Tráfico de drogas,4,SEJUSP-MS
+2025,5008305,Três Lagoas,Vila Haro,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Vila Haro,Tráfico de drogas,3,SEJUSP-MS
+2025,5008305,Três Lagoas,Vila Maria,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Vila Piloto,Furto de veículo,5,SEJUSP-MS
+2025,5008305,Três Lagoas,Vila Piloto,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5008305,Três Lagoas,Vila Piloto,Tráfico de drogas,4,SEJUSP-MS
+2025,5008305,Três Lagoas,Vila Sao Joao,Tráfico de drogas,3,SEJUSP-MS
+2025,5008305,Três Lagoas,Vila Terezinha,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Vila Terezinha,Tráfico de drogas,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Zona Rural,Furto de veículo,1,SEJUSP-MS
+2025,5008305,Três Lagoas,Zona Rural,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5008305,Três Lagoas,Zona Rural,Tráfico de drogas,17,SEJUSP-MS
+2025,5008404,Vicentina,Barreirao,Tráfico de drogas,1,SEJUSP-MS
+2025,5008404,Vicentina,Centro,Furto de veículo,1,SEJUSP-MS
+2025,5008404,Vicentina,Centro,Tráfico de drogas,9,SEJUSP-MS
+2025,5000203,Água Clara,Catorze Bis,Furto de veículo,1,SEJUSP-MS
+2025,5000203,Água Clara,Catorze Bis,Tráfico de drogas,3,SEJUSP-MS
+2025,5000203,Água Clara,Centro,Furto de veículo,1,SEJUSP-MS
+2025,5000203,Água Clara,Centro,Tráfico de drogas,4,SEJUSP-MS
+2025,5000203,Água Clara,Centro Velho,Tráfico de drogas,1,SEJUSP-MS
+2025,5000203,Água Clara,Jardim Aeroporto,Tráfico de drogas,1,SEJUSP-MS
+2025,5000203,Água Clara,Jardim Das Palmeiras,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5000203,Água Clara,Jardim Nova Agua Clara,Tráfico de drogas,1,SEJUSP-MS
+2025,5000203,Água Clara,Jardim Paraiso,Mortes violentas (CVLI),2,SEJUSP-MS
+2025,5000203,Água Clara,Jardim Paraiso,Tráfico de drogas,1,SEJUSP-MS
+2025,5000203,Água Clara,Jardim Primavera,Tráfico de drogas,1,SEJUSP-MS
+2025,5000203,Água Clara,Zona Rural,Furto de veículo,1,SEJUSP-MS
+2025,5000203,Água Clara,Zona Rural,Mortes violentas (CVLI),1,SEJUSP-MS
+2025,5000203,Água Clara,Zona Rural,Tráfico de drogas,24,SEJUSP-MS
