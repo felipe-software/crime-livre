@@ -243,6 +243,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,5002704,Campo Grande,Amambai,Furto de veículo,72,SEJUSP-MS
 2022,5002704,Campo Grande,Amambai,Mortes violentas (CVLI),2,SEJUSP-MS
 2022,5002704,Campo Grande,Amambai,Roubo de veículo,5,SEJUSP-MS
+2022,5002704,Campo Grande,Amambai,Tentativa de feminicídio,1,MPMS
 2022,5002704,Campo Grande,Amambai,Tráfico de drogas,29,SEJUSP-MS
 2022,5002704,Campo Grande,America,Furto de veículo,1,SEJUSP-MS
 2022,5002704,Campo Grande,Bandeirantes,Furto de veículo,1,SEJUSP-MS
@@ -314,6 +315,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,5002704,Campo Grande,Coophasul,Tráfico de drogas,1,SEJUSP-MS
 2022,5002704,Campo Grande,Coophatrabalho,Furto de veículo,8,SEJUSP-MS
 2022,5002704,Campo Grande,Coophatrabalho,Tráfico de drogas,3,SEJUSP-MS
+2022,5002704,Campo Grande,Coophavila II,Tentativa de feminicídio,1,MPMS
 2022,5002704,Campo Grande,Coophavila Ii,Furto de veículo,23,SEJUSP-MS
 2022,5002704,Campo Grande,Coophavila Ii,Mortes violentas (CVLI),2,SEJUSP-MS
 2022,5002704,Campo Grande,Coophavila Ii,Roubo de veículo,2,SEJUSP-MS
@@ -369,16 +371,20 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,5002704,Campo Grande,Jardim Campo Nobre,Tráfico de drogas,4,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Canguru,Furto de veículo,8,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Canguru,Roubo de veículo,2,SEJUSP-MS
+2022,5002704,Campo Grande,Jardim Canguru,Tentativa de feminicídio,1,MPMS
 2022,5002704,Campo Grande,Jardim Canguru,Tráfico de drogas,6,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Carioca,Furto de veículo,3,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Carioca,Roubo de veículo,1,SEJUSP-MS
+2022,5002704,Campo Grande,Jardim Carioca,Tentativa de feminicídio,1,MPMS
 2022,5002704,Campo Grande,Jardim Centenario,Furto de veículo,10,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Centenario,Mortes violentas (CVLI),2,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Centenario,Roubo de veículo,1,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Centenario,Tráfico de drogas,2,SEJUSP-MS
+2022,5002704,Campo Grande,Jardim Centro Oeste,Feminicídio,1,MPMS
 2022,5002704,Campo Grande,Jardim Centro Oeste,Furto de veículo,10,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Centro Oeste,Mortes violentas (CVLI),4,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Centro Oeste,Roubo de veículo,3,SEJUSP-MS
+2022,5002704,Campo Grande,Jardim Centro Oeste,Tentativa de feminicídio,2,MPMS
 2022,5002704,Campo Grande,Jardim Centro Oeste,Tráfico de drogas,14,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Colibri,Furto de veículo,20,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Colibri,Mortes violentas (CVLI),2,SEJUSP-MS
@@ -390,9 +396,12 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,5002704,Campo Grande,Jardim Columbia,Furto de veículo,5,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Columbia,Mortes violentas (CVLI),2,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Columbia,Tráfico de drogas,10,SEJUSP-MS
+2022,5002704,Campo Grande,Jardim Colúmbia,Feminicídio,1,MPMS
+2022,5002704,Campo Grande,Jardim Corcovado,Feminicídio,1,MPMS
 2022,5002704,Campo Grande,Jardim Corcovado,Furto de veículo,3,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Corcovado,Mortes violentas (CVLI),1,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Corcovado,Roubo de veículo,1,SEJUSP-MS
+2022,5002704,Campo Grande,Jardim Corcovado,Tentativa de feminicídio,1,MPMS
 2022,5002704,Campo Grande,Jardim Corcovado,Tráfico de drogas,1,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Da Mooca,Furto de veículo,1,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Das Cerejeiras,Furto de veículo,1,SEJUSP-MS
@@ -426,6 +435,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,5002704,Campo Grande,Jardim Joquei Club,Mortes violentas (CVLI),2,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Joquei Club,Roubo de veículo,4,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Joquei Club,Tráfico de drogas,3,SEJUSP-MS
+2022,5002704,Campo Grande,Jardim Leblon,Feminicídio,1,MPMS
 2022,5002704,Campo Grande,Jardim Leblon,Furto de veículo,30,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Leblon,Mortes violentas (CVLI),1,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Leblon,Roubo de veículo,5,SEJUSP-MS
@@ -433,6 +443,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,5002704,Campo Grande,Jardim Los Angeles,Furto de veículo,13,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Los Angeles,Mortes violentas (CVLI),4,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Los Angeles,Roubo de veículo,3,SEJUSP-MS
+2022,5002704,Campo Grande,Jardim Los Angeles,Tentativa de feminicídio,1,MPMS
 2022,5002704,Campo Grande,Jardim Los Angeles,Tráfico de drogas,10,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Manaira,Tráfico de drogas,2,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Mansur,Furto de veículo,1,SEJUSP-MS
@@ -456,6 +467,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,5002704,Campo Grande,Jardim Nhanha,Mortes violentas (CVLI),4,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Nhanha,Roubo de veículo,24,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Nhanha,Tráfico de drogas,13,SEJUSP-MS
+2022,5002704,Campo Grande,Jardim Noroeste,Feminicídio,1,MPMS
 2022,5002704,Campo Grande,Jardim Noroeste,Furto de veículo,9,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Noroeste,Mortes violentas (CVLI),5,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Noroeste,Tráfico de drogas,97,SEJUSP-MS
@@ -504,6 +516,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,5002704,Campo Grande,Jardim Tijuca,Furto de veículo,34,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Tijuca,Mortes violentas (CVLI),1,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Tijuca,Roubo de veículo,4,SEJUSP-MS
+2022,5002704,Campo Grande,Jardim Tijuca,Tentativa de feminicídio,2,MPMS
 2022,5002704,Campo Grande,Jardim Tijuca,Tráfico de drogas,20,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Tijuca Ii,Furto de veículo,2,SEJUSP-MS
 2022,5002704,Campo Grande,Jardim Tv Morena,Furto de veículo,3,SEJUSP-MS
@@ -523,6 +536,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,5002704,Campo Grande,Jose Abrao,Roubo de veículo,1,SEJUSP-MS
 2022,5002704,Campo Grande,Lageado,Tráfico de drogas,1,SEJUSP-MS
 2022,5002704,Campo Grande,Lagoa Dourada,Furto de veículo,2,SEJUSP-MS
+2022,5002704,Campo Grande,Lagoa Dourada,Tentativa de feminicídio,1,MPMS
 2022,5002704,Campo Grande,Lagoa Dourada,Tráfico de drogas,3,SEJUSP-MS
 2022,5002704,Campo Grande,Lagoa Park,Tráfico de drogas,1,SEJUSP-MS
 2022,5002704,Campo Grande,Lar Do Trabalhador,Furto de veículo,4,SEJUSP-MS
@@ -556,6 +570,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,5002704,Campo Grande,Morada Do Sossego,Tráfico de drogas,5,SEJUSP-MS
 2022,5002704,Campo Grande,Morada Verde,Furto de veículo,1,SEJUSP-MS
 2022,5002704,Campo Grande,Morada Verde,Mortes violentas (CVLI),1,SEJUSP-MS
+2022,5002704,Campo Grande,Morada Verde,Tentativa de feminicídio,1,MPMS
 2022,5002704,Campo Grande,Morada Verde,Tráfico de drogas,5,SEJUSP-MS
 2022,5002704,Campo Grande,Moreninha,Roubo de veículo,1,SEJUSP-MS
 2022,5002704,Campo Grande,Moreninha,Tráfico de drogas,2,SEJUSP-MS
@@ -570,6 +585,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,5002704,Campo Grande,Nova Lima,Furto de veículo,18,SEJUSP-MS
 2022,5002704,Campo Grande,Nova Lima,Mortes violentas (CVLI),8,SEJUSP-MS
 2022,5002704,Campo Grande,Nova Lima,Roubo de veículo,5,SEJUSP-MS
+2022,5002704,Campo Grande,Nova Lima,Tentativa de feminicídio,3,MPMS
 2022,5002704,Campo Grande,Nova Lima,Tráfico de drogas,23,SEJUSP-MS
 2022,5002704,Campo Grande,Novo Seculo,Tráfico de drogas,2,SEJUSP-MS
 2022,5002704,Campo Grande,Novos Estados,Furto de veículo,28,SEJUSP-MS
@@ -617,6 +633,8 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,5002704,Campo Grande,Parque Residencial Rita Vieira,Roubo de veículo,1,SEJUSP-MS
 2022,5002704,Campo Grande,Parque Residencial Rita Vieira,Tráfico de drogas,2,SEJUSP-MS
 2022,5002704,Campo Grande,Parque Residencial Uniao,Furto de veículo,2,SEJUSP-MS
+2022,5002704,Campo Grande,Parque do Lageado,Feminicídio,1,MPMS
+2022,5002704,Campo Grande,Parque do Lageado,Tentativa de feminicídio,3,MPMS
 2022,5002704,Campo Grande,Paulo Coelho Machado,Furto de veículo,2,SEJUSP-MS
 2022,5002704,Campo Grande,Paulo Coelho Machado,Roubo de veículo,1,SEJUSP-MS
 2022,5002704,Campo Grande,Paulo Coelho Machado,Tráfico de drogas,1,SEJUSP-MS
@@ -633,10 +651,13 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,5002704,Campo Grande,Portal Caioba Ii,Mortes violentas (CVLI),1,SEJUSP-MS
 2022,5002704,Campo Grande,Portal Caioba Ii,Roubo de veículo,2,SEJUSP-MS
 2022,5002704,Campo Grande,Portal Caioba Ii,Tráfico de drogas,5,SEJUSP-MS
+2022,5002704,Campo Grande,Portal Caiobá,Feminicídio,1,MPMS
+2022,5002704,Campo Grande,Portal Caiobá,Tentativa de feminicídio,5,MPMS
 2022,5002704,Campo Grande,Portal Da Lagoa,Furto de veículo,2,SEJUSP-MS
 2022,5002704,Campo Grande,Portal Da Lagoa,Mortes violentas (CVLI),1,SEJUSP-MS
 2022,5002704,Campo Grande,Praia Da Urca,Furto de veículo,1,SEJUSP-MS
 2022,5002704,Campo Grande,Recanto Das Paineiras,Tráfico de drogas,1,SEJUSP-MS
+2022,5002704,Campo Grande,Recanto dos Rouxinóis,Tentativa de feminicídio,2,MPMS
 2022,5002704,Campo Grande,Residencial Ana Maria Do Couto,Furto de veículo,2,SEJUSP-MS
 2022,5002704,Campo Grande,Residencial Ana Maria Do Couto,Tráfico de drogas,1,SEJUSP-MS
 2022,5002704,Campo Grande,Residencial Betaville,Furto de veículo,1,SEJUSP-MS
@@ -666,6 +687,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,5002704,Campo Grande,Santa Carmelia,Furto de veículo,3,SEJUSP-MS
 2022,5002704,Campo Grande,Santa Fe,Furto de veículo,57,SEJUSP-MS
 2022,5002704,Campo Grande,Santa Fe,Tráfico de drogas,1,SEJUSP-MS
+2022,5002704,Campo Grande,Santo Amaro,Feminicídio,1,MPMS
 2022,5002704,Campo Grande,Santo Amaro,Furto de veículo,1,SEJUSP-MS
 2022,5002704,Campo Grande,Santo Antonio,Furto de veículo,18,SEJUSP-MS
 2022,5002704,Campo Grande,Santo Antonio,Tráfico de drogas,4,SEJUSP-MS
@@ -682,10 +704,12 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,5002704,Campo Grande,Taquarussu,Furto de veículo,1,SEJUSP-MS
 2022,5002704,Campo Grande,Tarcila Do Amaral,Furto de veículo,2,SEJUSP-MS
 2022,5002704,Campo Grande,Tarcila Do Amaral,Mortes violentas (CVLI),2,SEJUSP-MS
+2022,5002704,Campo Grande,Tarsila do Amaral,Tentativa de feminicídio,1,MPMS
 2022,5002704,Campo Grande,Taveiropolis,Furto de veículo,2,SEJUSP-MS
 2022,5002704,Campo Grande,Tijuca,Furto de veículo,8,SEJUSP-MS
 2022,5002704,Campo Grande,Tijuca,Mortes violentas (CVLI),1,SEJUSP-MS
 2022,5002704,Campo Grande,Tijuca,Tráfico de drogas,1,SEJUSP-MS
+2022,5002704,Campo Grande,Tiradentes,Feminicídio,1,MPMS
 2022,5002704,Campo Grande,Tiradentes,Furto de veículo,27,SEJUSP-MS
 2022,5002704,Campo Grande,Tiradentes,Mortes violentas (CVLI),4,SEJUSP-MS
 2022,5002704,Campo Grande,Tiradentes,Roubo de veículo,5,SEJUSP-MS
@@ -714,12 +738,15 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,5002704,Campo Grande,Vila Antonio Vendas,Roubo de veículo,1,SEJUSP-MS
 2022,5002704,Campo Grande,Vila Bandeirante,Furto de veículo,58,SEJUSP-MS
 2022,5002704,Campo Grande,Vila Bandeirante,Roubo de veículo,3,SEJUSP-MS
+2022,5002704,Campo Grande,Vila Bandeirante,Tentativa de feminicídio,2,MPMS
 2022,5002704,Campo Grande,Vila Bandeirante,Tráfico de drogas,1,SEJUSP-MS
+2022,5002704,Campo Grande,Vila Bordon,Tentativa de feminicídio,1,MPMS
 2022,5002704,Campo Grande,Vila Carlota,Furto de veículo,6,SEJUSP-MS
 2022,5002704,Campo Grande,Vila Carlota,Roubo de veículo,2,SEJUSP-MS
 2022,5002704,Campo Grande,Vila Carvalho,Furto de veículo,39,SEJUSP-MS
 2022,5002704,Campo Grande,Vila Carvalho,Mortes violentas (CVLI),1,SEJUSP-MS
 2022,5002704,Campo Grande,Vila Carvalho,Roubo de veículo,1,SEJUSP-MS
+2022,5002704,Campo Grande,Vila Carvalho,Tentativa de feminicídio,1,MPMS
 2022,5002704,Campo Grande,Vila Carvalho,Tráfico de drogas,1,SEJUSP-MS
 2022,5002704,Campo Grande,Vila Celia,Furto de veículo,1,SEJUSP-MS
 2022,5002704,Campo Grande,Vila Cidade Morena,Furto de veículo,12,SEJUSP-MS
@@ -771,11 +798,14 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,5002704,Campo Grande,Vila Morumbi,Tráfico de drogas,2,SEJUSP-MS
 2022,5002704,Campo Grande,Vila Nascente,Mortes violentas (CVLI),1,SEJUSP-MS
 2022,5002704,Campo Grande,Vila Nascente,Roubo de veículo,1,SEJUSP-MS
+2022,5002704,Campo Grande,Vila Nasser,Feminicídio,1,MPMS
 2022,5002704,Campo Grande,Vila Nasser,Furto de veículo,2,SEJUSP-MS
+2022,5002704,Campo Grande,Vila Nasser,Tentativa de feminicídio,1,MPMS
 2022,5002704,Campo Grande,Vila Nasser,Tráfico de drogas,4,SEJUSP-MS
 2022,5002704,Campo Grande,Vila Nathalia,Furto de veículo,1,SEJUSP-MS
 2022,5002704,Campo Grande,Vila Nathalia,Tráfico de drogas,3,SEJUSP-MS
 2022,5002704,Campo Grande,Vila Neusa,Mortes violentas (CVLI),1,SEJUSP-MS
+2022,5002704,Campo Grande,Vila Neusa,Tentativa de feminicídio,1,MPMS
 2022,5002704,Campo Grande,Vila Neusa,Tráfico de drogas,7,SEJUSP-MS
 2022,5002704,Campo Grande,Vila Nossa Senhora Das Gracas,Furto de veículo,2,SEJUSP-MS
 2022,5002704,Campo Grande,Vila Nossa Senhora Das Gracas,Mortes violentas (CVLI),1,SEJUSP-MS
@@ -812,6 +842,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,5002704,Campo Grande,Vila Romana,Tráfico de drogas,1,SEJUSP-MS
 2022,5002704,Campo Grande,Vila Santa Dorotheia,Furto de veículo,2,SEJUSP-MS
 2022,5002704,Campo Grande,Vila Santa Luzia,Furto de veículo,3,SEJUSP-MS
+2022,5002704,Campo Grande,Vila Santa Luzia,Tentativa de feminicídio,1,MPMS
 2022,5002704,Campo Grande,Vila Santa Luzia,Tráfico de drogas,1,SEJUSP-MS
 2022,5002704,Campo Grande,Vila Santo Amaro,Furto de veículo,18,SEJUSP-MS
 2022,5002704,Campo Grande,Vila Santo Amaro,Mortes violentas (CVLI),1,SEJUSP-MS
@@ -845,6 +876,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2022,5002704,Campo Grande,Vivendas Do Parque,Furto de veículo,1,SEJUSP-MS
 2022,5002704,Campo Grande,Vivendas Do Parque,Tráfico de drogas,1,SEJUSP-MS
 2022,5002704,Campo Grande,Willian Maksoud,Tráfico de drogas,2,SEJUSP-MS
+2022,5002704,Campo Grande,Zona Rural,Feminicídio,1,MPMS
 2022,5002704,Campo Grande,Zona Rural,Furto de veículo,3,SEJUSP-MS
 2022,5002704,Campo Grande,Zona Rural,Mortes violentas (CVLI),1,SEJUSP-MS
 2022,5002704,Campo Grande,Zona Rural,Tráfico de drogas,14,SEJUSP-MS

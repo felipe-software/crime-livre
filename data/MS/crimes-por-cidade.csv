@@ -3767,6 +3767,7 @@ ano,codigo,area,crime,total,fonte
 2020,5000609,Amambai,Homicídio doloso,8,Ministério da Justiça
 2020,5000609,Amambai,Mortes por agressão (saúde),6,DATASUS/SIM
 2020,5000609,Amambai,Mortes violentas (CVLI),7,SEJUSP-MS
+2020,5000609,Amambai,Tentativa de feminicídio,1,MPMS
 2020,5000609,Amambai,Tentativa de homicídio,5,Ministério da Justiça
 2020,5000609,Amambai,Tráfico de drogas,163,SEJUSP-MS
 2020,5000708,Anastácio,Feminicídio,2,Ministério da Justiça
@@ -3786,6 +3787,7 @@ ano,codigo,area,crime,total,fonte
 2020,5000856,Angélica,Mortes violentas (CVLI),4,SEJUSP-MS
 2020,5000856,Angélica,Roubo de veículo,1,SEJUSP-MS
 2020,5000856,Angélica,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2020,5000856,Angélica,Tentativa de feminicídio,1,MPMS
 2020,5000856,Angélica,Tentativa de homicídio,4,Ministério da Justiça
 2020,5000856,Angélica,Tráfico de drogas,15,SEJUSP-MS
 2020,5000906,Antônio João,Descaminho,1,SEJUSP-MS
@@ -3802,6 +3804,7 @@ ano,codigo,area,crime,total,fonte
 2020,5001003,Aparecida do Taboado,Mortes violentas (CVLI),6,SEJUSP-MS
 2020,5001003,Aparecida do Taboado,Roubo de veículo,3,SEJUSP-MS
 2020,5001003,Aparecida do Taboado,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2020,5001003,Aparecida do Taboado,Tentativa de feminicídio,1,MPMS
 2020,5001003,Aparecida do Taboado,Tentativa de homicídio,8,Ministério da Justiça
 2020,5001003,Aparecida do Taboado,Tráfico de drogas,71,SEJUSP-MS
 2020,5001102,Aquidauana,Feminicídio,1,Ministério da Justiça
@@ -3810,6 +3813,7 @@ ano,codigo,area,crime,total,fonte
 2020,5001102,Aquidauana,Mortes por agressão (saúde),7,DATASUS/SIM
 2020,5001102,Aquidauana,Mortes violentas (CVLI),10,SEJUSP-MS
 2020,5001102,Aquidauana,Roubo de veículo,1,SEJUSP-MS
+2020,5001102,Aquidauana,Tentativa de feminicídio,2,MPMS
 2020,5001102,Aquidauana,Tentativa de homicídio,8,Ministério da Justiça
 2020,5001102,Aquidauana,Tráfico de drogas,61,SEJUSP-MS
 2020,5001243,Aral Moreira,Descaminho,2,SEJUSP-MS
@@ -3829,6 +3833,7 @@ ano,codigo,area,crime,total,fonte
 2020,5001904,Bataguassu,Homicídio doloso,3,Ministério da Justiça
 2020,5001904,Bataguassu,Mortes por agressão (saúde),3,DATASUS/SIM
 2020,5001904,Bataguassu,Mortes violentas (CVLI),3,SEJUSP-MS
+2020,5001904,Bataguassu,Tentativa de feminicídio,1,MPMS
 2020,5001904,Bataguassu,Tentativa de homicídio,3,Ministério da Justiça
 2020,5001904,Bataguassu,Tráfico de drogas,75,SEJUSP-MS
 2020,5002001,Batayporã,Homicídio doloso,1,Ministério da Justiça
@@ -3840,6 +3845,7 @@ ano,codigo,area,crime,total,fonte
 2020,5002100,Bela Vista,Mortes por agressão (saúde),3,DATASUS/SIM
 2020,5002100,Bela Vista,Mortes violentas (CVLI),3,SEJUSP-MS
 2020,5002100,Bela Vista,Roubo de veículo,4,SEJUSP-MS
+2020,5002100,Bela Vista,Tentativa de feminicídio,1,MPMS
 2020,5002100,Bela Vista,Tentativa de homicídio,2,Ministério da Justiça
 2020,5002100,Bela Vista,Tráfico de drogas,29,SEJUSP-MS
 2020,5002159,Bodoquena,Homicídio doloso,2,Ministério da Justiça
@@ -3873,6 +3879,7 @@ ano,codigo,area,crime,total,fonte
 2020,5002605,Camapuã,Homicídio doloso,3,Ministério da Justiça
 2020,5002605,Camapuã,Mortes por agressão (saúde),2,DATASUS/SIM
 2020,5002605,Camapuã,Mortes violentas (CVLI),3,SEJUSP-MS
+2020,5002605,Camapuã,Tentativa de feminicídio,1,MPMS
 2020,5002605,Camapuã,Tentativa de homicídio,2,Ministério da Justiça
 2020,5002605,Camapuã,Tráfico de drogas,20,SEJUSP-MS
 2020,5002704,Campo Grande,Contrabando,2,SEJUSP-MS
@@ -3885,6 +3892,7 @@ ano,codigo,area,crime,total,fonte
 2020,5002704,Campo Grande,Mortes violentas (CVLI),138,SEJUSP-MS
 2020,5002704,Campo Grande,Roubo de veículo,217,SEJUSP-MS
 2020,5002704,Campo Grande,Roubo seguido de morte (latrocínio),7,Ministério da Justiça
+2020,5002704,Campo Grande,Tentativa de feminicídio,16,MPMS
 2020,5002704,Campo Grande,Tentativa de homicídio,174,Ministério da Justiça
 2020,5002704,Campo Grande,Tráfico de drogas,1126,SEJUSP-MS
 2020,5002803,Caracol,Tentativa de homicídio,1,Ministério da Justiça
@@ -3895,6 +3903,7 @@ ano,codigo,area,crime,total,fonte
 2020,5002902,Cassilândia,Mortes por agressão (saúde),1,DATASUS/SIM
 2020,5002902,Cassilândia,Mortes violentas (CVLI),2,SEJUSP-MS
 2020,5002902,Cassilândia,Roubo de veículo,2,SEJUSP-MS
+2020,5002902,Cassilândia,Tentativa de feminicídio,2,MPMS
 2020,5002902,Cassilândia,Tentativa de homicídio,12,Ministério da Justiça
 2020,5002902,Cassilândia,Tráfico de drogas,36,SEJUSP-MS
 2020,5002951,Chapadão do Sul,Contrabando,1,SEJUSP-MS
@@ -3904,6 +3913,7 @@ ano,codigo,area,crime,total,fonte
 2020,5002951,Chapadão do Sul,Mortes por agressão (saúde),4,DATASUS/SIM
 2020,5002951,Chapadão do Sul,Mortes violentas (CVLI),4,SEJUSP-MS
 2020,5002951,Chapadão do Sul,Roubo de veículo,2,SEJUSP-MS
+2020,5002951,Chapadão do Sul,Tentativa de feminicídio,1,MPMS
 2020,5002951,Chapadão do Sul,Tentativa de homicídio,10,Ministério da Justiça
 2020,5002951,Chapadão do Sul,Tráfico de drogas,38,SEJUSP-MS
 2020,5003108,Corguinho,Furto de veículo,1,SEJUSP-MS
@@ -3917,6 +3927,7 @@ ano,codigo,area,crime,total,fonte
 2020,5003157,Coronel Sapucaia,Mortes por agressão (saúde),14,DATASUS/SIM
 2020,5003157,Coronel Sapucaia,Mortes violentas (CVLI),10,SEJUSP-MS
 2020,5003157,Coronel Sapucaia,Roubo de veículo,23,SEJUSP-MS
+2020,5003157,Coronel Sapucaia,Tentativa de feminicídio,1,MPMS
 2020,5003157,Coronel Sapucaia,Tentativa de homicídio,4,Ministério da Justiça
 2020,5003157,Coronel Sapucaia,Tráfico de drogas,47,SEJUSP-MS
 2020,5003207,Corumbá,Feminicídio,1,Ministério da Justiça
@@ -3926,6 +3937,7 @@ ano,codigo,area,crime,total,fonte
 2020,5003207,Corumbá,Mortes violentas (CVLI),25,SEJUSP-MS
 2020,5003207,Corumbá,Roubo de veículo,20,SEJUSP-MS
 2020,5003207,Corumbá,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2020,5003207,Corumbá,Tentativa de feminicídio,2,MPMS
 2020,5003207,Corumbá,Tentativa de homicídio,37,Ministério da Justiça
 2020,5003207,Corumbá,Tráfico de drogas,93,SEJUSP-MS
 2020,5003256,Costa Rica,Contrabando,1,SEJUSP-MS
@@ -3935,6 +3947,7 @@ ano,codigo,area,crime,total,fonte
 2020,5003256,Costa Rica,Mortes por agressão (saúde),4,DATASUS/SIM
 2020,5003256,Costa Rica,Mortes violentas (CVLI),3,SEJUSP-MS
 2020,5003256,Costa Rica,Roubo de veículo,4,SEJUSP-MS
+2020,5003256,Costa Rica,Tentativa de feminicídio,3,MPMS
 2020,5003256,Costa Rica,Tentativa de homicídio,4,Ministério da Justiça
 2020,5003256,Costa Rica,Tráfico de drogas,38,SEJUSP-MS
 2020,5003306,Coxim,Feminicídio,1,Ministério da Justiça
@@ -3942,12 +3955,14 @@ ano,codigo,area,crime,total,fonte
 2020,5003306,Coxim,Homicídio doloso,8,Ministério da Justiça
 2020,5003306,Coxim,Mortes por agressão (saúde),7,DATASUS/SIM
 2020,5003306,Coxim,Mortes violentas (CVLI),9,SEJUSP-MS
+2020,5003306,Coxim,Tentativa de feminicídio,2,MPMS
 2020,5003306,Coxim,Tentativa de homicídio,6,Ministério da Justiça
 2020,5003306,Coxim,Tráfico de drogas,55,SEJUSP-MS
 2020,5003454,Deodápolis,Furto de veículo,4,SEJUSP-MS
 2020,5003454,Deodápolis,Homicídio doloso,3,Ministério da Justiça
 2020,5003454,Deodápolis,Mortes por agressão (saúde),3,DATASUS/SIM
 2020,5003454,Deodápolis,Mortes violentas (CVLI),3,SEJUSP-MS
+2020,5003454,Deodápolis,Tentativa de feminicídio,1,MPMS
 2020,5003454,Deodápolis,Tentativa de homicídio,2,Ministério da Justiça
 2020,5003454,Deodápolis,Tráfico de drogas,27,SEJUSP-MS
 2020,5003488,Dois Irmãos do Buriti,Contrabando,1,SEJUSP-MS
@@ -3959,6 +3974,7 @@ ano,codigo,area,crime,total,fonte
 2020,5003488,Dois Irmãos do Buriti,Tráfico de drogas,9,SEJUSP-MS
 2020,5003504,Douradina,Furto de veículo,1,SEJUSP-MS
 2020,5003504,Douradina,Roubo de veículo,1,SEJUSP-MS
+2020,5003504,Douradina,Tentativa de feminicídio,1,MPMS
 2020,5003504,Douradina,Tentativa de homicídio,1,Ministério da Justiça
 2020,5003702,Dourados,Contrabando,11,SEJUSP-MS
 2020,5003702,Dourados,Descaminho,14,SEJUSP-MS
@@ -3969,6 +3985,7 @@ ano,codigo,area,crime,total,fonte
 2020,5003702,Dourados,Mortes por agressão (saúde),58,DATASUS/SIM
 2020,5003702,Dourados,Mortes violentas (CVLI),40,SEJUSP-MS
 2020,5003702,Dourados,Roubo de veículo,28,SEJUSP-MS
+2020,5003702,Dourados,Tentativa de feminicídio,2,MPMS
 2020,5003702,Dourados,Tentativa de homicídio,49,Ministério da Justiça
 2020,5003702,Dourados,Tráfico de drogas,412,SEJUSP-MS
 2020,5003751,Eldorado,Furto de veículo,7,SEJUSP-MS
@@ -3993,6 +4010,7 @@ ano,codigo,area,crime,total,fonte
 2020,5004007,Glória de Dourados,Furto de veículo,3,SEJUSP-MS
 2020,5004007,Glória de Dourados,Tráfico de drogas,10,SEJUSP-MS
 2020,5004106,Guia Lopes da Laguna,Furto de veículo,2,SEJUSP-MS
+2020,5004106,Guia Lopes da Laguna,Tentativa de feminicídio,1,MPMS
 2020,5004106,Guia Lopes da Laguna,Tentativa de homicídio,10,Ministério da Justiça
 2020,5004106,Guia Lopes da Laguna,Tráfico de drogas,30,SEJUSP-MS
 2020,5004304,Iguatemi,Contrabando,1,SEJUSP-MS
@@ -4025,6 +4043,7 @@ ano,codigo,area,crime,total,fonte
 2020,5004700,Ivinhema,Mortes por agressão (saúde),3,DATASUS/SIM
 2020,5004700,Ivinhema,Mortes violentas (CVLI),4,SEJUSP-MS
 2020,5004700,Ivinhema,Roubo de veículo,3,SEJUSP-MS
+2020,5004700,Ivinhema,Tentativa de feminicídio,1,MPMS
 2020,5004700,Ivinhema,Tentativa de homicídio,4,Ministério da Justiça
 2020,5004700,Ivinhema,Tráfico de drogas,67,SEJUSP-MS
 2020,5004809,Japorã,Contrabando,1,SEJUSP-MS
@@ -4034,6 +4053,7 @@ ano,codigo,area,crime,total,fonte
 2020,5004809,Japorã,Mortes por agressão (saúde),1,DATASUS/SIM
 2020,5004809,Japorã,Mortes violentas (CVLI),2,SEJUSP-MS
 2020,5004809,Japorã,Roubo de veículo,3,SEJUSP-MS
+2020,5004809,Japorã,Tentativa de feminicídio,1,MPMS
 2020,5004809,Japorã,Tentativa de homicídio,2,Ministério da Justiça
 2020,5004809,Japorã,Tráfico de drogas,2,SEJUSP-MS
 2020,5004908,Jaraguari,Furto de veículo,3,SEJUSP-MS
@@ -4046,6 +4066,7 @@ ano,codigo,area,crime,total,fonte
 2020,5005004,Jardim,Lesão corporal seguida de morte,1,Ministério da Justiça
 2020,5005004,Jardim,Mortes por agressão (saúde),5,DATASUS/SIM
 2020,5005004,Jardim,Mortes violentas (CVLI),7,SEJUSP-MS
+2020,5005004,Jardim,Tentativa de feminicídio,2,MPMS
 2020,5005004,Jardim,Tentativa de homicídio,5,Ministério da Justiça
 2020,5005004,Jardim,Tráfico de drogas,46,SEJUSP-MS
 2020,5005103,Jateí,Tentativa de homicídio,1,Ministério da Justiça
@@ -4060,6 +4081,7 @@ ano,codigo,area,crime,total,fonte
 2020,5005202,Ladário,Homicídio doloso,2,Ministério da Justiça
 2020,5005202,Ladário,Mortes por agressão (saúde),1,DATASUS/SIM
 2020,5005202,Ladário,Mortes violentas (CVLI),2,SEJUSP-MS
+2020,5005202,Ladário,Tentativa de feminicídio,1,MPMS
 2020,5005202,Ladário,Tentativa de homicídio,5,Ministério da Justiça
 2020,5005202,Ladário,Tráfico de drogas,3,SEJUSP-MS
 2020,5005251,Laguna Carapã,Contrabando,1,SEJUSP-MS
@@ -4086,6 +4108,7 @@ ano,codigo,area,crime,total,fonte
 2020,5005608,Miranda,Mortes por agressão (saúde),1,DATASUS/SIM
 2020,5005608,Miranda,Mortes violentas (CVLI),3,SEJUSP-MS
 2020,5005608,Miranda,Roubo de veículo,1,SEJUSP-MS
+2020,5005608,Miranda,Tentativa de feminicídio,1,MPMS
 2020,5005608,Miranda,Tentativa de homicídio,4,Ministério da Justiça
 2020,5005608,Miranda,Tráfico de drogas,34,SEJUSP-MS
 2020,5005681,Mundo Novo,Contrabando,1,SEJUSP-MS
@@ -4095,6 +4118,7 @@ ano,codigo,area,crime,total,fonte
 2020,5005681,Mundo Novo,Mortes violentas (CVLI),5,SEJUSP-MS
 2020,5005681,Mundo Novo,Roubo de veículo,10,SEJUSP-MS
 2020,5005681,Mundo Novo,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2020,5005681,Mundo Novo,Tentativa de feminicídio,1,MPMS
 2020,5005681,Mundo Novo,Tentativa de homicídio,6,Ministério da Justiça
 2020,5005681,Mundo Novo,Tráfico de drogas,27,SEJUSP-MS
 2020,5005707,Naviraí,Furto de veículo,108,SEJUSP-MS
@@ -4103,12 +4127,14 @@ ano,codigo,area,crime,total,fonte
 2020,5005707,Naviraí,Mortes por agressão (saúde),5,DATASUS/SIM
 2020,5005707,Naviraí,Mortes violentas (CVLI),5,SEJUSP-MS
 2020,5005707,Naviraí,Roubo de veículo,9,SEJUSP-MS
+2020,5005707,Naviraí,Tentativa de feminicídio,1,MPMS
 2020,5005707,Naviraí,Tentativa de homicídio,16,Ministério da Justiça
 2020,5005707,Naviraí,Tráfico de drogas,75,SEJUSP-MS
 2020,5005806,Nioaque,Furto de veículo,7,SEJUSP-MS
 2020,5005806,Nioaque,Homicídio doloso,2,Ministério da Justiça
 2020,5005806,Nioaque,Mortes por agressão (saúde),1,DATASUS/SIM
 2020,5005806,Nioaque,Mortes violentas (CVLI),2,SEJUSP-MS
+2020,5005806,Nioaque,Tentativa de feminicídio,1,MPMS
 2020,5005806,Nioaque,Tentativa de homicídio,3,Ministério da Justiça
 2020,5005806,Nioaque,Tráfico de drogas,8,SEJUSP-MS
 2020,5006002,Nova Alvorada do Sul,Contrabando,6,SEJUSP-MS
@@ -4118,6 +4144,7 @@ ano,codigo,area,crime,total,fonte
 2020,5006002,Nova Alvorada do Sul,Homicídio doloso,5,Ministério da Justiça
 2020,5006002,Nova Alvorada do Sul,Mortes por agressão (saúde),3,DATASUS/SIM
 2020,5006002,Nova Alvorada do Sul,Mortes violentas (CVLI),5,SEJUSP-MS
+2020,5006002,Nova Alvorada do Sul,Tentativa de feminicídio,1,MPMS
 2020,5006002,Nova Alvorada do Sul,Tentativa de homicídio,8,Ministério da Justiça
 2020,5006002,Nova Alvorada do Sul,Tráfico de drogas,50,SEJUSP-MS
 2020,5006200,Nova Andradina,Descaminho,1,SEJUSP-MS
@@ -4127,6 +4154,7 @@ ano,codigo,area,crime,total,fonte
 2020,5006200,Nova Andradina,Mortes por agressão (saúde),3,DATASUS/SIM
 2020,5006200,Nova Andradina,Mortes violentas (CVLI),4,SEJUSP-MS
 2020,5006200,Nova Andradina,Roubo de veículo,2,SEJUSP-MS
+2020,5006200,Nova Andradina,Tentativa de feminicídio,1,MPMS
 2020,5006200,Nova Andradina,Tentativa de homicídio,5,Ministério da Justiça
 2020,5006200,Nova Andradina,Tráfico de drogas,121,SEJUSP-MS
 2020,5006259,Novo Horizonte do Sul,Homicídio doloso,1,Ministério da Justiça
@@ -4150,11 +4178,13 @@ ano,codigo,area,crime,total,fonte
 2020,5006358,Paranhos,Mortes violentas (CVLI),5,SEJUSP-MS
 2020,5006358,Paranhos,Roubo de veículo,1,SEJUSP-MS
 2020,5006358,Paranhos,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2020,5006358,Paranhos,Tentativa de feminicídio,1,MPMS
 2020,5006358,Paranhos,Tentativa de homicídio,5,Ministério da Justiça
 2020,5006358,Paranhos,Tráfico de drogas,13,SEJUSP-MS
 2020,5006275,Paraíso das Águas,Furto de veículo,2,SEJUSP-MS
 2020,5006275,Paraíso das Águas,Homicídio doloso,1,Ministério da Justiça
 2020,5006275,Paraíso das Águas,Mortes violentas (CVLI),1,SEJUSP-MS
+2020,5006275,Paraíso das Águas,Tentativa de feminicídio,1,MPMS
 2020,5006275,Paraíso das Águas,Tentativa de homicídio,2,Ministério da Justiça
 2020,5006275,Paraíso das Águas,Tráfico de drogas,8,SEJUSP-MS
 2020,5006408,Pedro Gomes,Furto de veículo,3,SEJUSP-MS
@@ -4169,6 +4199,7 @@ ano,codigo,area,crime,total,fonte
 2020,5006606,Ponta Porã,Mortes por agressão (saúde),41,DATASUS/SIM
 2020,5006606,Ponta Porã,Mortes violentas (CVLI),42,SEJUSP-MS
 2020,5006606,Ponta Porã,Roubo de veículo,31,SEJUSP-MS
+2020,5006606,Ponta Porã,Tentativa de feminicídio,1,MPMS
 2020,5006606,Ponta Porã,Tentativa de homicídio,30,Ministério da Justiça
 2020,5006606,Ponta Porã,Tráfico de drogas,356,SEJUSP-MS
 2020,5006903,Porto Murtinho,Furto de veículo,9,SEJUSP-MS
@@ -4181,6 +4212,7 @@ ano,codigo,area,crime,total,fonte
 2020,5007109,Ribas do Rio Pardo,Furto de veículo,22,SEJUSP-MS
 2020,5007109,Ribas do Rio Pardo,Mortes por agressão (saúde),1,DATASUS/SIM
 2020,5007109,Ribas do Rio Pardo,Roubo de veículo,2,SEJUSP-MS
+2020,5007109,Ribas do Rio Pardo,Tentativa de feminicídio,1,MPMS
 2020,5007109,Ribas do Rio Pardo,Tentativa de homicídio,3,Ministério da Justiça
 2020,5007109,Ribas do Rio Pardo,Tráfico de drogas,38,SEJUSP-MS
 2020,5007208,Rio Brilhante,Descaminho,1,SEJUSP-MS
@@ -4201,6 +4233,7 @@ ano,codigo,area,crime,total,fonte
 2020,5007406,Rio Verde de Mato Grosso,Homicídio doloso,3,Ministério da Justiça
 2020,5007406,Rio Verde de Mato Grosso,Mortes por agressão (saúde),1,DATASUS/SIM
 2020,5007406,Rio Verde de Mato Grosso,Mortes violentas (CVLI),3,SEJUSP-MS
+2020,5007406,Rio Verde de Mato Grosso,Tentativa de feminicídio,1,MPMS
 2020,5007406,Rio Verde de Mato Grosso,Tentativa de homicídio,8,Ministério da Justiça
 2020,5007406,Rio Verde de Mato Grosso,Tráfico de drogas,21,SEJUSP-MS
 2020,5007505,Rochedo,Furto de veículo,1,SEJUSP-MS
@@ -4213,6 +4246,7 @@ ano,codigo,area,crime,total,fonte
 2020,5007802,Selvíria,Homicídio doloso,1,Ministério da Justiça
 2020,5007802,Selvíria,Mortes por agressão (saúde),1,DATASUS/SIM
 2020,5007802,Selvíria,Mortes violentas (CVLI),1,SEJUSP-MS
+2020,5007802,Selvíria,Tentativa de feminicídio,1,MPMS
 2020,5007802,Selvíria,Tentativa de homicídio,2,Ministério da Justiça
 2020,5007802,Selvíria,Tráfico de drogas,10,SEJUSP-MS
 2020,5007703,Sete Quedas,Furto de veículo,5,SEJUSP-MS
@@ -4236,6 +4270,7 @@ ano,codigo,area,crime,total,fonte
 2020,5007935,Sonora,Homicídio doloso,2,Ministério da Justiça
 2020,5007935,Sonora,Mortes por agressão (saúde),3,DATASUS/SIM
 2020,5007935,Sonora,Mortes violentas (CVLI),3,SEJUSP-MS
+2020,5007935,Sonora,Tentativa de feminicídio,3,MPMS
 2020,5007935,Sonora,Tentativa de homicídio,7,Ministério da Justiça
 2020,5007935,Sonora,Tráfico de drogas,14,SEJUSP-MS
 2020,5007695,São Gabriel do Oeste,Feminicídio,1,Ministério da Justiça
@@ -4259,6 +4294,7 @@ ano,codigo,area,crime,total,fonte
 2020,5008008,Terenos,Mortes por agressão (saúde),1,DATASUS/SIM
 2020,5008008,Terenos,Mortes violentas (CVLI),1,SEJUSP-MS
 2020,5008008,Terenos,Roubo de veículo,1,SEJUSP-MS
+2020,5008008,Terenos,Tentativa de feminicídio,1,MPMS
 2020,5008008,Terenos,Tentativa de homicídio,5,Ministério da Justiça
 2020,5008008,Terenos,Tráfico de drogas,11,SEJUSP-MS
 2020,5008305,Três Lagoas,Feminicídio,2,Ministério da Justiça
@@ -4267,6 +4303,7 @@ ano,codigo,area,crime,total,fonte
 2020,5008305,Três Lagoas,Mortes por agressão (saúde),18,DATASUS/SIM
 2020,5008305,Três Lagoas,Mortes violentas (CVLI),11,SEJUSP-MS
 2020,5008305,Três Lagoas,Roubo de veículo,3,SEJUSP-MS
+2020,5008305,Três Lagoas,Tentativa de feminicídio,5,MPMS
 2020,5008305,Três Lagoas,Tentativa de homicídio,23,Ministério da Justiça
 2020,5008305,Três Lagoas,Tráfico de drogas,238,SEJUSP-MS
 2020,5008404,Vicentina,Furto de veículo,3,SEJUSP-MS
@@ -4277,6 +4314,7 @@ ano,codigo,area,crime,total,fonte
 2020,5000203,Água Clara,Homicídio doloso,3,Ministério da Justiça
 2020,5000203,Água Clara,Mortes por agressão (saúde),1,DATASUS/SIM
 2020,5000203,Água Clara,Mortes violentas (CVLI),3,SEJUSP-MS
+2020,5000203,Água Clara,Tentativa de feminicídio,1,MPMS
 2020,5000203,Água Clara,Tentativa de homicídio,5,Ministério da Justiça
 2020,5000203,Água Clara,Tráfico de drogas,92,SEJUSP-MS
 2021,5000252,Alcinópolis,Furto de veículo,1,SEJUSP-MS
@@ -4291,6 +4329,7 @@ ano,codigo,area,crime,total,fonte
 2021,5000609,Amambai,Mortes violentas (CVLI),4,SEJUSP-MS
 2021,5000609,Amambai,Roubo de veículo,2,SEJUSP-MS
 2021,5000609,Amambai,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2021,5000609,Amambai,Tentativa de feminicídio,1,MPMS
 2021,5000609,Amambai,Tentativa de homicídio,5,Ministério da Justiça
 2021,5000609,Amambai,Tráfico de drogas,200,SEJUSP-MS
 2021,5000708,Anastácio,Furto de veículo,18,SEJUSP-MS
@@ -4305,6 +4344,7 @@ ano,codigo,area,crime,total,fonte
 2021,5000807,Anaurilândia,Tentativa de homicídio,2,Ministério da Justiça
 2021,5000807,Anaurilândia,Tráfico de drogas,9,SEJUSP-MS
 2021,5000856,Angélica,Furto de veículo,1,SEJUSP-MS
+2021,5000856,Angélica,Tentativa de feminicídio,1,MPMS
 2021,5000856,Angélica,Tentativa de homicídio,1,Ministério da Justiça
 2021,5000856,Angélica,Tráfico de drogas,10,SEJUSP-MS
 2021,5000906,Antônio João,Feminicídio,2,Ministério da Justiça
@@ -4313,6 +4353,7 @@ ano,codigo,area,crime,total,fonte
 2021,5000906,Antônio João,Mortes por agressão (saúde),9,DATASUS/SIM
 2021,5000906,Antônio João,Mortes violentas (CVLI),8,SEJUSP-MS
 2021,5000906,Antônio João,Roubo de veículo,2,SEJUSP-MS
+2021,5000906,Antônio João,Tentativa de feminicídio,1,MPMS
 2021,5000906,Antônio João,Tentativa de homicídio,7,Ministério da Justiça
 2021,5000906,Antônio João,Tráfico de drogas,6,SEJUSP-MS
 2021,5001003,Aparecida do Taboado,Furto de veículo,17,SEJUSP-MS
@@ -4321,6 +4362,7 @@ ano,codigo,area,crime,total,fonte
 2021,5001003,Aparecida do Taboado,Mortes por agressão (saúde),4,DATASUS/SIM
 2021,5001003,Aparecida do Taboado,Mortes violentas (CVLI),4,SEJUSP-MS
 2021,5001003,Aparecida do Taboado,Roubo de veículo,5,SEJUSP-MS
+2021,5001003,Aparecida do Taboado,Tentativa de feminicídio,1,MPMS
 2021,5001003,Aparecida do Taboado,Tentativa de homicídio,6,Ministério da Justiça
 2021,5001003,Aparecida do Taboado,Tráfico de drogas,58,SEJUSP-MS
 2021,5001102,Aquidauana,Contrabando,1,SEJUSP-MS
@@ -4328,6 +4370,7 @@ ano,codigo,area,crime,total,fonte
 2021,5001102,Aquidauana,Homicídio doloso,1,Ministério da Justiça
 2021,5001102,Aquidauana,Mortes por agressão (saúde),3,DATASUS/SIM
 2021,5001102,Aquidauana,Mortes violentas (CVLI),1,SEJUSP-MS
+2021,5001102,Aquidauana,Tentativa de feminicídio,3,MPMS
 2021,5001102,Aquidauana,Tentativa de homicídio,6,Ministério da Justiça
 2021,5001102,Aquidauana,Tráfico de drogas,79,SEJUSP-MS
 2021,5001243,Aral Moreira,Furto de veículo,1,SEJUSP-MS
@@ -4335,12 +4378,14 @@ ano,codigo,area,crime,total,fonte
 2021,5001243,Aral Moreira,Mortes por agressão (saúde),3,DATASUS/SIM
 2021,5001243,Aral Moreira,Mortes violentas (CVLI),5,SEJUSP-MS
 2021,5001243,Aral Moreira,Roubo de veículo,1,SEJUSP-MS
+2021,5001243,Aral Moreira,Tentativa de feminicídio,1,MPMS
 2021,5001243,Aral Moreira,Tentativa de homicídio,5,Ministério da Justiça
 2021,5001243,Aral Moreira,Tráfico de drogas,15,SEJUSP-MS
 2021,5001508,Bandeirantes,Furto de veículo,4,SEJUSP-MS
 2021,5001508,Bandeirantes,Homicídio doloso,1,Ministério da Justiça
 2021,5001508,Bandeirantes,Mortes violentas (CVLI),1,SEJUSP-MS
 2021,5001508,Bandeirantes,Roubo de veículo,1,SEJUSP-MS
+2021,5001508,Bandeirantes,Tentativa de feminicídio,1,MPMS
 2021,5001508,Bandeirantes,Tentativa de homicídio,2,Ministério da Justiça
 2021,5001508,Bandeirantes,Tráfico de drogas,13,SEJUSP-MS
 2021,5001904,Bataguassu,Feminicídio,2,Ministério da Justiça
@@ -4350,6 +4395,7 @@ ano,codigo,area,crime,total,fonte
 2021,5001904,Bataguassu,Mortes violentas (CVLI),4,SEJUSP-MS
 2021,5001904,Bataguassu,Roubo de veículo,3,SEJUSP-MS
 2021,5001904,Bataguassu,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2021,5001904,Bataguassu,Tentativa de feminicídio,1,MPMS
 2021,5001904,Bataguassu,Tentativa de homicídio,3,Ministério da Justiça
 2021,5001904,Bataguassu,Tráfico de drogas,98,SEJUSP-MS
 2021,5002001,Batayporã,Feminicídio,1,Ministério da Justiça
@@ -4357,6 +4403,7 @@ ano,codigo,area,crime,total,fonte
 2021,5002001,Batayporã,Homicídio doloso,1,Ministério da Justiça
 2021,5002001,Batayporã,Mortes por agressão (saúde),1,DATASUS/SIM
 2021,5002001,Batayporã,Mortes violentas (CVLI),1,SEJUSP-MS
+2021,5002001,Batayporã,Tentativa de feminicídio,1,MPMS
 2021,5002001,Batayporã,Tentativa de homicídio,1,Ministério da Justiça
 2021,5002001,Batayporã,Tráfico de drogas,19,SEJUSP-MS
 2021,5002100,Bela Vista,Feminicídio,1,Ministério da Justiça
@@ -4365,6 +4412,7 @@ ano,codigo,area,crime,total,fonte
 2021,5002100,Bela Vista,Mortes por agressão (saúde),6,DATASUS/SIM
 2021,5002100,Bela Vista,Mortes violentas (CVLI),8,SEJUSP-MS
 2021,5002100,Bela Vista,Roubo de veículo,1,SEJUSP-MS
+2021,5002100,Bela Vista,Tentativa de feminicídio,1,MPMS
 2021,5002100,Bela Vista,Tentativa de homicídio,4,Ministério da Justiça
 2021,5002100,Bela Vista,Tráfico de drogas,19,SEJUSP-MS
 2021,5002159,Bodoquena,Furto de veículo,3,SEJUSP-MS
@@ -4379,6 +4427,7 @@ ano,codigo,area,crime,total,fonte
 2021,5002209,Bonito,Tráfico de drogas,11,SEJUSP-MS
 2021,5002308,Brasilândia,Contrabando,1,SEJUSP-MS
 2021,5002308,Brasilândia,Furto de veículo,7,SEJUSP-MS
+2021,5002308,Brasilândia,Tentativa de feminicídio,2,MPMS
 2021,5002308,Brasilândia,Tentativa de homicídio,1,Ministério da Justiça
 2021,5002308,Brasilândia,Tráfico de drogas,21,SEJUSP-MS
 2021,5002407,Caarapó,Furto de veículo,16,SEJUSP-MS
@@ -4386,10 +4435,12 @@ ano,codigo,area,crime,total,fonte
 2021,5002407,Caarapó,Mortes por agressão (saúde),3,DATASUS/SIM
 2021,5002407,Caarapó,Mortes violentas (CVLI),3,SEJUSP-MS
 2021,5002407,Caarapó,Roubo de veículo,2,SEJUSP-MS
+2021,5002407,Caarapó,Tentativa de feminicídio,1,MPMS
 2021,5002407,Caarapó,Tentativa de homicídio,3,Ministério da Justiça
 2021,5002407,Caarapó,Tráfico de drogas,87,SEJUSP-MS
 2021,5002605,Camapuã,Furto de veículo,9,SEJUSP-MS
 2021,5002605,Camapuã,Mortes por agressão (saúde),1,DATASUS/SIM
+2021,5002605,Camapuã,Tentativa de feminicídio,1,MPMS
 2021,5002605,Camapuã,Tentativa de homicídio,1,Ministério da Justiça
 2021,5002605,Camapuã,Tráfico de drogas,4,SEJUSP-MS
 2021,5002704,Campo Grande,Contrabando,3,SEJUSP-MS
@@ -4402,6 +4453,7 @@ ano,codigo,area,crime,total,fonte
 2021,5002704,Campo Grande,Mortes violentas (CVLI),123,SEJUSP-MS
 2021,5002704,Campo Grande,Roubo de veículo,275,SEJUSP-MS
 2021,5002704,Campo Grande,Roubo seguido de morte (latrocínio),6,Ministério da Justiça
+2021,5002704,Campo Grande,Tentativa de feminicídio,17,MPMS
 2021,5002704,Campo Grande,Tentativa de homicídio,179,Ministério da Justiça
 2021,5002704,Campo Grande,Tráfico de drogas,1090,SEJUSP-MS
 2021,5002803,Caracol,Furto de veículo,1,SEJUSP-MS
@@ -4413,6 +4465,7 @@ ano,codigo,area,crime,total,fonte
 2021,5002902,Cassilândia,Mortes violentas (CVLI),5,SEJUSP-MS
 2021,5002902,Cassilândia,Roubo de veículo,4,SEJUSP-MS
 2021,5002902,Cassilândia,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2021,5002902,Cassilândia,Tentativa de feminicídio,1,MPMS
 2021,5002902,Cassilândia,Tentativa de homicídio,10,Ministério da Justiça
 2021,5002902,Cassilândia,Tráfico de drogas,77,SEJUSP-MS
 2021,5002951,Chapadão do Sul,Feminicídio,1,Ministério da Justiça
@@ -4441,6 +4494,7 @@ ano,codigo,area,crime,total,fonte
 2021,5003207,Corumbá,Mortes violentas (CVLI),20,SEJUSP-MS
 2021,5003207,Corumbá,Roubo de veículo,55,SEJUSP-MS
 2021,5003207,Corumbá,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2021,5003207,Corumbá,Tentativa de feminicídio,4,MPMS
 2021,5003207,Corumbá,Tentativa de homicídio,27,Ministério da Justiça
 2021,5003207,Corumbá,Tráfico de drogas,68,SEJUSP-MS
 2021,5003256,Costa Rica,Feminicídio,1,Ministério da Justiça
@@ -4449,6 +4503,7 @@ ano,codigo,area,crime,total,fonte
 2021,5003256,Costa Rica,Mortes por agressão (saúde),1,DATASUS/SIM
 2021,5003256,Costa Rica,Mortes violentas (CVLI),2,SEJUSP-MS
 2021,5003256,Costa Rica,Roubo de veículo,1,SEJUSP-MS
+2021,5003256,Costa Rica,Tentativa de feminicídio,1,MPMS
 2021,5003256,Costa Rica,Tentativa de homicídio,7,Ministério da Justiça
 2021,5003256,Costa Rica,Tráfico de drogas,54,SEJUSP-MS
 2021,5003306,Coxim,Furto de veículo,12,SEJUSP-MS
@@ -4456,6 +4511,7 @@ ano,codigo,area,crime,total,fonte
 2021,5003306,Coxim,Mortes por agressão (saúde),3,DATASUS/SIM
 2021,5003306,Coxim,Mortes violentas (CVLI),1,SEJUSP-MS
 2021,5003306,Coxim,Roubo de veículo,1,SEJUSP-MS
+2021,5003306,Coxim,Tentativa de feminicídio,2,MPMS
 2021,5003306,Coxim,Tentativa de homicídio,10,Ministério da Justiça
 2021,5003306,Coxim,Tráfico de drogas,39,SEJUSP-MS
 2021,5003454,Deodápolis,Furto de veículo,5,SEJUSP-MS
@@ -4482,6 +4538,7 @@ ano,codigo,area,crime,total,fonte
 2021,5003702,Dourados,Mortes violentas (CVLI),39,SEJUSP-MS
 2021,5003702,Dourados,Roubo de veículo,21,SEJUSP-MS
 2021,5003702,Dourados,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2021,5003702,Dourados,Tentativa de feminicídio,7,MPMS
 2021,5003702,Dourados,Tentativa de homicídio,47,Ministério da Justiça
 2021,5003702,Dourados,Tráfico de drogas,378,SEJUSP-MS
 2021,5003751,Eldorado,Furto de veículo,11,SEJUSP-MS
@@ -4503,12 +4560,14 @@ ano,codigo,area,crime,total,fonte
 2021,5004007,Glória de Dourados,Homicídio doloso,1,Ministério da Justiça
 2021,5004007,Glória de Dourados,Mortes por agressão (saúde),1,DATASUS/SIM
 2021,5004007,Glória de Dourados,Mortes violentas (CVLI),1,SEJUSP-MS
+2021,5004007,Glória de Dourados,Tentativa de feminicídio,1,MPMS
 2021,5004007,Glória de Dourados,Tentativa de homicídio,3,Ministério da Justiça
 2021,5004007,Glória de Dourados,Tráfico de drogas,2,SEJUSP-MS
 2021,5004106,Guia Lopes da Laguna,Furto de veículo,6,SEJUSP-MS
 2021,5004106,Guia Lopes da Laguna,Homicídio doloso,2,Ministério da Justiça
 2021,5004106,Guia Lopes da Laguna,Mortes por agressão (saúde),2,DATASUS/SIM
 2021,5004106,Guia Lopes da Laguna,Mortes violentas (CVLI),2,SEJUSP-MS
+2021,5004106,Guia Lopes da Laguna,Tentativa de feminicídio,2,MPMS
 2021,5004106,Guia Lopes da Laguna,Tentativa de homicídio,8,Ministério da Justiça
 2021,5004106,Guia Lopes da Laguna,Tráfico de drogas,13,SEJUSP-MS
 2021,5004304,Iguatemi,Feminicídio,1,Ministério da Justiça
@@ -4516,6 +4575,7 @@ ano,codigo,area,crime,total,fonte
 2021,5004304,Iguatemi,Homicídio doloso,4,Ministério da Justiça
 2021,5004304,Iguatemi,Mortes por agressão (saúde),2,DATASUS/SIM
 2021,5004304,Iguatemi,Mortes violentas (CVLI),5,SEJUSP-MS
+2021,5004304,Iguatemi,Tentativa de feminicídio,1,MPMS
 2021,5004304,Iguatemi,Tentativa de homicídio,2,Ministério da Justiça
 2021,5004304,Iguatemi,Tráfico de drogas,44,SEJUSP-MS
 2021,5004403,Inocência,Furto de veículo,1,SEJUSP-MS
@@ -4543,17 +4603,20 @@ ano,codigo,area,crime,total,fonte
 2021,5004700,Ivinhema,Mortes por agressão (saúde),2,DATASUS/SIM
 2021,5004700,Ivinhema,Mortes violentas (CVLI),2,SEJUSP-MS
 2021,5004700,Ivinhema,Roubo de veículo,1,SEJUSP-MS
+2021,5004700,Ivinhema,Tentativa de feminicídio,2,MPMS
 2021,5004700,Ivinhema,Tentativa de homicídio,9,Ministério da Justiça
 2021,5004700,Ivinhema,Tráfico de drogas,43,SEJUSP-MS
 2021,5004809,Japorã,Furto de veículo,5,SEJUSP-MS
 2021,5004809,Japorã,Homicídio doloso,2,Ministério da Justiça
 2021,5004809,Japorã,Mortes por agressão (saúde),1,DATASUS/SIM
 2021,5004809,Japorã,Mortes violentas (CVLI),3,SEJUSP-MS
+2021,5004809,Japorã,Tentativa de feminicídio,2,MPMS
 2021,5004809,Japorã,Tentativa de homicídio,5,Ministério da Justiça
 2021,5004908,Jaraguari,Homicídio doloso,3,Ministério da Justiça
 2021,5004908,Jaraguari,Mortes por agressão (saúde),1,DATASUS/SIM
 2021,5004908,Jaraguari,Mortes violentas (CVLI),3,SEJUSP-MS
 2021,5004908,Jaraguari,Roubo de veículo,1,SEJUSP-MS
+2021,5004908,Jaraguari,Tentativa de feminicídio,2,MPMS
 2021,5004908,Jaraguari,Tentativa de homicídio,2,Ministério da Justiça
 2021,5004908,Jaraguari,Tráfico de drogas,39,SEJUSP-MS
 2021,5005004,Jardim,Furto de veículo,17,SEJUSP-MS
@@ -4561,6 +4624,7 @@ ano,codigo,area,crime,total,fonte
 2021,5005004,Jardim,Mortes por agressão (saúde),3,DATASUS/SIM
 2021,5005004,Jardim,Mortes violentas (CVLI),4,SEJUSP-MS
 2021,5005004,Jardim,Roubo de veículo,2,SEJUSP-MS
+2021,5005004,Jardim,Tentativa de feminicídio,4,MPMS
 2021,5005004,Jardim,Tentativa de homicídio,9,Ministério da Justiça
 2021,5005004,Jardim,Tráfico de drogas,56,SEJUSP-MS
 2021,5005103,Jateí,Furto de veículo,2,SEJUSP-MS
@@ -4583,6 +4647,7 @@ ano,codigo,area,crime,total,fonte
 2021,5005202,Ladário,Tráfico de drogas,6,SEJUSP-MS
 2021,5005251,Laguna Carapã,Descaminho,1,SEJUSP-MS
 2021,5005251,Laguna Carapã,Furto de veículo,3,SEJUSP-MS
+2021,5005251,Laguna Carapã,Tentativa de feminicídio,1,MPMS
 2021,5005251,Laguna Carapã,Tentativa de homicídio,1,Ministério da Justiça
 2021,5005251,Laguna Carapã,Tráfico de drogas,17,SEJUSP-MS
 2021,5005400,Maracaju,Contrabando,5,SEJUSP-MS
@@ -4602,6 +4667,7 @@ ano,codigo,area,crime,total,fonte
 2021,5005608,Miranda,Mortes por agressão (saúde),1,DATASUS/SIM
 2021,5005608,Miranda,Mortes violentas (CVLI),7,SEJUSP-MS
 2021,5005608,Miranda,Roubo de veículo,1,SEJUSP-MS
+2021,5005608,Miranda,Tentativa de feminicídio,1,MPMS
 2021,5005608,Miranda,Tentativa de homicídio,8,Ministério da Justiça
 2021,5005608,Miranda,Tráfico de drogas,50,SEJUSP-MS
 2021,5005681,Mundo Novo,Contrabando,1,SEJUSP-MS
@@ -4611,6 +4677,7 @@ ano,codigo,area,crime,total,fonte
 2021,5005681,Mundo Novo,Mortes por agressão (saúde),12,DATASUS/SIM
 2021,5005681,Mundo Novo,Mortes violentas (CVLI),11,SEJUSP-MS
 2021,5005681,Mundo Novo,Roubo de veículo,19,SEJUSP-MS
+2021,5005681,Mundo Novo,Tentativa de feminicídio,1,MPMS
 2021,5005681,Mundo Novo,Tentativa de homicídio,7,Ministério da Justiça
 2021,5005681,Mundo Novo,Tráfico de drogas,26,SEJUSP-MS
 2021,5005707,Naviraí,Furto de veículo,85,SEJUSP-MS
@@ -4637,6 +4704,7 @@ ano,codigo,area,crime,total,fonte
 2021,5006002,Nova Alvorada do Sul,Mortes por agressão (saúde),5,DATASUS/SIM
 2021,5006002,Nova Alvorada do Sul,Mortes violentas (CVLI),8,SEJUSP-MS
 2021,5006002,Nova Alvorada do Sul,Roubo de veículo,3,SEJUSP-MS
+2021,5006002,Nova Alvorada do Sul,Tentativa de feminicídio,1,MPMS
 2021,5006002,Nova Alvorada do Sul,Tentativa de homicídio,6,Ministério da Justiça
 2021,5006002,Nova Alvorada do Sul,Tráfico de drogas,61,SEJUSP-MS
 2021,5006200,Nova Andradina,Furto de veículo,40,SEJUSP-MS
@@ -4644,6 +4712,7 @@ ano,codigo,area,crime,total,fonte
 2021,5006200,Nova Andradina,Lesão corporal seguida de morte,1,Ministério da Justiça
 2021,5006200,Nova Andradina,Mortes por agressão (saúde),1,DATASUS/SIM
 2021,5006200,Nova Andradina,Mortes violentas (CVLI),2,SEJUSP-MS
+2021,5006200,Nova Andradina,Tentativa de feminicídio,3,MPMS
 2021,5006200,Nova Andradina,Tentativa de homicídio,7,Ministério da Justiça
 2021,5006200,Nova Andradina,Tráfico de drogas,126,SEJUSP-MS
 2021,5006259,Novo Horizonte do Sul,Tentativa de homicídio,1,Ministério da Justiça
@@ -4654,6 +4723,7 @@ ano,codigo,area,crime,total,fonte
 2021,5006309,Paranaíba,Mortes por agressão (saúde),8,DATASUS/SIM
 2021,5006309,Paranaíba,Mortes violentas (CVLI),7,SEJUSP-MS
 2021,5006309,Paranaíba,Roubo de veículo,3,SEJUSP-MS
+2021,5006309,Paranaíba,Tentativa de feminicídio,4,MPMS
 2021,5006309,Paranaíba,Tentativa de homicídio,12,Ministério da Justiça
 2021,5006309,Paranaíba,Tráfico de drogas,113,SEJUSP-MS
 2021,5006358,Paranhos,Furto de veículo,2,SEJUSP-MS
@@ -4682,6 +4752,7 @@ ano,codigo,area,crime,total,fonte
 2021,5006606,Ponta Porã,Mortes por agressão (saúde),72,DATASUS/SIM
 2021,5006606,Ponta Porã,Mortes violentas (CVLI),53,SEJUSP-MS
 2021,5006606,Ponta Porã,Roubo de veículo,46,SEJUSP-MS
+2021,5006606,Ponta Porã,Tentativa de feminicídio,5,MPMS
 2021,5006606,Ponta Porã,Tentativa de homicídio,35,Ministério da Justiça
 2021,5006606,Ponta Porã,Tráfico de drogas,320,SEJUSP-MS
 2021,5006903,Porto Murtinho,Feminicídio,1,Ministério da Justiça
@@ -4689,6 +4760,7 @@ ano,codigo,area,crime,total,fonte
 2021,5006903,Porto Murtinho,Homicídio doloso,3,Ministério da Justiça
 2021,5006903,Porto Murtinho,Mortes por agressão (saúde),2,DATASUS/SIM
 2021,5006903,Porto Murtinho,Mortes violentas (CVLI),3,SEJUSP-MS
+2021,5006903,Porto Murtinho,Tentativa de feminicídio,1,MPMS
 2021,5006903,Porto Murtinho,Tentativa de homicídio,3,Ministério da Justiça
 2021,5006903,Porto Murtinho,Tráfico de drogas,9,SEJUSP-MS
 2021,5007109,Ribas do Rio Pardo,Furto de veículo,10,SEJUSP-MS
@@ -4698,6 +4770,7 @@ ano,codigo,area,crime,total,fonte
 2021,5007109,Ribas do Rio Pardo,Mortes violentas (CVLI),8,SEJUSP-MS
 2021,5007109,Ribas do Rio Pardo,Roubo de veículo,3,SEJUSP-MS
 2021,5007109,Ribas do Rio Pardo,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2021,5007109,Ribas do Rio Pardo,Tentativa de feminicídio,2,MPMS
 2021,5007109,Ribas do Rio Pardo,Tentativa de homicídio,3,Ministério da Justiça
 2021,5007109,Ribas do Rio Pardo,Tráfico de drogas,46,SEJUSP-MS
 2021,5007208,Rio Brilhante,Furto de veículo,19,SEJUSP-MS
@@ -4716,6 +4789,7 @@ ano,codigo,area,crime,total,fonte
 2021,5007406,Rio Verde de Mato Grosso,Mortes por agressão (saúde),4,DATASUS/SIM
 2021,5007406,Rio Verde de Mato Grosso,Mortes violentas (CVLI),6,SEJUSP-MS
 2021,5007406,Rio Verde de Mato Grosso,Roubo de veículo,1,SEJUSP-MS
+2021,5007406,Rio Verde de Mato Grosso,Tentativa de feminicídio,2,MPMS
 2021,5007406,Rio Verde de Mato Grosso,Tentativa de homicídio,9,Ministério da Justiça
 2021,5007406,Rio Verde de Mato Grosso,Tráfico de drogas,18,SEJUSP-MS
 2021,5007505,Rochedo,Furto de veículo,2,SEJUSP-MS
@@ -4727,10 +4801,12 @@ ano,codigo,area,crime,total,fonte
 2021,5007554,Santa Rita do Pardo,Homicídio doloso,1,Ministério da Justiça
 2021,5007554,Santa Rita do Pardo,Mortes por agressão (saúde),1,DATASUS/SIM
 2021,5007554,Santa Rita do Pardo,Mortes violentas (CVLI),1,SEJUSP-MS
+2021,5007554,Santa Rita do Pardo,Tentativa de feminicídio,1,MPMS
 2021,5007554,Santa Rita do Pardo,Tentativa de homicídio,1,Ministério da Justiça
 2021,5007554,Santa Rita do Pardo,Tráfico de drogas,12,SEJUSP-MS
 2021,5007802,Selvíria,Furto de veículo,9,SEJUSP-MS
 2021,5007802,Selvíria,Roubo de veículo,2,SEJUSP-MS
+2021,5007802,Selvíria,Tentativa de feminicídio,1,MPMS
 2021,5007802,Selvíria,Tentativa de homicídio,6,Ministério da Justiça
 2021,5007802,Selvíria,Tráfico de drogas,10,SEJUSP-MS
 2021,5007703,Sete Quedas,Contrabando,2,SEJUSP-MS
@@ -4756,6 +4832,7 @@ ano,codigo,area,crime,total,fonte
 2021,5007935,Sonora,Mortes por agressão (saúde),6,DATASUS/SIM
 2021,5007935,Sonora,Mortes violentas (CVLI),5,SEJUSP-MS
 2021,5007935,Sonora,Roubo de veículo,1,SEJUSP-MS
+2021,5007935,Sonora,Tentativa de feminicídio,2,MPMS
 2021,5007935,Sonora,Tentativa de homicídio,7,Ministério da Justiça
 2021,5007935,Sonora,Tráfico de drogas,7,SEJUSP-MS
 2021,5007695,São Gabriel do Oeste,Furto de veículo,11,SEJUSP-MS
@@ -4763,12 +4840,14 @@ ano,codigo,area,crime,total,fonte
 2021,5007695,São Gabriel do Oeste,Mortes por agressão (saúde),2,DATASUS/SIM
 2021,5007695,São Gabriel do Oeste,Mortes violentas (CVLI),2,SEJUSP-MS
 2021,5007695,São Gabriel do Oeste,Roubo de veículo,1,SEJUSP-MS
+2021,5007695,São Gabriel do Oeste,Tentativa de feminicídio,2,MPMS
 2021,5007695,São Gabriel do Oeste,Tentativa de homicídio,5,Ministério da Justiça
 2021,5007695,São Gabriel do Oeste,Tráfico de drogas,44,SEJUSP-MS
 2021,5007950,Tacuru,Furto de veículo,3,SEJUSP-MS
 2021,5007950,Tacuru,Homicídio doloso,5,Ministério da Justiça
 2021,5007950,Tacuru,Mortes por agressão (saúde),6,DATASUS/SIM
 2021,5007950,Tacuru,Mortes violentas (CVLI),5,SEJUSP-MS
+2021,5007950,Tacuru,Tentativa de feminicídio,1,MPMS
 2021,5007950,Tacuru,Tentativa de homicídio,3,Ministério da Justiça
 2021,5007950,Tacuru,Tráfico de drogas,28,SEJUSP-MS
 2021,5007976,Taquarussu,Furto de veículo,1,SEJUSP-MS
@@ -4776,6 +4855,7 @@ ano,codigo,area,crime,total,fonte
 2021,5007976,Taquarussu,Tráfico de drogas,2,SEJUSP-MS
 2021,5008008,Terenos,Furto de veículo,4,SEJUSP-MS
 2021,5008008,Terenos,Mortes por agressão (saúde),1,DATASUS/SIM
+2021,5008008,Terenos,Tentativa de feminicídio,1,MPMS
 2021,5008008,Terenos,Tentativa de homicídio,3,Ministério da Justiça
 2021,5008008,Terenos,Tráfico de drogas,23,SEJUSP-MS
 2021,5008305,Três Lagoas,Feminicídio,4,Ministério da Justiça
@@ -4784,6 +4864,7 @@ ano,codigo,area,crime,total,fonte
 2021,5008305,Três Lagoas,Mortes por agressão (saúde),28,DATASUS/SIM
 2021,5008305,Três Lagoas,Mortes violentas (CVLI),21,SEJUSP-MS
 2021,5008305,Três Lagoas,Roubo de veículo,4,SEJUSP-MS
+2021,5008305,Três Lagoas,Tentativa de feminicídio,1,MPMS
 2021,5008305,Três Lagoas,Tentativa de homicídio,17,Ministério da Justiça
 2021,5008305,Três Lagoas,Tráfico de drogas,216,SEJUSP-MS
 2021,5008404,Vicentina,Furto de veículo,2,SEJUSP-MS
@@ -4794,6 +4875,7 @@ ano,codigo,area,crime,total,fonte
 2021,5000203,Água Clara,Homicídio doloso,2,Ministério da Justiça
 2021,5000203,Água Clara,Mortes por agressão (saúde),3,DATASUS/SIM
 2021,5000203,Água Clara,Mortes violentas (CVLI),2,SEJUSP-MS
+2021,5000203,Água Clara,Tentativa de feminicídio,2,MPMS
 2021,5000203,Água Clara,Tentativa de homicídio,7,Ministério da Justiça
 2021,5000203,Água Clara,Tráfico de drogas,76,SEJUSP-MS
 2022,5000252,Alcinópolis,Furto de veículo,1,SEJUSP-MS
@@ -4808,6 +4890,7 @@ ano,codigo,area,crime,total,fonte
 2022,5000609,Amambai,Mortes violentas (CVLI),10,SEJUSP-MS
 2022,5000609,Amambai,Roubo de veículo,7,SEJUSP-MS
 2022,5000609,Amambai,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2022,5000609,Amambai,Tentativa de feminicídio,3,MPMS
 2022,5000609,Amambai,Tentativa de homicídio,7,Ministério da Justiça
 2022,5000609,Amambai,Tráfico de drogas,161,SEJUSP-MS
 2022,5000708,Anastácio,Feminicídio,1,Ministério da Justiça
@@ -4815,8 +4898,10 @@ ano,codigo,area,crime,total,fonte
 2022,5000708,Anastácio,Homicídio doloso,4,Ministério da Justiça
 2022,5000708,Anastácio,Mortes por agressão (saúde),6,DATASUS/SIM
 2022,5000708,Anastácio,Mortes violentas (CVLI),5,SEJUSP-MS
+2022,5000708,Anastácio,Tentativa de feminicídio,2,MPMS
 2022,5000708,Anastácio,Tentativa de homicídio,4,Ministério da Justiça
 2022,5000708,Anastácio,Tráfico de drogas,50,SEJUSP-MS
+2022,5000807,Anaurilândia,Tentativa de feminicídio,1,MPMS
 2022,5000807,Anaurilândia,Tentativa de homicídio,2,Ministério da Justiça
 2022,5000807,Anaurilândia,Tráfico de drogas,6,SEJUSP-MS
 2022,5000856,Angélica,Contrabando,1,SEJUSP-MS
@@ -4825,6 +4910,7 @@ ano,codigo,area,crime,total,fonte
 2022,5000856,Angélica,Homicídio doloso,1,Ministério da Justiça
 2022,5000856,Angélica,Mortes por agressão (saúde),1,DATASUS/SIM
 2022,5000856,Angélica,Mortes violentas (CVLI),1,SEJUSP-MS
+2022,5000856,Angélica,Tentativa de feminicídio,1,MPMS
 2022,5000856,Angélica,Tentativa de homicídio,2,Ministério da Justiça
 2022,5000856,Angélica,Tráfico de drogas,10,SEJUSP-MS
 2022,5000906,Antônio João,Furto de veículo,2,SEJUSP-MS
@@ -4839,6 +4925,7 @@ ano,codigo,area,crime,total,fonte
 2022,5001003,Aparecida do Taboado,Mortes por agressão (saúde),1,DATASUS/SIM
 2022,5001003,Aparecida do Taboado,Mortes violentas (CVLI),2,SEJUSP-MS
 2022,5001003,Aparecida do Taboado,Roubo de veículo,1,SEJUSP-MS
+2022,5001003,Aparecida do Taboado,Tentativa de feminicídio,1,MPMS
 2022,5001003,Aparecida do Taboado,Tentativa de homicídio,9,Ministério da Justiça
 2022,5001003,Aparecida do Taboado,Tráfico de drogas,49,SEJUSP-MS
 2022,5001102,Aquidauana,Furto de veículo,19,SEJUSP-MS
@@ -4846,6 +4933,7 @@ ano,codigo,area,crime,total,fonte
 2022,5001102,Aquidauana,Mortes por agressão (saúde),8,DATASUS/SIM
 2022,5001102,Aquidauana,Mortes violentas (CVLI),7,SEJUSP-MS
 2022,5001102,Aquidauana,Roubo de veículo,1,SEJUSP-MS
+2022,5001102,Aquidauana,Tentativa de feminicídio,3,MPMS
 2022,5001102,Aquidauana,Tentativa de homicídio,18,Ministério da Justiça
 2022,5001102,Aquidauana,Tráfico de drogas,64,SEJUSP-MS
 2022,5001243,Aral Moreira,Descaminho,1,SEJUSP-MS
@@ -4854,6 +4942,7 @@ ano,codigo,area,crime,total,fonte
 2022,5001243,Aral Moreira,Mortes por agressão (saúde),4,DATASUS/SIM
 2022,5001243,Aral Moreira,Mortes violentas (CVLI),6,SEJUSP-MS
 2022,5001243,Aral Moreira,Roubo de veículo,2,SEJUSP-MS
+2022,5001243,Aral Moreira,Tentativa de feminicídio,1,MPMS
 2022,5001243,Aral Moreira,Tentativa de homicídio,4,Ministério da Justiça
 2022,5001243,Aral Moreira,Tráfico de drogas,13,SEJUSP-MS
 2022,5001508,Bandeirantes,Feminicídio,1,Ministério da Justiça
@@ -4861,11 +4950,13 @@ ano,codigo,area,crime,total,fonte
 2022,5001508,Bandeirantes,Homicídio doloso,1,Ministério da Justiça
 2022,5001508,Bandeirantes,Mortes por agressão (saúde),1,DATASUS/SIM
 2022,5001508,Bandeirantes,Mortes violentas (CVLI),2,SEJUSP-MS
+2022,5001508,Bandeirantes,Tentativa de feminicídio,1,MPMS
 2022,5001508,Bandeirantes,Tentativa de homicídio,4,Ministério da Justiça
 2022,5001508,Bandeirantes,Tráfico de drogas,14,SEJUSP-MS
 2022,5001904,Bataguassu,Furto de veículo,6,SEJUSP-MS
 2022,5001904,Bataguassu,Homicídio doloso,2,Ministério da Justiça
 2022,5001904,Bataguassu,Mortes violentas (CVLI),1,SEJUSP-MS
+2022,5001904,Bataguassu,Tentativa de feminicídio,1,MPMS
 2022,5001904,Bataguassu,Tentativa de homicídio,6,Ministério da Justiça
 2022,5001904,Bataguassu,Tráfico de drogas,49,SEJUSP-MS
 2022,5002001,Batayporã,Feminicídio,2,Ministério da Justiça
@@ -4884,12 +4975,14 @@ ano,codigo,area,crime,total,fonte
 2022,5002100,Bela Vista,Tráfico de drogas,27,SEJUSP-MS
 2022,5002159,Bodoquena,Furto de veículo,4,SEJUSP-MS
 2022,5002159,Bodoquena,Mortes por agressão (saúde),1,DATASUS/SIM
+2022,5002159,Bodoquena,Tentativa de feminicídio,1,MPMS
 2022,5002159,Bodoquena,Tentativa de homicídio,5,Ministério da Justiça
 2022,5002159,Bodoquena,Tráfico de drogas,3,SEJUSP-MS
 2022,5002209,Bonito,Furto de veículo,11,SEJUSP-MS
 2022,5002209,Bonito,Homicídio doloso,2,Ministério da Justiça
 2022,5002209,Bonito,Mortes por agressão (saúde),2,DATASUS/SIM
 2022,5002209,Bonito,Mortes violentas (CVLI),2,SEJUSP-MS
+2022,5002209,Bonito,Tentativa de feminicídio,1,MPMS
 2022,5002209,Bonito,Tentativa de homicídio,7,Ministério da Justiça
 2022,5002209,Bonito,Tráfico de drogas,12,SEJUSP-MS
 2022,5002308,Brasilândia,Descaminho,2,SEJUSP-MS
@@ -4902,6 +4995,7 @@ ano,codigo,area,crime,total,fonte
 2022,5002407,Caarapó,Homicídio doloso,7,Ministério da Justiça
 2022,5002407,Caarapó,Mortes por agressão (saúde),7,DATASUS/SIM
 2022,5002407,Caarapó,Mortes violentas (CVLI),6,SEJUSP-MS
+2022,5002407,Caarapó,Tentativa de feminicídio,2,MPMS
 2022,5002407,Caarapó,Tentativa de homicídio,10,Ministério da Justiça
 2022,5002407,Caarapó,Tráfico de drogas,57,SEJUSP-MS
 2022,5002605,Camapuã,Furto de veículo,7,SEJUSP-MS
@@ -4916,6 +5010,7 @@ ano,codigo,area,crime,total,fonte
 2022,5002704,Campo Grande,Mortes violentas (CVLI),146,SEJUSP-MS
 2022,5002704,Campo Grande,Roubo de veículo,250,SEJUSP-MS
 2022,5002704,Campo Grande,Roubo seguido de morte (latrocínio),5,Ministério da Justiça
+2022,5002704,Campo Grande,Tentativa de feminicídio,35,MPMS
 2022,5002704,Campo Grande,Tentativa de homicídio,230,Ministério da Justiça
 2022,5002704,Campo Grande,Tráfico de drogas,1052,SEJUSP-MS
 2022,5002803,Caracol,Tentativa de homicídio,1,Ministério da Justiça
@@ -4926,6 +5021,7 @@ ano,codigo,area,crime,total,fonte
 2022,5002902,Cassilândia,Mortes por agressão (saúde),1,DATASUS/SIM
 2022,5002902,Cassilândia,Mortes violentas (CVLI),1,SEJUSP-MS
 2022,5002902,Cassilândia,Roubo de veículo,2,SEJUSP-MS
+2022,5002902,Cassilândia,Tentativa de feminicídio,1,MPMS
 2022,5002902,Cassilândia,Tentativa de homicídio,5,Ministério da Justiça
 2022,5002902,Cassilândia,Tráfico de drogas,89,SEJUSP-MS
 2022,5002951,Chapadão do Sul,Feminicídio,1,Ministério da Justiça
@@ -4935,6 +5031,7 @@ ano,codigo,area,crime,total,fonte
 2022,5002951,Chapadão do Sul,Mortes por agressão (saúde),5,DATASUS/SIM
 2022,5002951,Chapadão do Sul,Mortes violentas (CVLI),8,SEJUSP-MS
 2022,5002951,Chapadão do Sul,Roubo de veículo,1,SEJUSP-MS
+2022,5002951,Chapadão do Sul,Tentativa de feminicídio,1,MPMS
 2022,5002951,Chapadão do Sul,Tentativa de homicídio,11,Ministério da Justiça
 2022,5002951,Chapadão do Sul,Tráfico de drogas,40,SEJUSP-MS
 2022,5003108,Corguinho,Descaminho,1,SEJUSP-MS
@@ -4948,6 +5045,7 @@ ano,codigo,area,crime,total,fonte
 2022,5003157,Coronel Sapucaia,Mortes por agressão (saúde),9,DATASUS/SIM
 2022,5003157,Coronel Sapucaia,Mortes violentas (CVLI),14,SEJUSP-MS
 2022,5003157,Coronel Sapucaia,Roubo de veículo,7,SEJUSP-MS
+2022,5003157,Coronel Sapucaia,Tentativa de feminicídio,1,MPMS
 2022,5003157,Coronel Sapucaia,Tentativa de homicídio,5,Ministério da Justiça
 2022,5003157,Coronel Sapucaia,Tráfico de drogas,19,SEJUSP-MS
 2022,5003207,Corumbá,Contrabando,1,SEJUSP-MS
@@ -4958,6 +5056,7 @@ ano,codigo,area,crime,total,fonte
 2022,5003207,Corumbá,Mortes violentas (CVLI),22,SEJUSP-MS
 2022,5003207,Corumbá,Roubo de veículo,21,SEJUSP-MS
 2022,5003207,Corumbá,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2022,5003207,Corumbá,Tentativa de feminicídio,14,MPMS
 2022,5003207,Corumbá,Tentativa de homicídio,56,Ministério da Justiça
 2022,5003207,Corumbá,Tráfico de drogas,83,SEJUSP-MS
 2022,5003256,Costa Rica,Feminicídio,3,Ministério da Justiça
@@ -4973,6 +5072,7 @@ ano,codigo,area,crime,total,fonte
 2022,5003306,Coxim,Mortes por agressão (saúde),11,DATASUS/SIM
 2022,5003306,Coxim,Mortes violentas (CVLI),10,SEJUSP-MS
 2022,5003306,Coxim,Roubo de veículo,2,SEJUSP-MS
+2022,5003306,Coxim,Tentativa de feminicídio,3,MPMS
 2022,5003306,Coxim,Tentativa de homicídio,14,Ministério da Justiça
 2022,5003306,Coxim,Tráfico de drogas,38,SEJUSP-MS
 2022,5003454,Deodápolis,Furto de veículo,5,SEJUSP-MS
@@ -5004,6 +5104,7 @@ ano,codigo,area,crime,total,fonte
 2022,5003702,Dourados,Mortes violentas (CVLI),37,SEJUSP-MS
 2022,5003702,Dourados,Roubo de veículo,29,SEJUSP-MS
 2022,5003702,Dourados,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2022,5003702,Dourados,Tentativa de feminicídio,4,MPMS
 2022,5003702,Dourados,Tentativa de homicídio,46,Ministério da Justiça
 2022,5003702,Dourados,Tráfico de drogas,283,SEJUSP-MS
 2022,5003751,Eldorado,Contrabando,1,SEJUSP-MS
@@ -5021,6 +5122,7 @@ ano,codigo,area,crime,total,fonte
 2022,5003801,Fátima do Sul,Furto de veículo,4,SEJUSP-MS
 2022,5003801,Fátima do Sul,Homicídio doloso,1,Ministério da Justiça
 2022,5003801,Fátima do Sul,Mortes violentas (CVLI),1,SEJUSP-MS
+2022,5003801,Fátima do Sul,Tentativa de feminicídio,2,MPMS
 2022,5003801,Fátima do Sul,Tentativa de homicídio,9,Ministério da Justiça
 2022,5003801,Fátima do Sul,Tráfico de drogas,56,SEJUSP-MS
 2022,5004007,Glória de Dourados,Contrabando,1,SEJUSP-MS
@@ -5032,6 +5134,7 @@ ano,codigo,area,crime,total,fonte
 2022,5004106,Guia Lopes da Laguna,Homicídio doloso,1,Ministério da Justiça
 2022,5004106,Guia Lopes da Laguna,Mortes por agressão (saúde),1,DATASUS/SIM
 2022,5004106,Guia Lopes da Laguna,Mortes violentas (CVLI),1,SEJUSP-MS
+2022,5004106,Guia Lopes da Laguna,Tentativa de feminicídio,4,MPMS
 2022,5004106,Guia Lopes da Laguna,Tentativa de homicídio,5,Ministério da Justiça
 2022,5004106,Guia Lopes da Laguna,Tráfico de drogas,23,SEJUSP-MS
 2022,5004304,Iguatemi,Contrabando,1,SEJUSP-MS
@@ -5067,6 +5170,7 @@ ano,codigo,area,crime,total,fonte
 2022,5004700,Ivinhema,Mortes por agressão (saúde),5,DATASUS/SIM
 2022,5004700,Ivinhema,Mortes violentas (CVLI),5,SEJUSP-MS
 2022,5004700,Ivinhema,Roubo de veículo,2,SEJUSP-MS
+2022,5004700,Ivinhema,Tentativa de feminicídio,1,MPMS
 2022,5004700,Ivinhema,Tentativa de homicídio,5,Ministério da Justiça
 2022,5004700,Ivinhema,Tráfico de drogas,30,SEJUSP-MS
 2022,5004809,Japorã,Feminicídio,1,Ministério da Justiça
@@ -5087,6 +5191,7 @@ ano,codigo,area,crime,total,fonte
 2022,5005004,Jardim,Mortes por agressão (saúde),3,DATASUS/SIM
 2022,5005004,Jardim,Mortes violentas (CVLI),3,SEJUSP-MS
 2022,5005004,Jardim,Roubo de veículo,2,SEJUSP-MS
+2022,5005004,Jardim,Tentativa de feminicídio,3,MPMS
 2022,5005004,Jardim,Tentativa de homicídio,11,Ministério da Justiça
 2022,5005004,Jardim,Tráfico de drogas,50,SEJUSP-MS
 2022,5005103,Jateí,Furto de veículo,2,SEJUSP-MS
@@ -5119,6 +5224,7 @@ ano,codigo,area,crime,total,fonte
 2022,5005400,Maracaju,Mortes por agressão (saúde),10,DATASUS/SIM
 2022,5005400,Maracaju,Mortes violentas (CVLI),7,SEJUSP-MS
 2022,5005400,Maracaju,Roubo de veículo,2,SEJUSP-MS
+2022,5005400,Maracaju,Tentativa de feminicídio,1,MPMS
 2022,5005400,Maracaju,Tentativa de homicídio,11,Ministério da Justiça
 2022,5005400,Maracaju,Tráfico de drogas,91,SEJUSP-MS
 2022,5005608,Miranda,Furto de veículo,7,SEJUSP-MS
@@ -5135,6 +5241,7 @@ ano,codigo,area,crime,total,fonte
 2022,5005681,Mundo Novo,Mortes por agressão (saúde),4,DATASUS/SIM
 2022,5005681,Mundo Novo,Mortes violentas (CVLI),3,SEJUSP-MS
 2022,5005681,Mundo Novo,Roubo de veículo,11,SEJUSP-MS
+2022,5005681,Mundo Novo,Tentativa de feminicídio,1,MPMS
 2022,5005681,Mundo Novo,Tentativa de homicídio,15,Ministério da Justiça
 2022,5005681,Mundo Novo,Tráfico de drogas,20,SEJUSP-MS
 2022,5005707,Naviraí,Furto de veículo,109,SEJUSP-MS
@@ -5142,12 +5249,14 @@ ano,codigo,area,crime,total,fonte
 2022,5005707,Naviraí,Mortes por agressão (saúde),6,DATASUS/SIM
 2022,5005707,Naviraí,Mortes violentas (CVLI),9,SEJUSP-MS
 2022,5005707,Naviraí,Roubo de veículo,17,SEJUSP-MS
+2022,5005707,Naviraí,Tentativa de feminicídio,5,MPMS
 2022,5005707,Naviraí,Tentativa de homicídio,13,Ministério da Justiça
 2022,5005707,Naviraí,Tráfico de drogas,83,SEJUSP-MS
 2022,5005806,Nioaque,Furto de veículo,7,SEJUSP-MS
 2022,5005806,Nioaque,Homicídio doloso,1,Ministério da Justiça
 2022,5005806,Nioaque,Mortes por agressão (saúde),1,DATASUS/SIM
 2022,5005806,Nioaque,Mortes violentas (CVLI),1,SEJUSP-MS
+2022,5005806,Nioaque,Tentativa de feminicídio,1,MPMS
 2022,5005806,Nioaque,Tentativa de homicídio,3,Ministério da Justiça
 2022,5005806,Nioaque,Tráfico de drogas,10,SEJUSP-MS
 2022,5006002,Nova Alvorada do Sul,Contrabando,10,SEJUSP-MS
@@ -5176,12 +5285,14 @@ ano,codigo,area,crime,total,fonte
 2022,5006309,Paranaíba,Mortes por agressão (saúde),4,DATASUS/SIM
 2022,5006309,Paranaíba,Mortes violentas (CVLI),5,SEJUSP-MS
 2022,5006309,Paranaíba,Roubo de veículo,1,SEJUSP-MS
+2022,5006309,Paranaíba,Tentativa de feminicídio,2,MPMS
 2022,5006309,Paranaíba,Tentativa de homicídio,9,Ministério da Justiça
 2022,5006309,Paranaíba,Tráfico de drogas,134,SEJUSP-MS
 2022,5006358,Paranhos,Furto de veículo,2,SEJUSP-MS
 2022,5006358,Paranhos,Homicídio doloso,2,Ministério da Justiça
 2022,5006358,Paranhos,Mortes por agressão (saúde),3,DATASUS/SIM
 2022,5006358,Paranhos,Mortes violentas (CVLI),2,SEJUSP-MS
+2022,5006358,Paranhos,Tentativa de feminicídio,1,MPMS
 2022,5006358,Paranhos,Tentativa de homicídio,7,Ministério da Justiça
 2022,5006358,Paranhos,Tráfico de drogas,16,SEJUSP-MS
 2022,5006275,Paraíso das Águas,Furto de veículo,2,SEJUSP-MS
@@ -5202,6 +5313,7 @@ ano,codigo,area,crime,total,fonte
 2022,5006606,Ponta Porã,Mortes por agressão (saúde),27,DATASUS/SIM
 2022,5006606,Ponta Porã,Mortes violentas (CVLI),23,SEJUSP-MS
 2022,5006606,Ponta Porã,Roubo de veículo,55,SEJUSP-MS
+2022,5006606,Ponta Porã,Tentativa de feminicídio,1,MPMS
 2022,5006606,Ponta Porã,Tentativa de homicídio,30,Ministério da Justiça
 2022,5006606,Ponta Porã,Tráfico de drogas,230,SEJUSP-MS
 2022,5006903,Porto Murtinho,Furto de veículo,3,SEJUSP-MS
@@ -5216,6 +5328,7 @@ ano,codigo,area,crime,total,fonte
 2022,5007109,Ribas do Rio Pardo,Mortes por agressão (saúde),2,DATASUS/SIM
 2022,5007109,Ribas do Rio Pardo,Mortes violentas (CVLI),3,SEJUSP-MS
 2022,5007109,Ribas do Rio Pardo,Roubo de veículo,3,SEJUSP-MS
+2022,5007109,Ribas do Rio Pardo,Tentativa de feminicídio,2,MPMS
 2022,5007109,Ribas do Rio Pardo,Tentativa de homicídio,19,Ministério da Justiça
 2022,5007109,Ribas do Rio Pardo,Tráfico de drogas,47,SEJUSP-MS
 2022,5007208,Rio Brilhante,Furto de veículo,9,SEJUSP-MS
@@ -5223,6 +5336,7 @@ ano,codigo,area,crime,total,fonte
 2022,5007208,Rio Brilhante,Mortes por agressão (saúde),1,DATASUS/SIM
 2022,5007208,Rio Brilhante,Mortes violentas (CVLI),3,SEJUSP-MS
 2022,5007208,Rio Brilhante,Roubo de veículo,1,SEJUSP-MS
+2022,5007208,Rio Brilhante,Tentativa de feminicídio,2,MPMS
 2022,5007208,Rio Brilhante,Tentativa de homicídio,12,Ministério da Justiça
 2022,5007208,Rio Brilhante,Tráfico de drogas,25,SEJUSP-MS
 2022,5007307,Rio Negro,Furto de veículo,1,SEJUSP-MS
@@ -5234,6 +5348,7 @@ ano,codigo,area,crime,total,fonte
 2022,5007406,Rio Verde de Mato Grosso,Homicídio doloso,6,Ministério da Justiça
 2022,5007406,Rio Verde de Mato Grosso,Mortes por agressão (saúde),6,DATASUS/SIM
 2022,5007406,Rio Verde de Mato Grosso,Mortes violentas (CVLI),5,SEJUSP-MS
+2022,5007406,Rio Verde de Mato Grosso,Tentativa de feminicídio,4,MPMS
 2022,5007406,Rio Verde de Mato Grosso,Tentativa de homicídio,18,Ministério da Justiça
 2022,5007406,Rio Verde de Mato Grosso,Tráfico de drogas,18,SEJUSP-MS
 2022,5007505,Rochedo,Feminicídio,1,Ministério da Justiça
@@ -5251,6 +5366,7 @@ ano,codigo,area,crime,total,fonte
 2022,5007802,Selvíria,Furto de veículo,9,SEJUSP-MS
 2022,5007802,Selvíria,Homicídio doloso,1,Ministério da Justiça
 2022,5007802,Selvíria,Mortes violentas (CVLI),1,SEJUSP-MS
+2022,5007802,Selvíria,Tentativa de feminicídio,2,MPMS
 2022,5007802,Selvíria,Tentativa de homicídio,4,Ministério da Justiça
 2022,5007802,Selvíria,Tráfico de drogas,7,SEJUSP-MS
 2022,5007703,Sete Quedas,Furto de veículo,6,SEJUSP-MS
@@ -5258,6 +5374,7 @@ ano,codigo,area,crime,total,fonte
 2022,5007703,Sete Quedas,Mortes por agressão (saúde),3,DATASUS/SIM
 2022,5007703,Sete Quedas,Mortes violentas (CVLI),3,SEJUSP-MS
 2022,5007703,Sete Quedas,Roubo de veículo,2,SEJUSP-MS
+2022,5007703,Sete Quedas,Tentativa de feminicídio,1,MPMS
 2022,5007703,Sete Quedas,Tentativa de homicídio,7,Ministério da Justiça
 2022,5007703,Sete Quedas,Tráfico de drogas,6,SEJUSP-MS
 2022,5007901,Sidrolândia,Furto de veículo,25,SEJUSP-MS
@@ -5265,6 +5382,7 @@ ano,codigo,area,crime,total,fonte
 2022,5007901,Sidrolândia,Mortes por agressão (saúde),16,DATASUS/SIM
 2022,5007901,Sidrolândia,Mortes violentas (CVLI),18,SEJUSP-MS
 2022,5007901,Sidrolândia,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2022,5007901,Sidrolândia,Tentativa de feminicídio,2,MPMS
 2022,5007901,Sidrolândia,Tentativa de homicídio,17,Ministério da Justiça
 2022,5007901,Sidrolândia,Tráfico de drogas,49,SEJUSP-MS
 2022,5007935,Sonora,Contrabando,2,SEJUSP-MS
@@ -5292,6 +5410,7 @@ ano,codigo,area,crime,total,fonte
 2022,5007976,Taquarussu,Homicídio doloso,1,Ministério da Justiça
 2022,5007976,Taquarussu,Mortes por agressão (saúde),1,DATASUS/SIM
 2022,5007976,Taquarussu,Mortes violentas (CVLI),1,SEJUSP-MS
+2022,5007976,Taquarussu,Tentativa de feminicídio,2,MPMS
 2022,5007976,Taquarussu,Tentativa de homicídio,2,Ministério da Justiça
 2022,5007976,Taquarussu,Tráfico de drogas,3,SEJUSP-MS
 2022,5008008,Terenos,Feminicídio,2,Ministério da Justiça
@@ -5300,6 +5419,7 @@ ano,codigo,area,crime,total,fonte
 2022,5008008,Terenos,Mortes por agressão (saúde),2,DATASUS/SIM
 2022,5008008,Terenos,Mortes violentas (CVLI),3,SEJUSP-MS
 2022,5008008,Terenos,Roubo de veículo,1,SEJUSP-MS
+2022,5008008,Terenos,Tentativa de feminicídio,1,MPMS
 2022,5008008,Terenos,Tentativa de homicídio,4,Ministério da Justiça
 2022,5008008,Terenos,Tráfico de drogas,16,SEJUSP-MS
 2022,5008305,Três Lagoas,Descaminho,1,SEJUSP-MS
@@ -5310,9 +5430,11 @@ ano,codigo,area,crime,total,fonte
 2022,5008305,Três Lagoas,Mortes por agressão (saúde),23,DATASUS/SIM
 2022,5008305,Três Lagoas,Mortes violentas (CVLI),19,SEJUSP-MS
 2022,5008305,Três Lagoas,Roubo de veículo,8,SEJUSP-MS
+2022,5008305,Três Lagoas,Tentativa de feminicídio,6,MPMS
 2022,5008305,Três Lagoas,Tentativa de homicídio,31,Ministério da Justiça
 2022,5008305,Três Lagoas,Tráfico de drogas,179,SEJUSP-MS
 2022,5008404,Vicentina,Furto de veículo,2,SEJUSP-MS
+2022,5008404,Vicentina,Tentativa de feminicídio,1,MPMS
 2022,5008404,Vicentina,Tentativa de homicídio,4,Ministério da Justiça
 2022,5008404,Vicentina,Tráfico de drogas,4,SEJUSP-MS
 2022,5000203,Água Clara,Contrabando,1,SEJUSP-MS
@@ -5320,6 +5442,7 @@ ano,codigo,area,crime,total,fonte
 2022,5000203,Água Clara,Furto de veículo,7,SEJUSP-MS
 2022,5000203,Água Clara,Homicídio doloso,4,Ministério da Justiça
 2022,5000203,Água Clara,Mortes violentas (CVLI),5,SEJUSP-MS
+2022,5000203,Água Clara,Tentativa de feminicídio,1,MPMS
 2022,5000203,Água Clara,Tentativa de homicídio,10,Ministério da Justiça
 2022,5000203,Água Clara,Tráfico de drogas,89,SEJUSP-MS
 2023,5000252,Alcinópolis,Feminicídio,1,Ministério da Justiça
@@ -5337,6 +5460,7 @@ ano,codigo,area,crime,total,fonte
 2023,5000609,Amambai,Mortes violentas (CVLI),18,SEJUSP-MS
 2023,5000609,Amambai,Roubo de veículo,3,SEJUSP-MS
 2023,5000609,Amambai,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2023,5000609,Amambai,Tentativa de feminicídio,1,MPMS
 2023,5000609,Amambai,Tentativa de homicídio,9,Ministério da Justiça
 2023,5000609,Amambai,Tráfico de drogas,109,SEJUSP-MS
 2023,5000708,Anastácio,Feminicídio,2,Ministério da Justiça
@@ -5345,6 +5469,7 @@ ano,codigo,area,crime,total,fonte
 2023,5000708,Anastácio,Mortes por agressão (saúde),13,DATASUS/SIM
 2023,5000708,Anastácio,Mortes violentas (CVLI),10,SEJUSP-MS
 2023,5000708,Anastácio,Roubo de veículo,4,SEJUSP-MS
+2023,5000708,Anastácio,Tentativa de feminicídio,2,MPMS
 2023,5000708,Anastácio,Tentativa de homicídio,4,Ministério da Justiça
 2023,5000708,Anastácio,Tráfico de drogas,54,SEJUSP-MS
 2023,5000807,Anaurilândia,Furto de veículo,1,SEJUSP-MS
@@ -5363,6 +5488,7 @@ ano,codigo,area,crime,total,fonte
 2023,5000906,Antônio João,Mortes por agressão (saúde),4,DATASUS/SIM
 2023,5000906,Antônio João,Mortes violentas (CVLI),3,SEJUSP-MS
 2023,5000906,Antônio João,Roubo de veículo,1,SEJUSP-MS
+2023,5000906,Antônio João,Tentativa de feminicídio,1,MPMS
 2023,5000906,Antônio João,Tentativa de homicídio,7,Ministério da Justiça
 2023,5000906,Antônio João,Tráfico de drogas,5,SEJUSP-MS
 2023,5001003,Aparecida do Taboado,Contrabando,1,SEJUSP-MS
@@ -5372,6 +5498,7 @@ ano,codigo,area,crime,total,fonte
 2023,5001003,Aparecida do Taboado,Mortes por agressão (saúde),4,DATASUS/SIM
 2023,5001003,Aparecida do Taboado,Mortes violentas (CVLI),6,SEJUSP-MS
 2023,5001003,Aparecida do Taboado,Roubo de veículo,1,SEJUSP-MS
+2023,5001003,Aparecida do Taboado,Tentativa de feminicídio,1,MPMS
 2023,5001003,Aparecida do Taboado,Tentativa de homicídio,4,Ministério da Justiça
 2023,5001003,Aparecida do Taboado,Tráfico de drogas,29,SEJUSP-MS
 2023,5001102,Aquidauana,Furto de veículo,30,SEJUSP-MS
@@ -5380,6 +5507,7 @@ ano,codigo,area,crime,total,fonte
 2023,5001102,Aquidauana,Mortes violentas (CVLI),2,SEJUSP-MS
 2023,5001102,Aquidauana,Roubo de veículo,5,SEJUSP-MS
 2023,5001102,Aquidauana,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2023,5001102,Aquidauana,Tentativa de feminicídio,5,MPMS
 2023,5001102,Aquidauana,Tentativa de homicídio,12,Ministério da Justiça
 2023,5001102,Aquidauana,Tráfico de drogas,76,SEJUSP-MS
 2023,5001243,Aral Moreira,Contrabando,1,SEJUSP-MS
@@ -5391,12 +5519,14 @@ ano,codigo,area,crime,total,fonte
 2023,5001243,Aral Moreira,Tentativa de homicídio,3,Ministério da Justiça
 2023,5001243,Aral Moreira,Tráfico de drogas,12,SEJUSP-MS
 2023,5001508,Bandeirantes,Furto de veículo,3,SEJUSP-MS
+2023,5001508,Bandeirantes,Tentativa de feminicídio,2,MPMS
 2023,5001508,Bandeirantes,Tentativa de homicídio,3,Ministério da Justiça
 2023,5001508,Bandeirantes,Tráfico de drogas,8,SEJUSP-MS
 2023,5001904,Bataguassu,Furto de veículo,8,SEJUSP-MS
 2023,5001904,Bataguassu,Homicídio doloso,1,Ministério da Justiça
 2023,5001904,Bataguassu,Mortes por agressão (saúde),8,DATASUS/SIM
 2023,5001904,Bataguassu,Mortes violentas (CVLI),1,SEJUSP-MS
+2023,5001904,Bataguassu,Tentativa de feminicídio,1,MPMS
 2023,5001904,Bataguassu,Tentativa de homicídio,8,Ministério da Justiça
 2023,5001904,Bataguassu,Tráfico de drogas,71,SEJUSP-MS
 2023,5002001,Batayporã,Furto de veículo,3,SEJUSP-MS
@@ -5413,6 +5543,7 @@ ano,codigo,area,crime,total,fonte
 2023,5002159,Bodoquena,Homicídio doloso,1,Ministério da Justiça
 2023,5002159,Bodoquena,Mortes violentas (CVLI),1,SEJUSP-MS
 2023,5002159,Bodoquena,Roubo de veículo,1,SEJUSP-MS
+2023,5002159,Bodoquena,Tentativa de feminicídio,3,MPMS
 2023,5002159,Bodoquena,Tentativa de homicídio,2,Ministério da Justiça
 2023,5002159,Bodoquena,Tráfico de drogas,1,SEJUSP-MS
 2023,5002209,Bonito,Contrabando,3,SEJUSP-MS
@@ -5421,6 +5552,7 @@ ano,codigo,area,crime,total,fonte
 2023,5002209,Bonito,Homicídio doloso,2,Ministério da Justiça
 2023,5002209,Bonito,Mortes por agressão (saúde),2,DATASUS/SIM
 2023,5002209,Bonito,Mortes violentas (CVLI),2,SEJUSP-MS
+2023,5002209,Bonito,Tentativa de feminicídio,1,MPMS
 2023,5002209,Bonito,Tentativa de homicídio,3,Ministério da Justiça
 2023,5002209,Bonito,Tráfico de drogas,20,SEJUSP-MS
 2023,5002308,Brasilândia,Furto de veículo,3,SEJUSP-MS
@@ -5434,6 +5566,7 @@ ano,codigo,area,crime,total,fonte
 2023,5002407,Caarapó,Mortes por agressão (saúde),4,DATASUS/SIM
 2023,5002407,Caarapó,Mortes violentas (CVLI),6,SEJUSP-MS
 2023,5002407,Caarapó,Roubo de veículo,2,SEJUSP-MS
+2023,5002407,Caarapó,Tentativa de feminicídio,2,MPMS
 2023,5002407,Caarapó,Tentativa de homicídio,5,Ministério da Justiça
 2023,5002407,Caarapó,Tráfico de drogas,35,SEJUSP-MS
 2023,5002605,Camapuã,Contrabando,1,SEJUSP-MS
@@ -5454,6 +5587,7 @@ ano,codigo,area,crime,total,fonte
 2023,5002704,Campo Grande,Mortes violentas (CVLI),128,SEJUSP-MS
 2023,5002704,Campo Grande,Roubo de veículo,236,SEJUSP-MS
 2023,5002704,Campo Grande,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2023,5002704,Campo Grande,Tentativa de feminicídio,18,MPMS
 2023,5002704,Campo Grande,Tentativa de homicídio,222,Ministério da Justiça
 2023,5002704,Campo Grande,Tráfico de drogas,1089,SEJUSP-MS
 2023,5002902,Cassilândia,Descaminho,1,SEJUSP-MS
@@ -5462,15 +5596,18 @@ ano,codigo,area,crime,total,fonte
 2023,5002902,Cassilândia,Mortes por agressão (saúde),2,DATASUS/SIM
 2023,5002902,Cassilândia,Mortes violentas (CVLI),3,SEJUSP-MS
 2023,5002902,Cassilândia,Roubo de veículo,1,SEJUSP-MS
+2023,5002902,Cassilândia,Tentativa de feminicídio,1,MPMS
 2023,5002902,Cassilândia,Tentativa de homicídio,8,Ministério da Justiça
 2023,5002902,Cassilândia,Tráfico de drogas,33,SEJUSP-MS
 2023,5002951,Chapadão do Sul,Furto de veículo,7,SEJUSP-MS
 2023,5002951,Chapadão do Sul,Homicídio doloso,14,Ministério da Justiça
 2023,5002951,Chapadão do Sul,Mortes por agressão (saúde),19,DATASUS/SIM
 2023,5002951,Chapadão do Sul,Mortes violentas (CVLI),15,SEJUSP-MS
+2023,5002951,Chapadão do Sul,Tentativa de feminicídio,3,MPMS
 2023,5002951,Chapadão do Sul,Tentativa de homicídio,22,Ministério da Justiça
 2023,5002951,Chapadão do Sul,Tráfico de drogas,59,SEJUSP-MS
 2023,5003108,Corguinho,Mortes violentas (CVLI),1,SEJUSP-MS
+2023,5003108,Corguinho,Tentativa de feminicídio,1,MPMS
 2023,5003108,Corguinho,Tentativa de homicídio,3,Ministério da Justiça
 2023,5003108,Corguinho,Tráfico de drogas,5,SEJUSP-MS
 2023,5003157,Coronel Sapucaia,Furto de veículo,4,SEJUSP-MS
@@ -5486,6 +5623,7 @@ ano,codigo,area,crime,total,fonte
 2023,5003207,Corumbá,Mortes por agressão (saúde),27,DATASUS/SIM
 2023,5003207,Corumbá,Mortes violentas (CVLI),24,SEJUSP-MS
 2023,5003207,Corumbá,Roubo de veículo,12,SEJUSP-MS
+2023,5003207,Corumbá,Tentativa de feminicídio,3,MPMS
 2023,5003207,Corumbá,Tentativa de homicídio,27,Ministério da Justiça
 2023,5003207,Corumbá,Tráfico de drogas,129,SEJUSP-MS
 2023,5003256,Costa Rica,Furto de veículo,11,SEJUSP-MS
@@ -5498,6 +5636,7 @@ ano,codigo,area,crime,total,fonte
 2023,5003306,Coxim,Homicídio doloso,4,Ministério da Justiça
 2023,5003306,Coxim,Mortes por agressão (saúde),3,DATASUS/SIM
 2023,5003306,Coxim,Mortes violentas (CVLI),4,SEJUSP-MS
+2023,5003306,Coxim,Tentativa de feminicídio,1,MPMS
 2023,5003306,Coxim,Tentativa de homicídio,14,Ministério da Justiça
 2023,5003306,Coxim,Tráfico de drogas,40,SEJUSP-MS
 2023,5003454,Deodápolis,Furto de veículo,3,SEJUSP-MS
@@ -5506,6 +5645,7 @@ ano,codigo,area,crime,total,fonte
 2023,5003454,Deodápolis,Tráfico de drogas,16,SEJUSP-MS
 2023,5003488,Dois Irmãos do Buriti,Furto de veículo,3,SEJUSP-MS
 2023,5003488,Dois Irmãos do Buriti,Mortes por agressão (saúde),1,DATASUS/SIM
+2023,5003488,Dois Irmãos do Buriti,Tentativa de feminicídio,1,MPMS
 2023,5003488,Dois Irmãos do Buriti,Tentativa de homicídio,1,Ministério da Justiça
 2023,5003488,Dois Irmãos do Buriti,Tráfico de drogas,9,SEJUSP-MS
 2023,5003504,Douradina,Contrabando,1,SEJUSP-MS
@@ -5524,6 +5664,7 @@ ano,codigo,area,crime,total,fonte
 2023,5003702,Dourados,Mortes por agressão (saúde),49,DATASUS/SIM
 2023,5003702,Dourados,Mortes violentas (CVLI),31,SEJUSP-MS
 2023,5003702,Dourados,Roubo de veículo,17,SEJUSP-MS
+2023,5003702,Dourados,Tentativa de feminicídio,10,MPMS
 2023,5003702,Dourados,Tentativa de homicídio,55,Ministério da Justiça
 2023,5003702,Dourados,Tráfico de drogas,319,SEJUSP-MS
 2023,5003751,Eldorado,Feminicídio,1,Ministério da Justiça
@@ -5542,6 +5683,7 @@ ano,codigo,area,crime,total,fonte
 2023,5003801,Fátima do Sul,Mortes por agressão (saúde),3,DATASUS/SIM
 2023,5003801,Fátima do Sul,Mortes violentas (CVLI),4,SEJUSP-MS
 2023,5003801,Fátima do Sul,Roubo de veículo,1,SEJUSP-MS
+2023,5003801,Fátima do Sul,Tentativa de feminicídio,1,MPMS
 2023,5003801,Fátima do Sul,Tentativa de homicídio,6,Ministério da Justiça
 2023,5003801,Fátima do Sul,Tráfico de drogas,65,SEJUSP-MS
 2023,5004007,Glória de Dourados,Furto de veículo,2,SEJUSP-MS
@@ -5568,6 +5710,7 @@ ano,codigo,area,crime,total,fonte
 2023,5004502,Itaporã,Mortes por agressão (saúde),1,DATASUS/SIM
 2023,5004502,Itaporã,Mortes violentas (CVLI),1,SEJUSP-MS
 2023,5004502,Itaporã,Roubo de veículo,1,SEJUSP-MS
+2023,5004502,Itaporã,Tentativa de feminicídio,2,MPMS
 2023,5004502,Itaporã,Tentativa de homicídio,3,Ministério da Justiça
 2023,5004502,Itaporã,Tráfico de drogas,8,SEJUSP-MS
 2023,5004601,Itaquiraí,Contrabando,1,SEJUSP-MS
@@ -5576,6 +5719,7 @@ ano,codigo,area,crime,total,fonte
 2023,5004601,Itaquiraí,Mortes por agressão (saúde),5,DATASUS/SIM
 2023,5004601,Itaquiraí,Mortes violentas (CVLI),8,SEJUSP-MS
 2023,5004601,Itaquiraí,Roubo de veículo,3,SEJUSP-MS
+2023,5004601,Itaquiraí,Tentativa de feminicídio,1,MPMS
 2023,5004601,Itaquiraí,Tentativa de homicídio,3,Ministério da Justiça
 2023,5004601,Itaquiraí,Tráfico de drogas,11,SEJUSP-MS
 2023,5004700,Ivinhema,Feminicídio,1,Ministério da Justiça
@@ -5584,15 +5728,18 @@ ano,codigo,area,crime,total,fonte
 2023,5004700,Ivinhema,Mortes por agressão (saúde),3,DATASUS/SIM
 2023,5004700,Ivinhema,Mortes violentas (CVLI),4,SEJUSP-MS
 2023,5004700,Ivinhema,Roubo de veículo,3,SEJUSP-MS
+2023,5004700,Ivinhema,Tentativa de feminicídio,1,MPMS
 2023,5004700,Ivinhema,Tentativa de homicídio,3,Ministério da Justiça
 2023,5004700,Ivinhema,Tráfico de drogas,32,SEJUSP-MS
 2023,5004809,Japorã,Homicídio doloso,6,Ministério da Justiça
 2023,5004809,Japorã,Mortes por agressão (saúde),5,DATASUS/SIM
 2023,5004809,Japorã,Mortes violentas (CVLI),6,SEJUSP-MS
+2023,5004809,Japorã,Tentativa de feminicídio,2,MPMS
 2023,5004809,Japorã,Tentativa de homicídio,6,Ministério da Justiça
 2023,5004809,Japorã,Tráfico de drogas,4,SEJUSP-MS
 2023,5004908,Jaraguari,Furto de veículo,3,SEJUSP-MS
 2023,5004908,Jaraguari,Roubo de veículo,1,SEJUSP-MS
+2023,5004908,Jaraguari,Tentativa de feminicídio,1,MPMS
 2023,5004908,Jaraguari,Tentativa de homicídio,1,Ministério da Justiça
 2023,5004908,Jaraguari,Tráfico de drogas,4,SEJUSP-MS
 2023,5005004,Jardim,Furto de veículo,13,SEJUSP-MS
@@ -5600,8 +5747,10 @@ ano,codigo,area,crime,total,fonte
 2023,5005004,Jardim,Mortes por agressão (saúde),2,DATASUS/SIM
 2023,5005004,Jardim,Mortes violentas (CVLI),4,SEJUSP-MS
 2023,5005004,Jardim,Roubo de veículo,1,SEJUSP-MS
+2023,5005004,Jardim,Tentativa de feminicídio,3,MPMS
 2023,5005004,Jardim,Tentativa de homicídio,10,Ministério da Justiça
 2023,5005004,Jardim,Tráfico de drogas,46,SEJUSP-MS
+2023,5005103,Jateí,Tentativa de feminicídio,1,MPMS
 2023,5005103,Jateí,Tentativa de homicídio,1,Ministério da Justiça
 2023,5005103,Jateí,Tráfico de drogas,5,SEJUSP-MS
 2023,5005152,Juti,Furto de veículo,6,SEJUSP-MS
@@ -5633,6 +5782,7 @@ ano,codigo,area,crime,total,fonte
 2023,5005400,Maracaju,Mortes por agressão (saúde),4,DATASUS/SIM
 2023,5005400,Maracaju,Mortes violentas (CVLI),5,SEJUSP-MS
 2023,5005400,Maracaju,Roubo de veículo,1,SEJUSP-MS
+2023,5005400,Maracaju,Tentativa de feminicídio,1,MPMS
 2023,5005400,Maracaju,Tentativa de homicídio,9,Ministério da Justiça
 2023,5005400,Maracaju,Tráfico de drogas,82,SEJUSP-MS
 2023,5005608,Miranda,Furto de veículo,11,SEJUSP-MS
@@ -5640,6 +5790,7 @@ ano,codigo,area,crime,total,fonte
 2023,5005608,Miranda,Mortes por agressão (saúde),3,DATASUS/SIM
 2023,5005608,Miranda,Mortes violentas (CVLI),3,SEJUSP-MS
 2023,5005608,Miranda,Roubo de veículo,2,SEJUSP-MS
+2023,5005608,Miranda,Tentativa de feminicídio,4,MPMS
 2023,5005608,Miranda,Tentativa de homicídio,8,Ministério da Justiça
 2023,5005608,Miranda,Tráfico de drogas,60,SEJUSP-MS
 2023,5005681,Mundo Novo,Contrabando,4,SEJUSP-MS
@@ -5647,6 +5798,7 @@ ano,codigo,area,crime,total,fonte
 2023,5005681,Mundo Novo,Mortes por agressão (saúde),2,DATASUS/SIM
 2023,5005681,Mundo Novo,Mortes violentas (CVLI),1,SEJUSP-MS
 2023,5005681,Mundo Novo,Roubo de veículo,10,SEJUSP-MS
+2023,5005681,Mundo Novo,Tentativa de feminicídio,2,MPMS
 2023,5005681,Mundo Novo,Tentativa de homicídio,9,Ministério da Justiça
 2023,5005681,Mundo Novo,Tráfico de drogas,35,SEJUSP-MS
 2023,5005707,Naviraí,Contrabando,2,SEJUSP-MS
@@ -5657,6 +5809,7 @@ ano,codigo,area,crime,total,fonte
 2023,5005707,Naviraí,Mortes violentas (CVLI),11,SEJUSP-MS
 2023,5005707,Naviraí,Roubo de veículo,9,SEJUSP-MS
 2023,5005707,Naviraí,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2023,5005707,Naviraí,Tentativa de feminicídio,6,MPMS
 2023,5005707,Naviraí,Tentativa de homicídio,21,Ministério da Justiça
 2023,5005707,Naviraí,Tráfico de drogas,74,SEJUSP-MS
 2023,5005806,Nioaque,Homicídio doloso,3,Ministério da Justiça
@@ -5671,6 +5824,7 @@ ano,codigo,area,crime,total,fonte
 2023,5006002,Nova Alvorada do Sul,Mortes por agressão (saúde),4,DATASUS/SIM
 2023,5006002,Nova Alvorada do Sul,Mortes violentas (CVLI),4,SEJUSP-MS
 2023,5006002,Nova Alvorada do Sul,Roubo de veículo,1,SEJUSP-MS
+2023,5006002,Nova Alvorada do Sul,Tentativa de feminicídio,1,MPMS
 2023,5006002,Nova Alvorada do Sul,Tentativa de homicídio,3,Ministério da Justiça
 2023,5006002,Nova Alvorada do Sul,Tráfico de drogas,47,SEJUSP-MS
 2023,5006200,Nova Andradina,Contrabando,2,SEJUSP-MS
@@ -5695,6 +5849,7 @@ ano,codigo,area,crime,total,fonte
 2023,5006309,Paranaíba,Mortes por agressão (saúde),7,DATASUS/SIM
 2023,5006309,Paranaíba,Mortes violentas (CVLI),6,SEJUSP-MS
 2023,5006309,Paranaíba,Roubo de veículo,2,SEJUSP-MS
+2023,5006309,Paranaíba,Tentativa de feminicídio,5,MPMS
 2023,5006309,Paranaíba,Tentativa de homicídio,15,Ministério da Justiça
 2023,5006309,Paranaíba,Tráfico de drogas,79,SEJUSP-MS
 2023,5006358,Paranhos,Furto de veículo,3,SEJUSP-MS
@@ -5711,6 +5866,7 @@ ano,codigo,area,crime,total,fonte
 2023,5006275,Paraíso das Águas,Tentativa de homicídio,2,Ministério da Justiça
 2023,5006275,Paraíso das Águas,Tráfico de drogas,7,SEJUSP-MS
 2023,5006408,Pedro Gomes,Furto de veículo,4,SEJUSP-MS
+2023,5006408,Pedro Gomes,Tentativa de feminicídio,1,MPMS
 2023,5006408,Pedro Gomes,Tentativa de homicídio,3,Ministério da Justiça
 2023,5006408,Pedro Gomes,Tráfico de drogas,4,SEJUSP-MS
 2023,5006606,Ponta Porã,Contrabando,25,SEJUSP-MS
@@ -5720,12 +5876,14 @@ ano,codigo,area,crime,total,fonte
 2023,5006606,Ponta Porã,Mortes por agressão (saúde),27,DATASUS/SIM
 2023,5006606,Ponta Porã,Mortes violentas (CVLI),23,SEJUSP-MS
 2023,5006606,Ponta Porã,Roubo de veículo,42,SEJUSP-MS
+2023,5006606,Ponta Porã,Tentativa de feminicídio,6,MPMS
 2023,5006606,Ponta Porã,Tentativa de homicídio,23,Ministério da Justiça
 2023,5006606,Ponta Porã,Tráfico de drogas,212,SEJUSP-MS
 2023,5006903,Porto Murtinho,Furto de veículo,1,SEJUSP-MS
 2023,5006903,Porto Murtinho,Homicídio doloso,2,Ministério da Justiça
 2023,5006903,Porto Murtinho,Mortes por agressão (saúde),4,DATASUS/SIM
 2023,5006903,Porto Murtinho,Mortes violentas (CVLI),2,SEJUSP-MS
+2023,5006903,Porto Murtinho,Tentativa de feminicídio,1,MPMS
 2023,5006903,Porto Murtinho,Tentativa de homicídio,5,Ministério da Justiça
 2023,5006903,Porto Murtinho,Tráfico de drogas,4,SEJUSP-MS
 2023,5007109,Ribas do Rio Pardo,Contrabando,1,SEJUSP-MS
@@ -5735,6 +5893,7 @@ ano,codigo,area,crime,total,fonte
 2023,5007109,Ribas do Rio Pardo,Mortes por agressão (saúde),3,DATASUS/SIM
 2023,5007109,Ribas do Rio Pardo,Mortes violentas (CVLI),3,SEJUSP-MS
 2023,5007109,Ribas do Rio Pardo,Roubo de veículo,1,SEJUSP-MS
+2023,5007109,Ribas do Rio Pardo,Tentativa de feminicídio,4,MPMS
 2023,5007109,Ribas do Rio Pardo,Tentativa de homicídio,21,Ministério da Justiça
 2023,5007109,Ribas do Rio Pardo,Tráfico de drogas,67,SEJUSP-MS
 2023,5007208,Rio Brilhante,Contrabando,1,SEJUSP-MS
@@ -5752,6 +5911,7 @@ ano,codigo,area,crime,total,fonte
 2023,5007406,Rio Verde de Mato Grosso,Homicídio doloso,2,Ministério da Justiça
 2023,5007406,Rio Verde de Mato Grosso,Mortes por agressão (saúde),2,DATASUS/SIM
 2023,5007406,Rio Verde de Mato Grosso,Mortes violentas (CVLI),2,SEJUSP-MS
+2023,5007406,Rio Verde de Mato Grosso,Tentativa de feminicídio,1,MPMS
 2023,5007406,Rio Verde de Mato Grosso,Tentativa de homicídio,10,Ministério da Justiça
 2023,5007406,Rio Verde de Mato Grosso,Tráfico de drogas,21,SEJUSP-MS
 2023,5007505,Rochedo,Homicídio doloso,1,Ministério da Justiça
@@ -5761,12 +5921,14 @@ ano,codigo,area,crime,total,fonte
 2023,5007554,Santa Rita do Pardo,Furto de veículo,3,SEJUSP-MS
 2023,5007554,Santa Rita do Pardo,Homicídio doloso,1,Ministério da Justiça
 2023,5007554,Santa Rita do Pardo,Mortes violentas (CVLI),1,SEJUSP-MS
+2023,5007554,Santa Rita do Pardo,Tentativa de feminicídio,1,MPMS
 2023,5007554,Santa Rita do Pardo,Tentativa de homicídio,5,Ministério da Justiça
 2023,5007554,Santa Rita do Pardo,Tráfico de drogas,14,SEJUSP-MS
 2023,5007802,Selvíria,Furto de veículo,1,SEJUSP-MS
 2023,5007802,Selvíria,Homicídio doloso,3,Ministério da Justiça
 2023,5007802,Selvíria,Mortes por agressão (saúde),3,DATASUS/SIM
 2023,5007802,Selvíria,Mortes violentas (CVLI),4,SEJUSP-MS
+2023,5007802,Selvíria,Tentativa de feminicídio,1,MPMS
 2023,5007802,Selvíria,Tentativa de homicídio,1,Ministério da Justiça
 2023,5007802,Selvíria,Tráfico de drogas,9,SEJUSP-MS
 2023,5007703,Sete Quedas,Furto de veículo,3,SEJUSP-MS
@@ -5783,18 +5945,21 @@ ano,codigo,area,crime,total,fonte
 2023,5007901,Sidrolândia,Homicídio doloso,7,Ministério da Justiça
 2023,5007901,Sidrolândia,Mortes por agressão (saúde),5,DATASUS/SIM
 2023,5007901,Sidrolândia,Mortes violentas (CVLI),7,SEJUSP-MS
+2023,5007901,Sidrolândia,Tentativa de feminicídio,2,MPMS
 2023,5007901,Sidrolândia,Tentativa de homicídio,11,Ministério da Justiça
 2023,5007901,Sidrolândia,Tráfico de drogas,50,SEJUSP-MS
 2023,5007935,Sonora,Furto de veículo,5,SEJUSP-MS
 2023,5007935,Sonora,Homicídio doloso,2,Ministério da Justiça
 2023,5007935,Sonora,Mortes por agressão (saúde),3,DATASUS/SIM
 2023,5007935,Sonora,Mortes violentas (CVLI),2,SEJUSP-MS
+2023,5007935,Sonora,Tentativa de feminicídio,1,MPMS
 2023,5007935,Sonora,Tentativa de homicídio,5,Ministério da Justiça
 2023,5007935,Sonora,Tráfico de drogas,11,SEJUSP-MS
 2023,5007695,São Gabriel do Oeste,Furto de veículo,8,SEJUSP-MS
 2023,5007695,São Gabriel do Oeste,Homicídio doloso,8,Ministério da Justiça
 2023,5007695,São Gabriel do Oeste,Mortes por agressão (saúde),7,DATASUS/SIM
 2023,5007695,São Gabriel do Oeste,Mortes violentas (CVLI),8,SEJUSP-MS
+2023,5007695,São Gabriel do Oeste,Tentativa de feminicídio,2,MPMS
 2023,5007695,São Gabriel do Oeste,Tentativa de homicídio,11,Ministério da Justiça
 2023,5007695,São Gabriel do Oeste,Tráfico de drogas,16,SEJUSP-MS
 2023,5007950,Tacuru,Furto de veículo,2,SEJUSP-MS
@@ -5802,6 +5967,7 @@ ano,codigo,area,crime,total,fonte
 2023,5007950,Tacuru,Mortes por agressão (saúde),1,DATASUS/SIM
 2023,5007950,Tacuru,Mortes violentas (CVLI),2,SEJUSP-MS
 2023,5007950,Tacuru,Roubo de veículo,2,SEJUSP-MS
+2023,5007950,Tacuru,Tentativa de feminicídio,1,MPMS
 2023,5007950,Tacuru,Tentativa de homicídio,3,Ministério da Justiça
 2023,5007950,Tacuru,Tráfico de drogas,25,SEJUSP-MS
 2023,5007976,Taquarussu,Homicídio doloso,1,Ministério da Justiça
@@ -5823,6 +5989,7 @@ ano,codigo,area,crime,total,fonte
 2023,5008305,Três Lagoas,Mortes por agressão (saúde),19,DATASUS/SIM
 2023,5008305,Três Lagoas,Mortes violentas (CVLI),19,SEJUSP-MS
 2023,5008305,Três Lagoas,Roubo de veículo,2,SEJUSP-MS
+2023,5008305,Três Lagoas,Tentativa de feminicídio,8,MPMS
 2023,5008305,Três Lagoas,Tentativa de homicídio,37,Ministério da Justiça
 2023,5008305,Três Lagoas,Tráfico de drogas,168,SEJUSP-MS
 2023,5008404,Vicentina,Furto de veículo,3,SEJUSP-MS
@@ -5832,6 +5999,7 @@ ano,codigo,area,crime,total,fonte
 2023,5000203,Água Clara,Homicídio doloso,4,Ministério da Justiça
 2023,5000203,Água Clara,Mortes por agressão (saúde),4,DATASUS/SIM
 2023,5000203,Água Clara,Mortes violentas (CVLI),4,SEJUSP-MS
+2023,5000203,Água Clara,Tentativa de feminicídio,2,MPMS
 2023,5000203,Água Clara,Tentativa de homicídio,12,Ministério da Justiça
 2023,5000203,Água Clara,Tráfico de drogas,54,SEJUSP-MS
 2024,5000252,Alcinópolis,Furto de veículo,1,SEJUSP-MS
@@ -5844,12 +6012,14 @@ ano,codigo,area,crime,total,fonte
 2024,5000609,Amambai,Mortes por agressão (saúde),13,DATASUS/SIM
 2024,5000609,Amambai,Mortes violentas (CVLI),13,SEJUSP-MS
 2024,5000609,Amambai,Roubo de veículo,7,SEJUSP-MS
+2024,5000609,Amambai,Tentativa de feminicídio,2,MPMS
 2024,5000609,Amambai,Tentativa de homicídio,10,Ministério da Justiça
 2024,5000609,Amambai,Tráfico de drogas,135,SEJUSP-MS
 2024,5000708,Anastácio,Furto de veículo,6,SEJUSP-MS
 2024,5000708,Anastácio,Homicídio doloso,2,Ministério da Justiça
 2024,5000708,Anastácio,Mortes por agressão (saúde),2,DATASUS/SIM
 2024,5000708,Anastácio,Mortes violentas (CVLI),2,SEJUSP-MS
+2024,5000708,Anastácio,Tentativa de feminicídio,1,MPMS
 2024,5000708,Anastácio,Tentativa de homicídio,7,Ministério da Justiça
 2024,5000708,Anastácio,Tráfico de drogas,34,SEJUSP-MS
 2024,5000807,Anaurilândia,Mortes por agressão (saúde),1,DATASUS/SIM
@@ -5861,6 +6031,7 @@ ano,codigo,area,crime,total,fonte
 2024,5000856,Angélica,Homicídio doloso,6,Ministério da Justiça
 2024,5000856,Angélica,Mortes por agressão (saúde),5,DATASUS/SIM
 2024,5000856,Angélica,Mortes violentas (CVLI),6,SEJUSP-MS
+2024,5000856,Angélica,Tentativa de feminicídio,1,MPMS
 2024,5000856,Angélica,Tentativa de homicídio,5,Ministério da Justiça
 2024,5000856,Angélica,Tráfico de drogas,9,SEJUSP-MS
 2024,5000906,Antônio João,Feminicídio,1,Ministério da Justiça
@@ -5873,6 +6044,7 @@ ano,codigo,area,crime,total,fonte
 2024,5001003,Aparecida do Taboado,Furto de veículo,21,SEJUSP-MS
 2024,5001003,Aparecida do Taboado,Mortes por agressão (saúde),1,DATASUS/SIM
 2024,5001003,Aparecida do Taboado,Roubo de veículo,1,SEJUSP-MS
+2024,5001003,Aparecida do Taboado,Tentativa de feminicídio,1,MPMS
 2024,5001003,Aparecida do Taboado,Tentativa de homicídio,2,Ministério da Justiça
 2024,5001003,Aparecida do Taboado,Tráfico de drogas,19,SEJUSP-MS
 2024,5001102,Aquidauana,Furto de veículo,17,SEJUSP-MS
@@ -5880,6 +6052,7 @@ ano,codigo,area,crime,total,fonte
 2024,5001102,Aquidauana,Mortes por agressão (saúde),4,DATASUS/SIM
 2024,5001102,Aquidauana,Mortes violentas (CVLI),3,SEJUSP-MS
 2024,5001102,Aquidauana,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2024,5001102,Aquidauana,Tentativa de feminicídio,3,MPMS
 2024,5001102,Aquidauana,Tentativa de homicídio,17,Ministério da Justiça
 2024,5001102,Aquidauana,Tráfico de drogas,76,SEJUSP-MS
 2024,5001243,Aral Moreira,Furto de veículo,4,SEJUSP-MS
@@ -5893,6 +6066,7 @@ ano,codigo,area,crime,total,fonte
 2024,5001508,Bandeirantes,Tráfico de drogas,13,SEJUSP-MS
 2024,5001904,Bataguassu,Furto de veículo,14,SEJUSP-MS
 2024,5001904,Bataguassu,Mortes por agressão (saúde),6,DATASUS/SIM
+2024,5001904,Bataguassu,Tentativa de feminicídio,1,MPMS
 2024,5001904,Bataguassu,Tentativa de homicídio,3,Ministério da Justiça
 2024,5001904,Bataguassu,Tráfico de drogas,69,SEJUSP-MS
 2024,5002001,Batayporã,Feminicídio,1,Ministério da Justiça
@@ -5907,6 +6081,7 @@ ano,codigo,area,crime,total,fonte
 2024,5002100,Bela Vista,Mortes violentas (CVLI),8,SEJUSP-MS
 2024,5002100,Bela Vista,Roubo de veículo,7,SEJUSP-MS
 2024,5002100,Bela Vista,Roubo seguido de morte (latrocínio),6,Ministério da Justiça
+2024,5002100,Bela Vista,Tentativa de feminicídio,2,MPMS
 2024,5002100,Bela Vista,Tentativa de homicídio,8,Ministério da Justiça
 2024,5002100,Bela Vista,Tráfico de drogas,27,SEJUSP-MS
 2024,5002159,Bodoquena,Furto de veículo,2,SEJUSP-MS
@@ -5935,6 +6110,7 @@ ano,codigo,area,crime,total,fonte
 2024,5002605,Camapuã,Homicídio doloso,2,Ministério da Justiça
 2024,5002605,Camapuã,Mortes por agressão (saúde),1,DATASUS/SIM
 2024,5002605,Camapuã,Mortes violentas (CVLI),3,SEJUSP-MS
+2024,5002605,Camapuã,Tentativa de feminicídio,2,MPMS
 2024,5002605,Camapuã,Tentativa de homicídio,6,Ministério da Justiça
 2024,5002605,Camapuã,Tráfico de drogas,14,SEJUSP-MS
 2024,5002704,Campo Grande,Contrabando,30,SEJUSP-MS
@@ -5947,6 +6123,7 @@ ano,codigo,area,crime,total,fonte
 2024,5002704,Campo Grande,Mortes violentas (CVLI),131,SEJUSP-MS
 2024,5002704,Campo Grande,Roubo de veículo,176,SEJUSP-MS
 2024,5002704,Campo Grande,Roubo seguido de morte (latrocínio),3,Ministério da Justiça
+2024,5002704,Campo Grande,Tentativa de feminicídio,17,MPMS
 2024,5002704,Campo Grande,Tentativa de homicídio,217,Ministério da Justiça
 2024,5002704,Campo Grande,Tráfico de drogas,1088,SEJUSP-MS
 2024,5002803,Caracol,Furto de veículo,1,SEJUSP-MS
@@ -5959,6 +6136,7 @@ ano,codigo,area,crime,total,fonte
 2024,5002902,Cassilândia,Lesão corporal seguida de morte,1,Ministério da Justiça
 2024,5002902,Cassilândia,Mortes por agressão (saúde),3,DATASUS/SIM
 2024,5002902,Cassilândia,Mortes violentas (CVLI),4,SEJUSP-MS
+2024,5002902,Cassilândia,Tentativa de feminicídio,2,MPMS
 2024,5002902,Cassilândia,Tentativa de homicídio,12,Ministério da Justiça
 2024,5002902,Cassilândia,Tráfico de drogas,22,SEJUSP-MS
 2024,5002951,Chapadão do Sul,Furto de veículo,17,SEJUSP-MS
@@ -5969,6 +6147,7 @@ ano,codigo,area,crime,total,fonte
 2024,5002951,Chapadão do Sul,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
 2024,5002951,Chapadão do Sul,Tentativa de homicídio,23,Ministério da Justiça
 2024,5002951,Chapadão do Sul,Tráfico de drogas,43,SEJUSP-MS
+2024,,Cidade não informada,Tentativa de feminicídio,1,MPMS
 2024,5003108,Corguinho,Furto de veículo,1,SEJUSP-MS
 2024,5003108,Corguinho,Homicídio doloso,2,Ministério da Justiça
 2024,5003108,Corguinho,Mortes por agressão (saúde),2,DATASUS/SIM
@@ -5981,6 +6160,7 @@ ano,codigo,area,crime,total,fonte
 2024,5003157,Coronel Sapucaia,Mortes por agressão (saúde),5,DATASUS/SIM
 2024,5003157,Coronel Sapucaia,Mortes violentas (CVLI),8,SEJUSP-MS
 2024,5003157,Coronel Sapucaia,Roubo de veículo,6,SEJUSP-MS
+2024,5003157,Coronel Sapucaia,Tentativa de feminicídio,1,MPMS
 2024,5003157,Coronel Sapucaia,Tentativa de homicídio,1,Ministério da Justiça
 2024,5003157,Coronel Sapucaia,Tráfico de drogas,32,SEJUSP-MS
 2024,5003207,Corumbá,Furto de veículo,61,SEJUSP-MS
@@ -5989,6 +6169,7 @@ ano,codigo,area,crime,total,fonte
 2024,5003207,Corumbá,Mortes violentas (CVLI),18,SEJUSP-MS
 2024,5003207,Corumbá,Roubo de veículo,14,SEJUSP-MS
 2024,5003207,Corumbá,Roubo seguido de morte (latrocínio),2,Ministério da Justiça
+2024,5003207,Corumbá,Tentativa de feminicídio,7,MPMS
 2024,5003207,Corumbá,Tentativa de homicídio,34,Ministério da Justiça
 2024,5003207,Corumbá,Tráfico de drogas,137,SEJUSP-MS
 2024,5003256,Costa Rica,Furto de veículo,8,SEJUSP-MS
@@ -6003,6 +6184,7 @@ ano,codigo,area,crime,total,fonte
 2024,5003306,Coxim,Mortes por agressão (saúde),5,DATASUS/SIM
 2024,5003306,Coxim,Mortes violentas (CVLI),7,SEJUSP-MS
 2024,5003306,Coxim,Roubo de veículo,2,SEJUSP-MS
+2024,5003306,Coxim,Tentativa de feminicídio,3,MPMS
 2024,5003306,Coxim,Tentativa de homicídio,6,Ministério da Justiça
 2024,5003306,Coxim,Tráfico de drogas,20,SEJUSP-MS
 2024,5003454,Deodápolis,Contrabando,1,SEJUSP-MS
@@ -6016,6 +6198,7 @@ ano,codigo,area,crime,total,fonte
 2024,5003488,Dois Irmãos do Buriti,Homicídio doloso,2,Ministério da Justiça
 2024,5003488,Dois Irmãos do Buriti,Mortes por agressão (saúde),2,DATASUS/SIM
 2024,5003488,Dois Irmãos do Buriti,Mortes violentas (CVLI),2,SEJUSP-MS
+2024,5003488,Dois Irmãos do Buriti,Tentativa de feminicídio,1,MPMS
 2024,5003488,Dois Irmãos do Buriti,Tráfico de drogas,10,SEJUSP-MS
 2024,5003504,Douradina,Descaminho,1,SEJUSP-MS
 2024,5003504,Douradina,Furto de veículo,1,SEJUSP-MS
@@ -6035,6 +6218,7 @@ ano,codigo,area,crime,total,fonte
 2024,5003702,Dourados,Mortes violentas (CVLI),38,SEJUSP-MS
 2024,5003702,Dourados,Roubo de veículo,19,SEJUSP-MS
 2024,5003702,Dourados,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2024,5003702,Dourados,Tentativa de feminicídio,4,MPMS
 2024,5003702,Dourados,Tentativa de homicídio,58,Ministério da Justiça
 2024,5003702,Dourados,Tráfico de drogas,315,SEJUSP-MS
 2024,5003751,Eldorado,Furto de veículo,9,SEJUSP-MS
@@ -6089,6 +6273,7 @@ ano,codigo,area,crime,total,fonte
 2024,5004601,Itaquiraí,Mortes por agressão (saúde),1,DATASUS/SIM
 2024,5004601,Itaquiraí,Mortes violentas (CVLI),1,SEJUSP-MS
 2024,5004601,Itaquiraí,Roubo de veículo,2,SEJUSP-MS
+2024,5004601,Itaquiraí,Tentativa de feminicídio,1,MPMS
 2024,5004601,Itaquiraí,Tentativa de homicídio,3,Ministério da Justiça
 2024,5004601,Itaquiraí,Tráfico de drogas,19,SEJUSP-MS
 2024,5004700,Ivinhema,Feminicídio,1,Ministério da Justiça
@@ -6097,6 +6282,7 @@ ano,codigo,area,crime,total,fonte
 2024,5004700,Ivinhema,Mortes por agressão (saúde),2,DATASUS/SIM
 2024,5004700,Ivinhema,Mortes violentas (CVLI),3,SEJUSP-MS
 2024,5004700,Ivinhema,Roubo de veículo,1,SEJUSP-MS
+2024,5004700,Ivinhema,Tentativa de feminicídio,1,MPMS
 2024,5004700,Ivinhema,Tentativa de homicídio,3,Ministério da Justiça
 2024,5004700,Ivinhema,Tráfico de drogas,36,SEJUSP-MS
 2024,5004809,Japorã,Feminicídio,1,Ministério da Justiça
@@ -6117,6 +6303,7 @@ ano,codigo,area,crime,total,fonte
 2024,5005004,Jardim,Homicídio doloso,1,Ministério da Justiça
 2024,5005004,Jardim,Mortes por agressão (saúde),2,DATASUS/SIM
 2024,5005004,Jardim,Mortes violentas (CVLI),1,SEJUSP-MS
+2024,5005004,Jardim,Tentativa de feminicídio,1,MPMS
 2024,5005004,Jardim,Tentativa de homicídio,1,Ministério da Justiça
 2024,5005004,Jardim,Tráfico de drogas,45,SEJUSP-MS
 2024,5005103,Jateí,Furto de veículo,1,SEJUSP-MS
@@ -6155,6 +6342,7 @@ ano,codigo,area,crime,total,fonte
 2024,5005608,Miranda,Mortes por agressão (saúde),2,DATASUS/SIM
 2024,5005608,Miranda,Mortes violentas (CVLI),2,SEJUSP-MS
 2024,5005608,Miranda,Roubo de veículo,1,SEJUSP-MS
+2024,5005608,Miranda,Tentativa de feminicídio,1,MPMS
 2024,5005608,Miranda,Tentativa de homicídio,6,Ministério da Justiça
 2024,5005608,Miranda,Tráfico de drogas,73,SEJUSP-MS
 2024,5005681,Mundo Novo,Contrabando,3,SEJUSP-MS
@@ -6176,6 +6364,7 @@ ano,codigo,area,crime,total,fonte
 2024,5005707,Naviraí,Mortes violentas (CVLI),10,SEJUSP-MS
 2024,5005707,Naviraí,Roubo de veículo,3,SEJUSP-MS
 2024,5005707,Naviraí,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2024,5005707,Naviraí,Tentativa de feminicídio,5,MPMS
 2024,5005707,Naviraí,Tentativa de homicídio,15,Ministério da Justiça
 2024,5005707,Naviraí,Tráfico de drogas,64,SEJUSP-MS
 2024,5005806,Nioaque,Contrabando,1,SEJUSP-MS
@@ -6194,6 +6383,7 @@ ano,codigo,area,crime,total,fonte
 2024,5006002,Nova Alvorada do Sul,Mortes por agressão (saúde),2,DATASUS/SIM
 2024,5006002,Nova Alvorada do Sul,Mortes violentas (CVLI),3,SEJUSP-MS
 2024,5006002,Nova Alvorada do Sul,Roubo de veículo,2,SEJUSP-MS
+2024,5006002,Nova Alvorada do Sul,Tentativa de feminicídio,2,MPMS
 2024,5006002,Nova Alvorada do Sul,Tentativa de homicídio,5,Ministério da Justiça
 2024,5006002,Nova Alvorada do Sul,Tráfico de drogas,42,SEJUSP-MS
 2024,5006200,Nova Andradina,Contrabando,1,SEJUSP-MS
@@ -6217,6 +6407,7 @@ ano,codigo,area,crime,total,fonte
 2024,5006309,Paranaíba,Lesão corporal seguida de morte,1,Ministério da Justiça
 2024,5006309,Paranaíba,Mortes por agressão (saúde),4,DATASUS/SIM
 2024,5006309,Paranaíba,Mortes violentas (CVLI),6,SEJUSP-MS
+2024,5006309,Paranaíba,Tentativa de feminicídio,1,MPMS
 2024,5006309,Paranaíba,Tentativa de homicídio,6,Ministério da Justiça
 2024,5006309,Paranaíba,Tráfico de drogas,53,SEJUSP-MS
 2024,5006358,Paranhos,Furto de veículo,1,SEJUSP-MS
@@ -6237,6 +6428,7 @@ ano,codigo,area,crime,total,fonte
 2024,5006606,Ponta Porã,Mortes por agressão (saúde),22,DATASUS/SIM
 2024,5006606,Ponta Porã,Mortes violentas (CVLI),21,SEJUSP-MS
 2024,5006606,Ponta Porã,Roubo de veículo,34,SEJUSP-MS
+2024,5006606,Ponta Porã,Tentativa de feminicídio,3,MPMS
 2024,5006606,Ponta Porã,Tentativa de homicídio,11,Ministério da Justiça
 2024,5006606,Ponta Porã,Tráfico de drogas,334,SEJUSP-MS
 2024,5006903,Porto Murtinho,Furto de veículo,2,SEJUSP-MS
@@ -6266,8 +6458,10 @@ ano,codigo,area,crime,total,fonte
 2024,5007406,Rio Verde de Mato Grosso,Homicídio doloso,2,Ministério da Justiça
 2024,5007406,Rio Verde de Mato Grosso,Mortes por agressão (saúde),2,DATASUS/SIM
 2024,5007406,Rio Verde de Mato Grosso,Mortes violentas (CVLI),2,SEJUSP-MS
+2024,5007406,Rio Verde de Mato Grosso,Tentativa de feminicídio,1,MPMS
 2024,5007406,Rio Verde de Mato Grosso,Tentativa de homicídio,4,Ministério da Justiça
 2024,5007406,Rio Verde de Mato Grosso,Tráfico de drogas,10,SEJUSP-MS
+2024,5007505,Rochedo,Tentativa de feminicídio,1,MPMS
 2024,5007505,Rochedo,Tentativa de homicídio,2,Ministério da Justiça
 2024,5007505,Rochedo,Tráfico de drogas,6,SEJUSP-MS
 2024,5007554,Santa Rita do Pardo,Contrabando,2,SEJUSP-MS
@@ -6281,6 +6475,7 @@ ano,codigo,area,crime,total,fonte
 2024,5007802,Selvíria,Homicídio doloso,5,Ministério da Justiça
 2024,5007802,Selvíria,Mortes por agressão (saúde),2,DATASUS/SIM
 2024,5007802,Selvíria,Mortes violentas (CVLI),1,SEJUSP-MS
+2024,5007802,Selvíria,Tentativa de feminicídio,3,MPMS
 2024,5007802,Selvíria,Tentativa de homicídio,3,Ministério da Justiça
 2024,5007802,Selvíria,Tráfico de drogas,4,SEJUSP-MS
 2024,5007703,Sete Quedas,Furto de veículo,2,SEJUSP-MS
@@ -6288,6 +6483,7 @@ ano,codigo,area,crime,total,fonte
 2024,5007703,Sete Quedas,Mortes por agressão (saúde),5,DATASUS/SIM
 2024,5007703,Sete Quedas,Mortes violentas (CVLI),5,SEJUSP-MS
 2024,5007703,Sete Quedas,Roubo de veículo,2,SEJUSP-MS
+2024,5007703,Sete Quedas,Tentativa de feminicídio,1,MPMS
 2024,5007703,Sete Quedas,Tentativa de homicídio,5,Ministério da Justiça
 2024,5007703,Sete Quedas,Tráfico de drogas,3,SEJUSP-MS
 2024,5007901,Sidrolândia,Feminicídio,1,Ministério da Justiça
@@ -6297,6 +6493,7 @@ ano,codigo,area,crime,total,fonte
 2024,5007901,Sidrolândia,Mortes violentas (CVLI),11,SEJUSP-MS
 2024,5007901,Sidrolândia,Roubo de veículo,1,SEJUSP-MS
 2024,5007901,Sidrolândia,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2024,5007901,Sidrolândia,Tentativa de feminicídio,2,MPMS
 2024,5007901,Sidrolândia,Tentativa de homicídio,17,Ministério da Justiça
 2024,5007901,Sidrolândia,Tráfico de drogas,79,SEJUSP-MS
 2024,5007935,Sonora,Furto de veículo,4,SEJUSP-MS
@@ -6311,6 +6508,7 @@ ano,codigo,area,crime,total,fonte
 2024,5007695,São Gabriel do Oeste,Homicídio doloso,5,Ministério da Justiça
 2024,5007695,São Gabriel do Oeste,Mortes por agressão (saúde),4,DATASUS/SIM
 2024,5007695,São Gabriel do Oeste,Mortes violentas (CVLI),5,SEJUSP-MS
+2024,5007695,São Gabriel do Oeste,Tentativa de feminicídio,1,MPMS
 2024,5007695,São Gabriel do Oeste,Tentativa de homicídio,7,Ministério da Justiça
 2024,5007695,São Gabriel do Oeste,Tráfico de drogas,18,SEJUSP-MS
 2024,5007950,Tacuru,Feminicídio,1,Ministério da Justiça
@@ -6338,16 +6536,19 @@ ano,codigo,area,crime,total,fonte
 2024,5008305,Três Lagoas,Mortes violentas (CVLI),15,SEJUSP-MS
 2024,5008305,Três Lagoas,Roubo de veículo,6,SEJUSP-MS
 2024,5008305,Três Lagoas,Roubo seguido de morte (latrocínio),1,Ministério da Justiça
+2024,5008305,Três Lagoas,Tentativa de feminicídio,5,MPMS
 2024,5008305,Três Lagoas,Tentativa de homicídio,24,Ministério da Justiça
 2024,5008305,Três Lagoas,Tráfico de drogas,154,SEJUSP-MS
 2024,5008404,Vicentina,Furto de veículo,3,SEJUSP-MS
 2024,5008404,Vicentina,Homicídio doloso,2,Ministério da Justiça
 2024,5008404,Vicentina,Mortes violentas (CVLI),2,SEJUSP-MS
+2024,5008404,Vicentina,Tentativa de feminicídio,2,MPMS
 2024,5008404,Vicentina,Tentativa de homicídio,3,Ministério da Justiça
 2024,5008404,Vicentina,Tráfico de drogas,13,SEJUSP-MS
 2024,5000203,Água Clara,Furto de veículo,9,SEJUSP-MS
 2024,5000203,Água Clara,Homicídio doloso,1,Ministério da Justiça
 2024,5000203,Água Clara,Mortes violentas (CVLI),1,SEJUSP-MS
+2024,5000203,Água Clara,Tentativa de feminicídio,3,MPMS
 2024,5000203,Água Clara,Tentativa de homicídio,9,Ministério da Justiça
 2024,5000203,Água Clara,Tráfico de drogas,66,SEJUSP-MS
 2025,5000252,Alcinópolis,Furto de veículo,2,SEJUSP-MS

@@ -516,6 +516,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2017,5002704,Campo Grande,Jardim Ze Pereira,Tráfico de drogas,3,SEJUSP-MS
 2017,5002704,Campo Grande,Jatiuka Parque,Furto de veículo,1,SEJUSP-MS
 2017,5002704,Campo Grande,Jose Abrao,Furto de veículo,1,SEJUSP-MS
+2017,5002704,Campo Grande,José Abraão,Feminicídio,1,MPMS
 2017,5002704,Campo Grande,Lageado,Furto de veículo,1,SEJUSP-MS
 2017,5002704,Campo Grande,Lageado,Tráfico de drogas,1,SEJUSP-MS
 2017,5002704,Campo Grande,Lagoa Da Cruz,Furto de veículo,1,SEJUSP-MS
@@ -544,6 +545,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2017,5002704,Campo Grande,Monte Carlo,Furto de veículo,2,SEJUSP-MS
 2017,5002704,Campo Grande,Monte Carlo,Roubo de veículo,2,SEJUSP-MS
 2017,5002704,Campo Grande,Monte Carlo,Tráfico de drogas,1,SEJUSP-MS
+2017,5002704,Campo Grande,Monte Castelo,Feminicídio,1,MPMS
 2017,5002704,Campo Grande,Monte Castelo,Furto de veículo,26,SEJUSP-MS
 2017,5002704,Campo Grande,Monte Castelo,Mortes violentas (CVLI),1,SEJUSP-MS
 2017,5002704,Campo Grande,Monte Castelo,Roubo de veículo,12,SEJUSP-MS
@@ -664,6 +666,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2017,5002704,Campo Grande,Santo Antonio,Mortes violentas (CVLI),1,SEJUSP-MS
 2017,5002704,Campo Grande,Santo Antonio,Roubo de veículo,2,SEJUSP-MS
 2017,5002704,Campo Grande,Santo Antonio,Tráfico de drogas,2,SEJUSP-MS
+2017,5002704,Campo Grande,Santo Eugênio,Feminicídio,1,MPMS
 2017,5002704,Campo Grande,Sao Conrado,Mortes violentas (CVLI),1,SEJUSP-MS
 2017,5002704,Campo Grande,Sao Francisco,Furto de veículo,18,SEJUSP-MS
 2017,5002704,Campo Grande,Sao Francisco,Roubo de veículo,4,SEJUSP-MS
@@ -684,6 +687,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2017,5002704,Campo Grande,Universitario,Mortes violentas (CVLI),2,SEJUSP-MS
 2017,5002704,Campo Grande,Universitario,Roubo de veículo,22,SEJUSP-MS
 2017,5002704,Campo Grande,Universitario,Tráfico de drogas,27,SEJUSP-MS
+2017,5002704,Campo Grande,Universitário,Feminicídio,1,MPMS
 2017,5002704,Campo Grande,Vida Nova Iii,Tráfico de drogas,1,SEJUSP-MS
 2017,5002704,Campo Grande,Vila Adelina,Furto de veículo,3,SEJUSP-MS
 2017,5002704,Campo Grande,Vila Adelina,Roubo de veículo,1,SEJUSP-MS
@@ -751,6 +755,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2017,5002704,Campo Grande,Vila Manoel Secco Thome,Mortes violentas (CVLI),1,SEJUSP-MS
 2017,5002704,Campo Grande,Vila Manoel Taveira,Furto de veículo,4,SEJUSP-MS
 2017,5002704,Campo Grande,Vila Manoel Taveira,Tráfico de drogas,3,SEJUSP-MS
+2017,5002704,Campo Grande,Vila Marcos Roberto,Feminicídio,1,MPMS
 2017,5002704,Campo Grande,Vila Marcos Roberto,Furto de veículo,13,SEJUSP-MS
 2017,5002704,Campo Grande,Vila Marcos Roberto,Mortes violentas (CVLI),1,SEJUSP-MS
 2017,5002704,Campo Grande,Vila Marcos Roberto,Roubo de veículo,2,SEJUSP-MS
@@ -840,6 +845,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2017,5002704,Campo Grande,Vila Vilas Boas,Tráfico de drogas,1,SEJUSP-MS
 2017,5002704,Campo Grande,Vilas Boas,Furto de veículo,1,SEJUSP-MS
 2017,5002704,Campo Grande,Vivendas Do Parque,Roubo de veículo,1,SEJUSP-MS
+2017,5002704,Campo Grande,Zona Rural,Feminicídio,1,MPMS
 2017,5002704,Campo Grande,Zona Rural Area 2 - Ru Do Segredo,Furto de veículo,3,SEJUSP-MS
 2017,5002704,Campo Grande,Zona Rural Area 2 - Ru Do Segredo,Mortes violentas (CVLI),8,SEJUSP-MS
 2017,5002704,Campo Grande,Zona Rural Area 2 - Ru Do Segredo,Roubo de veículo,5,SEJUSP-MS

@@ -341,6 +341,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2019,5002704,Campo Grande,Jardim Anache,Furto de veículo,2,SEJUSP-MS
 2019,5002704,Campo Grande,Jardim Anache,Mortes violentas (CVLI),1,SEJUSP-MS
 2019,5002704,Campo Grande,Jardim Anache,Tráfico de drogas,8,SEJUSP-MS
+2019,5002704,Campo Grande,Jardim Balsamo,Feminicídio,1,MPMS
 2019,5002704,Campo Grande,Jardim Balsamo,Mortes violentas (CVLI),1,SEJUSP-MS
 2019,5002704,Campo Grande,Jardim Batistao,Furto de veículo,2,SEJUSP-MS
 2019,5002704,Campo Grande,Jardim Batistao,Tráfico de drogas,1,SEJUSP-MS
@@ -607,6 +608,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2019,5002704,Campo Grande,Portal Caioba Ii,Furto de veículo,7,SEJUSP-MS
 2019,5002704,Campo Grande,Portal Caioba Ii,Mortes violentas (CVLI),1,SEJUSP-MS
 2019,5002704,Campo Grande,Portal Caioba Ii,Tráfico de drogas,5,SEJUSP-MS
+2019,5002704,Campo Grande,Portal Caiobá,Feminicídio,1,MPMS
 2019,5002704,Campo Grande,Portal Da Lagoa,Tráfico de drogas,1,SEJUSP-MS
 2019,5002704,Campo Grande,Portal Itayara,Furto de veículo,1,SEJUSP-MS
 2019,5002704,Campo Grande,Recanto Das Paineiras,Tráfico de drogas,1,SEJUSP-MS
@@ -682,6 +684,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2019,5002704,Campo Grande,Vila Bordon,Furto de veículo,1,SEJUSP-MS
 2019,5002704,Campo Grande,Vila Carlota,Furto de veículo,8,SEJUSP-MS
 2019,5002704,Campo Grande,Vila Carlota,Roubo de veículo,2,SEJUSP-MS
+2019,5002704,Campo Grande,Vila Carvalho,Feminicídio,1,MPMS
 2019,5002704,Campo Grande,Vila Carvalho,Furto de veículo,29,SEJUSP-MS
 2019,5002704,Campo Grande,Vila Carvalho,Mortes violentas (CVLI),1,SEJUSP-MS
 2019,5002704,Campo Grande,Vila Carvalho,Roubo de veículo,4,SEJUSP-MS

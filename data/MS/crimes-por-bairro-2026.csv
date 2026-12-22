@@ -126,6 +126,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,5002704,Campo Grande,Centro,Furto de veículo,226,SEJUSP-MS
 2026,5002704,Campo Grande,Centro,Mortes violentas (CVLI),6,SEJUSP-MS
 2026,5002704,Campo Grande,Centro,Roubo de veículo,7,SEJUSP-MS
+2026,5002704,Campo Grande,Centro,Tentativa de feminicídio,2,MPMS
 2026,5002704,Campo Grande,Centro,Tráfico de drogas,7,SEJUSP-MS
 2026,5002704,Campo Grande,Centro Oeste,Mortes violentas (CVLI),4,SEJUSP-MS
 2026,5002704,Campo Grande,Centro Oeste,Tráfico de drogas,1,SEJUSP-MS
@@ -151,16 +152,19 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,5002704,Campo Grande,Coopharadio,Roubo de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Coophatrabalho,Furto de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Coophatrabalho,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Coophavila II,Tentativa de feminicídio,1,MPMS
 2026,5002704,Campo Grande,Coophavila Ii,Furto de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Coophavila Ii,Roubo de veículo,3,SEJUSP-MS
 2026,5002704,Campo Grande,Coronel Antonino,Furto de veículo,5,SEJUSP-MS
 2026,5002704,Campo Grande,Coronel Antonino,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Coronel Antonino,Tentativa de feminicídio,1,MPMS
 2026,5002704,Campo Grande,Coronel Antonino,Tráfico de drogas,3,SEJUSP-MS
 2026,5002704,Campo Grande,Costa Verde,Tráfico de drogas,2,SEJUSP-MS
 2026,5002704,Campo Grande,Dom Antonio,Roubo de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Guanandi,Furto de veículo,7,SEJUSP-MS
 2026,5002704,Campo Grande,Guanandi,Mortes violentas (CVLI),2,SEJUSP-MS
 2026,5002704,Campo Grande,Guanandi,Roubo de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Guanandi,Tentativa de feminicídio,1,MPMS
 2026,5002704,Campo Grande,Guanandi,Tráfico de drogas,4,SEJUSP-MS
 2026,5002704,Campo Grande,Guanandi Ii,Furto de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Guanandi Ii,Roubo de veículo,1,SEJUSP-MS
@@ -187,15 +191,18 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,5002704,Campo Grande,Jardim Canguru,Roubo de veículo,2,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Canguru,Tráfico de drogas,2,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Centenario,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Centenário,Tentativa de feminicídio,1,MPMS
 2026,5002704,Campo Grande,Jardim Centro Oeste,Descaminho,1,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Centro Oeste,Furto de veículo,11,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Centro Oeste,Mortes violentas (CVLI),3,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Centro Oeste,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Centro Oeste,Tentativa de feminicídio,1,MPMS
 2026,5002704,Campo Grande,Jardim Colibri,Furto de veículo,3,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Colibri,Mortes violentas (CVLI),1,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Colorado,Roubo de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Columbia,Furto de veículo,3,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Columbia,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Colúmbia,Tentativa de feminicídio,1,MPMS
 2026,5002704,Campo Grande,Jardim Corcovado,Tráfico de drogas,1,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Das Macaubas,Furto de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Das Macaubas,Mortes violentas (CVLI),1,SEJUSP-MS
@@ -244,6 +251,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,5002704,Campo Grande,Jardim Noroeste,Roubo de veículo,3,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Noroeste,Tráfico de drogas,21,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Nossa Senhora Do Perpetuo Socorro,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Novos Estados,Feminicídio,1,MPMS
 2026,5002704,Campo Grande,Jardim Panama,Furto de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Parati,Furto de veículo,5,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Paulista,Furto de veículo,4,SEJUSP-MS
@@ -269,10 +277,12 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,5002704,Campo Grande,Jardim Sayonara,Tráfico de drogas,1,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Seminario,Furto de veículo,3,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Sumatra,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim São Conrado,Tentativa de feminicídio,1,MPMS
 2026,5002704,Campo Grande,Jardim Taruma,Furto de veículo,2,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Taruma,Mortes violentas (CVLI),2,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Taruma,Roubo de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Taruma,Tráfico de drogas,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Tarumã,Tentativa de feminicídio,1,MPMS
 2026,5002704,Campo Grande,Jardim Tijuca,Furto de veículo,17,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Tijuca,Mortes violentas (CVLI),1,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Tijuca,Tráfico de drogas,2,SEJUSP-MS
@@ -281,7 +291,9 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,5002704,Campo Grande,Jardim Veraneio,Tráfico de drogas,1,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Ze Pereira,Furto de veículo,4,SEJUSP-MS
 2026,5002704,Campo Grande,Jardim Ze Pereira,Tráfico de drogas,2,SEJUSP-MS
+2026,5002704,Campo Grande,Jardim Zé Pereira,Feminicídio,1,MPMS
 2026,5002704,Campo Grande,Jockey Club,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Joquei Club,Tentativa de feminicídio,1,MPMS
 2026,5002704,Campo Grande,Jose Abrao,Tráfico de drogas,1,SEJUSP-MS
 2026,5002704,Campo Grande,Jose Teruel Filho,Roubo de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Lageado,Furto de veículo,2,SEJUSP-MS
@@ -300,6 +312,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,5002704,Campo Grande,Mata Do Jacinto,Mortes violentas (CVLI),1,SEJUSP-MS
 2026,5002704,Campo Grande,Mata Do Jacinto,Roubo de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Mata Do Segredo,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Mata do Jacinto,Tentativa de feminicídio,3,MPMS
 2026,5002704,Campo Grande,Monte Carlo,Furto de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Monte Castelo,Contrabando,1,SEJUSP-MS
 2026,5002704,Campo Grande,Monte Castelo,Furto de veículo,12,SEJUSP-MS
@@ -316,6 +329,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,5002704,Campo Grande,Nasser,Roubo de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Nasser,Tráfico de drogas,1,SEJUSP-MS
 2026,5002704,Campo Grande,Nova Campo Grande,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Nova Campo Grande,Tentativa de feminicídio,1,MPMS
 2026,5002704,Campo Grande,Nova Campo Grande,Tráfico de drogas,1,SEJUSP-MS
 2026,5002704,Campo Grande,Nova Jerusalem,Furto de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Nova Lima,Contrabando,1,SEJUSP-MS
@@ -323,6 +337,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,5002704,Campo Grande,Nova Lima,Furto de veículo,16,SEJUSP-MS
 2026,5002704,Campo Grande,Nova Lima,Mortes violentas (CVLI),3,SEJUSP-MS
 2026,5002704,Campo Grande,Nova Lima,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Nova Lima,Tentativa de feminicídio,2,MPMS
 2026,5002704,Campo Grande,Nova Lima,Tráfico de drogas,2,SEJUSP-MS
 2026,5002704,Campo Grande,Novos Estados,Furto de veículo,8,SEJUSP-MS
 2026,5002704,Campo Grande,Novos Estados,Tráfico de drogas,1,SEJUSP-MS
@@ -331,6 +346,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,5002704,Campo Grande,Nucleo Habitacional Universitarias,Furto de veículo,4,SEJUSP-MS
 2026,5002704,Campo Grande,Nucleo Habitacional Universitarias,Roubo de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Nucleo Industrial,Roubo de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Núcleo Industrial,Tentativa de feminicídio,1,MPMS
 2026,5002704,Campo Grande,Oliveira Iii,Furto de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Oscar Salazar Moura Da Cruz,Furto de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Panorama,Furto de veículo,1,SEJUSP-MS
@@ -360,6 +376,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,5002704,Campo Grande,Parque Residencial Rita Vieira,Furto de veículo,2,SEJUSP-MS
 2026,5002704,Campo Grande,Parque Residencial Rita Vieira,Roubo de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Parque Residencial Uniao,Furto de veículo,1,SEJUSP-MS
+2026,5002704,Campo Grande,Parque do Lageado,Tentativa de feminicídio,1,MPMS
 2026,5002704,Campo Grande,Paulo Coelho Machado,Furto de veículo,2,SEJUSP-MS
 2026,5002704,Campo Grande,Paulo Coelho Machado,Tráfico de drogas,1,SEJUSP-MS
 2026,5002704,Campo Grande,Pioneiros,Furto de veículo,5,SEJUSP-MS
@@ -404,12 +421,14 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,5002704,Campo Grande,Taruma,Furto de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Taruma,Tráfico de drogas,1,SEJUSP-MS
 2026,5002704,Campo Grande,Tijuca,Furto de veículo,2,SEJUSP-MS
+2026,5002704,Campo Grande,Tiradentes,Feminicídio,1,MPMS
 2026,5002704,Campo Grande,Tiradentes,Furto de veículo,17,SEJUSP-MS
 2026,5002704,Campo Grande,Tiradentes,Mortes violentas (CVLI),2,SEJUSP-MS
 2026,5002704,Campo Grande,Tiradentes,Tráfico de drogas,3,SEJUSP-MS
 2026,5002704,Campo Grande,Universitario,Furto de veículo,16,SEJUSP-MS
 2026,5002704,Campo Grande,Universitario,Roubo de veículo,4,SEJUSP-MS
 2026,5002704,Campo Grande,Universitario,Tráfico de drogas,5,SEJUSP-MS
+2026,5002704,Campo Grande,Universitário,Tentativa de feminicídio,1,MPMS
 2026,5002704,Campo Grande,Vida Nova Iii,Furto de veículo,2,SEJUSP-MS
 2026,5002704,Campo Grande,Vila Adelina,Furto de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Vila Aimore,Tráfico de drogas,1,SEJUSP-MS
@@ -422,16 +441,19 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,5002704,Campo Grande,Vila Almeida,Tráfico de drogas,1,SEJUSP-MS
 2026,5002704,Campo Grande,Vila Anahy,Mortes violentas (CVLI),1,SEJUSP-MS
 2026,5002704,Campo Grande,Vila Antonio Vendas,Furto de veículo,3,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Bandeirante,Feminicídio,1,MPMS
 2026,5002704,Campo Grande,Vila Bandeirante,Furto de veículo,5,SEJUSP-MS
 2026,5002704,Campo Grande,Vila Bandeirante,Mortes violentas (CVLI),1,SEJUSP-MS
 2026,5002704,Campo Grande,Vila Bandeirante,Tráfico de drogas,1,SEJUSP-MS
 2026,5002704,Campo Grande,Vila Belo Horizonte,Furto de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Vila Belo Horizonte,Roubo de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Vila Bordon,Mortes violentas (CVLI),1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Bordon,Tentativa de feminicídio,1,MPMS
 2026,5002704,Campo Grande,Vila Carlota,Furto de veículo,3,SEJUSP-MS
 2026,5002704,Campo Grande,Vila Carlota,Tráfico de drogas,1,SEJUSP-MS
 2026,5002704,Campo Grande,Vila Carvalho,Furto de veículo,12,SEJUSP-MS
 2026,5002704,Campo Grande,Vila Carvalho,Mortes violentas (CVLI),2,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Carvalho,Tentativa de feminicídio,1,MPMS
 2026,5002704,Campo Grande,Vila Cidade Morena,Furto de veículo,3,SEJUSP-MS
 2026,5002704,Campo Grande,Vila Do Polones,Furto de veículo,2,SEJUSP-MS
 2026,5002704,Campo Grande,Vila Duque De Caxias,Furto de veículo,1,SEJUSP-MS
@@ -455,6 +477,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2026,5002704,Campo Grande,Vila Marli,Furto de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Vila Marli,Mortes violentas (CVLI),2,SEJUSP-MS
 2026,5002704,Campo Grande,Vila Marli,Tráfico de drogas,1,SEJUSP-MS
+2026,5002704,Campo Grande,Vila Moreninha,Tentativa de feminicídio,3,MPMS
 2026,5002704,Campo Grande,Vila Moreninha Ii,Furto de veículo,5,SEJUSP-MS
 2026,5002704,Campo Grande,Vila Moreninha Ii,Roubo de veículo,1,SEJUSP-MS
 2026,5002704,Campo Grande,Vila Moreninha Ii,Tráfico de drogas,1,SEJUSP-MS

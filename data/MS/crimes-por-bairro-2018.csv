@@ -185,6 +185,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2018,5002100,Bela Vista,Costa E Silva,Furto de veículo,3,SEJUSP-MS
 2018,5002100,Bela Vista,Costa E Silva,Mortes violentas (CVLI),1,SEJUSP-MS
 2018,5002100,Bela Vista,Espirito Santo,Furto de veículo,2,SEJUSP-MS
+2018,5002100,Bela Vista,"Nossa Senhora de Fátima, Nunca Te vi",Feminicídio,1,MPMS
 2018,5002159,Bodoquena,Centro,Furto de veículo,2,SEJUSP-MS
 2018,5002159,Bodoquena,Centro,Tráfico de drogas,3,SEJUSP-MS
 2018,5002209,Bonito,Centro,Furto de veículo,6,SEJUSP-MS
@@ -425,6 +426,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2018,5002704,Campo Grande,Jardim Itamaraca,Furto de veículo,12,SEJUSP-MS
 2018,5002704,Campo Grande,Jardim Itamaraca,Mortes violentas (CVLI),3,SEJUSP-MS
 2018,5002704,Campo Grande,Jardim Itamaraca,Tráfico de drogas,11,SEJUSP-MS
+2018,5002704,Campo Grande,Jardim Itamaracá,Feminicídio,1,MPMS
 2018,5002704,Campo Grande,Jardim Itatiaia,Furto de veículo,1,SEJUSP-MS
 2018,5002704,Campo Grande,Jardim Itatiaia,Tráfico de drogas,4,SEJUSP-MS
 2018,5002704,Campo Grande,Jardim Jacy,Furto de veículo,21,SEJUSP-MS
@@ -491,6 +493,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2018,5002704,Campo Grande,Jardim Santa Emilia,Mortes violentas (CVLI),2,SEJUSP-MS
 2018,5002704,Campo Grande,Jardim Santa Emilia,Roubo de veículo,3,SEJUSP-MS
 2018,5002704,Campo Grande,Jardim Santa Emilia,Tráfico de drogas,6,SEJUSP-MS
+2018,5002704,Campo Grande,Jardim Santa Emília,Feminicídio,1,MPMS
 2018,5002704,Campo Grande,Jardim Santa Felicidade,Furto de veículo,3,SEJUSP-MS
 2018,5002704,Campo Grande,Jardim Santa Felicidade,Roubo de veículo,1,SEJUSP-MS
 2018,5002704,Campo Grande,Jardim Santa Felicidade,Tráfico de drogas,1,SEJUSP-MS
@@ -512,6 +515,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2018,5002704,Campo Grande,Jardim Taruma,Mortes violentas (CVLI),1,SEJUSP-MS
 2018,5002704,Campo Grande,Jardim Taruma,Roubo de veículo,4,SEJUSP-MS
 2018,5002704,Campo Grande,Jardim Taruma,Tráfico de drogas,5,SEJUSP-MS
+2018,5002704,Campo Grande,Jardim Tijuca,Feminicídio,1,MPMS
 2018,5002704,Campo Grande,Jardim Tijuca,Furto de veículo,37,SEJUSP-MS
 2018,5002704,Campo Grande,Jardim Tijuca,Mortes violentas (CVLI),5,SEJUSP-MS
 2018,5002704,Campo Grande,Jardim Tijuca,Roubo de veículo,8,SEJUSP-MS

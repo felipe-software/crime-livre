@@ -212,6 +212,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,5002605,Camapuã,Zona Rural,Furto de veículo,1,SEJUSP-MS
 2020,5002605,Camapuã,Zona Rural,Tráfico de drogas,5,SEJUSP-MS
 2020,5002704,Campo Grande,Aero Rancho,Furto de veículo,6,SEJUSP-MS
+2020,5002704,Campo Grande,Aero Rancho,Tentativa de feminicídio,1,MPMS
 2020,5002704,Campo Grande,Aero Rancho,Tráfico de drogas,4,SEJUSP-MS
 2020,5002704,Campo Grande,Almeida Lima,Furto de veículo,5,SEJUSP-MS
 2020,5002704,Campo Grande,Almeida Lima,Tráfico de drogas,4,SEJUSP-MS
@@ -254,6 +255,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,5002704,Campo Grande,Centro,Furto de veículo,521,SEJUSP-MS
 2020,5002704,Campo Grande,Centro,Mortes violentas (CVLI),3,SEJUSP-MS
 2020,5002704,Campo Grande,Centro,Roubo de veículo,10,SEJUSP-MS
+2020,5002704,Campo Grande,Centro,Tentativa de feminicídio,1,MPMS
 2020,5002704,Campo Grande,Centro,Tráfico de drogas,89,SEJUSP-MS
 2020,5002704,Campo Grande,Centro Oeste,Furto de veículo,3,SEJUSP-MS
 2020,5002704,Campo Grande,Centro Oeste,Tráfico de drogas,3,SEJUSP-MS
@@ -363,6 +365,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,5002704,Campo Grande,Jardim Centro Oeste,Mortes violentas (CVLI),3,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Centro Oeste,Roubo de veículo,3,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Centro Oeste,Tráfico de drogas,5,SEJUSP-MS
+2020,5002704,Campo Grande,Jardim Colibri,Feminicídio,1,MPMS
 2020,5002704,Campo Grande,Jardim Colibri,Furto de veículo,6,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Colibri,Mortes violentas (CVLI),2,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Colibri,Roubo de veículo,2,SEJUSP-MS
@@ -406,6 +409,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,5002704,Campo Grande,Jardim Leblon,Furto de veículo,19,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Leblon,Mortes violentas (CVLI),1,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Leblon,Roubo de veículo,1,SEJUSP-MS
+2020,5002704,Campo Grande,Jardim Los Angeles,Feminicídio,1,MPMS
 2020,5002704,Campo Grande,Jardim Los Angeles,Furto de veículo,8,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Los Angeles,Mortes violentas (CVLI),2,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Los Angeles,Roubo de veículo,5,SEJUSP-MS
@@ -432,9 +436,11 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,5002704,Campo Grande,Jardim Nhanha,Furto de veículo,13,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Nhanha,Roubo de veículo,4,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Nhanha,Tráfico de drogas,20,SEJUSP-MS
+2020,5002704,Campo Grande,Jardim Noroeste,Feminicídio,1,MPMS
 2020,5002704,Campo Grande,Jardim Noroeste,Furto de veículo,20,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Noroeste,Mortes violentas (CVLI),7,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Noroeste,Roubo de veículo,3,SEJUSP-MS
+2020,5002704,Campo Grande,Jardim Noroeste,Tentativa de feminicídio,2,MPMS
 2020,5002704,Campo Grande,Jardim Noroeste,Tráfico de drogas,136,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Ouro Preto,Furto de veículo,1,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Panama,Furto de veículo,4,SEJUSP-MS
@@ -452,6 +458,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,5002704,Campo Grande,Jardim Petropolis,Furto de veículo,6,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Petropolis,Roubo de veículo,1,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Presidente,Furto de veículo,2,SEJUSP-MS
+2020,5002704,Campo Grande,Jardim Presidente,Tentativa de feminicídio,2,MPMS
 2020,5002704,Campo Grande,Jardim Presidente,Tráfico de drogas,1,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Radialista,Furto de veículo,1,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Santa Emilia,Furto de veículo,4,SEJUSP-MS
@@ -478,6 +485,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,5002704,Campo Grande,Jardim Taruma,Mortes violentas (CVLI),2,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Taruma,Roubo de veículo,1,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Taruma,Tráfico de drogas,4,SEJUSP-MS
+2020,5002704,Campo Grande,Jardim Tarumã,Tentativa de feminicídio,1,MPMS
 2020,5002704,Campo Grande,Jardim Tijuca,Furto de veículo,24,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Tijuca,Mortes violentas (CVLI),1,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Tijuca,Roubo de veículo,8,SEJUSP-MS
@@ -491,6 +499,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,5002704,Campo Grande,Jardim Ze Pereira,Furto de veículo,2,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Ze Pereira,Mortes violentas (CVLI),2,SEJUSP-MS
 2020,5002704,Campo Grande,Jardim Ze Pereira,Tráfico de drogas,6,SEJUSP-MS
+2020,5002704,Campo Grande,Joquei Club,Feminicídio,1,MPMS
 2020,5002704,Campo Grande,Jose Abrao,Furto de veículo,1,SEJUSP-MS
 2020,5002704,Campo Grande,Jose Maksoud,Furto de veículo,1,SEJUSP-MS
 2020,5002704,Campo Grande,Lagoa Dourada,Furto de veículo,2,SEJUSP-MS
@@ -514,10 +523,12 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,5002704,Campo Grande,Loteamento Vespasiano Martins,Mortes violentas (CVLI),2,SEJUSP-MS
 2020,5002704,Campo Grande,Loteamento Vespasiano Martins,Tráfico de drogas,1,SEJUSP-MS
 2020,5002704,Campo Grande,Mata Do Segredo,Tráfico de drogas,1,SEJUSP-MS
+2020,5002704,Campo Grande,Mata do Jacinto,Tentativa de feminicídio,1,MPMS
 2020,5002704,Campo Grande,Monte Carlo,Furto de veículo,2,SEJUSP-MS
 2020,5002704,Campo Grande,Monte Carlo,Tráfico de drogas,1,SEJUSP-MS
 2020,5002704,Campo Grande,Monte Castelo,Furto de veículo,35,SEJUSP-MS
 2020,5002704,Campo Grande,Monte Castelo,Mortes violentas (CVLI),1,SEJUSP-MS
+2020,5002704,Campo Grande,Monte Castelo,Tentativa de feminicídio,1,MPMS
 2020,5002704,Campo Grande,Monte Castelo,Tráfico de drogas,12,SEJUSP-MS
 2020,5002704,Campo Grande,Monte Libano,Furto de veículo,2,SEJUSP-MS
 2020,5002704,Campo Grande,Monte Rei,Furto de veículo,1,SEJUSP-MS
@@ -525,8 +536,10 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,5002704,Campo Grande,Monte Rei,Tráfico de drogas,1,SEJUSP-MS
 2020,5002704,Campo Grande,Morada Do Sol,Mortes violentas (CVLI),1,SEJUSP-MS
 2020,5002704,Campo Grande,Morada Do Sossego,Tráfico de drogas,3,SEJUSP-MS
+2020,5002704,Campo Grande,Morada Verde,Feminicídio,1,MPMS
 2020,5002704,Campo Grande,Morada Verde,Furto de veículo,4,SEJUSP-MS
 2020,5002704,Campo Grande,Morada Verde,Mortes violentas (CVLI),1,SEJUSP-MS
+2020,5002704,Campo Grande,Morada Verde,Tentativa de feminicídio,1,MPMS
 2020,5002704,Campo Grande,Moreninha,Tráfico de drogas,1,SEJUSP-MS
 2020,5002704,Campo Grande,Nasser,Furto de veículo,5,SEJUSP-MS
 2020,5002704,Campo Grande,Nova Campo Grande,Furto de veículo,2,SEJUSP-MS
@@ -581,6 +594,8 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,5002704,Campo Grande,Parque Residencial Rita Vieira,Tráfico de drogas,3,SEJUSP-MS
 2020,5002704,Campo Grande,Parque Residencial Uniao,Mortes violentas (CVLI),1,SEJUSP-MS
 2020,5002704,Campo Grande,Parque Residencial Uniao,Tráfico de drogas,2,SEJUSP-MS
+2020,5002704,Campo Grande,Parque do Lageado,Feminicídio,2,MPMS
+2020,5002704,Campo Grande,Parque do Lageado,Tentativa de feminicídio,1,MPMS
 2020,5002704,Campo Grande,Paulo Coelho Machado,Furto de veículo,3,SEJUSP-MS
 2020,5002704,Campo Grande,Paulo Coelho Machado,Roubo de veículo,1,SEJUSP-MS
 2020,5002704,Campo Grande,Paulo Coelho Machado,Tráfico de drogas,2,SEJUSP-MS
@@ -644,11 +659,13 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,5002704,Campo Grande,Taquaral Bosque,Mortes violentas (CVLI),1,SEJUSP-MS
 2020,5002704,Campo Grande,Taquaral Bosque,Tráfico de drogas,1,SEJUSP-MS
 2020,5002704,Campo Grande,Tarcila Do Amaral,Mortes violentas (CVLI),1,SEJUSP-MS
+2020,5002704,Campo Grande,Tarsila do Amaral,Feminicídio,1,MPMS
 2020,5002704,Campo Grande,Taruma,Furto de veículo,1,SEJUSP-MS
 2020,5002704,Campo Grande,Taruma,Tráfico de drogas,1,SEJUSP-MS
 2020,5002704,Campo Grande,Tayana Park,Furto de veículo,1,SEJUSP-MS
 2020,5002704,Campo Grande,Tijuca,Furto de veículo,3,SEJUSP-MS
 2020,5002704,Campo Grande,Tijuca,Roubo de veículo,1,SEJUSP-MS
+2020,5002704,Campo Grande,Tiradentes,Feminicídio,1,MPMS
 2020,5002704,Campo Grande,Tiradentes,Furto de veículo,15,SEJUSP-MS
 2020,5002704,Campo Grande,Tiradentes,Mortes violentas (CVLI),2,SEJUSP-MS
 2020,5002704,Campo Grande,Tiradentes,Roubo de veículo,5,SEJUSP-MS
@@ -658,6 +675,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,5002704,Campo Grande,Universitario,Mortes violentas (CVLI),4,SEJUSP-MS
 2020,5002704,Campo Grande,Universitario,Roubo de veículo,11,SEJUSP-MS
 2020,5002704,Campo Grande,Universitario,Tráfico de drogas,63,SEJUSP-MS
+2020,5002704,Campo Grande,Universitário,Tentativa de feminicídio,1,MPMS
 2020,5002704,Campo Grande,Vila Adelina,Furto de veículo,4,SEJUSP-MS
 2020,5002704,Campo Grande,Vila Adelina,Roubo de veículo,1,SEJUSP-MS
 2020,5002704,Campo Grande,Vila Adelina,Tráfico de drogas,1,SEJUSP-MS
@@ -782,6 +800,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,5002704,Campo Grande,Vila Sobrinho,Mortes violentas (CVLI),1,SEJUSP-MS
 2020,5002704,Campo Grande,Vila Sobrinho,Roubo de veículo,1,SEJUSP-MS
 2020,5002704,Campo Grande,Vila Sobrinho,Tráfico de drogas,3,SEJUSP-MS
+2020,5002704,Campo Grande,Vila São Jorge da Lagoa,Tentativa de feminicídio,1,MPMS
 2020,5002704,Campo Grande,Vila Taquarussu,Furto de veículo,6,SEJUSP-MS
 2020,5002704,Campo Grande,Vila Taquarussu,Mortes violentas (CVLI),1,SEJUSP-MS
 2020,5002704,Campo Grande,Vila Taquarussu,Roubo de veículo,2,SEJUSP-MS
@@ -797,9 +816,11 @@ ano,codigo,area,bairro,crime,total,fonte
 2020,5002704,Campo Grande,Vivenda Do Bosque,Furto de veículo,2,SEJUSP-MS
 2020,5002704,Campo Grande,Vivendas Do Parque,Furto de veículo,1,SEJUSP-MS
 2020,5002704,Campo Grande,Vivendas Do Parque,Tráfico de drogas,1,SEJUSP-MS
+2020,5002704,Campo Grande,Vivendas do Parque,Tentativa de feminicídio,1,MPMS
 2020,5002704,Campo Grande,Zona Rural,Furto de veículo,2,SEJUSP-MS
 2020,5002704,Campo Grande,Zona Rural,Mortes violentas (CVLI),3,SEJUSP-MS
 2020,5002704,Campo Grande,Zona Rural,Roubo de veículo,2,SEJUSP-MS
+2020,5002704,Campo Grande,Zona Rural,Tentativa de feminicídio,2,MPMS
 2020,5002704,Campo Grande,Zona Rural,Tráfico de drogas,20,SEJUSP-MS
 2020,5002704,Campo Grande,Zona Rural Area 2 - Ru Do Segredo,Furto de veículo,1,SEJUSP-MS
 2020,5002704,Campo Grande,Zona Rural Area 2 - Ru Do Segredo,Tráfico de drogas,16,SEJUSP-MS

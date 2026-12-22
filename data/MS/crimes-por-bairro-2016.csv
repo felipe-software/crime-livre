@@ -225,6 +225,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2016,5002605,Camapuã,Vila Pedro Luiz Amorim,Tráfico de drogas,1,SEJUSP-MS
 2016,5002605,Camapuã,Vila Saber,Furto de veículo,1,SEJUSP-MS
 2016,5002605,Camapuã,Vila Saber,Roubo de veículo,1,SEJUSP-MS
+2016,5002704,Campo Grande,Aero Rancho,Feminicídio,2,MPMS
 2016,5002704,Campo Grande,Aero Rancho,Furto de veículo,9,SEJUSP-MS
 2016,5002704,Campo Grande,Aero Rancho,Roubo de veículo,5,SEJUSP-MS
 2016,5002704,Campo Grande,Aero Rancho,Tráfico de drogas,2,SEJUSP-MS
@@ -781,6 +782,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2016,5002704,Campo Grande,Vila Marli,Furto de veículo,3,SEJUSP-MS
 2016,5002704,Campo Grande,Vila Marli,Roubo de veículo,1,SEJUSP-MS
 2016,5002704,Campo Grande,Vila Marli,Tráfico de drogas,4,SEJUSP-MS
+2016,5002704,Campo Grande,Vila Moreninha,Feminicídio,2,MPMS
 2016,5002704,Campo Grande,Vila Moreninha Ii,Furto de veículo,14,SEJUSP-MS
 2016,5002704,Campo Grande,Vila Moreninha Ii,Mortes violentas (CVLI),2,SEJUSP-MS
 2016,5002704,Campo Grande,Vila Moreninha Ii,Roubo de veículo,3,SEJUSP-MS
@@ -832,6 +834,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2016,5002704,Campo Grande,Vila Santa Dorotheia,Furto de veículo,1,SEJUSP-MS
 2016,5002704,Campo Grande,Vila Santa Dorotheia,Roubo de veículo,1,SEJUSP-MS
 2016,5002704,Campo Grande,Vila Santa Dorotheia,Tráfico de drogas,1,SEJUSP-MS
+2016,5002704,Campo Grande,Vila Santa Luzia,Feminicídio,1,MPMS
 2016,5002704,Campo Grande,Vila Santa Luzia,Furto de veículo,8,SEJUSP-MS
 2016,5002704,Campo Grande,Vila Santa Luzia,Mortes violentas (CVLI),2,SEJUSP-MS
 2016,5002704,Campo Grande,Vila Santa Luzia,Roubo de veículo,2,SEJUSP-MS

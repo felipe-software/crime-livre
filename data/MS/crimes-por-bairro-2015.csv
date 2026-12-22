@@ -129,6 +129,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2015,5002704,Campo Grande,Jardim Balsamo,Tráfico de drogas,4,SEJUSP-MS
 2015,5002704,Campo Grande,Jardim Botanico,Tráfico de drogas,3,SEJUSP-MS
 2015,5002704,Campo Grande,Jardim Campo Alto,Tráfico de drogas,1,SEJUSP-MS
+2015,5002704,Campo Grande,Jardim Campo Belo,Feminicídio,1,MPMS
 2015,5002704,Campo Grande,Jardim Campo Nobre,Tráfico de drogas,6,SEJUSP-MS
 2015,5002704,Campo Grande,Jardim Canguru,Tráfico de drogas,2,SEJUSP-MS
 2015,5002704,Campo Grande,Jardim Carioca,Tráfico de drogas,7,SEJUSP-MS
@@ -251,6 +252,7 @@ ano,codigo,area,bairro,crime,total,fonte
 2015,5002704,Campo Grande,Vila Taquarussu,Tráfico de drogas,3,SEJUSP-MS
 2015,5002704,Campo Grande,Vila Taveiropolis,Tráfico de drogas,4,SEJUSP-MS
 2015,5002704,Campo Grande,Vila Vilas Boas,Tráfico de drogas,2,SEJUSP-MS
+2015,5002704,Campo Grande,Zona Rural,Feminicídio,1,MPMS
 2015,5002704,Campo Grande,Zona Rural Area 2 - Ru Do Segredo,Tráfico de drogas,25,SEJUSP-MS
 2015,5002803,Caracol,Centro,Tráfico de drogas,1,SEJUSP-MS
 2015,5002902,Cassilândia,Centro,Tráfico de drogas,31,SEJUSP-MS
