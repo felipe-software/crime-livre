@@ -1,0 +1,39 @@
+{
+    "compilerOptions": {
+        "target": "ES2023",
+        "lib": ["dom", "dom.iterable", "esnext"],
+        "strict": true,
+        "noEmit": true,
+        "module": "esnext",
+        "moduleResolution": "bundler",
+        "resolveJsonModule": true,
+        "isolatedModules": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "jsx": "react-jsx",
+        "incremental": true,
+        "plugins": [
+            {
+                "name": "next"
+            }
+        ],
+        "paths": {
+            "@app/*": ["./app/*"],
+            "@components/*": ["./components/*"],
+            "@lib/*": ["./lib/*"]
+        },
+        "allowJs": true,
+        "allowImportingTsExtensions": true
+    },
+    "include": [
+        "next-env.d.ts",
+        "app",
+        "components",
+        "lib",
+        "tools",
+        "oxlint.config.mts",
+        ".next/types/**/*.ts",
+        ".next/dev/types/**/*.ts"
+    ],
+    "exclude": ["node_modules"]
+}

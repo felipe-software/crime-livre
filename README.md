@@ -2,6 +2,15 @@
 
 Mapa dos roubos no Brasil, do país até a rua, feito só com dados públicos. São 3.663.914 roubos em 4.090 cidades de 23 estados. A lista abaixo reúne 364 fontes de dados de crime dos 26 estados, do DF e do Brasil.
 
+## Rodar
+
+```
+pnpm install
+pnpm dev
+```
+
+Abra http://localhost:3000.
+
 ## Fontes
 
 Clique no estado para abrir. **em uso** marca o que já está em `data/`; o resto ainda não foi usado. O status de cada estado está em [FONTES.md](FONTES.md).
@@ -567,4 +576,6 @@ Clique no estado para abrir. **em uso** marca o que já está em `data/`; o rest
 
 </details>
 
-Mapa de fundo e traçado das ruas: [Mapbox Streets](https://docs.mapbox.com/data/tilesets/reference/mapbox-streets-v8/)
+Mapa de fundo: [Mapbox Streets](https://docs.mapbox.com/data/tilesets/reference/mapbox-streets-v8/)
+
+Contorno e moradores dos bairros e quarteirões: [IBGE, Censo 2022](https://www.ibge.gov.br/geociencias/organizacao-do-territorio/malhas-territoriais/26565-malhas-de-setores-censitarios-divisoes-intramunicipais.html)

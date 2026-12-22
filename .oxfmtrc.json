@@ -1,0 +1,32 @@
+{
+    "$schema": "./node_modules/oxfmt/configuration_schema.json",
+    "ignorePatterns": [
+        "data/**",
+        "map/**",
+        "public/**",
+        "relatorios/**",
+        "**/*.md",
+        "tools/oxlint/anti-slop/**",
+        "pnpm-lock.yaml"
+    ],
+    "semi": false,
+    "tabWidth": 4,
+    "trailingComma": "none",
+    "sortImports": {
+        "groups": [
+            "type-import",
+            { "newlinesBetween": true },
+            ["value-builtin", "value-external"],
+            { "newlinesBetween": true },
+            "type-internal",
+            { "newlinesBetween": true },
+            "value-internal",
+            { "newlinesBetween": true },
+            ["type-parent", "type-sibling", "type-index"],
+            ["value-parent", "value-sibling", "value-index"],
+            { "newlinesBetween": true },
+            "unknown"
+        ]
+    },
+    "sortTailwindcss": { "stylesheet": "app/globals.css" }
+}
