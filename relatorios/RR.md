@@ -1,6 +1,6 @@
 # Roraima (RR)
 
-Atualizado em 18/12/2026. Tema: roubo.
+Atualizado em 22/12/2026; a parte de processos é de 18/12/2026. Tema: roubo.
 
 | | |
 |---|---|
@@ -18,6 +18,7 @@ Fonte: [Polícia Civil de Roraima, planilhas do NEAC](https://policiacivil.rr.go
 - Um mesmo roubo pode estar nos dois arquivos e contar duas vezes.
 - Os outros tipos de roubo não saem por bairro. Não há rua nem coordenada.
 - [Abrir no mapa](../mapa.html?uf=RR): roubos de celular e de veículo (2019 a 2025); roubo seguido de morte (latrocínio) (2019 a 2026).
+- **Outras opções no mapa:** homicídio doloso (2015 a 2026); feminicídio (2015 a 2026); tentativa de homicídio (2015 a 2026); tentativa de feminicídio (2016 e 2018 a 2026); lesão corporal seguida de morte (2015 a 2026); mortes por agressão (saúde) (1996 a 2025); estelionato (2019 a 2025); tráfico de drogas (2019 a 2025). Fontes e avisos em [data/RR](../data/RR/README.md).
 
 ## Processos
 

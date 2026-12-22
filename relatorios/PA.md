@@ -1,6 +1,6 @@
 # Pará (PA)
 
-Atualizado em 18/12/2026. Tema: roubo.
+Atualizado em 22/12/2026; a parte de processos é de 18/12/2026. Tema: roubo.
 
 | | |
 |---|---|
@@ -15,8 +15,10 @@ Fonte: [SEGUP-PA / SIAC, sistema CODEC](https://codec.segup.pa.gov.br/)
 
 - 401.499 roubos no estado inteiro, de 2019 a 2026, com bairro, hora, tipo de local e coordenada.
 - Desde 2022, 98% ou mais têm ponto exato. De 2019 a 2021 são de 43% a 56%; a maior parte do resto fica no centro do bairro.
+- De 2010 a 2018 são mais 1.012.748 roubos, no mapa só como total por município.
 - Consulta pública, sem login. Cada consulta cobre no máximo um ano, e o sistema para às quartas, das 18h às 22h.
 - [Abrir no mapa](../mapa.html?uf=PA): roubos (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
+- **Outras opções no mapa:** roubo (2010 a 2018); homicídio doloso (2010 a 2026); feminicídio (2015 a 2026); tentativa de homicídio (2015 a 2026); tentativa de feminicídio (2016 a 2026); lesão corporal seguida de morte (2010 a 2026); mortes por agressão (saúde) (1996 a 2025); estupro (2010 a 2026); estupro de vulnerável (2010 a 2026); violência doméstica (lesão corporal) (2017 a 2026); lesão corporal (2010 a 2026); furto (2010 a 2026); tráfico de drogas (2010 a 2026). Fontes e avisos em [data/PA](../data/PA/README.md).
 
 ## Processos
 

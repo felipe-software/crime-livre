@@ -1,6 +1,6 @@
 # Rio Grande do Norte (RN)
 
-Atualizado em 18/12/2026. Tema: roubo.
+Atualizado em 22/12/2026; a parte de processos é de 18/12/2026. Tema: roubo.
 
 | | |
 |---|---|
@@ -16,6 +16,7 @@ Fonte: [SESED-RN / COINE, painel](https://www.seguranca.rn.gov.br/postagem/coine
 - 16.762 roubos registrados pela Polícia Civil em 2025 e 2026, por município.
 - O painel não tem campo de bairro, rua ou coordenada, nem arquivo para baixar.
 - [Abrir no mapa](../mapa.html?uf=RN): roubos (2025 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
+- **Outras opções no mapa:** homicídio doloso (2015 a 2026); feminicídio (2015 a 2026); tentativa de homicídio (2015 a 2026); tentativa de feminicídio (2019 a 2026); lesão corporal seguida de morte (2015 a 2026); mortes por agressão (saúde) (1996 a 2025); estupro (2025 a 2026); estupro de vulnerável (2025 a 2026); importunação sexual (2025 a 2026); ameaça (2025 a 2026); perseguição (2025 a 2026); descumprimento de medida protetiva (2025 a 2026); lesão corporal (2025 a 2026); furto (2025 a 2026); estelionato (2025 a 2026); tráfico de drogas (2025 a 2026). Fontes e avisos em [data/RN](../data/RN/README.md).
 
 ## Processos
 

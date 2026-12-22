@@ -1,6 +1,6 @@
 # Rio Grande do Sul (RS)
 
-Atualizado em 18/12/2026. Tema: roubo.
+Atualizado em 22/12/2026; a parte de processos é de 18/12/2026. Tema: roubo.
 
 | | |
 |---|---|
@@ -14,9 +14,9 @@ Atualizado em 18/12/2026. Tema: roubo.
 Fonte: [SSP-RS, dados abertos (Lei 15.610/2021)](https://www.ssp.rs.gov.br/dados-abertos)
 
 - Uma linha por registro, com data, hora e tipo de local. Sem rua e sem coordenada.
-- 14.548 roubos de janeiro a novembro de 2026; bairro em 13.032 (89,6%).
-- A página lista arquivos desde outubro de 2021; só o de 2026 foi aberto.
+- 135.445 roubos de 2022 a novembro de 2026; bairro em 89%.
 - [Abrir no mapa](../mapa.html?uf=RS): roubos (2022 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
+- **Outras opções no mapa:** homicídio doloso (2015 a 2026); feminicídio (2015 a 2026); tentativa de homicídio (2015 a 2026); tentativa de feminicídio (2015 a 2026); lesão corporal seguida de morte (2015 a 2026); mortes por agressão (saúde) (1996 a 2025); estupro (2022 a 2026); estupro de vulnerável (2022 a 2026); violência psicológica contra a mulher (2022 a 2026); ameaça (2022 a 2026); perseguição (2022 a 2026); descumprimento de medida protetiva (2022 a 2026); lesão corporal (2022 a 2026); furto (2022 a 2026); furto de celular (2022 a 2026); furto de veículo (2022 a 2026); estelionato (2022 a 2026); extorsão (2022 a 2026); tráfico de drogas (2022 a 2026). Fontes e avisos em [data/RS](../data/RS/README.md).
 
 ## Processos
 

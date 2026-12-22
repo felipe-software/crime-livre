@@ -1,6 +1,6 @@
 # Goiás (GO)
 
-Atualizado em 18/12/2026. Tema: roubo.
+Atualizado em 22/12/2026; a parte de processos é de 18/12/2026. Tema: roubo.
 
 | | |
 |---|---|
@@ -14,8 +14,10 @@ Atualizado em 18/12/2026. Tema: roubo.
 Fonte: [SSP-GO, estatísticas](https://goias.gov.br/seguranca/estatisticas/)
 
 - PDFs anuais com totais do estado por mês e tipo de roubo, de 2018 a 2025.
+- Por município só existe o total de crimes contra o patrimônio, que junta roubo, furto e outros, em 2011, 2012, 2015 e 2017. A forma de contar mudou de um ano para outro: não compare os anos.
 - A API do portal de dados abertos do estado recusou o acesso.
 - [Abrir no mapa](../mapa.html?uf=GO): roubo seguido de morte (latrocínio) (2019 a 2026).
+- **Outras opções no mapa:** homicídio doloso (2012 a 2026); feminicídio (2016 a 2026); tentativa de homicídio (2016 a 2026); tentativa de feminicídio (2016 a 2026); lesão corporal seguida de morte (2016 a 2026); mortes por agressão (saúde) (1996 a 2025); crimes sexuais (2011, 2012, 2015 e 2017); crimes contra a pessoa (2011, 2012, 2015 e 2017); crimes contra o patrimônio (2011, 2012, 2015 e 2017); tráfico de drogas (2011, 2012, 2015 e 2017). Fontes e avisos em [data/GO](../data/GO/README.md).
 
 ## Processos
 
@@ -30,4 +32,4 @@ Não lista fonte estadual. Diz usar o SINESP, do governo federal, que não chega
 
 ## Próximo passo
 
-Ver o catálogo do portal no navegador e pedir microdados.
+Pedir à SSP-GO o roubo separado, por município.

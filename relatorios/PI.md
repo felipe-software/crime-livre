@@ -1,21 +1,22 @@
 # Piauí (PI)
 
-Atualizado em 18/12/2026. Tema: roubo.
+Atualizado em 22/12/2026; a parte de processos é de 18/12/2026. Tema: roubo.
 
 | | |
 |---|---|
-| **Onde aconteceu** | Município |
+| **Onde aconteceu** | Município, só Teresina |
 | **Conferência** | Levantado por agente, sem segunda conferência |
 | **Ações penais de roubo, 1º sem. 2025** | 429 |
 | **Processos com publicação** | 10 de 10 |
 
 ## Onde o roubo aconteceu
 
-Fonte: [SSP-PI, painel Roubos e Furtos](https://dashboards.dados.ssp.pi.gov.br/policia)
+Fonte: [SSP-PI, estatísticas criminais](https://www.ssp.pi.gov.br/datassp/estatisticas-criminais/)
 
-- O painel tem filtro de roubo, município e área policial.
-- Todas as consultas deram erro no servidor deles em 18/12/2026.
-- [Abrir no mapa](../mapa.html?uf=PI): roubo seguido de morte (latrocínio) (2019 a 2026).
+- 50.576 roubos em Teresina de 2022 a 2025, somando roubo em geral e roubo de veículo. A fonte não separa as outras cidades. Os números foram copiados da tela em 21/12/2026.
+- O [painel Roubos e Furtos](https://dashboards.dados.ssp.pi.gov.br/policia) tem filtro de município e área policial, mas todas as consultas deram erro no servidor deles em 18/12/2026.
+- [Abrir no mapa](../mapa.html?uf=PI): roubos por município (2022 a 2025); roubo seguido de morte (latrocínio) (2019 a 2026).
+- **Outras opções no mapa:** homicídio doloso (2015 a 2026); feminicídio (2015 a 2026); tentativa de homicídio (2015 a 2026); tentativa de feminicídio (2015 a 2026); lesão corporal seguida de morte (2015 a 2026); mortes por agressão (saúde) (1996 a 2025). Fontes e avisos em [data/PI](../data/PI/README.md).
 
 ## Processos
 

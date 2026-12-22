@@ -1,6 +1,6 @@
 # Minas Gerais (MG)
 
-Atualizado em 18/12/2026. Tema: roubo.
+Atualizado em 22/12/2026; a parte de processos é de 18/12/2026. Tema: roubo.
 
 | | |
 |---|---|
@@ -16,9 +16,10 @@ Fonte: [SEJUSP-MG, Observatório de Segurança Pública](https://github.com/Obse
 - Uma linha por registro. Não traz nome de rua nem coordenada.
 - 90.411 roubos (consumados e tentados) de janeiro de 2022 a novembro de 2026.
 - Bairro conhecido em 89%: 9.660 linhas vêm como DESCONHECIDO.
-- Há arquivo de 2012 a 2021 e outros por tipo de alvo e de veículo.
+- Contando desde 2019, são 211.973 roubos no mapa, 88% com bairro. De 2012 a 2018 há só o total por município: 668.518.
 - O número do boletim (REDS) vem anonimizado, então não liga com o processo.
 - [Abrir no mapa](../mapa.html?uf=MG): roubos (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
+- **Outras opções no mapa:** roubo (2012 a 2018); homicídio doloso (2015 a 2026); feminicídio (2015 a 2026); tentativa de homicídio (2015 a 2026); tentativa de feminicídio (2015 a 2026); lesão corporal seguida de morte (2015 a 2026); mortes por agressão (saúde) (1996 a 2025); estupro (2012 a 2026); estupro de vulnerável (2012 a 2026); violência doméstica contra a mulher (2014 a 2026); furto (2012 a 2026); extorsão (2012 a 2026); extorsão mediante sequestro (2012 a 2026); sequestro e cárcere privado (2012 a 2026). Fontes e avisos em [data/MG](../data/MG/README.md).
 
 ## Processos
 

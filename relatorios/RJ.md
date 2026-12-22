@@ -1,6 +1,6 @@
 # Rio de Janeiro (RJ)
 
-Atualizado em 18/12/2026. Tema: roubo.
+Atualizado em 22/12/2026; a parte de processos é de 18/12/2026. Tema: roubo.
 
 | | |
 |---|---|
@@ -15,8 +15,9 @@ Fonte: [ISP-RJ, séries por CISP](https://www.ispdados.rj.gov.br/Arquivos/BaseDP
 
 - Total de roubos por delegacia: 106.919 em 2024, 98.459 em 2025 e 78.620 de janeiro a novembro de 2026.
 - São 137 áreas de delegacia (CISP), com contorno publicado pelo ISP. Não há linha por ocorrência.
-- A série da fonte começa em 2003; o mapa usa de 2024 em diante.
-- [Abrir no mapa](../mapa.html?uf=RJ): roubos por delegacia (2024 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
+- A série da fonte começa em 2003; o mapa usa por delegacia de 2024 em diante e por município desde 2014.
+- [Abrir no mapa](../mapa.html?uf=RJ): roubos por delegacia (2024 a 2026); roubos por município (2024 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
+- **Outras opções no mapa:** roubo (2014 a 2023); roubo a comércio (2014 a 2026); roubo a transeunte (2014 a 2026); roubo de carga (2014 a 2026); roubo de celular (2014 a 2026); roubo de veículo (2014 a 2026); roubo em residência (2014 a 2026); roubo em transporte coletivo (2014 a 2026); homicídio doloso (2014 a 2026); feminicídio (2016 a 2026); tentativa de homicídio (2014 a 2026); tentativa de feminicídio (2018 a 2026); lesão corporal seguida de morte (2014 a 2026); morte por intervenção policial (2014 a 2026); mortes por agressão (saúde) (1996 a 2025); estupro (2014 a 2026); ameaça (2014 a 2026); lesão corporal dolosa (2014 a 2026); furto (2014 a 2026); furto de celular (2014 a 2026); furto de veículo (2014 a 2026); estelionato (2014 a 2026); extorsão (2014 a 2026); tráfico de drogas (2014 a 2026). Fontes e avisos em [data/RJ](../data/RJ/README.md).
 
 ## Processos
 

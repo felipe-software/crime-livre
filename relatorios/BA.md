@@ -1,10 +1,10 @@
 # Bahia (BA)
 
-Atualizado em 18/12/2026. Tema: roubo.
+Atualizado em 22/12/2026; a parte de processos é de 18/12/2026. Tema: roubo.
 
 | | |
 |---|---|
-| **Onde aconteceu** | Bairro, só roubo de veículo |
+| **Onde aconteceu** | Bairro, só roubo de veículo; município nos outros |
 | **Conferência** | Conferido na fonte |
 | **Ações penais de roubo, 1º sem. 2025** | 734 |
 | **Processos com publicação** | 9 de 10 |
@@ -14,8 +14,9 @@ Atualizado em 18/12/2026. Tema: roubo.
 Fonte: [SSP-BA, microdados de veículos](https://www.ba.gov.br/ssp/publicacoes/87697/microdados-veiculos)
 
 - 5.575 roubos de veículo de janeiro a outubro de 2026; bairro em 90%.
-- Os outros roubos saem em [PDF](https://www.ba.gov.br/ssp/publicacoes/87700/outros-delitos-estado) com totais por município.
-- [Abrir no mapa](../mapa.html?uf=BA): roubos de veículo (2026); roubo seguido de morte (latrocínio) (2019 a 2026).
+- Os outros roubos saem [por município](https://www.ba.gov.br/ssp/publicacoes/87700/outros-delitos-estado): 191.151 de 2023 a outubro de 2026, somando ônibus, residência, transeunte, carga e veículo.
+- [Abrir no mapa](../mapa.html?uf=BA): roubos de veículo (2026); roubos por município (2023 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
+- **Outras opções no mapa:** roubo a transeunte (2023 a 2026); roubo de carga (2023 a 2026); roubo de veículo (2023 a 2026); roubo em residência (2023 a 2026); roubo em transporte coletivo (2023 a 2026); homicídio doloso (2015 a 2026); feminicídio (2017 a 2026); tentativa de homicídio (2015 a 2026); tentativa de feminicídio (2022 a 2026); lesão corporal seguida de morte (2015 a 2026); mortes por agressão (saúde) (1996 a 2025); estupro (2023 a 2026); furto de veículo (2023 a 2026); uso ou porte de drogas (2023 a 2026). Fontes e avisos em [data/BA](../data/BA/README.md).
 
 ## Processos
 

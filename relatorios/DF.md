@@ -1,6 +1,6 @@
 # Distrito Federal (DF)
 
-Atualizado em 18/12/2026. Tema: roubo.
+Atualizado em 22/12/2026; a parte de processos é de 18/12/2026. Tema: roubo.
 
 | | |
 |---|---|
@@ -14,9 +14,11 @@ Atualizado em 18/12/2026. Tema: roubo.
 Fonte: [SSP-DF, balanço por região](https://www.ssp.df.gov.br/dados-por-regiao-administrativa)
 
 - 30.179 roubos de janeiro de 2024 a novembro de 2026, em 33 Regiões Administrativas e cinco tipos.
+- De 2014 a 2023 são mais 340.461 roubos, no mapa em uma opção separada.
 - Não há linha por ocorrência. Arapoanga e Água Quente não têm dado na fonte.
 - O contorno das regiões vem de uma camada do DER-DF.
 - [Abrir no mapa](../mapa.html?uf=DF): roubos por Região Administrativa (2024 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
+- **Outras opções no mapa:** roubo (2014 a 2023); roubo a comércio (2014 a 2026); roubo a transeunte (2014 a 2026); roubo de veículo (2014 a 2026); roubo em residência (2014 a 2026); roubo em transporte coletivo (2014 a 2026); homicídio doloso (2014 a 2026); feminicídio (2025 a 2026); tentativa de homicídio (2014 a 2026); tentativa de feminicídio (2025 a 2026); lesão corporal seguida de morte (2014 a 2026); estupro (2014 a 2026); estupro de vulnerável (2025 a 2026); furto a transeunte (2014 a 2024); furto em veículo (2014 a 2026); tráfico de drogas (2014 a 2018 e 2020 a 2026); mortes por agressão (saúde), DF inteiro (1996 a 2025). Fontes e avisos em [data/DF](../data/DF/README.md).
 
 ## Processos
 

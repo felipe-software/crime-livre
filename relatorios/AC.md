@@ -1,6 +1,6 @@
 # Acre (AC)
 
-Atualizado em 18/12/2026. Tema: roubo.
+Atualizado em 22/12/2026; a parte de processos é de 18/12/2026. Tema: roubo.
 
 | | |
 |---|---|
@@ -17,6 +17,7 @@ Fonte: [SEJUSP-AC, painel Roubos e Furtos](https://sejusp.ac.gov.br/estatisticas
 - Cerca de 87% têm posição no mapa, no centro do bairro.
 - O total não bate com os 61.630 roubos de 2013 a 2025 que a imprensa atribui ao Ministério Público do Acre. O painel do MP não foi achado.
 - [Abrir no mapa](../mapa.html?uf=AC): roubos (2019 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
+- **Outras opções no mapa:** roubo de celular (2019 a 2026); roubo de veículo (2019 a 2026); homicídio doloso (2015 a 2026); feminicídio (2015 a 2026); tentativa de homicídio (2018 a 2026); tentativa de feminicídio (2019 a 2026); mortes por agressão (saúde) (1996 a 2025); furto (2019 a 2026); furto de celular (2019 a 2026); furto de veículo (2019 a 2026). Fontes e avisos em [data/AC](../data/AC/README.md).
 
 ## Processos
 

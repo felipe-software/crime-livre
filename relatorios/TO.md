@@ -1,6 +1,6 @@
 # Tocantins (TO)
 
-Atualizado em 18/12/2026. Tema: roubo.
+Atualizado em 22/12/2026; a parte de processos é de 18/12/2026. Tema: roubo.
 
 | | |
 |---|---|
@@ -16,6 +16,7 @@ Fonte: [SSP-TO, painel de incidência criminal](http://www.to.gov.br/ssp/estatis
 - 17.208 roubos de 2020 a 2026, por mês e município.
 - O painel não tem campo de bairro, rua ou coordenada, nem arquivo para baixar.
 - [Abrir no mapa](../mapa.html?uf=TO): roubos (2020 a 2026); roubo seguido de morte (latrocínio) (2019 a 2026).
+- **Outras opções no mapa:** homicídio doloso (2015 a 2026); feminicídio (2018 a 2026); tentativa de homicídio (2015 a 2026); tentativa de feminicídio (2020 a 2026); lesão corporal seguida de morte (2015 a 2026); mortes por agressão (saúde) (1996 a 2025); estupro (2020 a 2026); estupro de vulnerável (2020 a 2026); importunação sexual (2020 a 2026); violência doméstica (2020 a 2026); ameaça (2020 a 2026); perseguição (2020 a 2026); descumprimento de medida protetiva (2020 a 2026); lesão corporal (2020 a 2026); furto (2020 a 2026); estelionato (2020 a 2026); tráfico de drogas (2020 a 2026). Fontes e avisos em [data/TO](../data/TO/README.md).
 
 ## Processos
 
