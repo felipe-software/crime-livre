@@ -39,6 +39,19 @@ Campo vazio quer dizer que a fonte não informou.
 - O último ano é parcial. O README do estado diz até que mês.
 - `codigo` vazio quer dizer que a fonte não informou a cidade.
 
+## Números de estudos: `<UF>/estudos.csv`
+
+Tabelas copiadas de teses, TCCs, artigos e relatórios, nos estados que publicam pouco por bairro: AL, AP, CE, DF, GO, MA, MS, PB, PE, PI, RN, RR, SC e TO. O que foi aberto e o que ficou de fora está em [PROGRESSO-ESTUDOS.md](../PROGRESSO-ESTUDOS.md).
+
+- `de`, `ate`: primeiro e último mês do período. Alguns estudos só dão a soma de vários anos.
+- `codigo`, `area`, `bairro`: cidade do IBGE e bairro. Sem bairro, o número é da cidade. Às vezes o "bairro" é uma quadra, um setor ou a área de um batalhão.
+- `crime`, `total`: número impresso no estudo. Taxa, porcentagem e gráfico sem número ficaram de fora.
+- `cobertura`: `completo`, ou `parcial` com o motivo. Bairro que não aparece em tabela parcial não é zero.
+- `fonte`: quem gerou o dado. `estudo`, `url`, `pagina`: de onde foi copiado.
+- Não some estudos entre si nem com os outros arquivos: o mesmo crime pode estar em mais de um, e o total da cidade pode vir junto com o dos bairros.
+
+`CE/estudos-registros.csv`, `DF/estudos-registros.csv` e `GO/estudos-registros.csv` têm um crime por linha, com data e lugar, mas sem coordenada. As colunas são as dos roubos, mais `estudo`, `url` e `pagina`. Neles, `precisao` diz até onde vai o lugar informado, e `local` quer dizer que a fonte dá o nome do lugar. O do Ceará vem do relatório diário da polícia, que é uma seleção: serve para ver onde, não para contar quantos.
+
 ## Brasil
 
 - `brasil/cidades.csv`: roubos e latrocínios por cidade e ano. Vazio quer dizer sem número na fonte, não zero.

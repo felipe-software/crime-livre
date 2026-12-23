@@ -11,6 +11,20 @@
 - Feminicídio, Homicídio doloso, Lesão corporal seguida de morte, Roubo seguido de morte (latrocínio), Tentativa de homicídio (2015 a 2026); Tentativa de feminicídio (2018 a 2026): [Ministério da Justiça, SINESP VDE](https://www.gov.br/mj/pt-br/assuntos/sua-seguranca/seguranca-publica/estatistica/dados-nacionais-1). Número de vítimas. 2026 vai até nov.
 - Mortes por agressão (saúde) (1996 a 2025): [DATASUS, SIM](http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sim/cnv/ext10al.def). Mortes por agressão (saúde): vem dos atestados de óbito. Conta a morte onde ela aconteceu, por isso cidade com hospital grande pode ter número mais alto.
 
+### Estudos
+
+Números copiados de teses, TCCs, artigos e relatórios. Ficam em arquivo separado porque muitas tabelas só trazem parte dos bairros: veja a coluna `cobertura` e não some com os outros arquivos.
+
+- [Alves et al., Homicídios em Maceió, 2007 a 2012 (Epidemiol. Serv. Saúde, 2014)](https://www.scielo.br/j/ress/a/bHhrBhGM3GJPtvf4BPmvtGj/?lang=pt): Mortes por agressão (saúde); Maceió, por bairro, 2007 a 2012. 9 linhas.
+- [Delfino, Entre muros: cenários urbanos com grande incidência criminal no Tabuleiro do Martins (UFAL, 2017)](https://www.repositorio.ufal.br/handle/riufal/2300): Roubo de rua; Maceió, por bairro e por cidade, 2012 a 2016. 2.119 linhas.
+- [Nascimento, Os efeitos do isolamento social sobre a configuração do crime em Maceió (Cad. Ciências Sociais UFRPE, 2020)](https://www.journals.ufrpe.br/index.php/cadernosdecienciassociais/article/download/3393/482483594): Roubo, Roubo a transeunte, Roubo de veículo, Roubo em residência; Maceió, por bairro e por cidade, 2020. 14 linhas.
+- [Nascimento, Padrões de mobilidade e modus operandi dos crimes de estupro em Maceió (RBSP, 2021)](https://www.redalyc.org/pdf/6888/688878287011.pdf): Estupro; Maceió, por bairro e por cidade, 2015 a 2017. 13 linhas.
+- [Oliveira, Sociedade do medo: distribuição espacial da violência em Arapiraca (UFAL, 2022)](https://ud10.arapiraca.ufal.br/repositorio/publicacoes/4199): Boletins de ocorrência da PM (todos os crimes); Arapiraca, por bairro, 2016 a 2019. 42 linhas.
+- [Santos, As narrativas sobre as facções criminosas em Alagoas (UnB, 2019)](https://repositorio.unb.br/handle/10482/44588): Ocorrência com apreensão de drogas; Maceió, por bairro, 2012 a 2017. 114 linhas.
+- [Santos, Policiamento comunitário e crise na segurança pública: Arapiraca (UFAL Arapiraca, 2018)](https://ud10.arapiraca.ufal.br/web/content?model=ud.biblioteca.anexo&field=arquivo&id=5088&download=true): Boletins de ocorrência da PM (todos os crimes); Arapiraca, por bairro e por cidade, 2012 a 2016. 10 linhas.
+- [Santos, SIG para monitoramento da violência na área do 1º BPM (UFAL, 2020)](https://www.repositorio.ufal.br/handle/riufal/7355): Roubo em transporte coletivo; Maceió, por bairro, 2018 a 2019. 2 linhas.
+- [Silva, Dinâmicas intraurbanas e mobilidade criminal em Maceió (UFAL, 2020)](https://www.repositorio.ufal.br/handle/riufal/6808): Roubo a transeunte; Maceió, por bairro e por cidade, 2015 a 2017. 21 linhas.
+
 ## Arquivos
 
 | Arquivo | Total |
@@ -40,5 +54,6 @@
 | [crimes-por-bairro-2024.csv](crimes-por-bairro-2024.csv) | 1.065 |
 | [crimes-por-bairro-2025.csv](crimes-por-bairro-2025.csv) | 1.033 |
 | [crimes-por-bairro-2026.csv](crimes-por-bairro-2026.csv) | 871 |
+| [estudos.csv](estudos.csv) | 2.344 linhas |
 
 Mais detalhes no [relatório do estado](../../relatorios/AL.md). As colunas estão explicadas em [data](../README.md).
