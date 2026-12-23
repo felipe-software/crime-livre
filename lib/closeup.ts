@@ -51,11 +51,17 @@ export class Closeup {
         return area && overlaps(this.view.bounds(), area) ? this.points : undefined
     }
 
-    hasNeighborhoodsInView() {
+    neighborhoodsInView() {
         const { zoom } = this.view
         const bounds = this.view.bounds()
-        const areas = this.loaded?.areas ?? []
-        return areas.some(({ label, from }) => from <= zoom && contains(bounds, label))
+        const { areas = [], rates = [] } = this.loaded ?? {}
+        return areas.flatMap((area, i) =>
+            area.from <= zoom && contains(bounds, area.label) ? [{ ...area, rate: rates[i] }] : []
+        )
+    }
+
+    hasNeighborhoodsInView() {
+        return this.neighborhoodsInView().length > 0
     }
 
     hasExactPlacesInView() {

@@ -13,6 +13,8 @@ export const ZOOM = {
     number: 15.2
 } as const
 
+export const RANKING_ID = "ranking"
+
 export const CLOSE_LEVELS: Level[] = ["district", "neighborhood", "street"]
 
 export const COLORS = [

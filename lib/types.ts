@@ -152,6 +152,18 @@ export interface Legend {
     notices: string[]
 }
 
+export interface RankedPlace extends Destination {
+    value: string
+    color: string
+}
+
+export interface Ranking {
+    title: string
+    area: string
+    note?: string
+    places: RankedPlace[]
+}
+
 export interface SourceNote {
     number: number
     text: string

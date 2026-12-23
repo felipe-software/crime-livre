@@ -5,7 +5,7 @@ export function SourceList({ sources }: { sources: SourceNote[] }) {
     return (
         <aside
             aria-label="Fontes em uso no mapa"
-            className="absolute bottom-10 left-2 z-10 max-h-[30dvh] w-fit max-w-[calc(100%-1rem)] overflow-y-auto text-source-small text-white sm:bottom-2 sm:max-h-[45dvh] sm:max-w-xl sm:text-source"
+            className="pointer-events-auto mr-auto max-h-[30dvh] w-fit overflow-y-auto text-source-small text-white sm:max-h-[45dvh] sm:max-w-xl sm:text-source"
         >
             <p className="inline bg-black/75 box-decoration-clone px-1.5 py-0.5">
                 {sources.map(({ number, text, url }, i) => (

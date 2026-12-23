@@ -35,14 +35,17 @@ export class Camera {
         this.map.easeTo({ ...(isTilted ? TILTED : FLAT), duration: 900 })
     }
 
-    reveal(popup: HTMLElement) {
+    reveal(popup: HTMLElement, corner: Element | null) {
         const area = this.map.getContainer().getBoundingClientRect()
         const box = popup.getBoundingClientRect()
         const gap = 10
         const before = (start: number, min: number) => Math.min(0, start - min - gap)
         const after = (end: number, max: number) => Math.max(0, end - max + gap)
         const x = before(box.left, area.left) || after(box.right, area.right)
-        const y = before(box.top, area.top) || after(box.bottom, area.bottom)
+        const covered = corner?.getBoundingClientRect()
+        const isCovered = covered && box.right > covered.left && box.bottom > covered.top
+        const bottom = isCovered ? covered.top : area.bottom
+        const y = before(box.top, area.top) || after(box.bottom, bottom)
         if (x || y) this.map.panBy([x, y], { duration: 300 })
     }
 

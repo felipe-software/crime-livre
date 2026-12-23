@@ -1,5 +1,15 @@
 import type { Basemap } from "@lib/basemaps"
-import type { Bounds, Card, City, Destination, Legend, Level, SourceNote, Tip } from "@lib/types"
+import type {
+    Bounds,
+    Card,
+    City,
+    Destination,
+    Legend,
+    Level,
+    Ranking,
+    SourceNote,
+    Tip
+} from "@lib/types"
 
 import { listCityDestinations, listStateDestinations, loadAtlas, type Atlas } from "@lib/atlas"
 import { attempt } from "@lib/attempt"
@@ -10,6 +20,7 @@ import { DEFAULT_CRIME, type CrimeMenu } from "@lib/crimeGroups"
 import { loadCities } from "@lib/files"
 import { MapView } from "@lib/mapView"
 import { MapPointer } from "@lib/pointer"
+import { createRanking } from "@lib/ranking"
 import { Scene } from "@lib/scene"
 import { select } from "@lib/selection"
 import { loadCityTallies } from "@lib/tallies"
@@ -17,6 +28,7 @@ import { loadCityTallies } from "@lib/tallies"
 export interface Screen {
     legend: Legend
     sources: SourceNote[]
+    ranking?: Ranking
     canTilt: boolean
 }
 
@@ -189,6 +201,7 @@ export class MapEngine {
         const screen = {
             legend: scene.legend(this.level),
             sources: scene.sources(this.level),
+            ranking: createRanking(scene, this.level, view.opened),
             canTilt: CLOSE_LEVELS.includes(this.level)
         }
         const signature = JSON.stringify(screen)

@@ -4,9 +4,9 @@ import type { Card, Destination } from "@lib/types"
 
 import { HoverTip } from "@components/HoverTip"
 import { MapControls } from "@components/MapControls"
+import { MapFooter } from "@components/MapFooter"
 import { MapPopup } from "@components/MapPopup"
 import { Panel } from "@components/Panel"
-import { SourceList } from "@components/SourceList"
 import { findDestination, readAddress, writeAddress } from "@lib/address"
 import { DEFAULT_BASEMAP, type Basemap } from "@lib/basemaps"
 import { DEFAULT_CRIME, EMPTY_MENU, type Crime } from "@lib/crimeGroups"
@@ -113,7 +113,11 @@ export function CrimeMap() {
                 onChooseBasemap={chooseBasemap}
                 onToggleTilt={() => setWantsTilt(!wantsTilt)}
             />
-            <SourceList sources={screen?.sources ?? []} />
+            <MapFooter
+                sources={screen?.sources ?? []}
+                ranking={screen?.ranking}
+                onGo={(place) => engine.current?.goTo(place)}
+            />
             {!card && <HoverTip tips={tips} />}
             {card && <MapPopup card={card} engine={engine} onClose={closeCard} />}
         </main>

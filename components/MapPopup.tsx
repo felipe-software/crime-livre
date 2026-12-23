@@ -2,6 +2,7 @@ import type { MapEngine } from "@lib/mapEngine"
 import type { Card } from "@lib/types"
 
 import { PlaceCard } from "@components/PlaceCard"
+import { RANKING_ID } from "@lib/config"
 import mapboxgl from "mapbox-gl"
 import { useEffect, useState, type RefObject } from "react"
 import { createPortal } from "react-dom"
@@ -33,7 +34,7 @@ export function MapPopup({ card, engine, onClose }: Props) {
         const clearArea = radius ? view.markArea([lon, lat], radius) : undefined
         const frame = requestAnimationFrame(() => {
             const element = popup.getElement()
-            if (element) view.camera.reveal(element)
+            if (element) view.camera.reveal(element, document.getElementById(RANKING_ID))
         })
         return () => {
             cancelAnimationFrame(frame)
